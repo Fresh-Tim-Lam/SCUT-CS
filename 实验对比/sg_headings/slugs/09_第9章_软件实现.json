@@ -1,0 +1,19 @@
+{
+  "file": "09_第9章_软件实现.md",
+  "kps": [
+    {"line": 5, "name": "9.1 程序设计语言", "id": "programming-language"},
+    {"line": 9, "name": "9.1.1 程序设计语言的性能", "id": "programming-language-performance"},
+    {"line": 93, "name": "9.1.2 程序设计语言的分类", "id": "programming-language-classification"},
+    {"line": 159, "name": "9.1.3 程序设计语言的选择", "id": "programming-language-selection"},
+    {"line": 172, "name": "9.2 程序设计风格", "id": "programming-style"},
+    {"line": 178, "name": "9.2.1 源程序文档化", "id": "source-code-documentation"},
+    {"line": 262, "name": "9.2.2 数据说明标准化", "id": "data-declaration-standards"},
+    {"line": 286, "name": "9.2.3 语句结构简单化", "id": "statement-structure-simplicity"},
+    {"line": 474, "name": "9.2.4 输入/输出规范化", "id": "input-output-standards"},
+    {"line": 502, "name": "9.3 编码规范", "id": "coding-standards"},
+    {"line": 745, "name": "9.4 程序效率与性能分析", "id": "efficiency-performance-analysis"},
+    {"line": 755, "name": "9.4.1 算法对效率的影响", "id": "algorithm-efficiency-impact"},
+    {"line": 772, "name": "9.4.2 影响存储器效率的因素", "id": "memory-efficiency-factors"},
+    {"line": 778, "name": "9.4.3 影响输入/输出的因素", "id": "input-output-factors"}
+  ]
+}

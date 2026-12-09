@@ -1,0 +1,126 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8188,
+                "bbox": [
+                    300,
+                    22,
+                    702,
+                    61
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8758,
+                "bbox": [
+                    391,
+                    122,
+                    512,
+                    155
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9342,
+                "bbox": [
+                    198,
+                    198,
+                    581,
+                    231
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9372,
+                "bbox": [
+                    195,
+                    281,
+                    670,
+                    314
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9382,
+                "bbox": [
+                    195,
+                    367,
+                    699,
+                    402
+                ],
+                "index": 5
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    301,
+                    22,
+                    700,
+                    59
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统的零输入响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    389,
+                    119,
+                    513,
+                    156
+                ],
+                "score": 1.0,
+                "text": "求解过程"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    199,
+                    198,
+                    580,
+                    230
+                ],
+                "score": 0.997,
+                "text": "1. 求出微分方程对应的特征根"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    196,
+                    281,
+                    667,
+                    313
+                ],
+                "score": 0.988,
+                "text": "2. 根据特征根确定零输入响应的形式"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    195,
+                    366,
+                    698,
+                    401
+                ],
+                "score": 0.987,
+                "text": "3. 代入系统的初始状态，解出待定系数"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

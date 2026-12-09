@@ -1,0 +1,490 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9212,
+                    "bbox": [
+                        113,
+                        7,
+                        246,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                7,
+                                246,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        7,
+                                        246,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9594,
+                    "bbox": [
+                        54,
+                        36,
+                        246,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                35,
+                                246,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        35,
+                                        246,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应h(t)满足微分方程",
+                                    "score": 0.999
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9426,
+                    "bbox": [
+                        61,
+                        53,
+                        289,
+                        83
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                53,
+                                289,
+                                83
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        53,
+                                        289,
+                                        83
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "{ \\begin{array} { r } { h ^ { ( n ) } ( \\iota ) + a _ { n - 1 } h ^ { ( n - 1 ) } ( \\iota ) + \\dots + a _ { 1 } h ^ { \\ast } ( \\iota ) + a _ { \\mathfrak { o } } h ( \\iota ) } \\\\ { = b _ { m } \\delta ^ { ( m ) } ( \\iota ) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } ( \\iota ) + \\dots + b _ { 1 } \\delta ^ { \\ast } ( \\iota ) + b _ { 0 } \\delta ( \\iota ) } \\end{array} }",
+                                    "image_path": "cb6b93f3f22d7d000f239f1d47e99f02c9ec0b4e480361a64e9c4fd4b994610b.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9504,
+                    "bbox": [
+                        110,
+                        91,
+                        259,
+                        117
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                110,
+                                91,
+                                259,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        110,
+                                        91,
+                                        259,
+                                        117
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "h ( t ) = ( \\sum _ { i = 1 } ^ { n } K _ { i } \\mathrm { e } ^ { s _ { i } t } ) \\mathrm { u } ( t ) + \\sum _ { j = 0 } ^ { m - n } \\ A _ { j } \\delta _ { \\cdot \\cdot } ^ { ( j ) } ( t )",
+                                    "image_path": "b968f765340fa7ebcac6fb627bb5d5d0351b1eaeb67719d303e910888e80a8ed.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8687,
+                    "bbox": [
+                        53,
+                        128,
+                        292,
+                        140
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                127,
+                                292,
+                                140
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        127,
+                                        292,
+                                        140
+                                    ],
+                                    "type": "text",
+                                    "content": "由微分方程的特征根确定u(t)前的指数形式（假设为不等实根)",
+                                    "score": 0.971
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.858,
+                    "bbox": [
+                        53,
+                        144,
+                        291,
+                        155
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                143,
+                                291,
+                                156
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        144,
+                                        255,
+                                        155
+                                    ],
+                                    "type": "text",
+                                    "content": "由微分方程δ(t)的最高阶导数与h(t)的最高阶导数确定",
+                                    "score": 0.972
+                                },
+                                {
+                                    "bbox": [
+                                        255,
+                                        144,
+                                        277,
+                                        154
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "8 ^ { \\circ } \\mathcal { H } ( 1 )",
+                                    "score": 0.7099
+                                },
+                                {
+                                    "bbox": [
+                                        277,
+                                        143,
+                                        291,
+                                        156
+                                    ],
+                                    "type": "text",
+                                    "content": "项。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.9212,
+                    "bbox": [
+                        113,
+                        7,
+                        246,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                7,
+                                246,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        7,
+                                        246,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9594,
+                    "bbox": [
+                        54,
+                        36,
+                        246,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                35,
+                                246,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        35,
+                                        246,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应h(t)满足微分方程",
+                                    "score": 0.999
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        54,
+                        35,
+                        246,
+                        48
+                    ]
+                },
+                {
+                    "score": 0.9426,
+                    "bbox": [
+                        61,
+                        53,
+                        289,
+                        83
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                53,
+                                289,
+                                83
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        53,
+                                        289,
+                                        83
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "{ \\begin{array} { r } { h ^ { ( n ) } ( \\iota ) + a _ { n - 1 } h ^ { ( n - 1 ) } ( \\iota ) + \\dots + a _ { 1 } h ^ { \\ast } ( \\iota ) + a _ { \\mathfrak { o } } h ( \\iota ) } \\\\ { = b _ { m } \\delta ^ { ( m ) } ( \\iota ) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } ( \\iota ) + \\dots + b _ { 1 } \\delta ^ { \\ast } ( \\iota ) + b _ { 0 } \\delta ( \\iota ) } \\end{array} }",
+                                    "image_path": "cb6b93f3f22d7d000f239f1d47e99f02c9ec0b4e480361a64e9c4fd4b994610b.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9504,
+                    "bbox": [
+                        110,
+                        91,
+                        259,
+                        117
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                110,
+                                91,
+                                259,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        110,
+                                        91,
+                                        259,
+                                        117
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "h ( t ) = ( \\sum _ { i = 1 } ^ { n } K _ { i } \\mathrm { e } ^ { s _ { i } t } ) \\mathrm { u } ( t ) + \\sum _ { j = 0 } ^ { m - n } \\ A _ { j } \\delta _ { \\cdot \\cdot } ^ { ( j ) } ( t )",
+                                    "image_path": "b968f765340fa7ebcac6fb627bb5d5d0351b1eaeb67719d303e910888e80a8ed.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8687,
+                    "bbox": [
+                        53,
+                        128,
+                        292,
+                        140
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                127,
+                                292,
+                                140
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        127,
+                                        292,
+                                        140
+                                    ],
+                                    "type": "text",
+                                    "content": "由微分方程的特征根确定u(t)前的指数形式（假设为不等实根)",
+                                    "score": 0.971
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        53,
+                        127,
+                        292,
+                        140
+                    ]
+                },
+                {
+                    "score": 0.858,
+                    "bbox": [
+                        53,
+                        144,
+                        291,
+                        155
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                143,
+                                291,
+                                156
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        144,
+                                        255,
+                                        155
+                                    ],
+                                    "type": "text",
+                                    "content": "由微分方程δ(t)的最高阶导数与h(t)的最高阶导数确定",
+                                    "score": 0.972
+                                },
+                                {
+                                    "bbox": [
+                                        255,
+                                        144,
+                                        277,
+                                        154
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "8 ^ { \\circ } \\mathcal { H } ( 1 )",
+                                    "score": 0.7099
+                                },
+                                {
+                                    "bbox": [
+                                        277,
+                                        143,
+                                        291,
+                                        156
+                                    ],
+                                    "type": "text",
+                                    "content": "项。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        53,
+                        143,
+                        291,
+                        156
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

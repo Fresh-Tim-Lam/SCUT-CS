@@ -1,0 +1,77 @@
+{
+ "v": 1,
+ "session_id": "session-20261013T111016Z-6ed8e557",
+ "txid": "origin",
+ "files": {
+  "notes/page-replacement.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/page-replacement.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/03_第3章.md": {
+   "existed": true,
+   "sha256": "8a89de5b178f4f80f229b496e248ea3522dcadac5da8e66171039b81bf1047ac",
+   "bytes": 196390
+  },
+  ".memoria/sidecars/教材/03_第3章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "f4dd8513dd7195010973d9aed11cfc16868c43b656a7ad020f9fa8ae5208db9e",
+   "bytes": 2770
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "7fb7ee61276d4458dae5b501c8dc4d906d2634cfa381e727383b8a53b000f611",
+   "bytes": 2267915
+  },
+  "notes/highlight-style.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/highlight-style.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/address-space.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/address-space.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/10_第10章.md": {
+   "existed": true,
+   "sha256": "8866bdc4eb39088c65b22c78c50f65e29e25036372a9cda1c27d53e3f8f317cd",
+   "bytes": 369147
+  },
+  ".memoria/sidecars/教材/10_第10章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/segmentation.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/segmentation.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  }
+ }
+}

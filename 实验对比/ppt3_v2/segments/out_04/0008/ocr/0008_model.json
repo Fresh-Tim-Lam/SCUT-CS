@@ -1,0 +1,116 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.852,
+                "bbox": [
+                    206,
+                    21,
+                    794,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 4,
+                "label": "content",
+                "score": 0.5172,
+                "bbox": [
+                    109,
+                    131,
+                    587,
+                    394
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.86,
+                "bbox": [
+                    502,
+                    213,
+                    558,
+                    248
+                ],
+                "index": 3,
+                "latex": "\\mathbf { y } _ { \\mathrm { z i } } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8392,
+                "bbox": [
+                    530,
+                    356,
+                    583,
+                    391
+                ],
+                "index": 4,
+                "latex": "\\nu _ { \\mathrm { z s } } ( t )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    208,
+                    22,
+                    792,
+                    59
+                ],
+                "score": 0.976,
+                "text": "2. 基于零输入响应与零状态响应的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    107,
+                    127,
+                    183,
+                    176
+                ],
+                "score": 1.0,
+                "text": "目录"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    153,
+                    212,
+                    501,
+                    244
+                ],
+                "score": 0.975,
+                "text": "✓连续LTI系统零输入响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    153,
+                    282,
+                    576,
+                    316
+                ],
+                "score": 0.974,
+                "text": "√连续LTI系统的冲激响应h(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    153,
+                    353,
+                    529,
+                    387
+                ],
+                "score": 0.962,
+                "text": "✓连续LTI系统零状态响应"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

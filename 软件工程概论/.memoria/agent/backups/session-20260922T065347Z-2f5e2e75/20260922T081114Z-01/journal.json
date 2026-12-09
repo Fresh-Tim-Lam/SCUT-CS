@@ -1,0 +1,34 @@
+{
+ "v": 1,
+ "txid": "20260922T081114Z-01",
+ "session_id": "session-20260922T065347Z-2f5e2e75",
+ "ts": 1790064674805,
+ "plugin": null,
+ "tool_id": null,
+ "files": [
+  {
+   "rel_path": "教材/03_第3章_软件需求获取与结构化分析方法.md",
+   "existed": true,
+   "sha256": "eead5c723cdf7a28f989c5008c185e84cdd8b48dab98565e1843a52032dc2b06",
+   "bytes": 89717
+  },
+  {
+   "rel_path": ".memoria/sidecars/教材/03_第3章_软件需求获取与结构化分析方法.memoria.yaml",
+   "existed": true,
+   "sha256": "98db46d92e62bbb32613199ad93e1c9b0d59b6cdf4ada0912e6404c815893d21",
+   "bytes": 11433
+  },
+  {
+   "rel_path": ".memoria/manifest.yaml",
+   "existed": true,
+   "sha256": "5cc4d06a569a0933e0c0888fc062e15b44dad21c395639d8c7223457dbb4ed57",
+   "bytes": 4941
+  },
+  {
+   "rel_path": ".memoria/pending.json",
+   "existed": true,
+   "sha256": "f0c5326ae60cbf646f9440125e9a09a5db43800974f3ac7ba3953f7ee83c21c5",
+   "bytes": 2236556
+  }
+ ]
+}

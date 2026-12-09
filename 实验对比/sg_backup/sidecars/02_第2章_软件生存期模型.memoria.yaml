@@ -1,0 +1,66 @@
+schema_version: 1
+file: 教材/02_第2章_软件生存期模型.md
+knowledge_points:
+- id: 软件生存期模型
+  name: 软件生存期模型
+  range:
+    start:
+      snippet: '# 软件生存期模型'
+      line_hint: 1
+    end:
+      snippet: 两个活动之间存在重叠。用面向对象方法开发软件时，在分析、设计和编码等项开发活动之间并不存在明显的边界，而各阶段在表示方法上的一致性也保证了各项开发活动之间的无缝
+      line_hint: 301
+- id: 瀑布模型
+  name: 瀑布模型
+  range:
+    start:
+      snippet: '## 2.1 瀑布模型'
+      line_hint: 5
+    end:
+      snippet: '- 瀑布模型只适用于[[\c:yellow|项目开始时需求已确定]]的情况。'
+      line_hint: 120
+- id: 快速原型模型
+  name: 快速原型模型
+  range:
+    start:
+      snippet: '## 2.2 快速原型模型'
+      line_hint: 121
+    end:
+      snippet: \- 快速原型的本质是“快速”。开发人员应该尽可能快地建造出原型系统，以加速软件开发过程，节约软件开发成本。原型的用途是获知用户的真正需求，一旦需求确定了，原型
+      line_hint: 156
+- id: 增量模型
+  name: 增量模型
+  range:
+    start:
+      snippet: '## 2.3 增量模型'
+      line_hint: 158
+    end:
+      snippet: 因此，采用增量模型比采用瀑布模型和快速原型模型更需要精心的设计。
+      line_hint: 234
+- id: 螺旋模型
+  name: 螺旋模型
+  range:
+    start:
+      snippet: '## 2.4 螺旋模型'
+      line_hint: 236
+    end:
+      snippet: 螺旋模型是风险驱动的，因此要求软件开发人员必须具有丰富的风险评估经验和这方面的专门知识，否则将出现真正的风险——当项目实际上正在走向灾难时，开发人员可能还以为一
+      line_hint: 295
+- id: 喷泉模型
+  name: 喷泉模型
+  range:
+    start:
+      snippet: '## 2.5 喷泉模型'
+      line_hint: 297
+    end:
+      snippet: 两个活动之间存在重叠。用面向对象方法开发软件时，在分析、设计和编码等项开发活动之间并不存在明显的边界，而各阶段在表示方法上的一致性也保证了各项开发活动之间的无缝
+      line_hint: 301
+- id: 其他敏捷过程模型
+  name: 其他敏捷过程模型
+  range:
+    start:
+      snippet: '## 3. 其他敏捷过程模型'
+      line_hint: 350
+    end:
+      snippet: ''
+      line_hint: 576

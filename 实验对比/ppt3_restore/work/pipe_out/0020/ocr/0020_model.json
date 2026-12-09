@@ -1,0 +1,271 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9402,
+                "bbox": [
+                    205,
+                    21,
+                    800,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8874,
+                "bbox": [
+                    159,
+                    100,
+                    707,
+                    136
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.938,
+                "bbox": [
+                    151,
+                    153,
+                    736,
+                    235
+                ],
+                "index": 3,
+                "latex": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { \\ } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { * } ( t ) + b _ { 0 } x ( t ) } } \\end{array}"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9018,
+                "bbox": [
+                    156,
+                    255,
+                    733,
+                    295
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8046,
+                "bbox": [
+                    482,
+                    258,
+                    532,
+                    291
+                ],
+                "index": 5,
+                "latex": "y _ { \\mathrm { h } } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.923,
+                "bbox": [
+                    621,
+                    258,
+                    668,
+                    295
+                ],
+                "index": 6,
+                "latex": "y _ { \\mathrm { p } } ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9584,
+                "bbox": [
+                    327,
+                    305,
+                    587,
+                    347
+                ],
+                "index": 7,
+                "latex": "y ( t ) = y _ { \\mathrm { h } } \\left( t \\right) + y _ { \\mathrm { p } } \\left( t \\right)"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9062,
+                "bbox": [
+                    280,
+                    366,
+                    330,
+                    399
+                ],
+                "index": 8,
+                "latex": "y _ { \\mathrm { h } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9441,
+                "bbox": [
+                    158,
+                    363,
+                    802,
+                    400
+                ],
+                "index": 9
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9067,
+                "bbox": [
+                    251,
+                    411,
+                    301,
+                    447
+                ],
+                "index": 10,
+                "latex": "y _ { \\mathrm { p } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9327,
+                "bbox": [
+                    159,
+                    408,
+                    802,
+                    447
+                ],
+                "index": 11
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.6793,
+                "bbox": [
+                    66,
+                    464,
+                    219,
+                    492
+                ],
+                "index": 12
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    206,
+                    21,
+                    800,
+                    62
+                ],
+                "score": 0.99,
+                "text": "1. 基于求解线性常系数微分方程的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    159,
+                    99,
+                    706,
+                    135
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统可由线性常系数微分方程描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    155,
+                    254,
+                    481,
+                    295
+                ],
+                "score": 1.0,
+                "text": "微分方程的全解由齐次解"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    533,
+                    252,
+                    620,
+                    297
+                ],
+                "score": 1.0,
+                "text": "和特解"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    669,
+                    251,
+                    736,
+                    298
+                ],
+                "score": 1.0,
+                "text": "组成"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    156,
+                    360,
+                    279,
+                    402
+                ],
+                "score": 0.85,
+                "text": "√齐次解"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    331,
+                    362,
+                    800,
+                    399
+                ],
+                "score": 1.0,
+                "text": "的形式由微分方程对应的特征根确定"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    155,
+                    401,
+                    250,
+                    452
+                ],
+                "score": 0.828,
+                "text": "✓特解"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    302,
+                    407,
+                    802,
+                    447
+                ],
+                "score": 1.0,
+                "text": "的形式由方程右边激励信号的形式确定"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    64,
+                    464,
+                    220,
+                    492
+                ],
+                "score": 0.56,
+                "text": "②②⑥②"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

@@ -1,0 +1,4949 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.9081,
+                "bbox": [
+                    153,
+                    147,
+                    230,
+                    192
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.9414,
+                "bbox": [
+                    256,
+                    144,
+                    688,
+                    198
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9863,
+                "bbox": [
+                    143,
+                    284,
+                    2310,
+                    554
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9867,
+                "bbox": [
+                    145,
+                    573,
+                    2314,
+                    931
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.953,
+                "bbox": [
+                    151,
+                    1003,
+                    1622,
+                    1084
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9495,
+                "bbox": [
+                    250,
+                    1149,
+                    2280,
+                    1211
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8858,
+                "bbox": [
+                    413,
+                    1237,
+                    468,
+                    1292
+                ],
+                "index": 7,
+                "latex": "R _ { \\mathrm { b } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8699,
+                "bbox": [
+                    1452,
+                    1234,
+                    1561,
+                    1287
+                ],
+                "index": 8,
+                "latex": "{ ( ^ { 6 6 } 0 ^ { 5 } } ^ { }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4541,
+                "bbox": [
+                    1627,
+                    1234,
+                    1735,
+                    1287
+                ],
+                "index": 9,
+                "latex": "^ { 6 6 } 1 ^ { \\prime \\prime } )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9838,
+                "bbox": [
+                    145,
+                    1233,
+                    2312,
+                    1516
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8857,
+                "bbox": [
+                    462,
+                    1539,
+                    516,
+                    1595
+                ],
+                "index": 11,
+                "latex": "R _ { \\mathrm { s } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9189,
+                "bbox": [
+                    161,
+                    1683,
+                    731,
+                    1740
+                ],
+                "index": 12,
+                "latex": "s _ { 0 } ( t ) , s _ { 1 } ( t ) , s _ { 2 } ( t ) , \\cdots , s _ { M - 1 } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9844,
+                "bbox": [
+                    146,
+                    1534,
+                    2311,
+                    1891
+                ],
+                "index": 13
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8886,
+                "bbox": [
+                    1889,
+                    1757,
+                    1944,
+                    1811
+                ],
+                "index": 14,
+                "latex": "R _ { \\mathrm { s } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8853,
+                "bbox": [
+                    2147,
+                    1756,
+                    2201,
+                    1813
+                ],
+                "index": 15,
+                "latex": "R _ { \\mathrm { b } }"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9354,
+                "bbox": [
+                    1086,
+                    1909,
+                    1360,
+                    1974
+                ],
+                "index": 16,
+                "latex": "R _ { \\mathrm { b } } = R _ { \\mathrm { S } } 1 { \\mathrm { b } } M"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.928,
+                "bbox": [
+                    2117,
+                    1914,
+                    2270,
+                    1969
+                ],
+                "index": 17
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8917,
+                "bbox": [
+                    1880,
+                    2003,
+                    1934,
+                    2058
+                ],
+                "index": 18,
+                "latex": "R _ { \\mathrm { s } }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9825,
+                "bbox": [
+                    150,
+                    1998,
+                    2308,
+                    2211
+                ],
+                "index": 19
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8805,
+                "bbox": [
+                    1233,
+                    2076,
+                    1286,
+                    2132
+                ],
+                "index": 20,
+                "latex": "R _ { \\mathrm { S } }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9538,
+                "bbox": [
+                    245,
+                    2232,
+                    2087,
+                    2292
+                ],
+                "index": 21
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8819,
+                "bbox": [
+                    249,
+                    2318,
+                    1757,
+                    2377
+                ],
+                "index": 22
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6463,
+                "bbox": [
+                    940,
+                    2320,
+                    1638,
+                    2376
+                ],
+                "index": 23,
+                "latex": "R _ { \\mathrm { b } } = R _ { \\mathrm { s } } \\ln M = 1 0 0 0 \\times 1 6 6 4 = 6 0 0 0 6 { \\mathrm { p s } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5931,
+                "bbox": [
+                    371,
+                    2412,
+                    432,
+                    2462
+                ],
+                "index": 24,
+                "latex": "W"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9845,
+                "bbox": [
+                    148,
+                    2407,
+                    2316,
+                    2684
+                ],
+                "index": 25
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.947,
+                "bbox": [
+                    252,
+                    2704,
+                    1299,
+                    2766
+                ],
+                "index": 26
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8756,
+                "bbox": [
+                    1085,
+                    2716,
+                    1135,
+                    2763
+                ],
+                "index": 27,
+                "latex": "\\eta _ { \\mathrm { b } }"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9304,
+                "bbox": [
+                    1106,
+                    2805,
+                    1341,
+                    2867
+                ],
+                "index": 28,
+                "latex": "\\eta _ { \\mathrm { b } } = R _ { \\mathrm { b } } / W"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9248,
+                "bbox": [
+                    2117,
+                    2809,
+                    2270,
+                    2863
+                ],
+                "index": 29
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9839,
+                "bbox": [
+                    148,
+                    2893,
+                    2316,
+                    3178
+                ],
+                "index": 30
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.889,
+                "bbox": [
+                    1223,
+                    2898,
+                    1281,
+                    2952
+                ],
+                "index": 31,
+                "latex": "R _ { \\mathfrak { b } }"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9294,
+                "bbox": [
+                    1103,
+                    3212,
+                    1341,
+                    3274
+                ],
+                "index": 32,
+                "latex": "\\eta _ { \\mathrm { B } } = R _ { \\mathrm { S } } / W"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9281,
+                "bbox": [
+                    2117,
+                    3214,
+                    2272,
+                    3271
+                ],
+                "index": 33
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.885,
+                "bbox": [
+                    166,
+                    3311,
+                    221,
+                    3361
+                ],
+                "index": 34,
+                "latex": "\\eta _ { \\mathrm { B } }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9489,
+                "bbox": [
+                    160,
+                    3299,
+                    1074,
+                    3363
+                ],
+                "index": 35
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    154,
+                    151,
+                    230,
+                    203
+                ],
+                "score": 1.0,
+                "text": "006"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    266,
+                    152,
+                    678,
+                    191
+                ],
+                "score": 0.928,
+                "text": "数字通信原理（第3版）"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    261,
+                    289,
+                    2266,
+                    333
+                ],
+                "score": 0.99,
+                "text": "(5)便于采用大规模集成电路实现数字集成电路具有集成度高、一致性好和易于实现等特点，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    157,
+                    354,
+                    2296,
+                    403
+                ],
+                "score": 1.0,
+                "text": "这是数字通信系统得以广泛应用的关键之一。随着微电子、嵌入式系统、信号处理和软件无线电等技"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    164,
+                    431,
+                    2296,
+                    470
+                ],
+                "score": 1.0,
+                "text": "术的发展，各种通信设备，包括基站和终端设备，很大程度上就是一个基于大规模集成电路、可编程"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    157,
+                    493,
+                    1340,
+                    542
+                ],
+                "score": 1.0,
+                "text": "阵列和数字信号处理器等的由数字运算器件构成的系统。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    265,
+                    583,
+                    2267,
+                    623
+                ],
+                "score": 1.0,
+                "text": "数字通信也有缺点。相对于模拟通信系统，数字通信需要较为复杂的符号同步技术，一旦发生失步，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    164,
+                    659,
+                    2298,
+                    700
+                ],
+                "score": 0.999,
+                "text": "数字通信系统即使接收了信号，也无法正确地恢复出原来的消息。另外，当噪声、干扰和信道不完善导致的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    166,
+                    731,
+                    2295,
+                    771
+                ],
+                "score": 1.0,
+                "text": "失真超过信号恢复所需达到的门限时，数字通信系统的传输质量会迅速劣化，使接收端得不到任何有用的信"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    166,
+                    802,
+                    2298,
+                    843
+                ],
+                "score": 1.0,
+                "text": "息。随着数字信号处理技术的提高，数字通信系统的上述不足正在不断地得到改善。从目前的发展来看，在"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    164,
+                    874,
+                    2196,
+                    914
+                ],
+                "score": 1.0,
+                "text": "模拟通信系统最后的主要应用领域语音和电视的地面和有线广播，也正在被数字通信系统所取代。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    158,
+                    1008,
+                    1608,
+                    1081
+                ],
+                "score": 0.997,
+                "text": "1.4数字通信系统的基本性能指标及其度量参数"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    264,
+                    1155,
+                    2266,
+                    1205
+                ],
+                "score": 1.0,
+                "text": "衡量数字通信系统的性能有许多不同的指标和参数，本节介绍最基本的性能指标及其度量参数。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    260,
+                    1233,
+                    412,
+                    1291
+                ],
+                "score": 1.0,
+                "text": "比特率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    511,
+                    1238,
+                    1436,
+                    1286
+                ],
+                "score": 1.0,
+                "text": "比特率是指在单位时间内传输的二进制数据"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1562,
+                    1238,
+                    1626,
+                    1288
+                ],
+                "score": 1.0,
+                "text": "或"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1748,
+                    1238,
+                    2291,
+                    1286
+                ],
+                "score": 1.0,
+                "text": "的位数，单位是比特每秒，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    161,
+                    1310,
+                    2298,
+                    1358
+                ],
+                "score": 0.986,
+                "text": "通常可记为比特/秒、bit/s、b/s或bps(bitsper second)。比特率通常又称数据速率，是数字通信系统的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    159,
+                    1379,
+                    2298,
+                    1432
+                ],
+                "score": 0.999,
+                "text": "主要性能指标之一。比特率有时也称信息速率，但严格来说只有在传输没有错误时，比特率和信息速"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    161,
+                    1456,
+                    478,
+                    1506
+                ],
+                "score": 1.0,
+                "text": "率才是等价的。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    261,
+                    1539,
+                    461,
+                    1589
+                ],
+                "score": 1.0,
+                "text": "码元速率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    563,
+                    1539,
+                    2274,
+                    1586
+                ],
+                "score": 0.986,
+                "text": "又称符号速率、波特率，指单位时间内传输的码元的个数，单位是波特(Baud)。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    162,
+                    1620,
+                    2269,
+                    1660
+                ],
+                "score": 0.999,
+                "text": "对于一个M进制的传输系统，一般有M种不同的码元符号，传输时对应M种不同的信号波形："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    735,
+                    1689,
+                    2297,
+                    1729
+                ],
+                "score": 1.0,
+                "text": "。信号波形的区别，可以是不同的幅度、不同的相位、不同的频率或不同"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    160,
+                    1755,
+                    1888,
+                    1808
+                ],
+                "score": 0.995,
+                "text": "的脉冲宽度等。M进制传输系统的每个码元可以携带lbM比特的信息，码元速率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1945,
+                    1755,
+                    2146,
+                    1808
+                ],
+                "score": 1.0,
+                "text": "与比特率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2202,
+                    1755,
+                    2300,
+                    1808
+                ],
+                "score": 1.0,
+                "text": "之间"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    157,
+                    1832,
+                    419,
+                    1879
+                ],
+                "score": 1.0,
+                "text": "的关系如下："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2109,
+                    1915,
+                    2275,
+                    1986
+                ],
+                "score": 1.0,
+                "text": "(1.4.1)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    267,
+                    2009,
+                    1879,
+                    2051
+                ],
+                "score": 1.0,
+                "text": "通过后面的内容会了解到，某个数字通信系统所需的频带宽度主要由其符号速率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1935,
+                    2009,
+                    2304,
+                    2051
+                ],
+                "score": 0.969,
+                "text": "决定。从式(1.4.1)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    166,
+                    2082,
+                    1232,
+                    2124
+                ],
+                "score": 1.0,
+                "text": "可见，一个通信系统可以获得的比特率，与符号速率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1287,
+                    2082,
+                    2276,
+                    2124
+                ],
+                "score": 0.999,
+                "text": "和进制数M有关，M的取值主要受信道的特性、"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    164,
+                    2158,
+                    643,
+                    2200
+                ],
+                "score": 0.996,
+                "text": "噪声和干扰大小的制约。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    258,
+                    2237,
+                    2076,
+                    2287
+                ],
+                "score": 1.0,
+                "text": "【例1.4.1】已知某一采用六十四进制的数据传输系统，码元速率是1000波特，求该系统的比特率。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    264,
+                    2324,
+                    936,
+                    2369
+                ],
+                "score": 0.974,
+                "text": "解：由式(1.4.1)，系统的比特率为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1639,
+                    2318,
+                    1757,
+                    2379
+                ],
+                "score": 0.92,
+                "text": "。□"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    259,
+                    2409,
+                    370,
+                    2463
+                ],
+                "score": 0.992,
+                "text": "带宽"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    433,
+                    2409,
+                    2305,
+                    2463
+                ],
+                "score": 1.0,
+                "text": "信号带宽一般是指该信号所占据的频带宽度，单位为赫兹。由于实际信号都是时间有限"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    167,
+                    2487,
+                    2297,
+                    2527
+                ],
+                "score": 1.0,
+                "text": "的，理论上其所具有的频谱宽度延伸到无限大，但在分析实际问题时往往可根据信号的特点，将信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    162,
+                    2553,
+                    2302,
+                    2602
+                ],
+                "score": 1.0,
+                "text": "幅度或功率小于某一定值所对应的频率之外的信号成分忽略不计。对不同类型的信号或通信系统、不"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    169,
+                    2630,
+                    1147,
+                    2670
+                ],
+                "score": 1.0,
+                "text": "同的通信标准和协议，带宽可能有不同的定义。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    265,
+                    2703,
+                    1084,
+                    2764
+                ],
+                "score": 0.982,
+                "text": "带宽利用率η 在本书中，带宽利用率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1136,
+                    2703,
+                    1287,
+                    2764
+                ],
+                "score": 1.0,
+                "text": "定义为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2111,
+                    2808,
+                    2275,
+                    2872
+                ],
+                "score": 0.998,
+                "text": "(1.4.2)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    162,
+                    2898,
+                    1222,
+                    2944
+                ],
+                "score": 0.989,
+                "text": "带宽利用率的单位为b/(s·Hz)。在式(1.4.2)中，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1282,
+                    2898,
+                    2305,
+                    2944
+                ],
+                "score": 1.0,
+                "text": "为比特率，W为带宽。η的物理意义是每秒每赫"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    164,
+                    2968,
+                    2302,
+                    3021
+                ],
+                "score": 0.998,
+                "text": "兹带宽可传输的比特位数。在同样的传输条件下，频带利用率是衡量不同数字通信系统的重要性能指"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    162,
+                    3040,
+                    2302,
+                    3093
+                ],
+                "score": 0.999,
+                "text": "标。另外，人们也常用带宽利用率来描述每秒每赫兹带宽可传输的符号的个数。此时，带宽利用率定"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    167,
+                    3120,
+                    788,
+                    3168
+                ],
+                "score": 1.0,
+                "text": "义为波特率与带宽的比值，即"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2113,
+                    3216,
+                    2276,
+                    3281
+                ],
+                "score": 1.0,
+                "text": "(1.4.3)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    230,
+                    3298,
+                    1066,
+                    3359
+                ],
+                "score": 0.999,
+                "text": "也称符号带宽利用率，单位为Baud/Hz。"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 2475,
+            "height": 3500
+        }
+    },
+    {
+        "layout_dets": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.9413,
+                "bbox": [
+                    1902,
+                    125,
+                    2196,
+                    179
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.8951,
+                "bbox": [
+                    2220,
+                    128,
+                    2296,
+                    175
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9816,
+                "bbox": [
+                    136,
+                    237,
+                    2302,
+                    441
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9287,
+                "bbox": [
+                    1082,
+                    468,
+                    1343,
+                    526
+                ],
+                "index": 4,
+                "latex": "\\mathrm { S N R } = S / N"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9284,
+                "bbox": [
+                    2103,
+                    471,
+                    2258,
+                    527
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9707,
+                "bbox": [
+                    135,
+                    549,
+                    2303,
+                    680
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9443,
+                "bbox": [
+                    978,
+                    699,
+                    1447,
+                    766
+                ],
+                "index": 7,
+                "latex": "\\left( \\mathrm { S N R } \\right) _ { \\mathrm { d B } } = 1 0 \\log \\left( S / N \\right)"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9292,
+                "bbox": [
+                    2104,
+                    705,
+                    2259,
+                    762
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8863,
+                "bbox": [
+                    450,
+                    796,
+                    500,
+                    848
+                ],
+                "index": 9,
+                "latex": "E _ { \\mathrm { { b } } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8989,
+                "bbox": [
+                    897,
+                    797,
+                    952,
+                    849
+                ],
+                "index": 10,
+                "latex": "N _ { 0 }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9196,
+                "bbox": [
+                    1065,
+                    794,
+                    1244,
+                    850
+                ],
+                "index": 11,
+                "latex": "{ \\left( \\begin{array} { l } { E _ { \\mathrm { { b } } } / N _ { \\mathrm { { 0 } } } } \\end{array} \\right) }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8879,
+                "bbox": [
+                    489,
+                    868,
+                    543,
+                    920
+                ],
+                "index": 12,
+                "latex": "N _ { \\mathfrak { o } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8909,
+                "bbox": [
+                    1504,
+                    799,
+                    1553,
+                    850
+                ],
+                "index": 13,
+                "latex": "E _ { \\mathrm { { b } } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5739,
+                "bbox": [
+                    1157,
+                    1146,
+                    1329,
+                    1197
+                ],
+                "index": 14,
+                "latex": "M = 1 6"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9885,
+                "bbox": [
+                    133,
+                    790,
+                    2310,
+                    1641
+                ],
+                "index": 15
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9157,
+                "bbox": [
+                    774,
+                    1356,
+                    888,
+                    1412
+                ],
+                "index": 16,
+                "latex": "E _ { \\mathrm { b } } / N _ { \\mathrm { 0 } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8902,
+                "bbox": [
+                    1123,
+                    1283,
+                    1176,
+                    1337
+                ],
+                "index": 17,
+                "latex": "E _ { \\mathrm { { b } } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5609,
+                "bbox": [
+                    2148,
+                    1079,
+                    2273,
+                    1130
+                ],
+                "index": 18,
+                "latex": "M = 4"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8943,
+                "bbox": [
+                    1576,
+                    1286,
+                    1631,
+                    1339
+                ],
+                "index": 19,
+                "latex": "N _ { \\mathrm { 0 } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9185,
+                "bbox": [
+                    2027,
+                    1285,
+                    2142,
+                    1341
+                ],
+                "index": 20,
+                "latex": "E _ { \\mathrm { b } } / N _ { \\mathrm { 0 } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8937,
+                "bbox": [
+                    481,
+                    1431,
+                    536,
+                    1484
+                ],
+                "index": 21,
+                "latex": "E _ { \\mathrm { { b } } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9014,
+                "bbox": [
+                    1220,
+                    1432,
+                    1278,
+                    1484
+                ],
+                "index": 22,
+                "latex": "N _ { \\mathrm { 0 } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9209,
+                "bbox": [
+                    1059,
+                    1503,
+                    1176,
+                    1557
+                ],
+                "index": 23,
+                "latex": "E _ { \\mathrm { b } } / N _ { \\mathrm { 0 } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8785,
+                "bbox": [
+                    346,
+                    1576,
+                    397,
+                    1629
+                ],
+                "index": 24,
+                "latex": "R _ { \\mathrm { s } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8779,
+                "bbox": [
+                    598,
+                    1577,
+                    648,
+                    1629
+                ],
+                "index": 25,
+                "latex": "R _ { \\mathrm { b } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9218,
+                "bbox": [
+                    900,
+                    1576,
+                    1014,
+                    1631
+                ],
+                "index": 26,
+                "latex": "E _ { \\mathrm { b } } / N _ { \\mathrm { 0 } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8689,
+                "bbox": [
+                    400,
+                    1665,
+                    445,
+                    1717
+                ],
+                "index": 27,
+                "latex": "P _ { \\mathrm { s } }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9532,
+                "bbox": [
+                    236,
+                    1660,
+                    1867,
+                    1723
+                ],
+                "index": 28
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9634,
+                "bbox": [
+                    997,
+                    1747,
+                    1428,
+                    1876
+                ],
+                "index": 29,
+                "latex": "P _ { \\mathrm { { s } } } = { \\frac { \\sharp _ { 1 } \\sharp _ { \\mathrm { { E H } } } ^ { \\pm \\ddagger } { \\sharp _ { \\mathrm { { s } } } } \\sharp _ { \\mathrm { { i f f } } } ^ { \\star } \\mathbb { H } _ { \\pm } ^ { \\perp } \\jmath _ { \\mathrm { { L } } } ^ { \\pm } \\overline { { \\jmath _ { \\mathrm { { L } } } } } \\sharp _ { \\mathrm { { s } } } ^ { \\star } \\chi } { \\sharp _ { \\mathrm { { X } } } ^ { \\star } \\mathrm { { i } } _ { \\pm } ^ { \\star } \\sharp _ { \\mathrm { { f } } } ^ { \\star } \\mathbb { H } _ { \\pm } ^ { \\star } \\jmath _ { \\mathrm { { L } } } ^ { \\pm } \\overline { { \\jmath _ { \\mathrm { { L } } } } } \\overline { { \\jmath _ { \\mathrm { { L } } } } } } }"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9282,
+                "bbox": [
+                    2105,
+                    1782,
+                    2257,
+                    1839
+                ],
+                "index": 30
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8843,
+                "bbox": [
+                    449,
+                    1902,
+                    499,
+                    1958
+                ],
+                "index": 31,
+                "latex": "P _ { \\mathrm { b } }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9521,
+                "bbox": [
+                    237,
+                    1898,
+                    1966,
+                    1963
+                ],
+                "index": 32
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9636,
+                "bbox": [
+                    993,
+                    1988,
+                    1424,
+                    2115
+                ],
+                "index": 33,
+                "latex": "P _ { \\mathrm { { b } } } = \\frac { \\frac { 1 } { 4 } + \\frac { 4 } { 5 } \\times 1 + 5 } { \\frac { 1 } { 4 } \\times 1 + 5 } = \\frac { 1 } { 5 } ( t + \\frac { 4 } { 5 } ) \\times x  { \\frac { 1 } { 5 } \\times 1 + 5 }"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9281,
+                "bbox": [
+                    2105,
+                    2022,
+                    2258,
+                    2079
+                ],
+                "index": 34
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9705,
+                "bbox": [
+                    138,
+                    2138,
+                    2300,
+                    2278
+                ],
+                "index": 35
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.889,
+                "bbox": [
+                    1365,
+                    2143,
+                    1414,
+                    2198
+                ],
+                "index": 36,
+                "latex": "P _ { \\mathrm { { b } } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8857,
+                "bbox": [
+                    1619,
+                    2146,
+                    1662,
+                    2199
+                ],
+                "index": 37,
+                "latex": "P _ { \\mathrm { { s } } }"
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.955,
+                "bbox": [
+                    141,
+                    2352,
+                    798,
+                    2432
+                ],
+                "index": 38
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.988,
+                "bbox": [
+                    133,
+                    2496,
+                    2305,
+                    2977
+                ],
+                "index": 39
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9854,
+                "bbox": [
+                    132,
+                    2993,
+                    2303,
+                    3265
+                ],
+                "index": 40
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9461,
+                "bbox": [
+                    236,
+                    3282,
+                    2300,
+                    3347
+                ],
+                "index": 41
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1905,
+                    126,
+                    2195,
+                    180
+                ],
+                "score": 1.0,
+                "text": "第1章绪论"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2219,
+                    132,
+                    2296,
+                    185
+                ],
+                "score": 1.0,
+                "text": "007"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    249,
+                    239,
+                    2288,
+                    292
+                ],
+                "score": 1.0,
+                "text": "信噪比SNR在通信系统中，信号和噪声通常都是随机信号，用某一时刻的信号幅度与噪声幅"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    147,
+                    310,
+                    2286,
+                    365
+                ],
+                "score": 1.0,
+                "text": "度的比值衡量两者间的关系意义不大。信噪比一般定义为信号的平均功率S与噪声的平均功率N之"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    147,
+                    382,
+                    301,
+                    434
+                ],
+                "score": 1.0,
+                "text": "比，即"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2096,
+                    471,
+                    2263,
+                    546
+                ],
+                "score": 1.0,
+                "text": "(1.4.4)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    149,
+                    552,
+                    2292,
+                    605
+                ],
+                "score": 0.993,
+                "text": "信噪比SNR是一个无量纲的标量。在通信系统中，经常用信噪比的分贝值（dB）来表示信噪比的大"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    151,
+                    624,
+                    536,
+                    672
+                ],
+                "score": 1.0,
+                "text": "小，此时上式变为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2097,
+                    706,
+                    2262,
+                    775
+                ],
+                "score": 1.0,
+                "text": "(1.4.5)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    247,
+                    785,
+                    449,
+                    851
+                ],
+                "score": 1.0,
+                "text": "比特能量"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    501,
+                    785,
+                    896,
+                    851
+                ],
+                "score": 1.0,
+                "text": "与噪声功率谱密度"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    953,
+                    785,
+                    1063,
+                    851
+                ],
+                "score": 1.0,
+                "text": "的比"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1305,
+                    790,
+                    1503,
+                    849
+                ],
+                "score": 1.0,
+                "text": "比特能量"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1554,
+                    790,
+                    2310,
+                    849
+                ],
+                "score": 1.0,
+                "text": "是指传输1比特信息所需要的能量，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    140,
+                    854,
+                    488,
+                    926
+                ],
+                "score": 1.0,
+                "text": "噪声功率谱密度"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    544,
+                    854,
+                    2296,
+                    926
+                ],
+                "score": 0.996,
+                "text": "是指单位频带所含噪声功率的大小。在数字通信系统中，通常SNR越大，传输过程"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    142,
+                    928,
+                    2296,
+                    998
+                ],
+                "score": 0.998,
+                "text": "中出现错误的概率越小。在一定的噪声环境下，SNR越大意味着所需的信号功率越大。对于M进制的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    145,
+                    1000,
+                    2294,
+                    1064
+                ],
+                "score": 0.998,
+                "text": "数字通信系统，M取值不同，每个码元携带的信息量或比特数也不同。简单地根据SNR还不能准确地描"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    142,
+                    1069,
+                    2147,
+                    1134
+                ],
+                "score": 0.997,
+                "text": "述系统的性能，例如，两个具有相同SNR的通信系统，若它们具有相同的误比特率，如果一个是"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    147,
+                    1141,
+                    1155,
+                    1198
+                ],
+                "score": 0.999,
+                "text": "那么每个符号可携带2比特数据；如果另一个是"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1330,
+                    1136,
+                    2291,
+                    1206
+                ],
+                "score": 0.994,
+                "text": "，那么每个符号可携带4比特数据。显然，后"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    145,
+                    1208,
+                    2294,
+                    1270
+                ],
+                "score": 0.999,
+                "text": "者的传输能力是前者的2倍。换句话说，后者传输1比特数据所需的能量是前者的1/2。为了更有效地"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    142,
+                    1270,
+                    1122,
+                    1342
+                ],
+                "score": 0.999,
+                "text": "比较不同数字通信系统的性能，引入比特能量"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1177,
+                    1270,
+                    1575,
+                    1342
+                ],
+                "score": 1.0,
+                "text": "与噪声功率谱密度"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1632,
+                    1270,
+                    2026,
+                    1342
+                ],
+                "score": 1.0,
+                "text": "的比这一指标，即"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2143,
+                    1270,
+                    2296,
+                    1342
+                ],
+                "score": 1.0,
+                "text": "。在同"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    145,
+                    1352,
+                    773,
+                    1411
+                ],
+                "score": 0.999,
+                "text": "样的错误概率情况下，有较小"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    889,
+                    1354,
+                    2294,
+                    1411
+                ],
+                "score": 0.999,
+                "text": "取值的系统传输每个比特所需的能量较小，因而具有较好的能量利"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    145,
+                    1426,
+                    480,
+                    1485
+                ],
+                "score": 1.0,
+                "text": "用效率。注意，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    537,
+                    1426,
+                    1219,
+                    1485
+                ],
+                "score": 0.999,
+                "text": "的单位为焦耳，噪声功率谱密度"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1279,
+                    1426,
+                    2294,
+                    1485
+                ],
+                "score": 0.999,
+                "text": "表示单位频带上的平均噪声功率的大小，其单位"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    145,
+                    1495,
+                    1058,
+                    1555
+                ],
+                "score": 0.978,
+                "text": "为瓦/赫兹，或（焦耳/秒）/赫兹，因此比值"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1177,
+                    1495,
+                    2294,
+                    1560
+                ],
+                "score": 0.998,
+                "text": "也是无量纲的标量。通过后面的内容将了解到，已知"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    142,
+                    1572,
+                    345,
+                    1632
+                ],
+                "score": 1.0,
+                "text": "符号速率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    398,
+                    1572,
+                    597,
+                    1632
+                ],
+                "score": 1.0,
+                "text": "、比特率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    649,
+                    1572,
+                    899,
+                    1632
+                ],
+                "score": 1.0,
+                "text": "，可以确定"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1015,
+                    1572,
+                    1454,
+                    1632
+                ],
+                "score": 1.0,
+                "text": "与SNR之间的关系。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    244,
+                    1661,
+                    399,
+                    1720
+                ],
+                "score": 1.0,
+                "text": "误码率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    446,
+                    1661,
+                    1854,
+                    1720
+                ],
+                "score": 0.998,
+                "text": "误码率是衡量通信系统符号出错概率的一个性能指标，它定义为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2099,
+                    1786,
+                    2262,
+                    1854
+                ],
+                "score": 1.0,
+                "text": "(1.4.6)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    248,
+                    1901,
+                    448,
+                    1960
+                ],
+                "score": 1.0,
+                "text": "误比特率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    500,
+                    1901,
+                    1953,
+                    1960
+                ],
+                "score": 0.999,
+                "text": "误比特率是衡量通信系统比特出错概率的一个性能指标，它定义为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2097,
+                    2023,
+                    2264,
+                    2100
+                ],
+                "score": 1.0,
+                "text": "(1.4.7)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    251,
+                    2143,
+                    1364,
+                    2196
+                ],
+                "score": 1.0,
+                "text": "误比特率是数字通信系统的重要指标之一。误比特率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1415,
+                    2143,
+                    1618,
+                    2196
+                ],
+                "score": 1.0,
+                "text": "与误码率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1663,
+                    2143,
+                    2289,
+                    2196
+                ],
+                "score": 1.0,
+                "text": "之间有一定的关系，视不同的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    154,
+                    2220,
+                    988,
+                    2263
+                ],
+                "score": 1.0,
+                "text": "系统而异，具体将在后面的章节中介绍。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    146,
+                    2356,
+                    787,
+                    2430
+                ],
+                "score": 0.975,
+                "text": "1.5 本书的内容安排"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    249,
+                    2498,
+                    2291,
+                    2548
+                ],
+                "score": 1.0,
+                "text": "数字通信原理是一门系统性的理论课程，本书一般不涉及通信系统具体的电路实现，通过对本课"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    147,
+                    2559,
+                    2291,
+                    2616
+                ],
+                "score": 0.998,
+                "text": "程的学习，试图让读者比较完整地掌握数字通信系统的基本概念、原理和方法。数字通信原理涉及的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    147,
+                    2634,
+                    2291,
+                    2693
+                ],
+                "score": 0.997,
+                "text": "内容很多，在本书中主要包括：通信中常用的信号类型，随机信号与噪声，信道特性，数字基带信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    149,
+                    2705,
+                    2291,
+                    2761
+                ],
+                "score": 0.997,
+                "text": "传输，信息论基础，调制解调技术，锁相环与同步理论和技术，信源编码，差错控制编码，扩频通信"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    147,
+                    2773,
+                    2291,
+                    2830
+                ],
+                "score": 0.998,
+                "text": "技术，信道复用与多址技术等。上述的每个专题都有专门的论著对其进行深入的讨论和分析，本课程"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    147,
+                    2839,
+                    2291,
+                    2900
+                ],
+                "score": 0.998,
+                "text": "主要介绍其基础部分，并力图将上述各个方面有机地联系起来，使读者对数字通信系统有一个完整的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    145,
+                    2911,
+                    1335,
+                    2968
+                ],
+                "score": 0.999,
+                "text": "认识，为进一步深入学习通信系统的专门知识打下基础。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    248,
+                    2996,
+                    2289,
+                    3048
+                ],
+                "score": 1.0,
+                "text": "作为一般主要面向大学本科阶段数字通信原理课程的入门教材和参考书，本书努力在保证理论的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    148,
+                    3066,
+                    2265,
+                    3115
+                ],
+                "score": 1.0,
+                "text": "严谨性的同时，用尽可能浅显的语言、大量的图示和精选的例子，系统地介绍数字通信的基本内容。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    151,
+                    3134,
+                    2289,
+                    3187
+                ],
+                "score": 0.999,
+                "text": "考虑到现代通信设备已基本采用大规模集成电路构建，或基于计算机或数字信号处理器实现，通信系"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    148,
+                    3203,
+                    2105,
+                    3252
+                ],
+                "score": 1.0,
+                "text": "统的设计很大程度上已变成算法的设计，因此本书基本上不再讨论通信系统的具体电路实现。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    249,
+                    3284,
+                    2287,
+                    3343
+                ],
+                "score": 1.0,
+                "text": "第2章介绍数字通信系统经常涉及的信号与噪声的基本概念和有关的分析计算方法。主要讨论"
+            }
+        ],
+        "page_info": {
+            "page_no": 1,
+            "width": 2475,
+            "height": 3500
+        }
+    },
+    {
+        "layout_dets": [
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.9014,
+                "bbox": [
+                    164,
+                    142,
+                    242,
+                    187
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.946,
+                "bbox": [
+                    266,
+                    138,
+                    699,
+                    193
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9714,
+                "bbox": [
+                    154,
+                    278,
+                    2319,
+                    411
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9726,
+                "bbox": [
+                    155,
+                    434,
+                    2319,
+                    573
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9739,
+                "bbox": [
+                    156,
+                    595,
+                    2320,
+                    735
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9745,
+                "bbox": [
+                    155,
+                    756,
+                    2298,
+                    896
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9736,
+                "bbox": [
+                    154,
+                    917,
+                    2318,
+                    1056
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9741,
+                "bbox": [
+                    155,
+                    1078,
+                    2320,
+                    1216
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9747,
+                "bbox": [
+                    156,
+                    1239,
+                    2322,
+                    1378
+                ],
+                "index": 9
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9734,
+                "bbox": [
+                    157,
+                    1400,
+                    2321,
+                    1539
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9727,
+                "bbox": [
+                    155,
+                    1561,
+                    2322,
+                    1698
+                ],
+                "index": 11
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9729,
+                "bbox": [
+                    155,
+                    1721,
+                    2321,
+                    1861
+                ],
+                "index": 12
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9737,
+                "bbox": [
+                    155,
+                    1883,
+                    2320,
+                    2023
+                ],
+                "index": 13
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9863,
+                "bbox": [
+                    153,
+                    2044,
+                    2325,
+                    2405
+                ],
+                "index": 14
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9384,
+                "bbox": [
+                    1130,
+                    2480,
+                    1351,
+                    2556
+                ],
+                "index": 15
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.4665,
+                "bbox": [
+                    256,
+                    2626,
+                    1674,
+                    2685
+                ],
+                "index": 16
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.7863,
+                "bbox": [
+                    257,
+                    2695,
+                    2015,
+                    2755
+                ],
+                "index": 17
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.647,
+                "bbox": [
+                    258,
+                    2763,
+                    2320,
+                    2886
+                ],
+                "index": 18
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.8693,
+                "bbox": [
+                    261,
+                    2899,
+                    1105,
+                    2959
+                ],
+                "index": 19
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6532,
+                "bbox": [
+                    260,
+                    2969,
+                    2319,
+                    3097
+                ],
+                "index": 20
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.6741,
+                "bbox": [
+                    260,
+                    3106,
+                    2320,
+                    3231
+                ],
+                "index": 21
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.7419,
+                "bbox": [
+                    259,
+                    3242,
+                    2320,
+                    3373
+                ],
+                "index": 22
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    165,
+                    148,
+                    238,
+                    195
+                ],
+                "score": 1.0,
+                "text": "008"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    273,
+                    144,
+                    692,
+                    189
+                ],
+                "score": 0.968,
+                "text": "数字通信原理（第3版）"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    170,
+                    284,
+                    2308,
+                    332
+                ],
+                "score": 1.0,
+                "text": "信号的向量表示、希尔伯特变换、平稳随机信号的主要统计特性、信号的功率谱密度计算和匹配滤"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    165,
+                    349,
+                    340,
+                    403
+                ],
+                "score": 1.0,
+                "text": "波器等。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    270,
+                    439,
+                    2305,
+                    491
+                ],
+                "score": 1.0,
+                "text": "第3章讨论模拟信号的数字编码，主要研究在通信系统中实现模拟信号数字化的基本方法，引入"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    171,
+                    518,
+                    1395,
+                    561
+                ],
+                "score": 1.0,
+                "text": "脉冲编码调制的概念，介绍各种常用的数字编码实现方法。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    269,
+                    600,
+                    2309,
+                    653
+                ],
+                "score": 0.998,
+                "text": "第4章介绍信息论基础，包括信息的度量方法和熵的概念，分析信道传输信息的极限能力：信道"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    172,
+                    677,
+                    1446,
+                    720
+                ],
+                "score": 1.0,
+                "text": "容量。本章同时还将介绍信源和信道编码的基本原理与方法。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    271,
+                    761,
+                    2280,
+                    814
+                ],
+                "score": 1.0,
+                "text": "第5章介绍基带信号的传输与接收方法，包括基带信号的波形设计与编码、基带信号的功率谱、"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    168,
+                    836,
+                    1491,
+                    884
+                ],
+                "score": 1.0,
+                "text": "信号传输无失真的条件、部分响应系统和信号的最佳接收方法。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    269,
+                    922,
+                    2307,
+                    974
+                ],
+                "score": 0.999,
+                "text": "第6章介绍数字通信的调制解调技术，分析数字载波调制的基本原理与方法，研究载波调制的各"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    168,
+                    994,
+                    814,
+                    1046
+                ],
+                "score": 1.0,
+                "text": "种具体实现方法和有关的性能。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    268,
+                    1083,
+                    2309,
+                    1135
+                ],
+                "score": 0.999,
+                "text": "第7章讨论通信系统的传输信道，分析不同环境下的传输特性及其对信道容量的影响，研究信道"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    169,
+                    1157,
+                    674,
+                    1206
+                ],
+                "score": 1.0,
+                "text": "估计与均衡的基本方法。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    269,
+                    1246,
+                    2306,
+                    1294
+                ],
+                "score": 1.0,
+                "text": "第8章讨论差错控制编码，介绍差错控制的基本概念和信道编码的数学基础，讨论信道编码中最"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    172,
+                    1323,
+                    1735,
+                    1366
+                ],
+                "score": 1.0,
+                "text": "主要的两种编码方法：分组码和卷积码，同时分析调制与编码的权衡问题。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    267,
+                    1405,
+                    2307,
+                    1457
+                ],
+                "score": 0.999,
+                "text": "第9章分析同步原理与技术，介绍锁相环的基本概念，分析载波同步和数字通信系统中特有的符"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    173,
+                    1479,
+                    767,
+                    1527
+                ],
+                "score": 1.0,
+                "text": "号同步与帧同步的基本方法。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    268,
+                    1563,
+                    2308,
+                    1617
+                ],
+                "score": 0.999,
+                "text": "第10章讨论扩展频谱通信技术，介绍伪随机序列的概念，分析扩频通信的特点、实现方法和有关"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    164,
+                    1637,
+                    339,
+                    1691
+                ],
+                "score": 1.0,
+                "text": "的应用。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    268,
+                    1726,
+                    2310,
+                    1779
+                ],
+                "score": 0.999,
+                "text": "第11章简要介绍信道复用与多址技术，包括频分、时分、码分、空分以及统计复用技术等，讨论"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    164,
+                    1798,
+                    863,
+                    1851
+                ],
+                "score": 1.0,
+                "text": "有关多用户接入系统的基本概念。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    268,
+                    1888,
+                    2309,
+                    1941
+                ],
+                "score": 1.0,
+                "text": "第12章介绍空时编码技术的基本概念，讨论如何利用该技术提升无线通信系统的容量，提高信息"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    164,
+                    1960,
+                    1155,
+                    2013
+                ],
+                "score": 1.0,
+                "text": "传输的可靠性，以及对抗同频信道上的干扰等。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    271,
+                    2049,
+                    2309,
+                    2097
+                ],
+                "score": 0.999,
+                "text": "书中标有“*”号的小节是超过大学本科阶段数字通信原理课程要求的内容，供读者选择学习。本"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    172,
+                    2121,
+                    2306,
+                    2172
+                ],
+                "score": 0.999,
+                "text": "书每章均列有习题，以帮助读者理解每章的基本内容和方法。完成这些练习，是学好数字通信原理课"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    169,
+                    2196,
+                    2302,
+                    2244
+                ],
+                "score": 1.0,
+                "text": "程的必经之路。为便于读者查阅，本书的开头给出了常用符号列表，附录中给出了英文缩写的索引表，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    167,
+                    2268,
+                    2309,
+                    2321
+                ],
+                "score": 0.999,
+                "text": "在这些表格中的每一条目后，标注了该符号或缩写在书中首次出现时所在章节的位置。书中经常出现"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    169,
+                    2342,
+                    1400,
+                    2390
+                ],
+                "score": 0.985,
+                "text": "的符号“□”表示一个定理证明的结束或一个例题的结束。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1125,
+                    2480,
+                    1233,
+                    2556
+                ],
+                "score": 1.0,
+                "text": "习"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1193,
+                    2480,
+                    1353,
+                    2556
+                ],
+                "score": 1.0,
+                "text": "题"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    272,
+                    2632,
+                    1653,
+                    2679
+                ],
+                "score": 0.985,
+                "text": "1.1数字通信系统有哪些主要的功能模块，这些功能模块各起什么作用？"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    271,
+                    2698,
+                    1997,
+                    2748
+                ],
+                "score": 0.98,
+                "text": "1.2 对于已调数字信号，如果呈现为连续的信号波形，如何理解它传输的是一个数字信号？"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    267,
+                    2764,
+                    2309,
+                    2818
+                ],
+                "score": 0.997,
+                "text": "1.3 已知一个数字传输系统的比特率为64kbps，如果采用一个十六进制的系统传输这些数据，其符号速率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    372,
+                    2834,
+                    535,
+                    2885
+                ],
+                "score": 0.939,
+                "text": "是多少？"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    273,
+                    2906,
+                    1090,
+                    2953
+                ],
+                "score": 0.984,
+                "text": "1.4试述数字通信的优点有哪些，为什么？"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    266,
+                    2971,
+                    2313,
+                    3024
+                ],
+                "score": 0.958,
+                "text": "1.5 已知二进制信号在3分钟内共传送了72000个码元。(1）其码元速率和信息速率分别是多少?(2）如"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    376,
+                    3042,
+                    2047,
+                    3088
+                ],
+                "score": 0.99,
+                "text": "果码元脉冲宽度保持不变，但改为八进制数字信号，则其码元速率和信息速率又为多少？"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    264,
+                    3105,
+                    2314,
+                    3164
+                ],
+                "score": 0.99,
+                "text": "1.6 已知某八进制数字传输系统的信息速率为3600bps，接收端在1小时内共收到216个错误码元，求系统"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    374,
+                    3178,
+                    575,
+                    3227
+                ],
+                "score": 1.0,
+                "text": "的误码率。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    265,
+                    3245,
+                    2312,
+                    3298
+                ],
+                "score": 0.999,
+                "text": "1.7已经A、B两个八进制数字传输系统，它们的码元传输速率相同，假定接收端在相同的T分钟内，A共"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    373,
+                    3315,
+                    2224,
+                    3368
+                ],
+                "score": 0.981,
+                "text": "接收到m个错误码元，B共接收到m+3个错误比特。两个系统中哪个系统的性能较好？为什么?"
+            }
+        ],
+        "page_info": {
+            "page_no": 2,
+            "width": 2475,
+            "height": 3500
+        }
+    },
+    {
+        "layout_dets": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.9381,
+                "bbox": [
+                    1886,
+                    125,
+                    2176,
+                    178
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.8951,
+                "bbox": [
+                    2202,
+                    128,
+                    2280,
+                    173
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9439,
+                "bbox": [
+                    994,
+                    236,
+                    1420,
+                    318
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.9462,
+                "bbox": [
+                    227,
+                    388,
+                    1566,
+                    449
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.9455,
+                "bbox": [
+                    229,
+                    458,
+                    1656,
+                    519
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.9514,
+                "bbox": [
+                    230,
+                    529,
+                    2066,
+                    590
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.9439,
+                "bbox": [
+                    231,
+                    601,
+                    1875,
+                    661
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.9475,
+                "bbox": [
+                    232,
+                    671,
+                    2275,
+                    731
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.9414,
+                "bbox": [
+                    233,
+                    743,
+                    1672,
+                    802
+                ],
+                "index": 9
+            },
+            {
+                "cls_id": 19,
+                "label": "reference_content",
+                "score": 0.9427,
+                "bbox": [
+                    232,
+                    815,
+                    1567,
+                    873
+                ],
+                "index": 10
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1886,
+                    125,
+                    2176,
+                    179
+                ],
+                "score": 1.0,
+                "text": "第1章绪论"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2202,
+                    132,
+                    2278,
+                    184
+                ],
+                "score": 1.0,
+                "text": "009"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1001,
+                    241,
+                    1411,
+                    316
+                ],
+                "score": 1.0,
+                "text": "主要参考文献"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    234,
+                    392,
+                    1551,
+                    445
+                ],
+                "score": 0.989,
+                "text": "[1] 张传生.数字通信原理[M].西安：西安交通大学出版社，1990."
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    233,
+                    465,
+                    1639,
+                    512
+                ],
+                "score": 0.996,
+                "text": "[2]曹志刚，钱亚生.现代通信原理[M].北京：清华大学出版社，1991."
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    232,
+                    534,
+                    2058,
+                    595
+                ],
+                "score": 0.987,
+                "text": "[3] [美]JohnG.Proakis.数字通信（第3版）[M].张力军等译.北京：电子工业出版社，2001."
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    234,
+                    606,
+                    1858,
+                    656
+                ],
+                "score": 0.993,
+                "text": "[4][美]A.S.Tanenbaum.计算机网络（第3版）[M].北京：清华大学出版社，1997."
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    231,
+                    676,
+                    2269,
+                    733
+                ],
+                "score": 0.991,
+                "text": "[5][美]BernardSklar.数字通信：基础与应用（第2版）[M].徐平平等译.北京：电子工业出版社，2002."
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    234,
+                    748,
+                    1659,
+                    802
+                ],
+                "score": 0.974,
+                "text": "[6] 黄昭文.5G网络协议与用户感知[M].北京：人民邮电出版社，2020."
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    236,
+                    818,
+                    1553,
+                    869
+                ],
+                "score": 0.99,
+                "text": "[7]冯穗力，董守斌.网络通信原理[M].北京：科学出版社，2017."
+            }
+        ],
+        "page_info": {
+            "page_no": 3,
+            "width": 2475,
+            "height": 3500
+        }
+    },
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9423,
+                "bbox": [
+                    775,
+                    423,
+                    1675,
+                    529
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9518,
+                "bbox": [
+                    145,
+                    626,
+                    463,
+                    706
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9885,
+                "bbox": [
+                    142,
+                    766,
+                    2313,
+                    1557
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9513,
+                "bbox": [
+                    146,
+                    1627,
+                    1008,
+                    1708
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9494,
+                "bbox": [
+                    246,
+                    1769,
+                    2034,
+                    1833
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9459,
+                "bbox": [
+                    248,
+                    1856,
+                    1420,
+                    1919
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9353,
+                "bbox": [
+                    1060,
+                    1944,
+                    1378,
+                    2007
+                ],
+                "index": 7,
+                "latex": "f ( t ) = f ( t + T )"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9283,
+                "bbox": [
+                    2116,
+                    1943,
+                    2267,
+                    2000
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9476,
+                "bbox": [
+                    146,
+                    2035,
+                    1742,
+                    2099
+                ],
+                "index": 9
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4766,
+                "bbox": [
+                    1127,
+                    2042,
+                    1219,
+                    2098
+                ],
+                "index": 10,
+                "latex": "f ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9383,
+                "bbox": [
+                    249,
+                    2132,
+                    1713,
+                    2195
+                ],
+                "index": 11
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9472,
+                "bbox": [
+                    790,
+                    2237,
+                    1647,
+                    2322
+                ],
+                "index": 12,
+                "latex": "f ( t ) = a _ { 0 } + \\sum _ { n = 1 } ^ { \\infty } \\left( a _ { n } \\cos n \\omega _ { 0 } t + b _ { n } \\sin n \\omega _ { 0 } t \\right)"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9275,
+                "bbox": [
+                    2117,
+                    2249,
+                    2267,
+                    2305
+                ],
+                "index": 13
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9039,
+                "bbox": [
+                    304,
+                    2356,
+                    668,
+                    2451
+                ],
+                "index": 14,
+                "latex": "\\begin{array} { r } { a _ { 0 } = \\frac { 1 } { T } \\int _ { c } ^ { c + T } f ( t ) \\mathrm { d } t } \\end{array}"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8331,
+                "bbox": [
+                    725,
+                    2356,
+                    1249,
+                    2451
+                ],
+                "index": 15,
+                "latex": "\\begin{array} { r } { a _ { n } = \\frac { 2 } { T } \\int _ { c } ^ { c + T } f ( t ) \\cos n \\omega _ { 0 } t \\mathrm { d } t } \\end{array}"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8588,
+                "bbox": [
+                    1303,
+                    2357,
+                    1820,
+                    2452
+                ],
+                "index": 16,
+                "latex": "b _ { n } = \\frac { 2 } { T } \\int _ { c } ^ { c + T } f ( t ) \\sin n \\omega _ { 0 } t \\mathrm { d } t"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9737,
+                "bbox": [
+                    145,
+                    2353,
+                    2309,
+                    2533
+                ],
+                "index": 17
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9414,
+                "bbox": [
+                    997,
+                    2573,
+                    1435,
+                    2660
+                ],
+                "index": 18,
+                "latex": "f ( t ) = \\sum _ { n = - \\infty } ^ { \\infty } F _ { n } \\mathrm { e } ^ { j n \\omega _ { 0 } t }"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9293,
+                "bbox": [
+                    2114,
+                    2584,
+                    2268,
+                    2641
+                ],
+                "index": 19
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9462,
+                "bbox": [
+                    306,
+                    2690,
+                    796,
+                    2791
+                ],
+                "index": 20,
+                "latex": "F _ { n } = { \\frac { 1 } { T } } \\int _ { - T / 2 } ^ { T / 2 } f ( t ) \\mathrm { e } ^ { - \\mathrm { j } n \\omega _ { 0 } t } \\mathrm { d } t"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9502,
+                "bbox": [
+                    148,
+                    2687,
+                    823,
+                    2794
+                ],
+                "index": 21
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5301,
+                "bbox": [
+                    1292,
+                    2853,
+                    1384,
+                    2909
+                ],
+                "index": 22,
+                "latex": "f ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9791,
+                "bbox": [
+                    146,
+                    2840,
+                    2308,
+                    3072
+                ],
+                "index": 23
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9395,
+                "bbox": [
+                    1931,
+                    2834,
+                    2247,
+                    2925
+                ],
+                "index": 24,
+                "latex": "\\int _ { - \\infty } ^ { \\infty } \\left| f ( t ) \\right| \\mathrm { d } t < \\infty"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9487,
+                "bbox": [
+                    976,
+                    3106,
+                    1467,
+                    3210
+                ],
+                "index": 25,
+                "latex": "F ( f ) = \\int _ { - \\infty } ^ { \\infty } f ( t ) \\mathrm { e } ^ { - \\mathrm { i } 2 \\pi f t } \\mathrm { d } t"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9279,
+                "bbox": [
+                    2116,
+                    3127,
+                    2267,
+                    3182
+                ],
+                "index": 26
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.946,
+                "bbox": [
+                    979,
+                    3248,
+                    1461,
+                    3352
+                ],
+                "index": 27,
+                "latex": "f ( t ) = \\int _ { - \\infty } ^ { \\infty } F ( f ) \\mathrm { e } ^ { \\mathrm { i } 2 \\pi \\hat { \\mathcal { H } } } \\mathrm { d } f"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9305,
+                "bbox": [
+                    2116,
+                    3269,
+                    2267,
+                    3324
+                ],
+                "index": 28
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    782,
+                    425,
+                    1670,
+                    526
+                ],
+                "score": 0.994,
+                "text": "第2章 信号分析基础"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    307,
+                    629,
+                    459,
+                    709
+                ],
+                "score": 1.0,
+                "text": "引言"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    147,
+                    635,
+                    264,
+                    706
+                ],
+                "score": 1.0,
+                "text": "2.1"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    258,
+                    767,
+                    2299,
+                    820
+                ],
+                "score": 1.0,
+                "text": "在通信系统中，涉及的信号包括确定信号与随机信号两大类。确定信号是指描述信号的时间函数"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    163,
+                    841,
+                    2297,
+                    895
+                ],
+                "score": 0.991,
+                "text": "x(t)是完全确定的，给定时刻t,即可确定信号在该时刻的各有关参数取值；而随机信号是指含有不可"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    156,
+                    920,
+                    2294,
+                    974
+                ],
+                "score": 1.0,
+                "text": "预测成分的信号。确定信号分析是研究随机信号的基础。在通信系统中，主要有两种类型的随机信号，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    158,
+                    994,
+                    2297,
+                    1041
+                ],
+                "score": 0.993,
+                "text": "一种是作为信道中固有干扰存在的噪声信号，这种信号的幅度和相位变化一般都不可预测，通常是一"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    156,
+                    1062,
+                    2299,
+                    1115
+                ],
+                "score": 0.998,
+                "text": "种纯随机信号；另一种是作为信息载体的信号，这种信号也是一种随机信号，但通常具有某些已知的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    156,
+                    1131,
+                    2299,
+                    1187
+                ],
+                "score": 1.0,
+                "text": "特征。在数字通信系统中传输的信号，一般都是以码元周期为时间单位的、在一个有限信号集合中选"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    158,
+                    1199,
+                    2299,
+                    1252
+                ],
+                "score": 0.989,
+                "text": "取的信号，信号集合中的每个信号都是一个确定信号。发送信号的随机性体现在接收端并不知道发送"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    156,
+                    1278,
+                    2297,
+                    1331
+                ],
+                "score": 1.0,
+                "text": "端发送过来的是信号集合中的具体哪一个信号，而噪声的干扰则会增加信号检测时的不确定性。另外，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    158,
+                    1347,
+                    2299,
+                    1400
+                ],
+                "score": 0.999,
+                "text": "传输信道的不完善也会使信号发生畸变，增加对信号判别的难度，甚至可能导致接收的错误。信号的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    156,
+                    1419,
+                    2299,
+                    1472
+                ],
+                "score": 0.999,
+                "text": "构建、传输和检测，是本课程研究的基本问题之一。本章将简要回顾确定信号的分析方法，并在此基"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    156,
+                    1489,
+                    1632,
+                    1542
+                ],
+                "score": 0.999,
+                "text": "础上重点讨论数字通信系统中涉及的随机信号的基本特性和处理方法。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    151,
+                    1633,
+                    997,
+                    1703
+                ],
+                "score": 0.993,
+                "text": "2.2 确定信号分析方法回顾"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    265,
+                    1777,
+                    2019,
+                    1823
+                ],
+                "score": 1.0,
+                "text": "本节主要对在信号与系统等课程中学习过的有关确定信号的分析方法进行简要归纳。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    267,
+                    1867,
+                    1401,
+                    1910
+                ],
+                "score": 0.998,
+                "text": "周期信号与其傅里叶级数展开式对任意的t，若均有"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2110,
+                    1945,
+                    2270,
+                    2017
+                ],
+                "score": 1.0,
+                "text": "(2.2.1)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    161,
+                    2041,
+                    1126,
+                    2089
+                ],
+                "score": 1.0,
+                "text": "式中，T是满足上述关系式的最小常数，则称"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1220,
+                    2040,
+                    1730,
+                    2091
+                ],
+                "score": 1.0,
+                "text": "是周期为T的周期信号。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    267,
+                    2138,
+                    1701,
+                    2189
+                ],
+                "score": 0.999,
+                "text": "一般地，若周期信号满足狄里赫利条件[9]，则可用傅里叶级数展开为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2112,
+                    2253,
+                    2270,
+                    2320
+                ],
+                "score": 1.0,
+                "text": "(2.2.2)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    142,
+                    2360,
+                    288,
+                    2436
+                ],
+                "score": 1.0,
+                "text": "式中，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1828,
+                    2380,
+                    2300,
+                    2425
+                ],
+                "score": 1.0,
+                "text": "，c是任意常数。傅里"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    161,
+                    2471,
+                    894,
+                    2522
+                ],
+                "score": 0.994,
+                "text": "叶级数展开式也可以采用指数形式："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2107,
+                    2584,
+                    2269,
+                    2649
+                ],
+                "score": 1.0,
+                "text": "(2.2.3)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    149,
+                    2701,
+                    282,
+                    2775
+                ],
+                "score": 1.0,
+                "text": "式中，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    266,
+                    2855,
+                    1291,
+                    2899
+                ],
+                "score": 1.0,
+                "text": "非周期信号与其傅里叶变换式对于非周期信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1385,
+                    2855,
+                    1924,
+                    2899
+                ],
+                "score": 1.0,
+                "text": "，若满足绝对可积的条件"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    162,
+                    2948,
+                    2297,
+                    2992
+                ],
+                "score": 1.0,
+                "text": "在任一有限区间只有有限个极大值和极小值，且只有有限个不连续点的条件，则存在如下傅里叶变换"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    162,
+                    3016,
+                    706,
+                    3060
+                ],
+                "score": 0.985,
+                "text": "和傅里叶反变换的关系式："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2110,
+                    3122,
+                    2272,
+                    3196
+                ],
+                "score": 1.0,
+                "text": "(2.2.4)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2110,
+                    3262,
+                    2272,
+                    3336
+                ],
+                "score": 0.998,
+                "text": "(2.2.5)"
+            }
+        ],
+        "page_info": {
+            "page_no": 4,
+            "width": 2475,
+            "height": 3500
+        }
+    },
+    {
+        "layout_dets": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.9481,
+                "bbox": [
+                    1813,
+                    126,
+                    2220,
+                    179
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.9042,
+                "bbox": [
+                    2246,
+                    130,
+                    2318,
+                    176
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9571,
+                "bbox": [
+                    161,
+                    243,
+                    1413,
+                    304
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9544,
+                "bbox": [
+                    997,
+                    332,
+                    1472,
+                    436
+                ],
+                "index": 4,
+                "latex": "F ( \\omega ) = \\int _ { - \\infty } ^ { \\infty } f ( t ) \\mathrm { e } ^ { - \\mathrm { j } \\omega t } \\mathrm { d } t"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9368,
+                "bbox": [
+                    2129,
+                    355,
+                    2281,
+                    411
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9555,
+                "bbox": [
+                    975,
+                    466,
+                    1496,
+                    568
+                ],
+                "index": 6,
+                "latex": "\\textstyle f ( t ) = { \\frac { 1 } { 2 \\pi } } { \\int } _ { - \\infty } ^ { \\infty } F ( \\omega ) \\mathrm { e } ^ { \\mathrm { i } \\omega t } \\mathrm { d } \\omega"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9381,
+                "bbox": [
+                    2130,
+                    486,
+                    2281,
+                    542
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9382,
+                "bbox": [
+                    160,
+                    593,
+                    528,
+                    653
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8795,
+                "bbox": [
+                    321,
+                    598,
+                    489,
+                    651
+                ],
+                "index": 9,
+                "latex": "\\omega = 2 \\pi f"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9513,
+                "bbox": [
+                    265,
+                    687,
+                    1551,
+                    751
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6197,
+                "bbox": [
+                    1103,
+                    694,
+                    1194,
+                    750
+                ],
+                "index": 11,
+                "latex": "f ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9518,
+                "bbox": [
+                    1060,
+                    787,
+                    1413,
+                    892
+                ],
+                "index": 12,
+                "latex": "\\int _ { - \\infty } ^ { \\infty } f ^ { 2 } ( t ) \\mathrm { d } t < \\infty"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9375,
+                "bbox": [
+                    2129,
+                    810,
+                    2282,
+                    866
+                ],
+                "index": 13
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8943,
+                "bbox": [
+                    467,
+                    924,
+                    581,
+                    983
+                ],
+                "index": 14,
+                "latex": "f ^ { 2 } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9466,
+                "bbox": [
+                    159,
+                    922,
+                    2323,
+                    988
+                ],
+                "index": 15
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.976,
+                "bbox": [
+                    415,
+                    1020,
+                    2056,
+                    1240
+                ],
+                "index": 16,
+                "latex": "\\begin{array} { r l } & { E = \\displaystyle \\int _ { - \\infty } ^ { \\infty } f ^ { 2 } ( t ) \\mathrm { d } t = \\displaystyle \\int _ { - \\infty } ^ { \\infty } f ( t ) \\bigg ( \\frac { 1 } { 2 \\pi } \\int _ { - \\infty } ^ { \\infty } F ( \\omega ) \\mathrm { e } ^ { \\mathrm { i } \\omega t } \\mathrm { d } \\omega \\bigg ) \\mathrm { d } t = \\frac { 1 } { 2 \\pi } \\displaystyle \\int _ { - \\infty } ^ { \\infty } F ( \\omega ) \\bigg ( \\displaystyle \\int _ { - \\infty } ^ { \\infty } f ( t ) \\mathrm { e } ^ { \\mathrm { i } \\omega t } \\mathrm { d } t \\bigg ) \\mathrm { d } \\omega } \\\\ & { \\quad = \\frac { - 1 } { 2 \\pi } \\displaystyle \\int _ { - \\infty } ^ { \\infty } F ( \\omega ) { \\cal E } ^ { * } ( \\omega ) \\mathrm { d } \\omega = \\frac { - 1 } { 2 \\pi } \\displaystyle \\int _ { - \\infty } ^ { \\infty } \\big | F ( \\omega ) \\big | ^ { 2 } \\mathrm { d } \\omega } \\end{array}"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9349,
+                "bbox": [
+                    2130,
+                    1099,
+                    2282,
+                    1154
+                ],
+                "index": 17
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9754,
+                "bbox": [
+                    160,
+                    1270,
+                    2321,
+                    1411
+                ],
+                "index": 18
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9657,
+                "bbox": [
+                    710,
+                    1441,
+                    1760,
+                    1548
+                ],
+                "index": 19,
+                "latex": "E = \\int _ { - \\infty } ^ { \\infty } f ^ { 2 } ( t ) \\mathrm { d } t = \\frac { 1 } { 2 \\pi } \\int _ { - \\infty } ^ { \\infty } \\bigl | F ( \\omega ) \\bigr | ^ { 2 } \\mathrm { d } \\omega = \\int _ { - \\infty } ^ { \\infty } \\bigl | F ( 2 \\pi f ) \\bigr | ^ { 2 } \\mathrm { d } f"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9416,
+                "bbox": [
+                    2105,
+                    1464,
+                    2283,
+                    1522
+                ],
+                "index": 20
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9445,
+                "bbox": [
+                    161,
+                    1580,
+                    426,
+                    1642
+                ],
+                "index": 21
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9625,
+                "bbox": [
+                    911,
+                    1671,
+                    1562,
+                    1776
+                ],
+                "index": 22,
+                "latex": "E = \\int _ { - \\infty } ^ { \\infty } f ^ { 2 } ( t ) \\mathrm { d } t = \\int _ { - \\infty } ^ { \\infty } \\left| F ( f ) \\right| ^ { 2 } \\mathrm { d } f"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9394,
+                "bbox": [
+                    2109,
+                    1692,
+                    2282,
+                    1750
+                ],
+                "index": 23
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.949,
+                "bbox": [
+                    164,
+                    1801,
+                    912,
+                    1863
+                ],
+                "index": 24
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9544,
+                "bbox": [
+                    877,
+                    1896,
+                    1599,
+                    1979
+                ],
+                "index": 25,
+                "latex": "E ( \\omega ) = \\big | F ( \\omega ) \\big | ^ { 2 } \\big | \\big | \\big | \\big | \\big | E ( f ) = \\big | F ( f ) \\big | ^ { 2 }"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9391,
+                "bbox": [
+                    2106,
+                    1910,
+                    2282,
+                    1967
+                ],
+                "index": 26
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9721,
+                "bbox": [
+                    160,
+                    2016,
+                    2323,
+                    2155
+                ],
+                "index": 27
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9337,
+                "bbox": [
+                    264,
+                    2179,
+                    2177,
+                    2281
+                ],
+                "index": 28
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9536,
+                "bbox": [
+                    1296,
+                    2187,
+                    1630,
+                    2279
+                ],
+                "index": 29,
+                "latex": "\\int _ { - \\infty } ^ { \\infty } f ^ { 2 } ( t ) \\mathrm { d } t < \\infty"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9595,
+                "bbox": [
+                    994,
+                    2308,
+                    1483,
+                    2420
+                ],
+                "index": 30,
+                "latex": "\\operatorname* { l i m } _ { T \\to \\infty } \\frac { 1 } { T } \\int _ { - T / 2 } ^ { T / 2 } f ^ { 2 } ( t ) \\mathrm { ~ d } t < \\infty"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.941,
+                "bbox": [
+                    2106,
+                    2336,
+                    2282,
+                    2393
+                ],
+                "index": 31
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9536,
+                "bbox": [
+                    164,
+                    2448,
+                    1461,
+                    2513
+                ],
+                "index": 32
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6013,
+                "bbox": [
+                    1051,
+                    2453,
+                    1149,
+                    2514
+                ],
+                "index": 33,
+                "latex": "f ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9644,
+                "bbox": [
+                    908,
+                    2559,
+                    1570,
+                    2686
+                ],
+                "index": 34,
+                "latex": "f _ { \\mathrm { T } } ( t ) = \\left\\{ { \\begin{array} { r l } { f ( t ) , } & { { } - T / 2 \\leqslant t \\leqslant T / 2 } \\\\ { 0 , } & { { } \\qquad \\sharp \\sharp \\qquad } \\end{array} } \\right."
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9413,
+                "bbox": [
+                    2107,
+                    2594,
+                    2282,
+                    2651
+                ],
+                "index": 35
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4889,
+                "bbox": [
+                    468,
+                    2746,
+                    512,
+                    2797
+                ],
+                "index": 36,
+                "latex": "T"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9533,
+                "bbox": [
+                    663,
+                    2729,
+                    995,
+                    2820
+                ],
+                "index": 37,
+                "latex": "\\int _ { - \\infty } ^ { \\infty } f _ { \\mathrm { r } } ^ { 2 } ( t ) \\ \\mathrm { d } t < \\infty"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9434,
+                "bbox": [
+                    162,
+                    2729,
+                    1852,
+                    2816
+                ],
+                "index": 38
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8078,
+                "bbox": [
+                    1103,
+                    2746,
+                    1207,
+                    2805
+                ],
+                "index": 39,
+                "latex": "f _ { \\intercal } ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9625,
+                "bbox": [
+                    803,
+                    2861,
+                    1674,
+                    2970
+                ],
+                "index": 40,
+                "latex": "F _ { \\mathrm { T } } ( \\omega ) = \\int _ { - \\infty } ^ { \\infty } f _ { \\mathrm { T } } ( t ) \\mathrm { e } ^ { - \\mathrm { j } \\omega t } \\mathrm { d } t = \\int _ { - T / 2 } ^ { T / 2 } f _ { \\mathrm { T } } ( t ) \\mathrm { e } ^ { - \\mathrm { j } \\omega t } \\mathrm { d } t"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9414,
+                "bbox": [
+                    2107,
+                    2887,
+                    2281,
+                    2944
+                ],
+                "index": 41
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8989,
+                "bbox": [
+                    471,
+                    3016,
+                    575,
+                    3074
+                ],
+                "index": 42,
+                "latex": "f _ { \\mathrm { T } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9506,
+                "bbox": [
+                    166,
+                    3003,
+                    1721,
+                    3082
+                ],
+                "index": 43
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9427,
+                "bbox": [
+                    879,
+                    3005,
+                    1213,
+                    3077
+                ],
+                "index": 44,
+                "latex": "E _ { \\mathrm { T } } ( \\omega ) = \\left| F _ { \\mathrm { T } } ( \\omega ) \\right| ^ { 2 }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9354,
+                "bbox": [
+                    1273,
+                    3005,
+                    1609,
+                    3078
+                ],
+                "index": 45,
+                "latex": "E _ { \\mathrm { T } } ( f ) = \\left| F _ { \\mathrm { T } } ( f ) \\right| ^ { 2 }"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9725,
+                "bbox": [
+                    575,
+                    3124,
+                    1900,
+                    3262
+                ],
+                "index": 46,
+                "latex": "\\operatorname* { l i m } _ { T \\to \\infty } \\frac { E _ { \\mathrm { T } } ( \\omega ) } { T } = \\operatorname* { l i m } _ { T \\to \\infty } \\frac { \\left| F _ { \\mathrm { T } } ( \\omega ) \\right| ^ { 2 } } { T } < \\infty \\quad \\boxed { \\sharp \\backslash } \\frac { \\mathbb { E } _ { \\mathrm { T } } } { T \\to \\infty } \\frac { E _ { \\mathrm { T } } ( f ) } { T } = \\operatorname* { l i m } _ { T \\to \\infty } \\frac { \\left| F _ { \\mathrm { T } } ( f ) \\right| ^ { 2 } } { T } < \\infty"
+            },
+            {
+                "cls_id": 11,
+                "label": "formula_number",
+                "score": 0.9399,
+                "bbox": [
+                    2107,
+                    3172,
+                    2282,
+                    3227
+                ],
+                "index": 47
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.952,
+                "bbox": [
+                    167,
+                    3287,
+                    1419,
+                    3349
+                ],
+                "index": 48
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5475,
+                "bbox": [
+                    1002,
+                    3294,
+                    1094,
+                    3348
+                ],
+                "index": 49,
+                "latex": "f ( t )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1821,
+                    131,
+                    2214,
+                    176
+                ],
+                "score": 1.0,
+                "text": "第2章信号分析基础"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2244,
+                    133,
+                    2317,
+                    185
+                ],
+                "score": 1.0,
+                "text": "011"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    177,
+                    248,
+                    1397,
+                    297
+                ],
+                "score": 0.981,
+                "text": "傅里叶变换和傅里叶反变换也可以采用角频率的表示形式："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2124,
+                    352,
+                    2283,
+                    416
+                ],
+                "score": 1.0,
+                "text": "(2.2.6)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2125,
+                    490,
+                    2285,
+                    558
+                ],
+                "score": 1.0,
+                "text": "(2.2.7)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    161,
+                    586,
+                    297,
+                    657
+                ],
+                "score": 1.0,
+                "text": "式中，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    281,
+                    696,
+                    1102,
+                    745
+                ],
+                "score": 1.0,
+                "text": "能量信号与其能量谱密度对于实信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1195,
+                    696,
+                    1536,
+                    745
+                ],
+                "score": 1.0,
+                "text": "，若其满足条件"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2125,
+                    815,
+                    2287,
+                    878
+                ],
+                "score": 1.0,
+                "text": "(2.2.8)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    170,
+                    926,
+                    463,
+                    981
+                ],
+                "score": 1.0,
+                "text": "即信号的功率"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    585,
+                    926,
+                    2314,
+                    984
+                ],
+                "score": 0.998,
+                "text": "在整个时间域上是可积的，则称这种信号为能量信号。能量信号的能量可以表示为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2125,
+                    1102,
+                    2286,
+                    1169
+                ],
+                "score": 1.0,
+                "text": "(2.2.9)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    176,
+                    1273,
+                    2312,
+                    1328
+                ],
+                "score": 0.999,
+                "text": "上式表明信号的能量沿时域分布的累加和，与沿频域分布的累加和是相同的，这一关系式又称帕塞瓦尔"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    176,
+                    1353,
+                    1351,
+                    1403
+                ],
+                "score": 0.968,
+                "text": "(Parseval)定理。经过简单变换，式(2.2.9)又可表示为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2102,
+                    1470,
+                    2285,
+                    1534
+                ],
+                "score": 1.0,
+                "text": "(2.2.10)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    169,
+                    1580,
+                    419,
+                    1646
+                ],
+                "score": 1.0,
+                "text": "或简单记为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2105,
+                    1691,
+                    2284,
+                    1756
+                ],
+                "score": 1.0,
+                "text": "(2.2.11)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    180,
+                    1810,
+                    899,
+                    1857
+                ],
+                "score": 1.0,
+                "text": "由此可以定义信号的能量密度谱为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2101,
+                    1909,
+                    2285,
+                    1977
+                ],
+                "score": 1.0,
+                "text": "(2.2.12)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    176,
+                    2021,
+                    2314,
+                    2073
+                ],
+                "score": 0.999,
+                "text": "能量密度谱的单位为焦耳/赫兹，对于实信号，能量密度谱为偶函数。能量密度谱描述了信号的能量沿"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    176,
+                    2098,
+                    537,
+                    2148
+                ],
+                "score": 1.0,
+                "text": "频域分布的特性。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    277,
+                    2203,
+                    1290,
+                    2257
+                ],
+                "score": 1.0,
+                "text": "功率信号与其功率谱密度许多信号不满足条件"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1632,
+                    2205,
+                    2164,
+                    2257
+                ],
+                "score": 0.997,
+                "text": "，但若这些信号满足条件"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2104,
+                    2341,
+                    2285,
+                    2405
+                ],
+                "score": 1.0,
+                "text": "(2.2.13)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    184,
+                    2459,
+                    1045,
+                    2502
+                ],
+                "score": 1.0,
+                "text": "则称这种信号为功率信号。定义功率信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1155,
+                    2452,
+                    1447,
+                    2508
+                ],
+                "score": 1.0,
+                "text": "的截短函数为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2104,
+                    2594,
+                    2285,
+                    2657
+                ],
+                "score": 1.0,
+                "text": "(2.2.14)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    177,
+                    2747,
+                    467,
+                    2800
+                ],
+                "score": 1.0,
+                "text": "对任意给定的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    513,
+                    2747,
+                    658,
+                    2800
+                ],
+                "score": 0.995,
+                "text": "，若有"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    996,
+                    2741,
+                    1102,
+                    2806
+                ],
+                "score": 1.0,
+                "text": "，则"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1208,
+                    2745,
+                    1841,
+                    2802
+                ],
+                "score": 1.0,
+                "text": "的傅里叶变换一定存在，即有"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2103,
+                    2889,
+                    2284,
+                    2952
+                ],
+                "score": 1.0,
+                "text": "(2.2.15)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    179,
+                    3009,
+                    470,
+                    3073
+                ],
+                "score": 1.0,
+                "text": "由此可以定义"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    578,
+                    3009,
+                    876,
+                    3072
+                ],
+                "score": 1.0,
+                "text": "的能量密度谱"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1214,
+                    3007,
+                    1272,
+                    3080
+                ],
+                "score": 1.0,
+                "text": "或"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1610,
+                    3009,
+                    1719,
+                    3077
+                ],
+                "score": 0.977,
+                "text": "，若"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2104,
+                    3176,
+                    2285,
+                    3242
+                ],
+                "score": 1.0,
+                "text": "(2.2.16)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    183,
+                    3293,
+                    1001,
+                    3342
+                ],
+                "score": 1.0,
+                "text": "即上述的极限存在，则将其定义为信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1095,
+                    3295,
+                    1408,
+                    3343
+                ],
+                "score": 1.0,
+                "text": "的功率密度谱，"
+            }
+        ],
+        "page_info": {
+            "page_no": 5,
+            "width": 2475,
+            "height": 3500
+        }
+    }
+]

@@ -1,0 +1,270 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.4994,
+                "bbox": [
+                    66,
+                    465,
+                    220,
+                    493
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9296,
+                "bbox": [
+                    300,
+                    22,
+                    702,
+                    62
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8968,
+                "bbox": [
+                    171,
+                    108,
+                    819,
+                    143
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9277,
+                "bbox": [
+                    169,
+                    182,
+                    341,
+                    217
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5958,
+                "bbox": [
+                    204,
+                    242,
+                    394,
+                    283
+                ],
+                "index": 5,
+                "latex": "x ( t ) \\longrightarrow y ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8816,
+                "bbox": [
+                    165,
+                    241,
+                    395,
+                    284
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9355,
+                "bbox": [
+                    169,
+                    328,
+                    341,
+                    364
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8569,
+                "bbox": [
+                    166,
+                    392,
+                    395,
+                    435
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5442,
+                "bbox": [
+                    203,
+                    393,
+                    394,
+                    435
+                ],
+                "index": 9,
+                "latex": "x ( t ) \\longrightarrow y ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8564,
+                "bbox": [
+                    461,
+                    245,
+                    526,
+                    282
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.7754,
+                "bbox": [
+                    552,
+                    224,
+                    791,
+                    311
+                ],
+                "index": 11,
+                "latex": "\\frac { \\mathrm { d } x ( t ) } { \\mathrm { d } t } \\longrightarrow \\frac { \\mathrm { d } y ( t ) } { \\mathrm { d } t }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5364,
+                "bbox": [
+                    462,
+                    376,
+                    873,
+                    437
+                ],
+                "index": 12
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6486,
+                "bbox": [
+                    558,
+                    377,
+                    873,
+                    436
+                ],
+                "index": 13,
+                "latex": "\\int _ { - \\infty } ^ { t } x ( \\tau ) \\mathrm { d } \\tau \\longrightarrow \\int _ { - \\infty } ^ { t } y ( \\tau ) \\mathrm { d } \\tau"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    65,
+                    465,
+                    220,
+                    493
+                ],
+                "score": 0.62,
+                "text": "④②②⑥②"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    301,
+                    21,
+                    700,
+                    62
+                ],
+                "score": 0.993,
+                "text": "1. 连续LTI系统的时域描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    171,
+                    107,
+                    818,
+                    142
+                ],
+                "score": 0.983,
+                "text": "连续LTI系统具有线性特性和非时变特性，因此有："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    167,
+                    178,
+                    342,
+                    218
+                ],
+                "score": 1.0,
+                "text": "微分特性"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    159,
+                    236,
+                    203,
+                    287
+                ],
+                "score": 0.996,
+                "text": "若"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    167,
+                    325,
+                    341,
+                    365
+                ],
+                "score": 1.0,
+                "text": "积分特性"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    161,
+                    387,
+                    202,
+                    439
+                ],
+                "score": 0.984,
+                "text": "若"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    456,
+                    240,
+                    530,
+                    285
+                ],
+                "score": 1.0,
+                "text": "则有"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    457,
+                    382,
+                    536,
+                    439
+                ],
+                "score": 1.0,
+                "text": "则有"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

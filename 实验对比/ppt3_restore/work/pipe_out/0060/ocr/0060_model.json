@@ -1,0 +1,142 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7996,
+                "bbox": [
+                    343,
+                    21,
+                    658,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9534,
+                "bbox": [
+                    110,
+                    162,
+                    589,
+                    214
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9395,
+                "bbox": [
+                    284,
+                    164,
+                    588,
+                    213
+                ],
+                "index": 3,
+                "latex": "x _ { 1 } ( t ) \\ast x _ { 2 } ( t ) = \\underline { { x _ { 2 } ( t ) } } \\ast \\underline { { x _ { 1 } ( t ) } }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9658,
+                "bbox": [
+                    110,
+                    239,
+                    873,
+                    276
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9501,
+                "bbox": [
+                    287,
+                    241,
+                    871,
+                    275
+                ],
+                "index": 5,
+                "latex": "[ x _ { 1 } ( t ) + x _ { 2 } ( t ) ~ ] ^ { * } x _ { 3 } ( t ) = x _ { 1 } ( t ) ^ { * } x _ { 3 } ( t ) + x _ { 2 } ( t ) ^ { * } x _ { 3 } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9684,
+                "bbox": [
+                    110,
+                    316,
+                    825,
+                    354
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9554,
+                "bbox": [
+                    286,
+                    317,
+                    823,
+                    353
+                ],
+                "index": 7,
+                "latex": "[ x _ { 1 } ( t ) ^ { * } x _ { 2 } ( t ) \\ : ] ^ { * } x _ { 3 } ( t ) = x _ { 1 } ( t ) ^ { * } [ \\ : x _ { 2 } ( t ) ^ { * } \\ : x _ { 3 } ( t ) \\ : ]"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    344,
+                    21,
+                    656,
+                    61
+                ],
+                "score": 0.997,
+                "text": "信号卷积积分的性质"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    111,
+                    160,
+                    265,
+                    205
+                ],
+                "score": 0.914,
+                "text": "(1) 交换律："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    110,
+                    238,
+                    262,
+                    276
+                ],
+                "score": 0.952,
+                "text": "(2)分配律："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    110,
+                    316,
+                    268,
+                    353
+                ],
+                "score": 0.998,
+                "text": "(3)结合律："
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

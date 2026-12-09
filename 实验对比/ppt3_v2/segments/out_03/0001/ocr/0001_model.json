@@ -1,0 +1,190 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9498,
+                "bbox": [
+                    206,
+                    21,
+                    795,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9798,
+                "bbox": [
+                    98,
+                    117,
+                    850,
+                    199
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8776,
+                "bbox": [
+                    160,
+                    254,
+                    837,
+                    348
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6115,
+                "bbox": [
+                    774,
+                    260,
+                    832,
+                    291
+                ],
+                "index": 4,
+                "latex": "y _ { \\mathrm { _ { i } } } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5668,
+                "bbox": [
+                    773,
+                    313,
+                    835,
+                    345
+                ],
+                "index": 5,
+                "latex": "y _ { 7 s } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6179,
+                "bbox": [
+                    291,
+                    403,
+                    455,
+                    436
+                ],
+                "index": 6,
+                "latex": "y ( 1 ) = \\sum \\limits _ { k = 4 } ^ { \\infty } \\frac { 1 } { n ! } \\lambda"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8227,
+                "bbox": [
+                    518,
+                    407,
+                    575,
+                    437
+                ],
+                "index": 7,
+                "latex": "y _ { \\mathrm { z i } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8334,
+                "bbox": [
+                    166,
+                    401,
+                    817,
+                    438
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8648,
+                "bbox": [
+                    755,
+                    404,
+                    814,
+                    435
+                ],
+                "index": 9,
+                "latex": "y _ { _ \\mathrm { / s } } ( t )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    208,
+                    22,
+                    793,
+                    59
+                ],
+                "score": 1.0,
+                "text": "2.基于零输入响应与零状态响应的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    159,
+                    117,
+                    845,
+                    149
+                ],
+                "score": 1.0,
+                "text": "根据LTI系统的线性特性，将系统响应看作是由系统的"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    103,
+                    165,
+                    844,
+                    193
+                ],
+                "score": 1.0,
+                "text": "初始状态与输入信号分别作用于系统而产生的响应之叠加。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    163,
+                    398,
+                    290,
+                    440
+                ],
+                "score": 1.0,
+                "text": "完全响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    456,
+                    398,
+                    517,
+                    440
+                ],
+                "score": 1.0,
+                "text": "响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    576,
+                    400,
+                    754,
+                    438
+                ],
+                "score": 0.976,
+                "text": "+零状态响应"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

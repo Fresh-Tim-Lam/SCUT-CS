@@ -1,0 +1,420 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9438,
+                    "bbox": [
+                        108,
+                        7,
+                        252,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 连续LTI系统的时域描述",
+                                    "score": 0.994
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9546,
+                    "bbox": [
+                        71,
+                        38,
+                        282,
+                        67
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                75,
+                                38,
+                                279,
+                                49
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        38,
+                                        279,
+                                        49
+                                    ],
+                                    "type": "text",
+                                    "content": "描述不同连续时间系统的数学模型是相似的，",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                74,
+                                56,
+                                279,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        56,
+                                        279,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "其输入-输出关系都可利用微分方程进行描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7911,
+                    "bbox": [
+                        96,
+                        81,
+                        255,
+                        93
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                96,
+                                81,
+                                255,
+                                93
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        96,
+                                        81,
+                                        255,
+                                        93
+                                    ],
+                                    "type": "text",
+                                    "content": "连续时间LTI系统的输入-输出关系",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7735,
+                    "bbox": [
+                        96,
+                        97,
+                        257,
+                        110
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                96,
+                                97,
+                                256,
+                                110
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        96,
+                                        97,
+                                        256,
+                                        110
+                                    ],
+                                    "type": "text",
+                                    "content": "可由线性常系数微分方程进行描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9613,
+                    "bbox": [
+                        59,
+                        122,
+                        296,
+                        155
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                122,
+                                296,
+                                155
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        122,
+                                        296,
+                                        155
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { \\ } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { \\prime } ( t ) + b _ { 0 } x ( t ) } } \\end{array}",
+                                    "image_path": "109141afb980b719cfbc0155d127ce21b10fe6ca48af16ca29d05f54e312cd37.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.9438,
+                    "bbox": [
+                        108,
+                        7,
+                        252,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 连续LTI系统的时域描述",
+                                    "score": 0.994
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9546,
+                    "bbox": [
+                        71,
+                        38,
+                        282,
+                        67
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                75,
+                                38,
+                                279,
+                                49
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        38,
+                                        279,
+                                        49
+                                    ],
+                                    "type": "text",
+                                    "content": "描述不同连续时间系统的数学模型是相似的，",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                74,
+                                56,
+                                279,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        56,
+                                        279,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "其输入-输出关系都可利用微分方程进行描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        74,
+                        38,
+                        279,
+                        65
+                    ]
+                },
+                {
+                    "score": 0.7911,
+                    "bbox": [
+                        96,
+                        81,
+                        255,
+                        93
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                96,
+                                81,
+                                255,
+                                93
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        96,
+                                        81,
+                                        255,
+                                        93
+                                    ],
+                                    "type": "text",
+                                    "content": "连续时间LTI系统的输入-输出关系",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        96,
+                        81,
+                        255,
+                        93
+                    ]
+                },
+                {
+                    "score": 0.7735,
+                    "bbox": [
+                        96,
+                        97,
+                        257,
+                        110
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                96,
+                                97,
+                                256,
+                                110
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        96,
+                                        97,
+                                        256,
+                                        110
+                                    ],
+                                    "type": "text",
+                                    "content": "可由线性常系数微分方程进行描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        96,
+                        97,
+                        256,
+                        110
+                    ]
+                },
+                {
+                    "score": 0.9613,
+                    "bbox": [
+                        59,
+                        122,
+                        296,
+                        155
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                122,
+                                296,
+                                155
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        122,
+                                        296,
+                                        155
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { \\ } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { \\prime } ( t ) + b _ { 0 } x ( t ) } } \\end{array}",
+                                    "image_path": "109141afb980b719cfbc0155d127ce21b10fe6ca48af16ca29d05f54e312cd37.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

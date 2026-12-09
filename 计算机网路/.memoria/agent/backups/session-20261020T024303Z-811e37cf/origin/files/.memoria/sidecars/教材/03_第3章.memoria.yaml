@@ -1,0 +1,18 @@
+schema_version: 1
+file: 教材/03_第3章.md
+knowledge_points:
+- id: arq-par
+  name: 3.4.2 肯定确认与重传
+  range:
+    start:
+      snippet: '## 3.4.2 肯定确认与重传'
+      line_hint: 562
+    end:
+      snippet: 关于捎带确认以及滑动窗口具体的实现,我们将在下一节具体展开说明。
+      line_hint: 696
+  tags:
+  - 数据链路层
+  - 可靠传输
+  - ARQ
+  - PAR
+  - 停等协议

@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "txid": "20261009T034015Z-01",
+ "session_id": "session-20260922T025527Z-bb8d362f",
+ "ts": 1791517215761,
+ "plugin": null,
+ "tool_id": null,
+ "files": [
+  {
+   "rel_path": "notes/ethernet-shared-vs-switched.md",
+   "existed": true,
+   "sha256": "73458be38e73b0fe7cdff647ff1874c469fa73ca984bc425da211dd8da268079",
+   "bytes": 7600
+  },
+  {
+   "rel_path": ".memoria/sidecars/notes/ethernet-shared-vs-switched.memoria.yaml",
+   "existed": true,
+   "sha256": "015dcf58b2d989a1141b54ad38a94a98505b70ed889e8e3f63208f3ce5450519",
+   "bytes": 1294
+  },
+  {
+   "rel_path": "notes/why-mac-decides-lan.md",
+   "existed": true,
+   "sha256": "aacf57019e249d44ab2bac4635bfb3019393282b7236343573d4aedd756b9d20",
+   "bytes": 5545
+  },
+  {
+   "rel_path": ".memoria/sidecars/notes/why-mac-decides-lan.memoria.yaml",
+   "existed": true,
+   "sha256": "922b7ce3d79bcdd2456680c5695c911b2283626203cb6497e6d895e11be68259",
+   "bytes": 1492
+  },
+  {
+   "rel_path": "problems/who-receives-the-frame.md",
+   "existed": true,
+   "sha256": "93cb1d08fbf9f7bec590c095fc767fc5afe00568839a63826ded2778bf99bf8b",
+   "bytes": 5391
+  },
+  {
+   "rel_path": ".memoria/sidecars/problems/who-receives-the-frame.memoria.yaml",
+   "existed": true,
+   "sha256": "da7622252f06ddcad7da4a04f45886d7452042c271d5fdc625d2fc18fc1343e7",
+   "bytes": 1241
+  },
+  {
+   "rel_path": "notes/channel-utilization-and-delay.md",
+   "existed": true,
+   "sha256": "681be3fc1bc589139a28ef83aa42e0fc709dcd01b85f81d5575ffad43485ffb2",
+   "bytes": 6019
+  },
+  {
+   "rel_path": ".memoria/sidecars/notes/channel-utilization-and-delay.memoria.yaml",
+   "existed": true,
+   "sha256": "d53f2fac2b0f73caa1b80090424a9788761a1fcbfa373521060d391a452bd884",
+   "bytes": 1694
+  },
+  {
+   "rel_path": ".memoria/manifest.yaml",
+   "existed": true,
+   "sha256": "6e2e5b0cd6b2a69d6633ab9c40cefcce83ace98854e503de414bee4b40a60269",
+   "bytes": 4037
+  },
+  {
+   "rel_path": ".memoria/pending.json",
+   "existed": true,
+   "sha256": "e0ff4df6771419e5b40a49919818219eba9ede793e2f316cd38d3d74f9efdd78",
+   "bytes": 1231334
+  }
+ ]
+}

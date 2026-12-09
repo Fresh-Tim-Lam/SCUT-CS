@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "txid": "20261027T010516Z-01",
+ "session_id": "session-20260929T033424Z-8950ea2f",
+ "ts": 1793063116293,
+ "plugin": null,
+ "tool_id": null,
+ "files": [
+  {
+   "rel_path": "教材/03_第3章_模拟信号的数字编码.md",
+   "existed": true,
+   "sha256": "0e4672051d2ab03cf7f8e76e58c5086c6c4bc542e57375d03d0559dc7c14ac93",
+   "bytes": 186229
+  },
+  {
+   "rel_path": ".memoria/sidecars/教材/03_第3章_模拟信号的数字编码.memoria.yaml",
+   "existed": true,
+   "sha256": "5593fa35155f3fce29c151033c8a9185ff280ab62c4ed1a5b61643bc98e3ec71",
+   "bytes": 403
+  },
+  {
+   "rel_path": ".memoria/agent/kb-notes-spec.zh-CN.md",
+   "existed": true,
+   "sha256": "dce4bfc6c22e0305113dcec9ec4674a10aed1f1fc4bcaa42d530182ce76784dc",
+   "bytes": 5871
+  },
+  {
+   "rel_path": ".memoria/sidecars/.memoria/agent/kb-notes-spec.zh-CN.memoria.yaml",
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  {
+   "rel_path": ".memoria/manifest.yaml",
+   "existed": true,
+   "sha256": "5a32fec1ec7e142af37b4bdcaa65dcfe14a0b34ef84e40fc92fd2444765f4ad6",
+   "bytes": 7533
+  },
+  {
+   "rel_path": ".memoria/pending.json",
+   "existed": true,
+   "sha256": "76918496e26c4f8c96d43643e6f609667158f16cd13d08986767d1bfd7589aae",
+   "bytes": 965674
+  }
+ ]
+}

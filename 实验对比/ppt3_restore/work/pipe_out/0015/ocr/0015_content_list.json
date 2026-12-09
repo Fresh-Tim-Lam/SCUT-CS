@@ -1,0 +1,131 @@
+[
+    {
+        "type": "text",
+        "text": "【例】利用M点的滑动平均系统滤除信号噪声。",
+        "bbox": [
+            199,
+            39,
+            795,
+            112
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "解：M点的滑动平均系统的输入-输出关系为",
+        "bbox": [
+            149,
+            214,
+            717,
+            288
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ed6dbb5183a4aa53e6386155467748c4e5fbdbf8d99303ddc30219ec156d9c2b.jpg",
+        "text": "$$\ny [ k ] = { \\frac { 1 } { M } } \\sum _ { n = 0 } ^ { M - 1 } \\ x [ k - n ]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            329,
+            322,
+            653,
+            514
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "原始信号：",
+        "bbox": [
+            218,
+            553,
+            357,
+            627
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/1a473796f23d7b87b93da7964ae27172e27ada1f658de267959d115ebd4dc3f9.jpg",
+        "text": "$$\ns [ k ] = 5 + 2 \\cos ( 0 . 0 2 \\pi k ) + ( 2 k ) 0 . 9 ^ { k }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            470,
+            553,
+            831,
+            627
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "噪声信号：",
+        "bbox": [
+            218,
+            638,
+            357,
+            711
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/dc31b9f9b9b9fee9d57e6d1b0e4132734389dc36508558854aeb79e548103565.jpg",
+        "text": "$$\nn [ k ]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            476,
+            638,
+            531,
+            711
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "加噪信号：",
+        "bbox": [
+            218,
+            717,
+            357,
+            796
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5c3743f1552e42ff7d6391b12de306bb60af562d4296560bbd5ca78a14272e96.jpg",
+        "text": "$$\nx [ k ] { = } s [ k ] { + } n [ k ]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            476,
+            717,
+            653,
+            796
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "利用M点的滑动平均系统从信号 $x [ k ]$ 中滤除噪声信号 $n [ k ]$",
+        "bbox": [
+            144,
+            830,
+            850,
+            909
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "②②②⑥②",
+        "bbox": [
+            63,
+            943,
+            218,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

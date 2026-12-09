@@ -1,0 +1,137 @@
+{
+ "v": 1,
+ "session_id": "session-20260929T033424Z-8950ea2f",
+ "txid": "origin",
+ "files": {
+  "img/ch02-4_随机信号分析.md": {
+   "existed": true,
+   "sha256": "6f293d7191fc465b9268865ee8c9e727ebca2fbd5fc740f18db310e4b6400ff2",
+   "bytes": 42005
+  },
+  ".memoria/sidecars/img/ch02-4_随机信号分析.memoria.yaml": {
+   "existed": true,
+   "sha256": "357f3edaadf524458a68c4e56df7b5a459efdbc7ff1df855b143d5bcc9daea0a",
+   "bytes": 15339
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "47a9f3f99a031155bb1fa2647634203b64c57ad63cc6d418275f50804b98129f",
+   "bytes": 4667
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "69c6818ec979b3a43c4aca4d676f55c074f8226ad427420d78c14d373ddcc455",
+   "bytes": 865617
+  },
+  "教材/02_第2章_信号分析基础.md": {
+   "existed": true,
+   "sha256": "8d2ddd30041886763ea738294e5f28c291f53d8f68b3b63f49063e71a402f9a8",
+   "bytes": 162095
+  },
+  ".memoria/sidecars/教材/02_第2章_信号分析基础.memoria.yaml": {
+   "existed": true,
+   "sha256": "a42c0c651dab26d33f908b046bc666304a189bec09cf2d24fd586d69d7ccef55",
+   "bytes": 88
+  },
+  "notes/qa-notes.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/qa-notes.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/agent/kb-notes-spec.zh-CN.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/.memoria/agent/kb-notes-spec.zh-CN.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/agent/kb-spec.zh-CN.md": {
+   "existed": true,
+   "sha256": "309679a534c899e4df284c9e9ce3d62843aa7a3aaed3188695d18890319b2076",
+   "bytes": 6985
+  },
+  ".memoria/sidecars/.memoria/agent/kb-spec.zh-CN.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/agent/README.md": {
+   "existed": true,
+   "sha256": "65ba890caf6159c15577a92d2f168306a5ea315e89ae7ad0aa5b658d7f9d368b",
+   "bytes": 1509
+  },
+  ".memoria/sidecars/.memoria/agent/README.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "img/ch02-3_信号的频域分析.md": {
+   "existed": true,
+   "sha256": "feec662ec79d00a1c30fdec582bcbad1ae10d010415e67403ce18cc72560e283",
+   "bytes": 160416
+  },
+  ".memoria/sidecars/img/ch02-3_信号的频域分析.memoria.yaml": {
+   "existed": true,
+   "sha256": "8143ada63efae81bc9fa3e8e2b08eeed1ee4c273b3cb9faccfd87f9e00bc0081",
+   "bytes": 56374
+  },
+  "教材/03_第3章_模拟信号的数字编码.md": {
+   "existed": true,
+   "sha256": "36d7ee22bf78cf445081f6cc82714b5e449c61c9f75d95686e4c5a732ce94bea",
+   "bytes": 185846
+  },
+  ".memoria/sidecars/教材/03_第3章_模拟信号的数字编码.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "homework/README.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/homework/README.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "homework/hw-001-conv-exp-gate.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/homework/hw-001-conv-exp-gate.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "homework/hw-002-system-properties.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/homework/hw-002-system-properties.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "homework/hw-003-frequency-response.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/homework/hw-003-frequency-response.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  }
+ }
+}

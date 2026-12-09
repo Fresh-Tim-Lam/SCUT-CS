@@ -1,0 +1,761 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9582,
+                    "bbox": [
+                        64,
+                        6,
+                        273,
+                        19
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                65,
+                                6,
+                                272,
+                                18
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        65,
+                                        6,
+                                        272,
+                                        18
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】已知描述某连续LTI系统的微分方程为：",
+                                    "score": 0.979
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9395,
+                    "bbox": [
+                        95,
+                        20,
+                        239,
+                        33
+                    ],
+                    "index": 2,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                95,
+                                20,
+                                239,
+                                33
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        95,
+                                        20,
+                                        239,
+                                        33
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ^ { \\prime \\prime } \\left( t \\right) + 4 y ^ { \\prime } \\left( t \\right) + 4 y \\left( t \\right) = 3 x ( t ) , t > 0",
+                                    "image_path": "d7866560097258c54dcea3e307c3851357c21cb8d79133b0047cd3f606a3e68a.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.932,
+                    "bbox": [
+                        60,
+                        34,
+                        310,
+                        47
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                33,
+                                310,
+                                47
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        33,
+                                        113,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "初始状态为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        34,
+                                        211,
+                                        46
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ( 0 ^ { - } ) = 2 , ~ y ^ { \\prime } ( 0 ^ { - } ) = - 1",
+                                    "score": 0.6091
+                                },
+                                {
+                                    "bbox": [
+                                        212,
+                                        33,
+                                        284,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "，求零输入响应",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        284,
+                                        34,
+                                        306,
+                                        47
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t )",
+                                    "score": 0.832
+                                },
+                                {
+                                    "bbox": [
+                                        306,
+                                        33,
+                                        310,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "o",
+                                    "score": 0.89
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9356,
+                    "bbox": [
+                        29,
+                        61,
+                        107,
+                        74
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                29,
+                                60,
+                                107,
+                                75
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        60,
+                                        107,
+                                        75
+                                    ],
+                                    "type": "text",
+                                    "content": "解：特征方程为",
+                                    "score": 0.981
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9236,
+                    "bbox": [
+                        139,
+                        62,
+                        216,
+                        75
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                139,
+                                62,
+                                216,
+                                75
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        139,
+                                        62,
+                                        216,
+                                        75
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "s ^ { 2 } + 4 s + 4 = 0",
+                                    "image_path": "b1f31282e51d5da03db81c8635d8e46ea00a14d613931aae6faf4e8b4514a4e6.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9283,
+                    "bbox": [
+                        52,
+                        80,
+                        97,
+                        93
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                78,
+                                97,
+                                94
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        78,
+                                        97,
+                                        94
+                                    ],
+                                    "type": "text",
+                                    "content": "特征根为",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8051,
+                    "bbox": [
+                        138,
+                        78,
+                        200,
+                        92
+                    ],
+                    "index": 7,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                138,
+                                78,
+                                200,
+                                92
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        138,
+                                        78,
+                                        200,
+                                        92
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "s _ { 1 } = s _ { 2 } = - 2",
+                                    "image_path": "c2b6a44fb5f7c07c92eab6f5f15b4d7de1491baf6a0f7a9ce4a79b3d4668390f.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9331,
+                    "bbox": [
+                        135,
+                        94,
+                        235,
+                        109
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                135,
+                                94,
+                                235,
+                                109
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        135,
+                                        94,
+                                        235,
+                                        109
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { \\scriptscriptstyle \\angle \\mathrm { i } } ( t ) = K _ { 1 } \\mathrm { e } ^ { - 2 t } + K _ { 2 } t \\mathrm { e } ^ { - 2 t }",
+                                    "image_path": "9775f7beec659e47d923dfccc216613e16774a64e37c69c3a0d98192a157d57a.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8174,
+                    "bbox": [
+                        227,
+                        79,
+                        275,
+                        91
+                    ],
+                    "index": 9,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                226,
+                                78,
+                                275,
+                                91
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        226,
+                                        78,
+                                        275,
+                                        91
+                                    ],
+                                    "type": "text",
+                                    "content": "(两相等实根)",
+                                    "score": 0.96
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.7178,
+                    "bbox": [
+                        23,
+                        167,
+                        79,
+                        177
+                    ],
+                    "index": 10,
+                    "type": "footer",
+                    "lines": []
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9582,
+                    "bbox": [
+                        64,
+                        6,
+                        273,
+                        19
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                65,
+                                6,
+                                272,
+                                18
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        65,
+                                        6,
+                                        272,
+                                        18
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】已知描述某连续LTI系统的微分方程为：",
+                                    "score": 0.979
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        65,
+                        6,
+                        272,
+                        18
+                    ]
+                },
+                {
+                    "score": 0.9395,
+                    "bbox": [
+                        95,
+                        20,
+                        239,
+                        33
+                    ],
+                    "index": 2,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                95,
+                                20,
+                                239,
+                                33
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        95,
+                                        20,
+                                        239,
+                                        33
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ^ { \\prime \\prime } \\left( t \\right) + 4 y ^ { \\prime } \\left( t \\right) + 4 y \\left( t \\right) = 3 x ( t ) , t > 0",
+                                    "image_path": "d7866560097258c54dcea3e307c3851357c21cb8d79133b0047cd3f606a3e68a.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.932,
+                    "bbox": [
+                        60,
+                        34,
+                        310,
+                        47
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                33,
+                                310,
+                                47
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        33,
+                                        113,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "初始状态为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        34,
+                                        211,
+                                        46
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ( 0 ^ { - } ) = 2 , ~ y ^ { \\prime } ( 0 ^ { - } ) = - 1",
+                                    "score": 0.6091
+                                },
+                                {
+                                    "bbox": [
+                                        212,
+                                        33,
+                                        284,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "，求零输入响应",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        284,
+                                        34,
+                                        306,
+                                        47
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t )",
+                                    "score": 0.832
+                                },
+                                {
+                                    "bbox": [
+                                        306,
+                                        33,
+                                        310,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "o",
+                                    "score": 0.89
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        59,
+                        33,
+                        310,
+                        47
+                    ]
+                },
+                {
+                    "score": 0.9356,
+                    "bbox": [
+                        29,
+                        61,
+                        107,
+                        74
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                29,
+                                60,
+                                107,
+                                75
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        29,
+                                        60,
+                                        107,
+                                        75
+                                    ],
+                                    "type": "text",
+                                    "content": "解：特征方程为",
+                                    "score": 0.981
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        29,
+                        60,
+                        107,
+                        75
+                    ]
+                },
+                {
+                    "score": 0.9236,
+                    "bbox": [
+                        139,
+                        62,
+                        216,
+                        75
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                139,
+                                62,
+                                216,
+                                75
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        139,
+                                        62,
+                                        216,
+                                        75
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "s ^ { 2 } + 4 s + 4 = 0",
+                                    "image_path": "b1f31282e51d5da03db81c8635d8e46ea00a14d613931aae6faf4e8b4514a4e6.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9283,
+                    "bbox": [
+                        52,
+                        80,
+                        97,
+                        93
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                78,
+                                97,
+                                94
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        78,
+                                        97,
+                                        94
+                                    ],
+                                    "type": "text",
+                                    "content": "特征根为",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        51,
+                        78,
+                        97,
+                        94
+                    ]
+                },
+                {
+                    "score": 0.8051,
+                    "bbox": [
+                        138,
+                        78,
+                        200,
+                        92
+                    ],
+                    "index": 7,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                138,
+                                78,
+                                200,
+                                92
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        138,
+                                        78,
+                                        200,
+                                        92
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "s _ { 1 } = s _ { 2 } = - 2",
+                                    "image_path": "c2b6a44fb5f7c07c92eab6f5f15b4d7de1491baf6a0f7a9ce4a79b3d4668390f.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9331,
+                    "bbox": [
+                        135,
+                        94,
+                        235,
+                        109
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                135,
+                                94,
+                                235,
+                                109
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        135,
+                                        94,
+                                        235,
+                                        109
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { \\scriptscriptstyle \\angle \\mathrm { i } } ( t ) = K _ { 1 } \\mathrm { e } ^ { - 2 t } + K _ { 2 } t \\mathrm { e } ^ { - 2 t }",
+                                    "image_path": "9775f7beec659e47d923dfccc216613e16774a64e37c69c3a0d98192a157d57a.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8174,
+                    "bbox": [
+                        227,
+                        79,
+                        275,
+                        91
+                    ],
+                    "index": 9,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                226,
+                                78,
+                                275,
+                                91
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        226,
+                                        78,
+                                        275,
+                                        91
+                                    ],
+                                    "type": "text",
+                                    "content": "(两相等实根)",
+                                    "score": 0.96
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        226,
+                        78,
+                        275,
+                        91
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

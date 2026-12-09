@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "session_id": "session-20261020T112211Z-3dda522d",
+ "txid": "origin",
+ "files": {
+  "notes/highlight-style.md": {
+   "existed": true,
+   "sha256": "4defafdabf74eb5d74dfc8b6df7747636484ca496e4fbd2fc0c85c0f887502e0",
+   "bytes": 1598
+  },
+  ".memoria/sidecars/notes/highlight-style.memoria.yaml": {
+   "existed": true,
+   "sha256": "5e6b41cbf0e1e91a101b0e00d1001588c5c51253de8db88e1d0499159f7eaa93",
+   "bytes": 464
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "097ef2d92e927eaaaa7a9cbcca865d2b52049bd1110baf15f9d7244a17357975",
+   "bytes": 4254
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "4eabe2b660dd34d5b949cad3cab4d1cac2e3517e7eed6fdcb40e9746380b0673",
+   "bytes": 2273445
+  },
+  "notes/io-hardware.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/io-hardware.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/io-dma-interrupt.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/io-dma-interrupt.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/fs-files.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/fs-files.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/fs-file-access.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/fs-file-access.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  }
+ }
+}

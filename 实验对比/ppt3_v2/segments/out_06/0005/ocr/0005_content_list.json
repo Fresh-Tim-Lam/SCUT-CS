@@ -1,0 +1,60 @@
+[
+    {
+        "type": "text",
+        "text": "信号卷积积分的计算",
+        "text_level": 2,
+        "bbox": [
+            340,
+            39,
+            656,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "解析方法：",
+        "bbox": [
+            116,
+            242,
+            254,
+            316
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "直接按照卷积积分的表达式进行计算",
+        "bbox": [
+            238,
+            350,
+            714,
+            423
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e7a9e83a8e74fdbabd062fd90d2bc29f51401c38a7571b9909f931efdcfb48d9.jpg",
+        "text": "$$\ny ( \\iota ) = \\widehat { \\vert x ( \\iota ) \\vert } ^ { * } h ( \\iota ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( \\iota - \\tau ) \\mathrm { d } \\tau\n$$",
+        "text_format": "latex",
+        "bbox": [
+            240,
+            497,
+            709,
+            610
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "若信号x(t)与h(t)可用解析函数式表达，则可以利用解析方法来计算卷积积分。",
+        "bbox": [
+            229,
+            672,
+            725,
+            870
+        ],
+        "page_idx": 0
+    }
+]

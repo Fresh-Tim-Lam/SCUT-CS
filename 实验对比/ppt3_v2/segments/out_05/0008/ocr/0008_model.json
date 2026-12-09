@@ -1,0 +1,205 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 1,
+                "label": "algorithm",
+                "score": 0.4625,
+                "bbox": [
+                    156,
+                    92,
+                    897,
+                    491
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7792,
+                "bbox": [
+                    200,
+                    26,
+                    501,
+                    58
+                ],
+                "index": 2,
+                "latex": "y ^ { \\prime } ( t ) + 3 y ( t ) = 2 x ( t ) + x ^ { \\prime } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8266,
+                "bbox": [
+                    156,
+                    23,
+                    901,
+                    61
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4598,
+                "bbox": [
+                    854,
+                    25,
+                    898,
+                    58
+                ],
+                "index": 4,
+                "latex": "\\# ?"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4699,
+                "bbox": [
+                    293,
+                    103,
+                    576,
+                    143
+                ],
+                "index": 5,
+                "latex": "h ( t ) = A \\mathrm { e } ^ { - 3 \\ t } \\mathsf { u } ( t ) + B \\delta ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7145,
+                "bbox": [
+                    229,
+                    170,
+                    562,
+                    206
+                ],
+                "index": 6,
+                "latex": "h ^ { \\prime } ( t ) + 3 h ( t ) = 2 \\delta ( t ) + \\delta ^ { \\prime } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7949,
+                "bbox": [
+                    214,
+                    231,
+                    875,
+                    270
+                ],
+                "index": 7,
+                "latex": "[ A \\mathrm { e } ^ { - 3 t } \\mathrm { u } ( t ) + B \\delta ( t ) ] ^ { \\ast } + 3 [ A \\mathrm { e } ^ { - 3 t } \\mathrm { u } ( t ) + B \\delta ( t ) ] = 2 \\delta ( t ) + \\delta ^ { \\ast } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5508,
+                "bbox": [
+                    240,
+                    292,
+                    680,
+                    330
+                ],
+                "index": 8,
+                "latex": "A \\ S ( t ) \\substack { + 3 B \\ S ( t ) + B \\ S ^ { \\prime } ( t ) = 2 \\ S ( t ) + \\bar { \\delta } ^ { \\prime } ( t ) }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5662,
+                "bbox": [
+                    408,
+                    347,
+                    558,
+                    381
+                ],
+                "index": 9,
+                "latex": "\\scriptstyle A = - 1 , B = 1"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4937,
+                "bbox": [
+                    347,
+                    389,
+                    610,
+                    428
+                ],
+                "index": 10,
+                "latex": "h ( t ) = - \\mathbf { e } ^ { - 3 \\ t } \\mathbf { u } ( t ) + \\delta ( t )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    161,
+                    168,
+                    228,
+                    206
+                ],
+                "score": 1.0,
+                "text": "代入"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    159,
+                    230,
+                    195,
+                    268
+                ],
+                "score": 1.0,
+                "text": "则"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    345,
+                    343,
+                    407,
+                    386
+                ],
+                "score": 1.0,
+                "text": "解得"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    198,
+                    439,
+                    813,
+                    468
+                ],
+                "score": 1.0,
+                "text": "可见冲激响应的形式要根据微分方程的情况设定"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    151,
+                    18,
+                    199,
+                    65
+                ],
+                "score": 1.0,
+                "text": "若"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    505,
+                    24,
+                    853,
+                    60
+                ],
+                "score": 0.975,
+                "text": "，t>0 则冲激响应有何变"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

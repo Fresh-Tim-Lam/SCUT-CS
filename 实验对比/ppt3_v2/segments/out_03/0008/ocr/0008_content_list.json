@@ -1,0 +1,60 @@
+[
+    {
+        "type": "text",
+        "text": "2. 基于零输入响应与零状态响应的方法",
+        "text_level": 2,
+        "bbox": [
+            202,
+            39,
+            792,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "系统响应y(t) = 零输入响应 $y _ { \\mathrm { { _ \\mathrm { i } } } } ( t ) +$ 零状态响应 $y _ { 7 s } ( t )$",
+        "bbox": [
+            152,
+            288,
+            786,
+            367
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "求解齐次微分方程",
+        "bbox": [
+            288,
+            491,
+            529,
+            570
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7dd8fd0d200c07bc7517a2bc48628a139eb856cde13677e5be24e30096142ded.jpg",
+        "text": "$$\ny _ { \\tau s } ( t ) = x ( t ) * h ( t )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            556,
+            491,
+            800,
+            570
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "信号与系统作用机理",
+        "bbox": [
+            590,
+            757,
+            717,
+            887
+        ],
+        "page_idx": 0
+    }
+]

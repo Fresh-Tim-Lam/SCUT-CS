@@ -1,0 +1,2931 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由上式可见，求  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E\\left[\\left|V_{N}(f)\\right|^{2}\\right]"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的问题，归结为求  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E[b_{m}b_{n}]"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的问题。下面分两种情况进行分析。"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                72,
+                830,
+                95
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "① 当   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "m \\neq n"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  时，前面已假定   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "s(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  是一个纯随机序列，因此随机变量   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "b_{m}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  与   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "b_{n}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  统计独立，由式（5.4.11），可得"
+                    }
+                ]
+            },
+            "bbox": [
+                102,
+                106,
+                922,
+                148
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "E \\left[ b _ {m} b _ {n} \\right] = E \\left[ b _ {m} \\right] E \\left[ b _ {n} \\right] = \\left[ (1 - P) P + (- P) (1 - P) \\right] \\left[ (1 - P) P + (- P) (1 - P) \\right] = 0 \\tag {5.4.20}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/f191416e2aed04bd50f4d71e678e68280bafafd204b932f052fab963efc534fd.jpg"
+                }
+            },
+            "bbox": [
+                197,
+                157,
+                920,
+                177
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "② 当  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "m = n"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 时，则可得"
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                189,
+                313,
+                206
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "E \\left[ b _ {m} b _ {n} \\right] = E \\left[ b _ {n} ^ {2} \\right] = (1 - P) ^ {2} P + (- P) ^ {2} (1 - P) = P (1 - P) \\tag {5.4.21}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/7dd3d6870831a6c1fe4062ce3dea89952944989844c7b8cb9a8d2921f5d1e043.jpg"
+                }
+            },
+            "bbox": [
+                282,
+                214,
+                920,
+                237
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "综上可得"
+                    }
+                ]
+            },
+            "bbox": [
+                132,
+                249,
+                217,
+                266
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} E \\left[ \\left| V _ {N} (f) \\right| ^ {2} \\right] = \\sum_ {n = - N} ^ {N} E \\left[ b _ {n} ^ {2} \\right] \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} \\tag {5.4.22} \\\\ = (2 N + 1) P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} \\\\ \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/bcf0a0c11c99abe815a1a88a18983c20a5845e0cdeb4fdd11161089ad9e2b228.jpg"
+                }
+            },
+            "bbox": [
+                308,
+                278,
+                920,
+                326
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "因为极限"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                337,
+                150,
+                354
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} \\lim _ {N \\to \\infty} \\frac {E \\left[ \\left| V _ {N} (f) \\right| ^ {2} \\right]}{2 N \\cdot T} = \\lim _ {N \\to \\infty} \\frac {(2 N + 1) \\cdot P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2}}{2 N \\cdot T} \\tag {5.4.23} \\\\ = \\frac {P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2}}{T} = f _ {T} P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} \\\\ \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/aebda5876d93bf1c077d9194bc7a2c3550e0dd2457e05ea2a0ad93df6cc40744.jpg"
+                }
+            },
+            "bbox": [
+                202,
+                365,
+                920,
+                446
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "存在。可定义信号   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "v(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的功率密度谱为"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                455,
+                400,
+                473
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "P _ {V} (f) = \\lim _ {N \\to \\infty} \\frac {E \\left[ \\left| V _ {N} (f) \\right| ^ {2} \\right]}{2 N \\cdot T} = f _ {T} P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} \\tag {5.4.24}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/5cf01d0d01bd723bdea9071261f6ba3a43137283b01f7a59db33b589cec195e5.jpg"
+                }
+            },
+            "bbox": [
+                278,
+                486,
+                920,
+                531
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "因为   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mu(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  和   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "v(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  统计独立，由此可得信号   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "s(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的功率密度谱为这两个信号的功率谱之和，即有"
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                540,
+                911,
+                559
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} P _ {s} (f) = P _ {V} (f) + P _ {\\mu} (f) \\\\ = f _ {T} P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} + \\sum_ {m = - \\infty} ^ {\\infty} 2 \\pi f _ {T} ^ {2} \\left| P G _ {1} \\left(m f _ {T}\\right) + (1 - P) G _ {2} \\left(m f _ {T}\\right) \\right| ^ {2} \\delta \\left(f - m f _ {T}\\right) \\tag {5.4.25} \\\\ \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/1adaa9b111ffdd9ce7a58501249b84ecfd97bda85e9a8503fd8db6abfdbae8c8.jpg"
+                }
+            },
+            "bbox": [
+                90,
+                572,
+                920,
+                613
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由上式可见，第一项  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{\\nu}(f)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 提供了信号的连续谱部分，第二项  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{\\mu}(f)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 提供了信号的离散谱部分。"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                621,
+                875,
+                642
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "观察式（5.4.25）容易发现，如果二进制代码“0”和“1”对应的符号波形极性相反，即"
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                654,
+                866,
+                672
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "g _ {2} (t) = - g _ {1} (t) \\rightarrow G _ {2} (f) = - G _ {1} (f) \\tag {5.4.26}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/f40d856c8e21340ca4d722ce4be90028d91dc6315f95fceec49969dc307dbfc3.jpg"
+                }
+            },
+            "bbox": [
+                353,
+                684,
+                920,
+                701
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "且“0”和“1”出现的概率相等，即  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P = 1 - P = 1 / 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。将这些条件代入式（5.4.25），得"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                712,
+                800,
+                730
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "P _ {s} (f) = f _ {T} P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} = 4 f _ {T} P (1 - P) \\left| G _ {1} (f) \\right| ^ {2} \\tag {5.4.27}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/9487205740a1af98b8b944d3baa69f69135a7ebedd72a76febb2b75d31908b7a.jpg"
+                }
+            },
+            "bbox": [
+                268,
+                742,
+                920,
+                764
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "即随机序列   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "s(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的功率密度谱中将不存在离散谱的成分。"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                773,
+                545,
+                791
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例 5.4.1】  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{[1]}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  已知信源产生的二进制序列各符号之间互不相关，其中符号 “0” 和符号 “1” 等概出现。若采用幅度为 A 的双极性不归零码传输该二进制序列，求该双极性不归零码序列的功率密度谱。"
+                    }
+                ]
+            },
+            "bbox": [
+                102,
+                803,
+                936,
+                844
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解：因为采用的是幅度为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "A"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的双极性不归零码，信号波形  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "g_{1}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的波形如图5.4.2(a)所示，由此可得  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "G_{1}(f) = AT\\frac{\\sin(\\pi fT)}{\\pi fT}\\mathrm{e}^{-\\mathrm{j}\\pi fT}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，因为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "g_{2}(t) = -g_{1}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，有  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "G_{2}(f) = -G_{1}(f)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，又因为有  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P = 1 - P = 1 / 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，此时没有离散谱成分，利用式（5.4.27）计算相应的功率谱，得到"
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                852,
+                936,
+                920
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{s}(f) = 4f_{T}P(1 - P)\\big|G_{1}(f)\\big|^{2} = 4f_{T}P(1 - P)\\bigg|AT\\frac{\\sin(\\pi fT)}{\\pi fT}\\mathrm{e}^{-\\mathrm{j}\\pi fT}\\bigg|^{2} = A^{2}T\\frac{\\sin^{2}(\\pi fT)}{(\\pi fT)^{2}}\\quad"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，其特性如5.4.2(b)所示。□"
+                    }
+                ]
+            },
+            "bbox": [
+                135,
+                928,
+                863,
+                955
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "182"
+                    }
+                ]
+            },
+            "bbox": [
+                67,
+                41,
+                96,
+                53
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "数字通信原理（第3版）"
+                    }
+                ]
+            },
+            "bbox": [
+                107,
+                40,
+                280,
+                55
+            ]
+        }
+    ],
+    [
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/fb978a575bb1e051330689921b14312db557288c61c385cc7d07e3d26861c3fc.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图 5.4.2 矩形脉冲   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "g_{T}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  及其能量密度谱   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\left|G_{T}(f)\\right|^{2}"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                245,
+                61,
+                727,
+                189
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "5.4.2 二进制平稳序列基带信号的功率谱"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                90,
+                230,
+                527,
+                251
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "对于具有一定相关性的二进制平稳随机序列，一般不能简单地采用式（5.4.25）来计算功率谱。此时可采用第2章中有关循环平稳随机信号功率谱分析的方法计算信号的功率谱。若基带信号可以表示为"
+                    }
+                ]
+            },
+            "bbox": [
+                50,
+                259,
+                920,
+                295
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "s (t) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} g _ {T} (t - n T) \\tag {5.4.28}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/c7b771a2269b542f2b19a9de91ca5326e439d4d6223830a8d2d5a4882d9c1195.jpg"
+                }
+            },
+            "bbox": [
+                375,
+                309,
+                905,
+                334
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "g_{T}(t), 0 \\leqslant t \\leqslant T"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是基带的波形函数。则基带信号  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "s(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的功率谱可以根据下式求解："
+                    }
+                ]
+            },
+            "bbox": [
+                48,
+                341,
+                788,
+                360
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "P _ {s} (f) = \\frac {1}{T} \\big | G _ {T} (f) \\big | ^ {2} \\sum_ {m = - \\infty} ^ {\\infty} R _ {a} (m) \\mathrm{e} ^ {- \\mathrm{j} 2 \\pi f m T} \\tag {5.4.29}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/d805a3ceeed22b1bd9d6032bd700dcf37e0fef17afb4931bc1c050d613a32256.jpg"
+                }
+            },
+            "bbox": [
+                320,
+                373,
+                905,
+                406
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{a}(m)=E\\left[a_{n}a_{n+m}\\right]"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是平稳符号序列  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\{a_{n}\\}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的自相关函数。下面通过计算采用AMI码型的二进制基带信号的功率谱来说明这类信号的功率谱计算问题。"
+                    }
+                ]
+            },
+            "bbox": [
+                47,
+                414,
+                920,
+                453
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例 5.4.2】假定二进制符号序列中 “0” 和 “1” 的出现等概，若采用脉冲幅度为 A 的 AMI 码型传输，正脉冲信号的波形为   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "g_{T}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，负脉冲信号的波形为   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "-g_{T}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，试求该基带信号的功率密度谱。"
+                    }
+                ]
+            },
+            "bbox": [
+                86,
+                460,
+                920,
+                497
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解: 因为是采用 AMI 码型传输, 当发符号 “0” 时, 不输出任何信号; 当发符号 “1” 时, 发幅度为 A 的正脉冲或负脉冲, 正负脉冲交替出现。当前出现符号 “1” 时, 相应的输出波形的正负极性与前一个脉冲的极性有关。因此, 即使 “0” 和 “1” 的二进制符号相互独立, 形成的基带序列也不再是一个码元间相互独立的纯随机序列, 而需要式 (5.4.29) 计算其功率谱。"
+                    }
+                ]
+            },
+            "bbox": [
+                87,
+                505,
+                921,
+                577
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "假定“0”和“1”的二进制符号相互独立，且“0”和“1”出现等概。则AMI码元  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a_{n}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的分布特性可以表示如下："
+                    }
+                ]
+            },
+            "bbox": [
+                90,
+                584,
+                918,
+                602
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{c c c c} a _ {n} & - A & 0 & A \\\\ P (a _ {n}) & \\frac {1}{4} & \\frac {1}{2} & \\frac {1}{4} \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/48d6c488e102b7d2c46ff891fd5dc30c97e794623583fa9b7428ec7e05b59a61.jpg"
+                }
+            },
+            "bbox": [
+                411,
+                614,
+                555,
+                651
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "均值  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E[a_{n}] = \\frac{1}{4} (-A) + \\frac{1}{2}\\cdot 0 + \\frac{1}{4} A = 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，这显然与AMI码型无直流相吻合。"
+                    }
+                ]
+            },
+            "bbox": [
+                90,
+                658,
+                623,
+                677
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "下面进一步分析相关函数  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{a}(m)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。"
+                    }
+                ]
+            },
+            "bbox": [
+                90,
+                685,
+                355,
+                703
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "（1）当  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "m = 0"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 时，  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "R_{a}(0) = E\\left[a_{n}^{2}\\right] = \\frac{1}{4} (-A)^{2} + \\frac{1}{2} 0^{2} + \\frac{1}{4} A^{2} = \\frac{1}{2} A^{2}"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 。"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "（2）当  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "m = 1"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 时，  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "R_{a}(1) = E\\left[a_{n}a_{n + 1}\\right] = E\\left[a_{n - 1}a_{n}\\right], a_{n}a_{n + 1}"
+                            },
+                            {
+                                "type": "text",
+                                "content": " （或  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "a_{n - 1}a_{n}"
+                            },
+                            {
+                                "type": "text",
+                                "content": " ）的各种组合及相应的概率可列表如下。"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                90,
+                712,
+                875,
+                759
+            ]
+        },
+        {
+            "type": "table",
+            "content": {
+                "image_source": {
+                    "path": "images/9261575c7c7601dd2645b33f0595183d43e08b219ee0902477b2a8898b3ccc41.jpg"
+                },
+                "table_caption": [],
+                "table_footnote": [],
+                "html": "<table><tr><td> $a_n$ </td><td> $a_{n+1}$ </td><td> $a_n a_{n+1}$ </td><td> $P(a_n a_{n+1}) = P(a_n)P(a_{n+1}/a_n)$ </td></tr><tr><td>0</td><td>0</td><td>0</td><td>(1/2)(1/2) = 1/4</td></tr><tr><td>0</td><td>+A</td><td>0</td><td>(1/2)(1/4) = 1/8</td></tr><tr><td>0</td><td>-A</td><td>0</td><td>(1/2)(1/4) = 1/8</td></tr><tr><td>+A</td><td>0</td><td>0</td><td>(1/4)(1/2) = 1/8</td></tr><tr><td>-A</td><td>0</td><td>0</td><td>(1/4)(1/2) = 1/8</td></tr><tr><td>+A</td><td>+A</td><td> $+A^2$ </td><td>(1/4)(0) = 0</td></tr><tr><td>+A</td><td>-A</td><td> $-A^2$ </td><td>(1/4)(1/2) = 1/8</td></tr><tr><td>-A</td><td>+A</td><td> $-A^2$ </td><td>(1/4)(1/2) = 1/8</td></tr><tr><td>-A</td><td>-A</td><td> $+A^2$ </td><td>(1/4)(0) = 0</td></tr></table>",
+                "table_type": "simple_table",
+                "table_nest_level": 1
+            },
+            "bbox": [
+                160,
+                770,
+                811,
+                949
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第 5 章 数字基带传输系统"
+                    }
+                ]
+            },
+            "bbox": [
+                685,
+                34,
+                878,
+                48
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "183"
+                    }
+                ]
+            },
+            "bbox": [
+                891,
+                35,
+                920,
+                47
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由此可得  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{n}(1) = E\\left[a_{n}a_{n + 1}\\right] = \\frac{1}{8} (-A^{2}) + \\frac{1}{8} (-A^{2}) = -\\frac{1}{4} A^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。"
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                72,
+                498,
+                91
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "（3）当  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "m > 1"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 时，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{a}(m) = E[a_{n}a_{n + m}] = E[a_{n - m}a_{n}]"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。则在所有的  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a_{n}a_{n + m}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 非零项中，"
+                    }
+                ]
+            },
+            "bbox": [
+                103,
+                98,
+                688,
+                117
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "① 若在  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "a_{n}"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 与  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "a_{n + m}"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 之间为“0”或偶数个“1”时， "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "a_{n}a_{n + m} = -A^{2}"
+                            },
+                            {
+                                "type": "text",
+                                "content": "。"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "② 若在  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "a_{n}"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 与  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "a_{n + m}"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 之间为奇数个“1”时，  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "a_{n}a_{n + m} = +A^{2}"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 。"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                103,
+                125,
+                593,
+                169
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由 AMI 码型的对称性，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a_{n}a_{n+m}=-A^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的个数和   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a_{n}a_{n+m}=+A^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的个数相同，且   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P(a_{n}a_{n+m}=-A^{2})=P(a_{n}a_{n+m}=+A^{2})"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，因此有   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{a}(m)\\big|_{m>1}=E\\left[a_{n}a_{n+m}\\right]\\big|_{m>1}=0"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。由此可得"
+                    }
+                ]
+            },
+            "bbox": [
+                103,
+                178,
+                930,
+                218
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} P _ {s} (f) = \\frac {1}{T} P _ {a} (f) \\left| G _ {T} (f) \\right| ^ {2} = \\frac {1}{T} \\left| G _ {T} (f) \\right| ^ {2} \\sum_ {m = - \\infty} ^ {\\infty} R _ {a} (m) \\mathrm{e} ^ {- \\mathrm{j} 2 \\pi f m T} \\\\ = \\frac {1}{T} \\left| G _ {T} (f) \\right| ^ {2} \\left(R _ {a} (- 1) \\mathrm{e} ^ {+ \\mathrm{j} 2 \\pi f T} + R _ {a} (0) + R _ {a} (1) \\mathrm{e} ^ {- \\mathrm{j} 2 \\pi f T}\\right) \\\\ = \\frac {1}{T} \\left| G _ {T} (f) \\right| ^ {2} \\left[ R _ {a} (0) + R _ {a} (1) \\left(\\mathrm{e} ^ {+ \\mathrm{j} 2 \\pi f T} + \\mathrm{e} ^ {- \\mathrm{j} 2 \\pi f T}\\right) \\right] \\\\ = \\frac {1}{T} \\left| G _ {T} (f) \\right| ^ {2} \\left[ R _ {a} (0) + 2 R _ {a} (1) \\cos (2 \\pi f T) \\right] \\\\ = \\frac {1}{T} \\left| G _ {T} (f) \\right| ^ {2} \\left[ \\frac {A ^ {2}}{2} + 2 \\left(- \\frac {A ^ {2}}{4}\\right) \\cos (2 \\pi f T) \\right] = \\frac {A ^ {2}}{T} \\left| G _ {T} (f) \\right| ^ {2} \\sin^ {2} (\\pi f T) \\\\ \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/fdc5ee4a686af206bfd4aa79ffa66434bfa068331821dbbeb4e5d6ef53c54b19.jpg"
+                }
+            },
+            "bbox": [
+                272,
+                228,
+                720,
+                345
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "图 5.4.3 给出了采用双极性归零脉冲   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "g_{T}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的波形图和 AMI 信号的功率密度谱，其中图 5.4.3(a) 和 (b) 是基带波形脉冲占空比为 100% 的情形；(c) 和 (d) 是基带波形脉冲占空比为 50% 的情形。☐"
+                    }
+                ]
+            },
+            "bbox": [
+                103,
+                353,
+                935,
+                392
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/36457479116c9dc68258e433f6654109d943488ea33cd372aeb06e58a16f7500.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "图 5.4.3 AMI 信号的脉冲波形及功率密度谱图"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                263,
+                403,
+                738,
+                693
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "5.5 码间串扰与波形传输无失真的条件"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                65,
+                743,
+                548,
+                765
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "5.5.1 基带信道的传输特性与码间串扰"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                106,
+                783,
+                518,
+                803
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "基带信号的传输特性 图 5.2.1 给出了数字基带传输系统的基本框图, 它可视为由波形变换器 (发送滤波器)  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "H_{\\mathrm{T}}(\\omega)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 、信道  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "H_{\\mathrm{C}}(\\omega)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 和接收滤波器  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "H_{\\mathrm{R}}(\\omega)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 三个基本的部分组成, 因此基带信号经过的基带系统传输特性可表示为"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                811,
+                937,
+                872
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "H (\\omega) = H _ {\\mathrm{T}} (\\omega) H _ {\\mathrm{C}} (\\omega) H _ {\\mathrm{R}} (\\omega) \\tag {5.5.1}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/3258772b68ae6bd56ad30b5dd02914766b7b906653c23e2970061b5e2051cc72.jpg"
+                }
+            },
+            "bbox": [
+                380,
+                879,
+                922,
+                897
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "基带系统对应的冲激响应函数则为"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                906,
+                366,
+                923
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "h (t) = \\frac {1}{2 \\pi} \\int_ {- \\infty} ^ {\\infty} H (\\omega) \\mathrm{e} ^ {\\mathrm{j} \\omega t} \\mathrm{d} t \\tag {5.5.2}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/808369dc49a2ddfdac387e05fb1c7f7d0db2b67475f08082ef5e6bf952eb12fb.jpg"
+                }
+            },
+            "bbox": [
+                400,
+                933,
+                923,
+                960
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "184"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                42,
+                95,
+                54
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "数字通信原理（第3版）"
+                    }
+                ]
+            },
+            "bbox": [
+                107,
+                41,
+                278,
+                55
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "输入基带系统的二进制信息可抽象为如下的冲激序列："
+                    }
+                ]
+            },
+            "bbox": [
+                47,
+                67,
+                511,
+                84
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x (t) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} \\delta (t - n T) \\tag {5.5.3}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/5377accdbb97858829ec1a25bda6e722bc44d41df40eb43fce89219de552a4bd.jpg"
+                }
+            },
+            "bbox": [
+                382,
+                95,
+                900,
+                116
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "波形变换器完成基带系统的波形成形功能，产生输入信道的基带信号"
+                    }
+                ]
+            },
+            "bbox": [
+                47,
+                127,
+                640,
+                144
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} x _ {s} (t) = x (t) * h _ {\\mathrm{T}} (t) = \\left(\\sum_ {n = - \\infty} ^ {\\infty} a _ {n} \\delta (t - n T)\\right) * h _ {\\mathrm{T}} (t) \\tag {5.5.4} \\\\ = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} \\delta (t - n T) * h _ {\\mathrm{T}} (t) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h _ {\\mathrm{T}} (t - n T) \\\\ \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/89c6c8c43ad835917975900fed03485569ea28fac7ff4f43304b2d007f1864c3.jpg"
+                }
+            },
+            "bbox": [
+                267,
+                153,
+                901,
+                202
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h_{\\mathrm{T}}(t)=\\frac{1}{2\\pi}\\int_{-\\infty}^{\\infty}H_{\\mathrm{T}}(\\omega)\\mathrm{e}^{\\mathrm{j}\\omega t}\\mathrm{d}t"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  是波形变换器的冲激响应函数。通常信号在传输过程中会引入噪声的影响，本节主要研究信道特性对信号接收与判决的影响，因此先忽略噪声的影响。由此，接收端收到的信号可表示为"
+                    }
+                ]
+            },
+            "bbox": [
+                47,
+                214,
+                920,
+                277
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} y (t) = x (t) * h (t) = \\left(\\sum_ {n = - \\infty} ^ {\\infty} a _ {n} \\delta (t - n T)\\right) * h (t) \\tag {5.5.5} \\\\ = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} \\delta (t - n T) * h (t) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h (t - n T) \\\\ \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/781831b3f55dd95b53f4d4100a217e99f831c8f99ba6cfed0dfaa4feffc2185f.jpg"
+                }
+            },
+            "bbox": [
+                278,
+                285,
+                902,
+                335
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "严格来说，信号经过传输系统会有时延   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\tau"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，发送端在 t = kT 时刻发送一个码元，则在   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t = kT + \\tau"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  时刻到达判决器。若   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\tau"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  是一个常数或近似为一个常数，则发送的信号到达接收端有一个固定的时延。在分析时通常假定   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\tau = 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，而不会影响分析的结果。因此，接收端在 t = kT 判决时刻的取值为"
+                    }
+                ]
+            },
+            "bbox": [
+                47,
+                344,
+                921,
+                401
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y (k T) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h (k T - n T) \\tag {5.5.6}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/36741dbe2343d2a2f6e0d6f0ddf0db337c349c5e8d5bff4583f4a15f24e68934.jpg"
+                }
+            },
+            "bbox": [
+                370,
+                412,
+                903,
+                433
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "可见在判决前得到的是一个受到发送滤波器、信道特性和接收滤波器综合影响的信号。观察式（5.5.6）的右式，如果每个码元波形的持续时间仅限于在一个码元周期内，即满足"
+                    }
+                ]
+            },
+            "bbox": [
+                50,
+                442,
+                921,
+                481
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "h (t) = 0, t \\notin [ 0, T ] \\tag {5.5.7}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/17330c00df292cc1cd06ea5617cdee6fbe3895bd03557e2da782f9f4d6fab54b.jpg"
+                }
+            },
+            "bbox": [
+                412,
+                489,
+                903,
+                504
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由式（5.5.6），此时有"
+                    }
+                ]
+            },
+            "bbox": [
+                51,
+                516,
+                245,
+                533
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y (k T) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h (k T - n T) = a _ {k} h (0) \\tag {5.5.8}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/a7c6a2c5ba4d7c8a4a049871d60fcac0bd23029344d53073e6870df3e1f138b7.jpg"
+                }
+            },
+            "bbox": [
+                335,
+                546,
+                905,
+                568
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h(0)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  是一个常数，因此很容易由   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y(kT)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  得到发送的符号值   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a_{k}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。"
+                    }
+                ]
+            },
+            "bbox": [
+                50,
+                575,
+                617,
+                594
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "码间串扰问题 实际的基带系统一般是一个带限系统，基带信号是一种频带受限信号。由第2章2.14节的分析可知，理论上带限信号的持续时间无限长。也就是说，即使发送的码元信号  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a_{n}g_{T}(t - nT)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 只持续一个码元周期  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "T"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，经过带限的基带传输系统后，理论上接收到的信号  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a_{n}h(t - nT)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 在时间域内都会无限宽，这种情况通常称为拖尾现象。这样，前面发送的码元的拖尾就可能会对后面的码元的接收判决造成影响。另外，信号在传输过程中如果群时延不是常数，即信号在传输过程中不同的频率成分的传输时延有差异，则当信号传输的传输距离较大时，后面发送的码元也可能会对前面发送的码元的接收判决造成影响。不同时刻发送的码元间的相互影响统称为码间串扰。码间串扰是接收端产生误码的主要原因之一。"
+                    }
+                ]
+            },
+            "bbox": [
+                50,
+                600,
+                925,
+                762
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由式（5.5.8）所表示的接收信号可以分为两部分："
+                    }
+                ]
+            },
+            "bbox": [
+                95,
+                768,
+                520,
+                786
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y (k T) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h (k T - n T) = a _ {k} h (0) + \\sum_ {n \\neq k} a _ {n} h (k T - n T) \\tag {5.5.9}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/480b5e22328421cfc57d0290c4a315189863c81e1b27c8e4088fc9462751860a.jpg"
+                }
+            },
+            "bbox": [
+                252,
+                799,
+                906,
+                821
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a_{k}h(0)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  是 t=kT 时刻期待接收的有用信号部分，而   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\sum_{n\\neq k}a_{n}h(kT-nT)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  则是其他码元对当前接收码元的串扰信号部分。"
+                    }
+                ]
+            },
+            "bbox": [
+                51,
+                832,
+                925,
+                873
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "5.5.2 奈奎斯特第一准则"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                95,
+                889,
+                366,
+                909
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "奈奎斯特第一准则 通过上节有关码间串扰问题的分析可知，码间串扰的出现一般难以避免，对于数字基带通信系统来说，主要关心的是在码元抽样判决时刻，能否消除码间串扰的影响。由式(5.5.9)，如果在  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t = kT"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的判决时刻，能够满足条件  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\sum_{n\\neq k}a_nh(kT - nT) = 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，则有"
+                    }
+                ]
+            },
+            "bbox": [
+                53,
+                918,
+                925,
+                955
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第 5 章 数字基带传输系统"
+                    }
+                ]
+            },
+            "bbox": [
+                681,
+                34,
+                876,
+                49
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "185"
+                    }
+                ]
+            },
+            "bbox": [
+                888,
+                35,
+                918,
+                47
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": []
+            },
+            "bbox": [
+                60,
+                77,
+                645,
+                98
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y (k T) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h (k T - n T) = a _ {k} h (0) + \\sum_ {n \\neq k} a _ {n} h (k T - n T) = a _ {k} h (0) \\tag {5.5.10}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/730b585267d76433f5e374b6a6f4f9b2b19f8fd48475541fd70055d28182eb8c.jpg"
+                }
+            },
+            "bbox": [
+                218,
+                108,
+                918,
+                133
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "即可消除码间串扰影响。换句话说，如果满足上述条件，即使有码间串扰，码间串扰也不会对码元的判决造成影响。对传输系统的归一化处理可使得   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h(0)=1"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，由此无码间串扰影响的系统的条件可表示为"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                141,
+                931,
+                199
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y (k T) = a _ {k}, \\quad \\sum_ {n \\neq k} a _ {n} h (k T - n T) = 0 \\tag {5.5.11}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/05c22c9247822e4df472a77083b6f8ba80e002c71a3c954b3c5202ce58cc9ae0.jpg"
+                }
+            },
+            "bbox": [
+                342,
+                209,
+                918,
+                233
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\sum_{n\\neq k}a_nh(kT - nT) = 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的条件可表示为"
+                    }
+                ]
+            },
+            "bbox": [
+                61,
+                243,
+                416,
+                263
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\sum_ {n \\neq k} a _ {n} h (k T - n T) = \\sum_ {n \\neq k} a _ {n} h \\big ((k - n) T \\big) = \\sum_ {m \\neq 0} a _ {n} h (m T) = 0 \\tag {5.5.12}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/247900f7fe3f241b56748c98a018981545e3d76e2c2ce4dd97a1be788c0f5e48.jpg"
+                }
+            },
+            "bbox": [
+                240,
+                274,
+                918,
+                299
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "注意到  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\{a_{n}\\}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是一个任意的随机序列，因此要使得式（5.5.12）恒成立，除非满足条件"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                306,
+                781,
+                324
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "h (m T) = 0, m \\neq 0 \\tag {5.5.13}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/619219f745c6118f4fa2c6ee48534d0079d888974e62b8a64a2bf5d7f4b54ebf.jpg"
+                }
+            },
+            "bbox": [
+                416,
+                333,
+                918,
+                351
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "这里需要注意的是，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  可能是一个连续函数，上述条件只要求在特定的 t = mT，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "m \\neq 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  时刻成立，此处 m 是整数。综上，一个没有码间串扰影响的系统应满足如下条件："
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                359,
+                933,
+                399
+            ]
+        },
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/61541a5aeafe55b40e49d7b229a89006727e232e06026c42cf6a18ad60a2517f.jpg"
+                },
+                "content": "| Time (t) | g_T(t) | h(t) |\n| --- | --- | --- |\n| -3T | 0 | 0 |\n| -2T | 0 | 0 |\n| -T | 0 | 0 |\n| O | 1 | 1 |\n| T | 0 | 0 |\n| 2T | 0 | 0 |\n| 3T | 0 | 0 |",
+                "chart_caption": [
+                    {
+                        "type": "text",
+                        "content": "图 5.5.1 码间串扰影响的系统特性"
+                    }
+                ],
+                "chart_footnote": []
+            },
+            "sub_type": "line",
+            "bbox": [
+                65,
+                405,
+                521,
+                486
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "h (k T) = \\left\\{ \\begin{array}{l l} 1, & k = 0 \\\\ 0, & k \\text {为非零整数} \\end{array} \\right. \\tag {5.5.14}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/b51fa8cc3bf129b343af3797452e2ec0e6943165de66e355fba10916d0b6af93.jpg"
+                }
+            },
+            "bbox": [
+                587,
+                406,
+                923,
+                438
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "没有码间串扰影响的系统的传输特性可以用图 5.5.1 形象地表示，图中   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "g_{T}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  是基带系统波形变换器发出的码元波形信号，经过信道和接收滤波器后，到达判决器前的码元波形信"
+                    }
+                ]
+            },
+            "bbox": [
+                533,
+                447,
+                933,
+                523
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "号变为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，显然  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 有失真且可能有很长的拖尾，但只要在整数倍码元周期的时刻满足式（5.5.13）的条件，就不会对其他的码元造成串扰的影响，因为这些整数倍码元周期的时刻就是其他码元的判决时刻。"
+                    }
+                ]
+            },
+            "bbox": [
+                61,
+                525,
+                931,
+                583
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式（5.5.14）给出了无码间串扰影响的系统应满足的条件，据此可进一步导出要满足这一条件的系统特性。一般地，由系统冲激响应  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 与其傅里叶变换  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "H(\\omega)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的关系，在  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t = kT"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 时刻"
+                    }
+                ]
+            },
+            "bbox": [
+                61,
+                591,
+                933,
+                628
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "h (k T) = \\frac {1}{2 \\pi} \\int_ {- \\infty} ^ {\\infty} H (\\omega) \\mathrm{e} ^ {\\mathrm{j} \\omega k T} \\mathrm{d} \\omega = \\frac {1}{2 \\pi} \\sum_ {i = - \\infty} ^ {\\infty} \\int_ {(2 i - 1) \\pi / T} ^ {(2 i + 1) \\pi / T} H (\\omega) \\mathrm{e} ^ {\\mathrm{j} \\omega k T} \\mathrm{d} \\omega \\tag {5.5.15}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/eda115284628a76789ab8e695bcb18a4b6d40bc9c51524a7d9635001b7df5d23.jpg"
+                }
+            },
+            "bbox": [
+                297,
+                638,
+                920,
+                676
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\xrightarrow {\\text {令} \\omega^ {\\prime} = \\omega - 2 \\pi i / T} = \\frac {1}{2 \\pi} \\sum_ {i = - \\infty} ^ {\\infty} \\int_ {- \\pi / T} ^ {\\pi / T} H \\left(\\omega^ {\\prime} + 2 \\pi i / T\\right) \\mathrm{e} ^ {\\mathrm{j} \\omega^ {\\prime} k T} \\mathrm{e} ^ {\\mathrm{j} 2 \\pi k i} \\mathrm{d} \\omega^ {\\prime}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/de75909c464660f9636fea03dcbf39db17a8f101b5b936832b309390dd4d2539.jpg"
+                }
+            },
+            "bbox": [
+                240,
+                674,
+                666,
+                703
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中的  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "i"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 和  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "k"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 为整数，因此  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm{e}^{\\mathrm{j}2\\pi ki} = 1"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，上式变为"
+                    }
+                ]
+            },
+            "bbox": [
+                62,
+                713,
+                465,
+                730
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} h (k T) = \\frac {1}{2 \\pi} \\sum_ {i = - \\infty} ^ {\\infty} \\int_ {- \\pi / T} ^ {\\pi / T} H \\left(\\omega + 2 \\pi i / T\\right) \\mathrm{e} ^ {\\mathrm{j} \\omega k T} \\mathrm{d} \\omega \\tag {5.5.16} \\\\ = \\frac {1}{2 \\pi / T} \\int_ {- \\pi / T} ^ {\\pi / T} \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) \\mathrm{e} ^ {\\mathrm{j} \\omega k T} \\mathrm{d} \\omega \\\\ \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/181c9b042624f21b583dc8820c7c9641dc45d0174fea12150a6ff1f0fe4c01b8.jpg"
+                }
+            },
+            "bbox": [
+                323,
+                738,
+                920,
+                793
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "观察上式积分式中的函数"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                801,
+                284,
+                818
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi i / T\\right) \\tag {5.5.17}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/f9e72a85e9a8e5d43c54661750e2a84e6b848cdb31d1a2a56b8c4578dc5003a6.jpg"
+                }
+            },
+            "bbox": [
+                410,
+                827,
+                920,
+                849
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "该式作为   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的函数，以   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega + 2\\pi/T"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  代入可得"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                857,
+                423,
+                874
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H \\left(\\left(\\omega + \\left(\\omega + 2 \\pi / T\\right)\\right) + \\left(\\omega + 2 \\pi i / T\\right)\\right) = \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi (i + 1) / T\\right) \\\\ = \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi (i + 1) / T\\right) ^ {\\mathrm{令} i ^ {\\prime} = i + 1} = \\frac {1}{T} \\sum_ {i ^ {\\prime} = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi i ^ {\\prime} / T\\right) \\tag {5.5.18} \\\\ = \\frac {1}{T} \\sum_ {i ^ {\\prime} = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi i ^ {\\prime} / T\\right) = \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi i / T\\right) \\\\ \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/a4e07f8425aab1904d3e70f8c18988c3f9933ec204706a84eb831e6fdce4421c.jpg"
+                }
+            },
+            "bbox": [
+                65,
+                882,
+                921,
+                960
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "186"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                45,
+                92,
+                57
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "数字通信原理（第3版）"
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                44,
+                276,
+                58
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中倒数第二个等式成立是因为在从  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "-\\infty < i' < +\\infty"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 求和累加的过程中, 等式两边将包含相同的项; 而最后一个等式成立是式中的符号由  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "i'"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 改变为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "i"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 表示不会改变求和的结果。由式 (5.5.18) 可见  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\frac{1}{T} \\sum_{i=-\\infty}^{\\infty} H(\\omega + 2\\pi i / T)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是周期为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "2\\pi / T"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的函数。将该函数用傅里叶级数展开可得"
+                    }
+                ]
+            },
+            "bbox": [
+                51,
+                63,
+                921,
+                125
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) = \\sum_ {k = - \\infty} ^ {\\infty} C _ {k} \\mathrm{e} ^ {- \\mathrm{j} \\omega k T} \\tag {5.5.19}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/136f6b22188757fb568159691fc68a1e470b4a1e966a02208da5233cdd2583f5.jpg"
+                }
+            },
+            "bbox": [
+                320,
+                138,
+                902,
+                160
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "其中傅里叶级数的系数  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "C_k"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 为"
+                    }
+                ]
+            },
+            "bbox": [
+                51,
+                167,
+                298,
+                187
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "C _ {k} = \\frac {1}{2 \\pi / T} \\int_ {- \\frac {\\pi}{T}} ^ {+ \\frac {\\pi}{T}} \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) \\mathrm{e} ^ {\\mathrm{j} \\omega k T} \\mathrm{d} \\omega \\tag {5.5.20}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/34336a0af32e6da1b9636324fbfa4e05d0265454c2bfe507189e21dee5090a9c.jpg"
+                }
+            },
+            "bbox": [
+                323,
+                200,
+                902,
+                232
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "比较式（5.5.20）与式（5.5.16）可得"
+                    }
+                ]
+            },
+            "bbox": [
+                51,
+                241,
+                370,
+                260
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "C _ {k} = h (k T) \\tag {5.5.21}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/8f66ab248abf49420bef54c7f19f3279bb29f09f2af7412af82a6216cf22ebfb.jpg"
+                }
+            },
+            "bbox": [
+                438,
+                268,
+                902,
+                284
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "因此式（5.5.19）又可表示为"
+                    }
+                ]
+            },
+            "bbox": [
+                51,
+                293,
+                300,
+                311
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) = \\sum_ {k = - \\infty} ^ {\\infty} h (k T) \\mathrm{e} ^ {- \\mathrm{j} \\omega k T} \\tag {5.5.22}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/7d4af42880d55892359c3d951a16984f3fd38e5925ce672e1dd6cb884a3209e2.jpg"
+                }
+            },
+            "bbox": [
+                328,
+                321,
+                902,
+                341
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "将式（5.5.14）无码间串扰的条件代入上式，可得"
+                    }
+                ]
+            },
+            "bbox": [
+                51,
+                348,
+                478,
+                367
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) = h (0) = 1 \\tag {5.5.23}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/672a1b006cbb57f6f5812b41f1e2d1cebf6896c228a81d4113c4ea83a9fbc487.jpg"
+                }
+            },
+            "bbox": [
+                355,
+                378,
+                902,
+                400
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "通常  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "H(\\omega + 2\\pi i / T)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是一个复函数, 式 (5.5.23) 表明, 对于无码间串扰的系统求和的结果,  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\sum_{i=-\\infty}^{\\infty} H(\\omega + 2\\pi i / T)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的实部应是一个常数, 虚部应为零。又因为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\sum_{i=-\\infty}^{\\infty} H(\\omega + 2\\pi i / T)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是一个周期函数, 在判断其是否满足条件时, 只需在一个周期内观察其是否满足条件即可。此外, 式 (5.5.23) 求和的结果是否等于 1 实际上并不重要, 关键是其结果必须是一个实的常数。综上, 得到无码间串扰基带系统的传递函数  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "H(\\omega)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 应满足的条件为"
+                    }
+                ]
+            },
+            "bbox": [
+                51,
+                409,
+                921,
+                519
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) = K _ {\\mathrm{C}}, \\quad | \\omega | \\leqslant \\pi / T \\tag {5.5.24}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/4c1ec307224a8fbea30e66e7f0a4c0dae3682399a30d456cdd612d1f462ea9f1.jpg"
+                }
+            },
+            "bbox": [
+                330,
+                533,
+                905,
+                555
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "K_{\\mathrm{C}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是一个实常数。式（5.5.24）给出的判决条件称为奈奎斯特第一准则。当满足式（5.5.24）的条件时，因为没有码间串扰的影响，该条件也称抽样无失真条件。上式可以分实部和虚部分别表示为"
+                    }
+                ]
+            },
+            "bbox": [
+                51,
+                562,
+                920,
+                603
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\mathrm{Re} \\left(\\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T)\\right) = \\sum_ {i = - \\infty} ^ {\\infty} \\mathrm{Re} \\left(H (\\omega + 2 \\pi i / T)\\right) = K _ {\\mathrm{C}}, \\quad | \\omega | \\leqslant \\pi / T \\tag {5.5.25}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/dd9f6063d8144cce0f2f1a5840810933aaa3385be3a3fb349bc5bbd51d059a5d.jpg"
+                }
+            },
+            "bbox": [
+                228,
+                617,
+                905,
+                641
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\mathrm{Im} \\left(\\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T)\\right) = \\sum_ {i = - \\infty} ^ {\\infty} \\mathrm{Im} \\left(H (\\omega + 2 \\pi i / T)\\right) = 0, \\quad | \\omega | \\leqslant \\pi / T \\tag {5.5.26}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/3e65025be7ed7e04a884ba8f8a1450d2ef673ef5a33cc3d734b61f8fcc98c759.jpg"
+                }
+            },
+            "bbox": [
+                235,
+                654,
+                905,
+                678
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "图 5.5.2 给出了一个无码间串扰的基带传输系统   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "H(\\omega)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的示意图。其中图 5.5.2(a) 和 (b) 分别为   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm{Re}(H(\\omega))"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  和   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm{Im}(H(\\omega))"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的特性曲线，图 5.5.2(c) 和 (d) 分别为式（5.5.25）和式（5.5.26）求和的结果，实部的累加和为一常数，而虚部的累加和为零。"
+                    }
+                ]
+            },
+            "bbox": [
+                52,
+                685,
+                921,
+                750
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "具有最窄频带的无码间串扰基带传输系统 在基带系统设计时，通常希望在满足传输速率等要求的情况下，使传输系统所需的带宽尽可能小。另外，没有码间串扰的系统对传输特性有特定的要求。因此人们自然会问，对于没有码间串扰的系统，可能获得的最窄带宽是多少？具有最窄带宽的无码间串扰系统应具有何种特性？观察具有如下特性的基带传输系统："
+                    }
+                ]
+            },
+            "bbox": [
+                51,
+                756,
+                921,
+                834
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "H _ {\\mathrm{IL}} (\\omega) = \\left\\{ \\begin{array}{l l} 1, & | \\omega | \\leqslant \\pi / T \\\\ 0, & | \\omega | > \\pi / T \\end{array} \\right. \\tag {5.5.27}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/60cf689b62fc628397c57b918d70b1b22f4534d393c4ca9e0212b2075c365f98.jpg"
+                }
+            },
+            "bbox": [
+                385,
+                845,
+                905,
+                884
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "H_{\\mathrm{IL}}(\\omega)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 和  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\sum_{i = -\\infty}^{\\infty}H_{\\mathrm{IL}}(\\omega +2\\pi i / T)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 特性分别如图5.5.3(a)和(b)所示。由图显然可得"
+                    }
+                ]
+            },
+            "bbox": [
+                55,
+                895,
+                708,
+                917
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\sum_ {i = - \\infty} ^ {\\infty} H _ {\\mathrm{IL}} (\\omega + 2 \\pi i / T) = H _ {\\mathrm{IL}} (\\omega) = 1, \\quad | \\omega | \\leqslant \\pi / T \\tag {5.5.28}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/9a53b214ba88e06b2ee1ab48511e0911473dd8ef97e74e972c5ef96000bef897.jpg"
+                }
+            },
+            "bbox": [
+                296,
+                932,
+                905,
+                954
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第5章 数字基带传输系统"
+                    }
+                ]
+            },
+            "bbox": [
+                685,
+                33,
+                878,
+                48
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "187"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                34,
+                920,
+                47
+            ]
+        }
+    ]
+]

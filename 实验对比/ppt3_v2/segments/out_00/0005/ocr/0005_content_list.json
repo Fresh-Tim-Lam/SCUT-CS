@@ -1,0 +1,84 @@
+[
+    {
+        "type": "text",
+        "text": "1. 连续LTI系统的时域描述",
+        "text_level": 2,
+        "bbox": [
+            299,
+            39,
+            700,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/af221bb97885f834a54e1d2543d6cb2417cacb6ece8be9f6a52f96e5d74c5bda.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            242,
+            440,
+            677
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "输入：x(t)；输出：y(t)",
+        "bbox": [
+            487,
+            231,
+            803,
+            310
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "根据电路基本理论，可得:",
+        "bbox": [
+            487,
+            355,
+            831,
+            435
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e68e887d6cb6c8bb1f933003d266a742cb317b5f363dd992f3e8fe69926859e2.jpg",
+        "text": "$$\n3 { \\frac { \\mathrm { d } ^ { 2 } y ( t ) } { \\mathrm { d } t ^ { 2 } } } + 3 { \\frac { \\mathrm { d } y ( t ) } { \\mathrm { d } t } } + y ( t ) = 2 { \\frac { \\mathrm { d } x ( t ) } { \\mathrm { d } t } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            481,
+            525,
+            819,
+            683
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "LRC二阶电路系统的输入-输出关系，用由二阶微分方程描述",
+        "bbox": [
+            113,
+            785,
+            889,
+            858
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "②②②⑥②一",
+        "bbox": [
+            63,
+            943,
+            218,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

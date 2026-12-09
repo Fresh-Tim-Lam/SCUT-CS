@@ -1,0 +1,5194 @@
+[
+    [
+        {
+            "type": "page_number",
+            "bbox": [
+                0.068,
+                0.042,
+                0.097,
+                0.054
+            ],
+            "angle": 0,
+            "content": "182"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.108,
+                0.041,
+                0.28,
+                0.056
+            ],
+            "angle": 0,
+            "content": "数字通信原理（第3版）"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.065,
+                0.073,
+                0.83,
+                0.096
+            ],
+            "angle": 0,
+            "content": "由上式可见，求 \\(E\\left[\\left|V_{N}(f)\\right|^{2}\\right]\\) 的问题，归结为求 \\(E[b_{m}b_{n}]\\) 的问题。下面分两种情况进行分析。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.103,
+                0.107,
+                0.923,
+                0.149
+            ],
+            "angle": 0,
+            "content": "① 当  \\( m \\neq n \\)  时，前面已假定  \\( s(t) \\)  是一个纯随机序列，因此随机变量  \\( b_{m} \\)  与  \\( b_{n} \\)  统计独立，由式（5.4.11），可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.198,
+                0.158,
+                0.92,
+                0.178
+            ],
+            "angle": 0,
+            "content": "\\[\nE \\left[ b _ {m} b _ {n} \\right] = E \\left[ b _ {m} \\right] E \\left[ b _ {n} \\right] = \\left[ (1 - P) P + (- P) (1 - P) \\right] \\left[ (1 - P) P + (- P) (1 - P) \\right] = 0 \\tag {5.4.20}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.105,
+                0.19,
+                0.314,
+                0.207
+            ],
+            "angle": 0,
+            "content": "② 当 \\(m = n\\) 时，则可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.283,
+                0.215,
+                0.92,
+                0.238
+            ],
+            "angle": 0,
+            "content": "\\[\nE \\left[ b _ {m} b _ {n} \\right] = E \\left[ b _ {n} ^ {2} \\right] = (1 - P) ^ {2} P + (- P) ^ {2} (1 - P) = P (1 - P) \\tag {5.4.21}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.133,
+                0.25,
+                0.218,
+                0.267
+            ],
+            "angle": 0,
+            "content": "综上可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.309,
+                0.279,
+                0.92,
+                0.327
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} E \\left[ \\left| V _ {N} (f) \\right| ^ {2} \\right] = \\sum_ {n = - N} ^ {N} E \\left[ b _ {n} ^ {2} \\right] \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} \\tag {5.4.22} \\\\ = (2 N + 1) P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.065,
+                0.338,
+                0.15,
+                0.355
+            ],
+            "angle": 0,
+            "content": "因为极限",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.203,
+                0.366,
+                0.92,
+                0.447
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\lim _ {N \\to \\infty} \\frac {E \\left[ \\left| V _ {N} (f) \\right| ^ {2} \\right]}{2 N \\cdot T} = \\lim _ {N \\to \\infty} \\frac {(2 N + 1) \\cdot P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2}}{2 N \\cdot T} \\tag {5.4.23} \\\\ = \\frac {P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2}}{T} = f _ {T} P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.064,
+                0.456,
+                0.401,
+                0.474
+            ],
+            "angle": 0,
+            "content": "存在。可定义信号  \\( v(t) \\)  的功率密度谱为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.279,
+                0.487,
+                0.92,
+                0.532
+            ],
+            "angle": 0,
+            "content": "\\[\nP _ {V} (f) = \\lim _ {N \\to \\infty} \\frac {E \\left[ \\left| V _ {N} (f) \\right| ^ {2} \\right]}{2 N \\cdot T} = f _ {T} P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} \\tag {5.4.24}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.105,
+                0.541,
+                0.912,
+                0.56
+            ],
+            "angle": 0,
+            "content": "因为  \\( \\mu(t) \\)  和  \\( v(t) \\)  统计独立，由此可得信号  \\( s(t) \\)  的功率密度谱为这两个信号的功率谱之和，即有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.091,
+                0.573,
+                0.92,
+                0.614
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} P _ {s} (f) = P _ {V} (f) + P _ {\\mu} (f) \\\\ = f _ {T} P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} + \\sum_ {m = - \\infty} ^ {\\infty} 2 \\pi f _ {T} ^ {2} \\left| P G _ {1} \\left(m f _ {T}\\right) + (1 - P) G _ {2} \\left(m f _ {T}\\right) \\right| ^ {2} \\delta \\left(f - m f _ {T}\\right) \\tag {5.4.25} \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.065,
+                0.622,
+                0.875,
+                0.643
+            ],
+            "angle": 0,
+            "content": "由上式可见，第一项 \\(P_{\\nu}(f)\\) 提供了信号的连续谱部分，第二项 \\(P_{\\mu}(f)\\) 提供了信号的离散谱部分。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.105,
+                0.655,
+                0.867,
+                0.673
+            ],
+            "angle": 0,
+            "content": "观察式（5.4.25）容易发现，如果二进制代码“0”和“1”对应的符号波形极性相反，即",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.354,
+                0.685,
+                0.92,
+                0.702
+            ],
+            "angle": 0,
+            "content": "\\[\ng _ {2} (t) = - g _ {1} (t) \\rightarrow G _ {2} (f) = - G _ {1} (f) \\tag {5.4.26}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.065,
+                0.713,
+                0.801,
+                0.731
+            ],
+            "angle": 0,
+            "content": "且“0”和“1”出现的概率相等，即 \\(P = 1 - P = 1 / 2\\) 。将这些条件代入式（5.4.25），得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.269,
+                0.743,
+                0.92,
+                0.765
+            ],
+            "angle": 0,
+            "content": "\\[\nP _ {s} (f) = f _ {T} P (1 - P) \\left| G _ {1} (f) - G _ {2} (f) \\right| ^ {2} = 4 f _ {T} P (1 - P) \\left| G _ {1} (f) \\right| ^ {2} \\tag {5.4.27}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.065,
+                0.774,
+                0.545,
+                0.792
+            ],
+            "angle": 0,
+            "content": "即随机序列  \\( s(t) \\)  的功率密度谱中将不存在离散谱的成分。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.103,
+                0.804,
+                0.937,
+                0.845
+            ],
+            "angle": 0,
+            "content": "【例 5.4.1】 \\( ^{[1]} \\)  已知信源产生的二进制序列各符号之间互不相关，其中符号 “0” 和符号 “1” 等概出现。若采用幅度为 A 的双极性不归零码传输该二进制序列，求该双极性不归零码序列的功率密度谱。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.105,
+                0.853,
+                0.937,
+                0.921
+            ],
+            "angle": 0,
+            "content": "解：因为采用的是幅度为 \\(A\\) 的双极性不归零码，信号波形 \\(g_{1}(t)\\) 的波形如图5.4.2(a)所示，由此可得 \\(G_{1}(f) = AT\\frac{\\sin(\\pi fT)}{\\pi fT}\\mathrm{e}^{-\\mathrm{j}\\pi fT}\\)，因为 \\(g_{2}(t) = -g_{1}(t)\\)，有 \\(G_{2}(f) = -G_{1}(f)\\)，又因为有 \\(P = 1 - P = 1 / 2\\)，此时没有离散谱成分，利用式（5.4.27）计算相应的功率谱，得到",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.135,
+                0.929,
+                0.864,
+                0.956
+            ],
+            "angle": 0,
+            "content": "\\(P_{s}(f) = 4f_{T}P(1 - P)\\big|G_{1}(f)\\big|^{2} = 4f_{T}P(1 - P)\\bigg|AT\\frac{\\sin(\\pi fT)}{\\pi fT}\\mathrm{e}^{-\\mathrm{j}\\pi fT}\\bigg|^{2} = A^{2}T\\frac{\\sin^{2}(\\pi fT)}{(\\pi fT)^{2}}\\quad\\) ，其特性如5.4.2(b)所示。□",
+            "merge_prev": false
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.207,
+                0.073,
+                0.299,
+                0.098
+            ],
+            "latex": "",
+            "score": 0.9469
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.459,
+                0.077,
+                0.523,
+                0.094
+            ],
+            "latex": "",
+            "score": 0.9208
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.158,
+                0.11,
+                0.207,
+                0.123
+            ],
+            "latex": "",
+            "score": 0.6649
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.339,
+                0.11,
+                0.37,
+                0.125
+            ],
+            "latex": "",
+            "score": 0.5086
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.65,
+                0.11,
+                0.671,
+                0.126
+            ],
+            "latex": "",
+            "score": 0.8882
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.694,
+                0.11,
+                0.712,
+                0.127
+            ],
+            "latex": "",
+            "score": 0.8871
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.16,
+                0.192,
+                0.209,
+                0.205
+            ],
+            "latex": "",
+            "score": 0.5561
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.226,
+                0.458,
+                0.257,
+                0.473
+            ],
+            "latex": "",
+            "score": 0.5525
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.151,
+                0.543,
+                0.187,
+                0.559
+            ],
+            "latex": "",
+            "score": 0.6914
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.212,
+                0.543,
+                0.244,
+                0.558
+            ],
+            "latex": "",
+            "score": 0.4853
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.463,
+                0.543,
+                0.495,
+                0.558
+            ],
+            "latex": "",
+            "score": 0.6412
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.247,
+                0.624,
+                0.296,
+                0.641
+            ],
+            "latex": "",
+            "score": 0.8991
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.595,
+                0.625,
+                0.644,
+                0.642
+            ],
+            "latex": "",
+            "score": 0.9154
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.496,
+                0.655,
+                0.534,
+                0.67
+            ],
+            "latex": "",
+            "score": 0.7678
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.094,
+                0.714,
+                0.131,
+                0.728
+            ],
+            "latex": "",
+            "score": 0.8864
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.162,
+                0.713,
+                0.2,
+                0.728
+            ],
+            "latex": "",
+            "score": 0.4951
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.383,
+                0.715,
+                0.5,
+                0.729
+            ],
+            "latex": "",
+            "score": 0.7411
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.168,
+                0.776,
+                0.2,
+                0.791
+            ],
+            "latex": "",
+            "score": 0.5209
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.692,
+                0.805,
+                0.726,
+                0.819
+            ],
+            "latex": "",
+            "score": 0.727
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.111,
+                0.874,
+                0.266,
+                0.895
+            ],
+            "latex": "",
+            "score": 0.9506
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.601,
+                0.855,
+                0.636,
+                0.87
+            ],
+            "latex": "",
+            "score": 0.827
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.323,
+                0.878,
+                0.417,
+                0.894
+            ],
+            "latex": "",
+            "score": 0.925
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.458,
+                0.878,
+                0.569,
+                0.894
+            ],
+            "latex": "",
+            "score": 0.9277
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.665,
+                0.878,
+                0.771,
+                0.892
+            ],
+            "latex": "",
+            "score": 0.8797
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.069,
+                0.077,
+                0.206,
+                0.091
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.301,
+                0.077,
+                0.458,
+                0.091
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.527,
+                0.077,
+                0.826,
+                0.092
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.107,
+                0.157,
+                0.126
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.208,
+                0.108,
+                0.339,
+                0.124
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.371,
+                0.108,
+                0.65,
+                0.124
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.672,
+                0.108,
+                0.693,
+                0.124
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.713,
+                0.108,
+                0.921,
+                0.124
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.136,
+                0.131,
+                0.18,
+                0.151
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.106,
+                0.187,
+                0.16,
+                0.209
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.209,
+                0.189,
+                0.312,
+                0.207
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.135,
+                0.25,
+                0.217,
+                0.268
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.068,
+                0.338,
+                0.148,
+                0.355
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.068,
+                0.457,
+                0.225,
+                0.473
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.261,
+                0.457,
+                0.397,
+                0.473
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.109,
+                0.541,
+                0.151,
+                0.559
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.188,
+                0.542,
+                0.212,
+                0.558
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.542,
+                0.462,
+                0.557
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.496,
+                0.543,
+                0.907,
+                0.558
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.069,
+                0.624,
+                0.246,
+                0.639
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.299,
+                0.624,
+                0.592,
+                0.639
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.646,
+                0.624,
+                0.871,
+                0.639
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.11,
+                0.656,
+                0.491,
+                0.672
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.538,
+                0.656,
+                0.862,
+                0.672
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.061,
+                0.712,
+                0.093,
+                0.732
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.132,
+                0.712,
+                0.162,
+                0.732
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.203,
+                0.715,
+                0.382,
+                0.73
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.501,
+                0.714,
+                0.798,
+                0.73
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.069,
+                0.773,
+                0.168,
+                0.79
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.2,
+                0.775,
+                0.54,
+                0.789
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.806,
+                0.692,
+                0.82
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.727,
+                0.806,
+                0.935,
+                0.82
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.109,
+                0.829,
+                0.823,
+                0.845
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.111,
+                0.855,
+                0.6,
+                0.867
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.637,
+                0.855,
+                0.933,
+                0.867
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.266,
+                0.877,
+                0.322,
+                0.894
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.418,
+                0.876,
+                0.457,
+                0.895
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.57,
+                0.878,
+                0.663,
+                0.892
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.772,
+                0.878,
+                0.933,
+                0.891
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.11,
+                0.905,
+                0.468,
+                0.918
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.685,
+                0.035,
+                0.879,
+                0.049
+            ],
+            "angle": 0,
+            "content": "第 5 章 数字基带传输系统"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.892,
+                0.036,
+                0.921,
+                0.048
+            ],
+            "angle": 0,
+            "content": "183"
+        },
+        {
+            "type": "image_block",
+            "bbox": [
+                0.245,
+                0.062,
+                0.728,
+                0.19
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.245,
+                0.066,
+                0.434,
+                0.168
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.464,
+                0.062,
+                0.728,
+                0.168
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.298,
+                0.198,
+                0.669,
+                0.217
+            ],
+            "angle": 0,
+            "content": "图 5.4.2 矩形脉冲  \\( g_{T}(t) \\)  及其能量密度谱  \\( \\left|G_{T}(f)\\right|^{2} \\)"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.091,
+                0.231,
+                0.528,
+                0.252
+            ],
+            "angle": 0,
+            "content": "5.4.2 二进制平稳序列基带信号的功率谱"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.05,
+                0.26,
+                0.921,
+                0.296
+            ],
+            "angle": 0,
+            "content": "对于具有一定相关性的二进制平稳随机序列，一般不能简单地采用式（5.4.25）来计算功率谱。此时可采用第2章中有关循环平稳随机信号功率谱分析的方法计算信号的功率谱。若基带信号可以表示为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.375,
+                0.31,
+                0.905,
+                0.335
+            ],
+            "angle": 0,
+            "content": "\\[\ns (t) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} g _ {T} (t - n T) \\tag {5.4.28}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.049,
+                0.342,
+                0.789,
+                0.361
+            ],
+            "angle": 0,
+            "content": "式中 \\(g_{T}(t), 0 \\leqslant t \\leqslant T\\) 是基带的波形函数。则基带信号 \\(s(t)\\) 的功率谱可以根据下式求解：",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.321,
+                0.374,
+                0.905,
+                0.407
+            ],
+            "angle": 0,
+            "content": "\\[\nP _ {s} (f) = \\frac {1}{T} \\big | G _ {T} (f) \\big | ^ {2} \\sum_ {m = - \\infty} ^ {\\infty} R _ {a} (m) \\mathrm{e} ^ {- \\mathrm{j} 2 \\pi f m T} \\tag {5.4.29}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.048,
+                0.415,
+                0.921,
+                0.454
+            ],
+            "angle": 0,
+            "content": "式中， \\( R_{a}(m)=E\\left[a_{n}a_{n+m}\\right] \\) 是平稳符号序列 \\( \\{a_{n}\\} \\) 的自相关函数。下面通过计算采用AMI码型的二进制基带信号的功率谱来说明这类信号的功率谱计算问题。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.087,
+                0.461,
+                0.921,
+                0.498
+            ],
+            "angle": 0,
+            "content": "【例 5.4.2】假定二进制符号序列中 “0” 和 “1” 的出现等概，若采用脉冲幅度为 A 的 AMI 码型传输，正脉冲信号的波形为  \\( g_{T}(t) \\) ，负脉冲信号的波形为  \\( -g_{T}(t) \\) ，试求该基带信号的功率密度谱。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.088,
+                0.506,
+                0.922,
+                0.578
+            ],
+            "angle": 0,
+            "content": "解: 因为是采用 AMI 码型传输, 当发符号 “0” 时, 不输出任何信号; 当发符号 “1” 时, 发幅度为 A 的正脉冲或负脉冲, 正负脉冲交替出现。当前出现符号 “1” 时, 相应的输出波形的正负极性与前一个脉冲的极性有关。因此, 即使 “0” 和 “1” 的二进制符号相互独立, 形成的基带序列也不再是一个码元间相互独立的纯随机序列, 而需要式 (5.4.29) 计算其功率谱。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.09,
+                0.585,
+                0.919,
+                0.603
+            ],
+            "angle": 0,
+            "content": "假定“0”和“1”的二进制符号相互独立，且“0”和“1”出现等概。则AMI码元 \\(a_{n}\\) 的分布特性可以表示如下：",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.412,
+                0.615,
+                0.556,
+                0.652
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{c c c c} a _ {n} & - A & 0 & A \\\\ P (a _ {n}) & \\frac {1}{4} & \\frac {1}{2} & \\frac {1}{4} \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.09,
+                0.659,
+                0.624,
+                0.678
+            ],
+            "angle": 0,
+            "content": "均值 \\(E[a_{n}] = \\frac{1}{4} (-A) + \\frac{1}{2}\\cdot 0 + \\frac{1}{4} A = 0\\) ，这显然与AMI码型无直流相吻合。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.091,
+                0.686,
+                0.356,
+                0.704
+            ],
+            "angle": 0,
+            "content": "下面进一步分析相关函数 \\( R_{a}(m) \\) 。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.09,
+                0.713,
+                0.545,
+                0.733
+            ],
+            "angle": 0,
+            "content": "（1）当 \\(m = 0\\) 时， \\(R_{a}(0) = E\\left[a_{n}^{2}\\right] = \\frac{1}{4} (-A)^{2} + \\frac{1}{2} 0^{2} + \\frac{1}{4} A^{2} = \\frac{1}{2} A^{2}\\) 。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.09,
+                0.742,
+                0.875,
+                0.76
+            ],
+            "angle": 0,
+            "content": "（2）当 \\(m = 1\\) 时， \\(R_{a}(1) = E\\left[a_{n}a_{n + 1}\\right] = E\\left[a_{n - 1}a_{n}\\right], a_{n}a_{n + 1}\\) （或 \\(a_{n - 1}a_{n}\\) ）的各种组合及相应的概率可列表如下。",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.09,
+                0.713,
+                0.875,
+                0.76
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.16,
+                0.771,
+                0.812,
+                0.95
+            ],
+            "angle": 0,
+            "content": "<table><tr><td><eq>a_n</eq></td><td><eq>a_{n+1}</eq></td><td><eq>a_n a_{n+1}</eq></td><td><eq>P(a_n a_{n+1}) = P(a_n)P(a_{n+1}/a_n)</eq></td></tr><tr><td>0</td><td>0</td><td>0</td><td>(1/2)(1/2) = 1/4</td></tr><tr><td>0</td><td>+A</td><td>0</td><td>(1/2)(1/4) = 1/8</td></tr><tr><td>0</td><td>-A</td><td>0</td><td>(1/2)(1/4) = 1/8</td></tr><tr><td>+A</td><td>0</td><td>0</td><td>(1/4)(1/2) = 1/8</td></tr><tr><td>-A</td><td>0</td><td>0</td><td>(1/4)(1/2) = 1/8</td></tr><tr><td>+A</td><td>+A</td><td><eq>+A^2</eq></td><td>(1/4)(0) = 0</td></tr><tr><td>+A</td><td>-A</td><td><eq>-A^2</eq></td><td>(1/4)(1/2) = 1/8</td></tr><tr><td>-A</td><td>+A</td><td><eq>-A^2</eq></td><td>(1/4)(1/2) = 1/8</td></tr><tr><td>-A</td><td>-A</td><td><eq>+A^2</eq></td><td>(1/4)(0) = 0</td></tr></table>"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.448,
+                0.201,
+                0.485,
+                0.216
+            ],
+            "latex": "",
+            "score": 0.7896
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.613,
+                0.199,
+                0.669,
+                0.217
+            ],
+            "latex": "",
+            "score": 0.8968
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.094,
+                0.343,
+                0.232,
+                0.36
+            ],
+            "latex": "",
+            "score": 0.8974
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.509,
+                0.344,
+                0.542,
+                0.359
+            ],
+            "latex": "",
+            "score": 0.503
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.109,
+                0.415,
+                0.246,
+                0.433
+            ],
+            "latex": "",
+            "score": 0.9457
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.389,
+                0.417,
+                0.423,
+                0.433
+            ],
+            "latex": "",
+            "score": 0.9044
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.378,
+                0.461,
+                0.414,
+                0.475
+            ],
+            "latex": "",
+            "score": 0.4847
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.237,
+                0.482,
+                0.278,
+                0.498
+            ],
+            "latex": "",
+            "score": 0.903
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.46,
+                0.482,
+                0.512,
+                0.498
+            ],
+            "latex": "",
+            "score": 0.8906
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.426,
+                0.507,
+                0.461,
+                0.521
+            ],
+            "latex": "",
+            "score": 0.7358
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.716,
+                0.507,
+                0.752,
+                0.521
+            ],
+            "latex": "",
+            "score": 0.501
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.256,
+                0.544,
+                0.291,
+                0.558
+            ],
+            "latex": "",
+            "score": 0.6489
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.133,
+                0.586,
+                0.166,
+                0.6
+            ],
+            "latex": "",
+            "score": 0.5558
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.433,
+                0.586,
+                0.466,
+                0.6
+            ],
+            "latex": "",
+            "score": 0.6438
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.704,
+                0.59,
+                0.724,
+                0.603
+            ],
+            "latex": "",
+            "score": 0.8821
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.132,
+                0.66,
+                0.34,
+                0.677
+            ],
+            "latex": "",
+            "score": 0.9298
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.291,
+                0.686,
+                0.343,
+                0.703
+            ],
+            "latex": "",
+            "score": 0.8003
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.232,
+                0.714,
+                0.536,
+                0.733
+            ],
+            "latex": "",
+            "score": 0.9279
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.229,
+                0.742,
+                0.487,
+                0.76
+            ],
+            "latex": "",
+            "score": 0.8123
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.526,
+                0.744,
+                0.577,
+                0.759
+            ],
+            "latex": "",
+            "score": 0.9098
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.232,
+                0.524,
+                0.251
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.261,
+                0.918,
+                0.276
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.054,
+                0.28,
+                0.897,
+                0.295
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.047,
+                0.339,
+                0.094,
+                0.361
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.235,
+                0.343,
+                0.509,
+                0.358
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.543,
+                0.343,
+                0.785,
+                0.358
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.051,
+                0.414,
+                0.103,
+                0.432
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.248,
+                0.415,
+                0.389,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.423,
+                0.415,
+                0.919,
+                0.431
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.053,
+                0.439,
+                0.473,
+                0.453
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.091,
+                0.462,
+                0.376,
+                0.476
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.415,
+                0.462,
+                0.92,
+                0.477
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.483,
+                0.236,
+                0.495
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.279,
+                0.483,
+                0.458,
+                0.495
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.513,
+                0.482,
+                0.77,
+                0.496
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.509,
+                0.423,
+                0.519
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.462,
+                0.508,
+                0.712,
+                0.52
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.753,
+                0.509,
+                0.919,
+                0.521
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.527,
+                0.918,
+                0.541
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.545,
+                0.256,
+                0.559
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.291,
+                0.545,
+                0.918,
+                0.559
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.565,
+                0.461,
+                0.576
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.093,
+                0.585,
+                0.132,
+                0.602
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.167,
+                0.586,
+                0.431,
+                0.6
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.467,
+                0.586,
+                0.704,
+                0.602
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.725,
+                0.586,
+                0.917,
+                0.602
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.086,
+                0.655,
+                0.131,
+                0.679
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.341,
+                0.659,
+                0.622,
+                0.674
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.096,
+                0.687,
+                0.288,
+                0.701
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.714,
+                0.222,
+                0.729
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.536,
+                0.722,
+                0.544,
+                0.729
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.743,
+                0.218,
+                0.757
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.494,
+                0.741,
+                0.525,
+                0.76
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.584,
+                0.742,
+                0.874,
+                0.758
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "page_number",
+            "bbox": [
+                0.067,
+                0.043,
+                0.095,
+                0.055
+            ],
+            "angle": 0,
+            "content": "184"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.108,
+                0.042,
+                0.279,
+                0.056
+            ],
+            "angle": 0,
+            "content": "数字通信原理（第3版）"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.105,
+                0.073,
+                0.499,
+                0.092
+            ],
+            "angle": 0,
+            "content": "由此可得 \\(R_{n}(1) = E\\left[a_{n}a_{n + 1}\\right] = \\frac{1}{8} (-A^{2}) + \\frac{1}{8} (-A^{2}) = -\\frac{1}{4} A^{2}\\) 。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.104,
+                0.099,
+                0.689,
+                0.118
+            ],
+            "angle": 0,
+            "content": "（3）当 \\(m > 1\\) 时， \\(R_{a}(m) = E[a_{n}a_{n + m}] = E[a_{n - m}a_{n}]\\) 。则在所有的 \\(a_{n}a_{n + m}\\) 非零项中，",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.104,
+                0.126,
+                0.594,
+                0.143
+            ],
+            "angle": 0,
+            "content": "① 若在 \\(a_{n}\\) 与 \\(a_{n + m}\\) 之间为“0”或偶数个“1”时，\\(a_{n}a_{n + m} = -A^{2}\\)。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.104,
+                0.152,
+                0.533,
+                0.17
+            ],
+            "angle": 0,
+            "content": "② 若在 \\(a_{n}\\) 与 \\(a_{n + m}\\) 之间为奇数个“1”时， \\(a_{n}a_{n + m} = +A^{2}\\) 。",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.104,
+                0.126,
+                0.594,
+                0.17
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.104,
+                0.179,
+                0.931,
+                0.219
+            ],
+            "angle": 0,
+            "content": "由 AMI 码型的对称性， \\( a_{n}a_{n+m}=-A^{2} \\)  的个数和  \\( a_{n}a_{n+m}=+A^{2} \\)  的个数相同，且  \\( P(a_{n}a_{n+m}=-A^{2})=P(a_{n}a_{n+m}=+A^{2}) \\) ，因此有  \\( R_{a}(m)\\big|_{m>1}=E\\left[a_{n}a_{n+m}\\right]\\big|_{m>1}=0 \\) 。由此可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.273,
+                0.229,
+                0.72,
+                0.346
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} P _ {s} (f) = \\frac {1}{T} P _ {a} (f) \\left| G _ {T} (f) \\right| ^ {2} = \\frac {1}{T} \\left| G _ {T} (f) \\right| ^ {2} \\sum_ {m = - \\infty} ^ {\\infty} R _ {a} (m) \\mathrm{e} ^ {- \\mathrm{j} 2 \\pi f m T} \\\\ = \\frac {1}{T} \\left| G _ {T} (f) \\right| ^ {2} \\left(R _ {a} (- 1) \\mathrm{e} ^ {+ \\mathrm{j} 2 \\pi f T} + R _ {a} (0) + R _ {a} (1) \\mathrm{e} ^ {- \\mathrm{j} 2 \\pi f T}\\right) \\\\ = \\frac {1}{T} \\left| G _ {T} (f) \\right| ^ {2} \\left[ R _ {a} (0) + R _ {a} (1) \\left(\\mathrm{e} ^ {+ \\mathrm{j} 2 \\pi f T} + \\mathrm{e} ^ {- \\mathrm{j} 2 \\pi f T}\\right) \\right] \\\\ = \\frac {1}{T} \\left| G _ {T} (f) \\right| ^ {2} \\left[ R _ {a} (0) + 2 R _ {a} (1) \\cos (2 \\pi f T) \\right] \\\\ = \\frac {1}{T} \\left| G _ {T} (f) \\right| ^ {2} \\left[ \\frac {A ^ {2}}{2} + 2 \\left(- \\frac {A ^ {2}}{4}\\right) \\cos (2 \\pi f T) \\right] = \\frac {A ^ {2}}{T} \\left| G _ {T} (f) \\right| ^ {2} \\sin^ {2} (\\pi f T) \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.104,
+                0.354,
+                0.935,
+                0.393
+            ],
+            "angle": 0,
+            "content": "图 5.4.3 给出了采用双极性归零脉冲  \\( g_{T}(t) \\)  的波形图和 AMI 信号的功率密度谱，其中图 5.4.3(a) 和 (b) 是基带波形脉冲占空比为 100% 的情形；(c) 和 (d) 是基带波形脉冲占空比为 50% 的情形。☐",
+            "merge_prev": false
+        },
+        {
+            "type": "image_block",
+            "bbox": [
+                0.264,
+                0.404,
+                0.739,
+                0.694
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.264,
+                0.404,
+                0.446,
+                0.508
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.474,
+                0.403,
+                0.725,
+                0.52
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.268,
+                0.549,
+                0.457,
+                0.663
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.471,
+                0.549,
+                0.738,
+                0.663
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.319,
+                0.705,
+                0.685,
+                0.721
+            ],
+            "angle": 0,
+            "content": "图 5.4.3 AMI 信号的脉冲波形及功率密度谱图"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.065,
+                0.744,
+                0.549,
+                0.766
+            ],
+            "angle": 0,
+            "content": "5.5 码间串扰与波形传输无失真的条件"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.107,
+                0.784,
+                0.519,
+                0.804
+            ],
+            "angle": 0,
+            "content": "5.5.1 基带信道的传输特性与码间串扰"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.066,
+                0.812,
+                0.938,
+                0.873
+            ],
+            "angle": 0,
+            "content": "基带信号的传输特性 图 5.2.1 给出了数字基带传输系统的基本框图, 它可视为由波形变换器 (发送滤波器) \\(H_{\\mathrm{T}}(\\omega)\\) 、信道 \\(H_{\\mathrm{C}}(\\omega)\\) 和接收滤波器 \\(H_{\\mathrm{R}}(\\omega)\\) 三个基本的部分组成, 因此基带信号经过的基带系统传输特性可表示为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.381,
+                0.88,
+                0.923,
+                0.898
+            ],
+            "angle": 0,
+            "content": "\\[\nH (\\omega) = H _ {\\mathrm{T}} (\\omega) H _ {\\mathrm{C}} (\\omega) H _ {\\mathrm{R}} (\\omega) \\tag {5.5.1}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.067,
+                0.907,
+                0.367,
+                0.924
+            ],
+            "angle": 0,
+            "content": "基带系统对应的冲激响应函数则为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.401,
+                0.934,
+                0.924,
+                0.961
+            ],
+            "angle": 0,
+            "content": "\\[\nh (t) = \\frac {1}{2 \\pi} \\int_ {- \\infty} ^ {\\infty} H (\\omega) \\mathrm{e} ^ {\\mathrm{j} \\omega t} \\mathrm{d} t \\tag {5.5.2}\n\\]"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.182,
+                0.074,
+                0.489,
+                0.091
+            ],
+            "latex": "",
+            "score": 0.9396
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.164,
+                0.102,
+                0.205,
+                0.115
+            ],
+            "latex": "",
+            "score": 0.5373
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.244,
+                0.1,
+                0.455,
+                0.117
+            ],
+            "latex": "",
+            "score": 0.9462
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.564,
+                0.103,
+                0.606,
+                0.117
+            ],
+            "latex": "",
+            "score": 0.9039
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.173,
+                0.129,
+                0.191,
+                0.143
+            ],
+            "latex": "",
+            "score": 0.8811
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.212,
+                0.13,
+                0.245,
+                0.143
+            ],
+            "latex": "",
+            "score": 0.9067
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.305,
+                0.127,
+                0.339,
+                0.14
+            ],
+            "latex": "",
+            "score": 0.81
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.418,
+                0.127,
+                0.453,
+                0.139
+            ],
+            "latex": "",
+            "score": 0.7736
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.494,
+                0.127,
+                0.583,
+                0.143
+            ],
+            "latex": "",
+            "score": 0.9261
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.173,
+                0.157,
+                0.192,
+                0.17
+            ],
+            "latex": "",
+            "score": 0.8827
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.212,
+                0.156,
+                0.245,
+                0.17
+            ],
+            "latex": "",
+            "score": 0.9078
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.357,
+                0.153,
+                0.391,
+                0.167
+            ],
+            "latex": "",
+            "score": 0.868
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.432,
+                0.154,
+                0.522,
+                0.17
+            ],
+            "latex": "",
+            "score": 0.9277
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.294,
+                0.181,
+                0.38,
+                0.196
+            ],
+            "latex": "",
+            "score": 0.9294
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.163,
+                0.201,
+                0.354,
+                0.218
+            ],
+            "latex": "",
+            "score": 0.9495
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.455,
+                0.181,
+                0.541,
+                0.196
+            ],
+            "latex": "",
+            "score": 0.9351
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.669,
+                0.18,
+                0.921,
+                0.196
+            ],
+            "latex": "",
+            "score": 0.9406
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.383,
+                0.357,
+                0.421,
+                0.371
+            ],
+            "latex": "",
+            "score": 0.8999
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.169,
+                0.835,
+                0.226,
+                0.852
+            ],
+            "latex": "",
+            "score": 0.918
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.288,
+                0.835,
+                0.344,
+                0.851
+            ],
+            "latex": "",
+            "score": 0.921
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.465,
+                0.835,
+                0.522,
+                0.851
+            ],
+            "latex": "",
+            "score": 0.9088
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.072,
+                0.181,
+                0.09
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.49,
+                0.081,
+                0.498,
+                0.089
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.106,
+                0.099,
+                0.164,
+                0.117
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.205,
+                0.099,
+                0.235,
+                0.117
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.455,
+                0.1,
+                0.564,
+                0.115
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.607,
+                0.099,
+                0.689,
+                0.116
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.107,
+                0.125,
+                0.173,
+                0.143
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.192,
+                0.125,
+                0.211,
+                0.143
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.245,
+                0.125,
+                0.305,
+                0.143
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.34,
+                0.124,
+                0.417,
+                0.143
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.453,
+                0.126,
+                0.486,
+                0.143
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.108,
+                0.152,
+                0.173,
+                0.171
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.192,
+                0.152,
+                0.212,
+                0.171
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.246,
+                0.154,
+                0.354,
+                0.169
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.392,
+                0.153,
+                0.423,
+                0.171
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.522,
+                0.159,
+                0.532,
+                0.168
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.11,
+                0.18,
+                0.283,
+                0.195
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.381,
+                0.179,
+                0.455,
+                0.196
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.543,
+                0.18,
+                0.667,
+                0.195
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.106,
+                0.2,
+                0.162,
+                0.217
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.355,
+                0.201,
+                0.444,
+                0.216
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.111,
+                0.357,
+                0.383,
+                0.369
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.423,
+                0.357,
+                0.933,
+                0.369
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.109,
+                0.378,
+                0.724,
+                0.392
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.069,
+                0.745,
+                0.545,
+                0.766
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.112,
+                0.786,
+                0.516,
+                0.803
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.112,
+                0.815,
+                0.935,
+                0.829
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.07,
+                0.835,
+                0.164,
+                0.849
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.226,
+                0.835,
+                0.288,
+                0.849
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.346,
+                0.835,
+                0.464,
+                0.849
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.524,
+                0.836,
+                0.935,
+                0.848
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.072,
+                0.857,
+                0.266,
+                0.871
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.073,
+                0.909,
+                0.363,
+                0.923
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.682,
+                0.035,
+                0.877,
+                0.05
+            ],
+            "angle": 0,
+            "content": "第 5 章 数字基带传输系统"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.889,
+                0.036,
+                0.919,
+                0.048
+            ],
+            "angle": 0,
+            "content": "185"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.048,
+                0.068,
+                0.512,
+                0.085
+            ],
+            "angle": 0,
+            "content": "输入基带系统的二进制信息可抽象为如下的冲激序列：",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.383,
+                0.096,
+                0.901,
+                0.117
+            ],
+            "angle": 0,
+            "content": "\\[\nx (t) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} \\delta (t - n T) \\tag {5.5.3}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.048,
+                0.128,
+                0.641,
+                0.145
+            ],
+            "angle": 0,
+            "content": "波形变换器完成基带系统的波形成形功能，产生输入信道的基带信号",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.268,
+                0.154,
+                0.902,
+                0.203
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} x _ {s} (t) = x (t) * h _ {\\mathrm{T}} (t) = \\left(\\sum_ {n = - \\infty} ^ {\\infty} a _ {n} \\delta (t - n T)\\right) * h _ {\\mathrm{T}} (t) \\tag {5.5.4} \\\\ = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} \\delta (t - n T) * h _ {\\mathrm{T}} (t) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h _ {\\mathrm{T}} (t - n T) \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.048,
+                0.215,
+                0.92,
+                0.278
+            ],
+            "angle": 0,
+            "content": "式中  \\( h_{\\mathrm{T}}(t)=\\frac{1}{2\\pi}\\int_{-\\infty}^{\\infty}H_{\\mathrm{T}}(\\omega)\\mathrm{e}^{\\mathrm{j}\\omega t}\\mathrm{d}t \\)  是波形变换器的冲激响应函数。通常信号在传输过程中会引入噪声的影响，本节主要研究信道特性对信号接收与判决的影响，因此先忽略噪声的影响。由此，接收端收到的信号可表示为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.279,
+                0.286,
+                0.903,
+                0.336
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} y (t) = x (t) * h (t) = \\left(\\sum_ {n = - \\infty} ^ {\\infty} a _ {n} \\delta (t - n T)\\right) * h (t) \\tag {5.5.5} \\\\ = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} \\delta (t - n T) * h (t) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h (t - n T) \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.048,
+                0.345,
+                0.922,
+                0.402
+            ],
+            "angle": 0,
+            "content": "严格来说，信号经过传输系统会有时延  \\( \\tau \\) ，发送端在 t = kT 时刻发送一个码元，则在  \\( t = kT + \\tau \\)  时刻到达判决器。若  \\( \\tau \\)  是一个常数或近似为一个常数，则发送的信号到达接收端有一个固定的时延。在分析时通常假定  \\( \\tau = 0 \\) ，而不会影响分析的结果。因此，接收端在 t = kT 判决时刻的取值为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.371,
+                0.413,
+                0.904,
+                0.434
+            ],
+            "angle": 0,
+            "content": "\\[\ny (k T) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h (k T - n T) \\tag {5.5.6}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.05,
+                0.443,
+                0.922,
+                0.482
+            ],
+            "angle": 0,
+            "content": "可见在判决前得到的是一个受到发送滤波器、信道特性和接收滤波器综合影响的信号。观察式（5.5.6）的右式，如果每个码元波形的持续时间仅限于在一个码元周期内，即满足",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.413,
+                0.49,
+                0.904,
+                0.505
+            ],
+            "angle": 0,
+            "content": "\\[\nh (t) = 0, t \\notin [ 0, T ] \\tag {5.5.7}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.517,
+                0.245,
+                0.534
+            ],
+            "angle": 0,
+            "content": "由式（5.5.6），此时有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.336,
+                0.547,
+                0.905,
+                0.569
+            ],
+            "angle": 0,
+            "content": "\\[\ny (k T) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h (k T - n T) = a _ {k} h (0) \\tag {5.5.8}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.051,
+                0.576,
+                0.618,
+                0.595
+            ],
+            "angle": 0,
+            "content": "式中  \\( h(0) \\)  是一个常数，因此很容易由  \\( y(kT) \\)  得到发送的符号值  \\( a_{k} \\) 。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.051,
+                0.601,
+                0.925,
+                0.763
+            ],
+            "angle": 0,
+            "content": "码间串扰问题 实际的基带系统一般是一个带限系统，基带信号是一种频带受限信号。由第2章2.14节的分析可知，理论上带限信号的持续时间无限长。也就是说，即使发送的码元信号 \\(a_{n}g_{T}(t - nT)\\) 只持续一个码元周期 \\(T\\) ，经过带限的基带传输系统后，理论上接收到的信号 \\(a_{n}h(t - nT)\\) 在时间域内都会无限宽，这种情况通常称为拖尾现象。这样，前面发送的码元的拖尾就可能会对后面的码元的接收判决造成影响。另外，信号在传输过程中如果群时延不是常数，即信号在传输过程中不同的频率成分的传输时延有差异，则当信号传输的传输距离较大时，后面发送的码元也可能会对前面发送的码元的接收判决造成影响。不同时刻发送的码元间的相互影响统称为码间串扰。码间串扰是接收端产生误码的主要原因之一。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.096,
+                0.769,
+                0.52,
+                0.787
+            ],
+            "angle": 0,
+            "content": "由式（5.5.8）所表示的接收信号可以分为两部分：",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.253,
+                0.8,
+                0.907,
+                0.822
+            ],
+            "angle": 0,
+            "content": "\\[\ny (k T) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h (k T - n T) = a _ {k} h (0) + \\sum_ {n \\neq k} a _ {n} h (k T - n T) \\tag {5.5.9}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.833,
+                0.925,
+                0.874
+            ],
+            "angle": 0,
+            "content": "式中  \\( a_{k}h(0) \\)  是 t=kT 时刻期待接收的有用信号部分，而  \\( \\sum_{n\\neq k}a_{n}h(kT-nT) \\)  则是其他码元对当前接收码元的串扰信号部分。",
+            "merge_prev": false
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.096,
+                0.89,
+                0.367,
+                0.91
+            ],
+            "angle": 0,
+            "content": "5.5.2 奈奎斯特第一准则"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.054,
+                0.919,
+                0.926,
+                0.956
+            ],
+            "angle": 0,
+            "content": "奈奎斯特第一准则 通过上节有关码间串扰问题的分析可知，码间串扰的出现一般难以避免，对于数字基带通信系统来说，主要关心的是在码元抽样判决时刻，能否消除码间串扰的影响。由式(5.5.9)，",
+            "merge_prev": false
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.094,
+                0.216,
+                0.278,
+                0.238
+            ],
+            "latex": "",
+            "score": 0.9513
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.506,
+                0.347,
+                0.559,
+                0.361
+            ],
+            "latex": "",
+            "score": 0.8043
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.39,
+                0.349,
+                0.406,
+                0.362
+            ],
+            "latex": "",
+            "score": 0.5594
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.778,
+                0.346,
+                0.859,
+                0.361
+            ],
+            "latex": "",
+            "score": 0.7597
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.174,
+                0.368,
+                0.189,
+                0.382
+            ],
+            "latex": "",
+            "score": 0.4784
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.154,
+                0.387,
+                0.198,
+                0.401
+            ],
+            "latex": "",
+            "score": 0.743
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.573,
+                0.385,
+                0.625,
+                0.399
+            ],
+            "latex": "",
+            "score": 0.7135
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.373,
+                0.578,
+                0.424,
+                0.594
+            ],
+            "latex": "",
+            "score": 0.4803
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.585,
+                0.58,
+                0.605,
+                0.594
+            ],
+            "latex": "",
+            "score": 0.8696
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.197,
+                0.645,
+                0.217,
+                0.661
+            ],
+            "latex": "",
+            "score": 0.4636
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.668,
+                0.645,
+                0.758,
+                0.661
+            ],
+            "latex": "",
+            "score": 0.9243
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.776,
+                0.623,
+                0.878,
+                0.64
+            ],
+            "latex": "",
+            "score": 0.9328
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.177,
+                0.835,
+                0.229,
+                0.85
+            ],
+            "latex": "",
+            "score": 0.8234
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.099,
+                0.836,
+                0.152,
+                0.852
+            ],
+            "latex": "",
+            "score": 0.9159
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.529,
+                0.834,
+                0.667,
+                0.854
+            ],
+            "latex": "",
+            "score": 0.9417
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.054,
+                0.071,
+                0.507,
+                0.083
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.054,
+                0.13,
+                0.637,
+                0.143
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.05,
+                0.216,
+                0.093,
+                0.235
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.28,
+                0.218,
+                0.913,
+                0.231
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.053,
+                0.243,
+                0.917,
+                0.256
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.055,
+                0.263,
+                0.133,
+                0.278
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.055,
+                0.347,
+                0.39,
+                0.361
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.406,
+                0.347,
+                0.505,
+                0.361
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.561,
+                0.347,
+                0.777,
+                0.36
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.859,
+                0.345,
+                0.92,
+                0.36
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.054,
+                0.367,
+                0.173,
+                0.379
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.19,
+                0.367,
+                0.918,
+                0.379
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.054,
+                0.386,
+                0.154,
+                0.4
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.198,
+                0.386,
+                0.572,
+                0.399
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.627,
+                0.385,
+                0.784,
+                0.399
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.446,
+                0.919,
+                0.457
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.056,
+                0.467,
+                0.68,
+                0.479
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.517,
+                0.242,
+                0.534
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.058,
+                0.578,
+                0.372,
+                0.594
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.426,
+                0.577,
+                0.585,
+                0.592
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.606,
+                0.577,
+                0.618,
+                0.592
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.097,
+                0.603,
+                0.923,
+                0.616
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.624,
+                0.775,
+                0.635
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.878,
+                0.621,
+                0.924,
+                0.638
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.645,
+                0.197,
+                0.657
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.217,
+                0.645,
+                0.666,
+                0.657
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.76,
+                0.644,
+                0.921,
+                0.657
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.667,
+                0.921,
+                0.679
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.688,
+                0.919,
+                0.699
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.708,
+                0.92,
+                0.719
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.727,
+                0.92,
+                0.738
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.747,
+                0.247,
+                0.76
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.101,
+                0.772,
+                0.517,
+                0.785
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.055,
+                0.834,
+                0.099,
+                0.853
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.153,
+                0.834,
+                0.177,
+                0.853
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.233,
+                0.835,
+                0.527,
+                0.85
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.668,
+                0.835,
+                0.923,
+                0.848
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.058,
+                0.859,
+                0.205,
+                0.873
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.098,
+                0.891,
+                0.162,
+                0.91
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.173,
+                0.892,
+                0.363,
+                0.909
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.1,
+                0.921,
+                0.924,
+                0.933
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.059,
+                0.941,
+                0.922,
+                0.954
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "page_number",
+            "bbox": [
+                0.064,
+                0.046,
+                0.093,
+                0.058
+            ],
+            "angle": 0,
+            "content": "186"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.105,
+                0.045,
+                0.277,
+                0.059
+            ],
+            "angle": 0,
+            "content": "数字通信原理（第3版）"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.061,
+                0.078,
+                0.646,
+                0.099
+            ],
+            "angle": 0,
+            "content": "如果在 \\(t = kT\\) 的判决时刻，能够满足条件 \\(\\sum_{n\\neq k}a_nh(kT - nT) = 0\\) ，则有",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.219,
+                0.109,
+                0.919,
+                0.134
+            ],
+            "angle": 0,
+            "content": "\\[\ny (k T) = \\sum_ {n = - \\infty} ^ {\\infty} a _ {n} h (k T - n T) = a _ {k} h (0) + \\sum_ {n \\neq k} a _ {n} h (k T - n T) = a _ {k} h (0) \\tag {5.5.10}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.061,
+                0.142,
+                0.932,
+                0.2
+            ],
+            "angle": 0,
+            "content": "即可消除码间串扰影响。换句话说，如果满足上述条件，即使有码间串扰，码间串扰也不会对码元的判决造成影响。对传输系统的归一化处理可使得  \\( h(0)=1 \\) ，由此无码间串扰影响的系统的条件可表示为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.343,
+                0.21,
+                0.919,
+                0.234
+            ],
+            "angle": 0,
+            "content": "\\[\ny (k T) = a _ {k}, \\quad \\sum_ {n \\neq k} a _ {n} h (k T - n T) = 0 \\tag {5.5.11}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.062,
+                0.244,
+                0.417,
+                0.264
+            ],
+            "angle": 0,
+            "content": "式中 \\(\\sum_{n\\neq k}a_nh(kT - nT) = 0\\) 的条件可表示为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.24,
+                0.275,
+                0.919,
+                0.3
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sum_ {n \\neq k} a _ {n} h (k T - n T) = \\sum_ {n \\neq k} a _ {n} h \\big ((k - n) T \\big) = \\sum_ {m \\neq 0} a _ {n} h (m T) = 0 \\tag {5.5.12}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.061,
+                0.307,
+                0.782,
+                0.325
+            ],
+            "angle": 0,
+            "content": "注意到 \\(\\{a_{n}\\}\\) 是一个任意的随机序列，因此要使得式（5.5.12）恒成立，除非满足条件",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.417,
+                0.334,
+                0.919,
+                0.352
+            ],
+            "angle": 0,
+            "content": "\\[\nh (m T) = 0, m \\neq 0 \\tag {5.5.13}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.061,
+                0.36,
+                0.934,
+                0.4
+            ],
+            "angle": 0,
+            "content": "这里需要注意的是， \\( h(t) \\)  可能是一个连续函数，上述条件只要求在特定的 t = mT， \\( m \\neq 0 \\)  时刻成立，此处 m 是整数。综上，一个没有码间串扰影响的系统应满足如下条件：",
+            "merge_prev": false
+        },
+        {
+            "type": "chart",
+            "bbox": [
+                0.065,
+                0.406,
+                0.522,
+                0.487
+            ],
+            "angle": 0,
+            "content": "| Time (t) | g_T(t) | h(t) |\n| --- | --- | --- |\n| -3T | 0 | 0 |\n| -2T | 0 | 0 |\n| -T | 0 | 0 |\n| O | 1 | 1 |\n| T | 0 | 0 |\n| 2T | 0 | 0 |\n| 3T | 0 | 0 |",
+            "sub_type": "line"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.156,
+                0.499,
+                0.429,
+                0.515
+            ],
+            "angle": 0,
+            "content": "图 5.5.1 码间串扰影响的系统特性"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.588,
+                0.407,
+                0.924,
+                0.439
+            ],
+            "angle": 0,
+            "content": "\\[\nh (k T) = \\left\\{ \\begin{array}{l l} 1, & k = 0 \\\\ 0, & k \\text {为非零整数} \\end{array} \\right. \\tag {5.5.14}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.534,
+                0.448,
+                0.934,
+                0.524
+            ],
+            "angle": 0,
+            "content": "没有码间串扰影响的系统的传输特性可以用图 5.5.1 形象地表示，图中  \\( g_{T}(t) \\)  是基带系统波形变换器发出的码元波形信号，经过信道和接收滤波器后，到达判决器前的码元波形信",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.062,
+                0.526,
+                0.932,
+                0.584
+            ],
+            "angle": 0,
+            "content": "号变为 \\(h(t)\\)，显然 \\(h(t)\\) 有失真且可能有很长的拖尾，但只要在整数倍码元周期的时刻满足式（5.5.13）的条件，就不会对其他的码元造成串扰的影响，因为这些整数倍码元周期的时刻就是其他码元的判决时刻。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.062,
+                0.592,
+                0.934,
+                0.629
+            ],
+            "angle": 0,
+            "content": "式（5.5.14）给出了无码间串扰影响的系统应满足的条件，据此可进一步导出要满足这一条件的系统特性。一般地，由系统冲激响应 \\(h(t)\\) 与其傅里叶变换 \\(H(\\omega)\\) 的关系，在 \\(t = kT\\) 时刻",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.298,
+                0.639,
+                0.92,
+                0.677
+            ],
+            "angle": 0,
+            "content": "\\[\nh (k T) = \\frac {1}{2 \\pi} \\int_ {- \\infty} ^ {\\infty} H (\\omega) \\mathrm{e} ^ {\\mathrm{j} \\omega k T} \\mathrm{d} \\omega = \\frac {1}{2 \\pi} \\sum_ {i = - \\infty} ^ {\\infty} \\int_ {(2 i - 1) \\pi / T} ^ {(2 i + 1) \\pi / T} H (\\omega) \\mathrm{e} ^ {\\mathrm{j} \\omega k T} \\mathrm{d} \\omega \\tag {5.5.15}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.24,
+                0.675,
+                0.667,
+                0.704
+            ],
+            "angle": 0,
+            "content": "\\[\n\\xrightarrow {\\text {令} \\omega^ {\\prime} = \\omega - 2 \\pi i / T} = \\frac {1}{2 \\pi} \\sum_ {i = - \\infty} ^ {\\infty} \\int_ {- \\pi / T} ^ {\\pi / T} H \\left(\\omega^ {\\prime} + 2 \\pi i / T\\right) \\mathrm{e} ^ {\\mathrm{j} \\omega^ {\\prime} k T} \\mathrm{e} ^ {\\mathrm{j} 2 \\pi k i} \\mathrm{d} \\omega^ {\\prime}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.063,
+                0.714,
+                0.466,
+                0.731
+            ],
+            "angle": 0,
+            "content": "式中的 \\(i\\) 和 \\(k\\) 为整数，因此 \\(\\mathrm{e}^{\\mathrm{j}2\\pi ki} = 1\\) ，上式变为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.324,
+                0.739,
+                0.92,
+                0.794
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} h (k T) = \\frac {1}{2 \\pi} \\sum_ {i = - \\infty} ^ {\\infty} \\int_ {- \\pi / T} ^ {\\pi / T} H \\left(\\omega + 2 \\pi i / T\\right) \\mathrm{e} ^ {\\mathrm{j} \\omega k T} \\mathrm{d} \\omega \\tag {5.5.16} \\\\ = \\frac {1}{2 \\pi / T} \\int_ {- \\pi / T} ^ {\\pi / T} \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) \\mathrm{e} ^ {\\mathrm{j} \\omega k T} \\mathrm{d} \\omega \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.064,
+                0.802,
+                0.285,
+                0.819
+            ],
+            "angle": 0,
+            "content": "观察上式积分式中的函数",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.411,
+                0.828,
+                0.92,
+                0.85
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi i / T\\right) \\tag {5.5.17}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.064,
+                0.858,
+                0.424,
+                0.875
+            ],
+            "angle": 0,
+            "content": "该式作为  \\( \\omega \\)  的函数，以  \\( \\omega + 2\\pi/T \\)  代入可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.065,
+                0.883,
+                0.922,
+                0.961
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H \\left(\\left(\\omega + \\left(\\omega + 2 \\pi / T\\right)\\right) + \\left(\\omega + 2 \\pi i / T\\right)\\right) = \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi (i + 1) / T\\right) \\\\ = \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi (i + 1) / T\\right) ^ {\\mathrm{令} i ^ {\\prime} = i + 1} = \\frac {1}{T} \\sum_ {i ^ {\\prime} = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi i ^ {\\prime} / T\\right) \\tag {5.5.18} \\\\ = \\frac {1}{T} \\sum_ {i ^ {\\prime} = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi i ^ {\\prime} / T\\right) = \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H \\left(\\omega + 2 \\pi i / T\\right) \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.124,
+                0.08,
+                0.177,
+                0.094
+            ],
+            "latex": "",
+            "score": 0.6722
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.415,
+                0.079,
+                0.581,
+                0.098
+            ],
+            "latex": "",
+            "score": 0.9462
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.516,
+                0.162,
+                0.58,
+                0.177
+            ],
+            "latex": "",
+            "score": 0.6716
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.106,
+                0.244,
+                0.274,
+                0.264
+            ],
+            "latex": "",
+            "score": 0.9432
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.127,
+                0.309,
+                0.16,
+                0.325
+            ],
+            "latex": "",
+            "score": 0.902
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.242,
+                0.362,
+                0.277,
+                0.378
+            ],
+            "latex": "",
+            "score": 0.5944
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.69,
+                0.362,
+                0.747,
+                0.376
+            ],
+            "latex": "",
+            "score": 0.6863
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.762,
+                0.363,
+                0.811,
+                0.376
+            ],
+            "latex": "",
+            "score": 0.7227
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.806,
+                0.469,
+                0.849,
+                0.484
+            ],
+            "latex": "",
+            "score": 0.8805
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.126,
+                0.528,
+                0.16,
+                0.543
+            ],
+            "latex": "",
+            "score": 0.6152
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.223,
+                0.527,
+                0.256,
+                0.543
+            ],
+            "latex": "",
+            "score": 0.5496
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.362,
+                0.613,
+                0.395,
+                0.627
+            ],
+            "latex": "",
+            "score": 0.5761
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.536,
+                0.612,
+                0.583,
+                0.627
+            ],
+            "latex": "",
+            "score": 0.5598
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.686,
+                0.612,
+                0.739,
+                0.626
+            ],
+            "latex": "",
+            "score": 0.6207
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.296,
+                0.714,
+                0.362,
+                0.729
+            ],
+            "latex": "",
+            "score": 0.9086
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.267,
+                0.859,
+                0.341,
+                0.873
+            ],
+            "latex": "",
+            "score": 0.7315
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.061,
+                0.077,
+                0.124,
+                0.097
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.182,
+                0.08,
+                0.413,
+                0.094
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.581,
+                0.075,
+                0.646,
+                0.097
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.068,
+                0.144,
+                0.927,
+                0.156
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.067,
+                0.162,
+                0.515,
+                0.176
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.581,
+                0.162,
+                0.926,
+                0.176
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.063,
+                0.182,
+                0.13,
+                0.2
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.061,
+                0.241,
+                0.105,
+                0.264
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.276,
+                0.244,
+                0.413,
+                0.261
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.064,
+                0.308,
+                0.127,
+                0.324
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.161,
+                0.308,
+                0.779,
+                0.324
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.066,
+                0.363,
+                0.232,
+                0.375
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.279,
+                0.363,
+                0.688,
+                0.375
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.813,
+                0.361,
+                0.933,
+                0.376
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.067,
+                0.384,
+                0.641,
+                0.399
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.582,
+                0.45,
+                0.93,
+                0.462
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.541,
+                0.467,
+                0.805,
+                0.481
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.853,
+                0.467,
+                0.932,
+                0.482
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.54,
+                0.49,
+                0.931,
+                0.503
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.541,
+                0.509,
+                0.93,
+                0.523
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.065,
+                0.526,
+                0.126,
+                0.542
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.16,
+                0.526,
+                0.223,
+                0.542
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.257,
+                0.526,
+                0.924,
+                0.542
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.068,
+                0.551,
+                0.93,
+                0.562
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.065,
+                0.569,
+                0.116,
+                0.584
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.108,
+                0.594,
+                0.931,
+                0.608
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.067,
+                0.613,
+                0.361,
+                0.626
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.395,
+                0.613,
+                0.535,
+                0.626
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.584,
+                0.612,
+                0.686,
+                0.626
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.739,
+                0.61,
+                0.785,
+                0.628
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.068,
+                0.715,
+                0.294,
+                0.731
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.362,
+                0.714,
+                0.463,
+                0.731
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.069,
+                0.804,
+                0.282,
+                0.817
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.068,
+                0.859,
+                0.265,
+                0.874
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.342,
+                0.857,
+                0.423,
+                0.876
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ],
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.685,
+                0.034,
+                0.879,
+                0.049
+            ],
+            "angle": 0,
+            "content": "第5章 数字基带传输系统"
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.891,
+                0.035,
+                0.92,
+                0.048
+            ],
+            "angle": 0,
+            "content": "187"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.064,
+                0.922,
+                0.126
+            ],
+            "angle": 0,
+            "content": "其中倒数第二个等式成立是因为在从 \\(-\\infty < i' < +\\infty\\) 求和累加的过程中, 等式两边将包含相同的项; 而最后一个等式成立是式中的符号由 \\(i'\\) 改变为 \\(i\\) 表示不会改变求和的结果。由式 (5.5.18) 可见 \\(\\frac{1}{T} \\sum_{i=-\\infty}^{\\infty} H(\\omega + 2\\pi i / T)\\) 是周期为 \\(2\\pi / T\\) 的函数。将该函数用傅里叶级数展开可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.321,
+                0.139,
+                0.903,
+                0.161
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) = \\sum_ {k = - \\infty} ^ {\\infty} C _ {k} \\mathrm{e} ^ {- \\mathrm{j} \\omega k T} \\tag {5.5.19}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.168,
+                0.299,
+                0.188
+            ],
+            "angle": 0,
+            "content": "其中傅里叶级数的系数 \\(C_k\\) 为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.324,
+                0.201,
+                0.903,
+                0.233
+            ],
+            "angle": 0,
+            "content": "\\[\nC _ {k} = \\frac {1}{2 \\pi / T} \\int_ {- \\frac {\\pi}{T}} ^ {+ \\frac {\\pi}{T}} \\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) \\mathrm{e} ^ {\\mathrm{j} \\omega k T} \\mathrm{d} \\omega \\tag {5.5.20}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.242,
+                0.37,
+                0.261
+            ],
+            "angle": 0,
+            "content": "比较式（5.5.20）与式（5.5.16）可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.439,
+                0.269,
+                0.903,
+                0.285
+            ],
+            "angle": 0,
+            "content": "\\[\nC _ {k} = h (k T) \\tag {5.5.21}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.294,
+                0.301,
+                0.312
+            ],
+            "angle": 0,
+            "content": "因此式（5.5.19）又可表示为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.329,
+                0.322,
+                0.903,
+                0.342
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) = \\sum_ {k = - \\infty} ^ {\\infty} h (k T) \\mathrm{e} ^ {- \\mathrm{j} \\omega k T} \\tag {5.5.22}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.349,
+                0.479,
+                0.368
+            ],
+            "angle": 0,
+            "content": "将式（5.5.14）无码间串扰的条件代入上式，可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.356,
+                0.379,
+                0.903,
+                0.401
+            ],
+            "angle": 0,
+            "content": "\\[\n\\frac {1}{T} \\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) = h (0) = 1 \\tag {5.5.23}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.41,
+                0.922,
+                0.52
+            ],
+            "angle": 0,
+            "content": "通常 \\(H(\\omega + 2\\pi i / T)\\) 是一个复函数, 式 (5.5.23) 表明, 对于无码间串扰的系统求和的结果, \\(\\sum_{i=-\\infty}^{\\infty} H(\\omega + 2\\pi i / T)\\) 的实部应是一个常数, 虚部应为零。又因为 \\(\\sum_{i=-\\infty}^{\\infty} H(\\omega + 2\\pi i / T)\\) 是一个周期函数, 在判断其是否满足条件时, 只需在一个周期内观察其是否满足条件即可。此外, 式 (5.5.23) 求和的结果是否等于 1 实际上并不重要, 关键是其结果必须是一个实的常数。综上, 得到无码间串扰基带系统的传递函数 \\(H(\\omega)\\) 应满足的条件为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.331,
+                0.534,
+                0.905,
+                0.556
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T) = K _ {\\mathrm{C}}, \\quad | \\omega | \\leqslant \\pi / T \\tag {5.5.24}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.563,
+                0.92,
+                0.604
+            ],
+            "angle": 0,
+            "content": "式中 \\(K_{\\mathrm{C}}\\) 是一个实常数。式（5.5.24）给出的判决条件称为奈奎斯特第一准则。当满足式（5.5.24）的条件时，因为没有码间串扰的影响，该条件也称抽样无失真条件。上式可以分实部和虚部分别表示为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.229,
+                0.618,
+                0.905,
+                0.642
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{Re} \\left(\\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T)\\right) = \\sum_ {i = - \\infty} ^ {\\infty} \\mathrm{Re} \\left(H (\\omega + 2 \\pi i / T)\\right) = K _ {\\mathrm{C}}, \\quad | \\omega | \\leqslant \\pi / T \\tag {5.5.25}\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.236,
+                0.655,
+                0.905,
+                0.679
+            ],
+            "angle": 0,
+            "content": "\\[\n\\mathrm{Im} \\left(\\sum_ {i = - \\infty} ^ {\\infty} H (\\omega + 2 \\pi i / T)\\right) = \\sum_ {i = - \\infty} ^ {\\infty} \\mathrm{Im} \\left(H (\\omega + 2 \\pi i / T)\\right) = 0, \\quad | \\omega | \\leqslant \\pi / T \\tag {5.5.26}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.053,
+                0.686,
+                0.922,
+                0.751
+            ],
+            "angle": 0,
+            "content": "图 5.5.2 给出了一个无码间串扰的基带传输系统  \\( H(\\omega) \\)  的示意图。其中图 5.5.2(a) 和 (b) 分别为  \\( \\mathrm{Re}(H(\\omega)) \\)  和  \\( \\mathrm{Im}(H(\\omega)) \\)  的特性曲线，图 5.5.2(c) 和 (d) 分别为式（5.5.25）和式（5.5.26）求和的结果，实部的累加和为一常数，而虚部的累加和为零。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.052,
+                0.757,
+                0.922,
+                0.835
+            ],
+            "angle": 0,
+            "content": "具有最窄频带的无码间串扰基带传输系统 在基带系统设计时，通常希望在满足传输速率等要求的情况下，使传输系统所需的带宽尽可能小。另外，没有码间串扰的系统对传输特性有特定的要求。因此人们自然会问，对于没有码间串扰的系统，可能获得的最窄带宽是多少？具有最窄带宽的无码间串扰系统应具有何种特性？观察具有如下特性的基带传输系统：",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.386,
+                0.846,
+                0.905,
+                0.885
+            ],
+            "angle": 0,
+            "content": "\\[\nH _ {\\mathrm{IL}} (\\omega) = \\left\\{ \\begin{array}{l l} 1, & | \\omega | \\leqslant \\pi / T \\\\ 0, & | \\omega | > \\pi / T \\end{array} \\right. \\tag {5.5.27}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.056,
+                0.896,
+                0.709,
+                0.918
+            ],
+            "angle": 0,
+            "content": "\\(H_{\\mathrm{IL}}(\\omega)\\) 和 \\(\\sum_{i = -\\infty}^{\\infty}H_{\\mathrm{IL}}(\\omega +2\\pi i / T)\\) 特性分别如图5.5.3(a)和(b)所示。由图显然可得",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.297,
+                0.933,
+                0.905,
+                0.955
+            ],
+            "angle": 0,
+            "content": "\\[\n\\sum_ {i = - \\infty} ^ {\\infty} H _ {\\mathrm{IL}} (\\omega + 2 \\pi i / T) = H _ {\\mathrm{IL}} (\\omega) = 1, \\quad | \\omega | \\leqslant \\pi / T \\tag {5.5.28}\n\\]"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.367,
+                0.067,
+                0.472,
+                0.081
+            ],
+            "latex": "",
+            "score": 0.9076
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.365,
+                0.086,
+                0.383,
+                0.101
+            ],
+            "latex": "",
+            "score": 0.5325
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.067,
+                0.107,
+                0.217,
+                0.126
+            ],
+            "latex": "",
+            "score": 0.9228
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.301,
+                0.107,
+                0.34,
+                0.122
+            ],
+            "latex": "",
+            "score": 0.4921
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.251,
+                0.171,
+                0.274,
+                0.187
+            ],
+            "latex": "",
+            "score": 0.8877
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.095,
+                0.414,
+                0.197,
+                0.429
+            ],
+            "latex": "",
+            "score": 0.8158
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.421,
+                0.437,
+                0.569,
+                0.457
+            ],
+            "latex": "",
+            "score": 0.9433
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.769,
+                0.413,
+                0.917,
+                0.432
+            ],
+            "latex": "",
+            "score": 0.9423
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.81,
+                0.482,
+                0.858,
+                0.498
+            ],
+            "latex": "",
+            "score": 0.5603
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.096,
+                0.567,
+                0.122,
+                0.583
+            ],
+            "latex": "",
+            "score": 0.8984
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.056,
+                0.71,
+                0.144,
+                0.728
+            ],
+            "latex": "",
+            "score": 0.7346
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.17,
+                0.71,
+                0.256,
+                0.728
+            ],
+            "latex": "",
+            "score": 0.5319
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.528,
+                0.689,
+                0.577,
+                0.705
+            ],
+            "latex": "",
+            "score": 0.4967
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.059,
+                0.899,
+                0.118,
+                0.916
+            ],
+            "latex": "",
+            "score": 0.9052
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.143,
+                0.898,
+                0.3,
+                0.917
+            ],
+            "latex": "",
+            "score": 0.9419
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.054,
+                0.068,
+                0.365,
+                0.08
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.474,
+                0.067,
+                0.919,
+                0.081
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.053,
+                0.087,
+                0.364,
+                0.101
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.384,
+                0.087,
+                0.919,
+                0.101
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.053,
+                0.109,
+                0.067,
+                0.127
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.221,
+                0.109,
+                0.3,
+                0.121
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.341,
+                0.107,
+                0.693,
+                0.121
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.053,
+                0.169,
+                0.251,
+                0.187
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.274,
+                0.169,
+                0.299,
+                0.187
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.054,
+                0.243,
+                0.368,
+                0.26
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.055,
+                0.297,
+                0.299,
+                0.311
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.055,
+                0.352,
+                0.474,
+                0.367
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.053,
+                0.412,
+                0.095,
+                0.429
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.2,
+                0.415,
+                0.765,
+                0.427
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.056,
+                0.44,
+                0.419,
+                0.452
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.572,
+                0.44,
+                0.918,
+                0.452
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.056,
+                0.463,
+                0.918,
+                0.475
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.056,
+                0.483,
+                0.809,
+                0.495
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.858,
+                0.482,
+                0.921,
+                0.497
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.055,
+                0.505,
+                0.135,
+                0.52
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.055,
+                0.566,
+                0.096,
+                0.581
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.122,
+                0.566,
+                0.918,
+                0.581
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.589,
+                0.805,
+                0.601
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.097,
+                0.688,
+                0.528,
+                0.704
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.578,
+                0.688,
+                0.92,
+                0.704
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.144,
+                0.71,
+                0.169,
+                0.727
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.259,
+                0.711,
+                0.909,
+                0.726
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.057,
+                0.735,
+                0.456,
+                0.75
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.097,
+                0.76,
+                0.921,
+                0.773
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.059,
+                0.781,
+                0.911,
+                0.792
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.059,
+                0.8,
+                0.919,
+                0.811
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.058,
+                0.819,
+                0.591,
+                0.832
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.118,
+                0.897,
+                0.142,
+                0.916
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.304,
+                0.899,
+                0.703,
+                0.913
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

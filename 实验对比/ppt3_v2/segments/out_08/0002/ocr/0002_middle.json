@@ -1,0 +1,723 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9124,
+                    "bbox": [
+                        60,
+                        10,
+                        392,
+                        30
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                8,
+                                392,
+                                31
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        9,
+                                        160,
+                                        30
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】计算信号",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        161,
+                                        12,
+                                        189,
+                                        29
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } ( t )",
+                                    "score": 0.8548
+                                },
+                                {
+                                    "bbox": [
+                                        189,
+                                        8,
+                                        206,
+                                        31
+                                    ],
+                                    "type": "text",
+                                    "content": "与",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        206,
+                                        11,
+                                        236,
+                                        28
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\widetilde { x } _ { 2 } ( t )",
+                                    "score": 0.91
+                                },
+                                {
+                                    "bbox": [
+                                        236,
+                                        10,
+                                        392,
+                                        30
+                                    ],
+                                    "type": "text",
+                                    "content": "当T=2和T=1时的卷积。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        70,
+                        49,
+                        152,
+                        96
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8198,
+                            "bbox": [
+                                70,
+                                49,
+                                152,
+                                96
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        49,
+                                        152,
+                                        96
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                49,
+                                                152,
+                                                96
+                                            ],
+                                            "type": "image",
+                                            "image_path": "7ed863326d4b5bf5b1ee320ce31c1a6e8e9e5f4a3610ea372c1d79cc9264dbf0.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.7176,
+                            "bbox": [
+                                86,
+                                98,
+                                124,
+                                111
+                            ],
+                            "index": 3,
+                            "type": "image_caption",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        85,
+                                        96,
+                                        125,
+                                        113
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                85,
+                                                96,
+                                                125,
+                                                113
+                                            ],
+                                            "type": "text",
+                                            "content": "三角波",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.8198
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        203,
+                        49,
+                        353,
+                        97
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8299,
+                            "bbox": [
+                                203,
+                                49,
+                                353,
+                                97
+                            ],
+                            "index": 4,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        203,
+                                        49,
+                                        353,
+                                        97
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                203,
+                                                49,
+                                                353,
+                                                97
+                                            ],
+                                            "type": "image",
+                                            "image_path": "ae0218744023f118482515e32b39b123e254af61f50c3eb668cac8068415157d.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.6402,
+                            "bbox": [
+                                235,
+                                98,
+                                319,
+                                113
+                            ],
+                            "index": 5,
+                            "type": "image_caption",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        235,
+                                        97,
+                                        320,
+                                        113
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                235,
+                                                97,
+                                                320,
+                                                113
+                                            ],
+                                            "type": "text",
+                                            "content": "周期冲激串信号",
+                                            "score": 0.997
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "score": 0.8299
+                },
+                {
+                    "score": 0.9304,
+                    "bbox": [
+                        26,
+                        116,
+                        333,
+                        133
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                25,
+                                115,
+                                331,
+                                134
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        25,
+                                        115,
+                                        123,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "解：周期冲激串",
+                                    "score": 0.979
+                                },
+                                {
+                                    "bbox": [
+                                        123,
+                                        117,
+                                        331,
+                                        133
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\tilde { x } _ { 2 } ( t ) = \\cdots + \\delta ( t + 1 ) + \\delta ( t ) + \\delta ( t - 1 ) + \\cdots",
+                                    "score": 0.9262
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        101,
+                        136,
+                        421,
+                        246
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.5727,
+                            "bbox": [
+                                101,
+                                136,
+                                421,
+                                246
+                            ],
+                            "index": 7,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        101,
+                                        136,
+                                        421,
+                                        246
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                101,
+                                                136,
+                                                421,
+                                                246
+                                            ],
+                                            "type": "image",
+                                            "image_path": "1f8c9ac3c8616e64726f02760347b08642e7b3b5e8d5cb526fa872b6e085cfef.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "score": 0.5727
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                464,
+                257
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.5168,
+                    "bbox": [
+                        3,
+                        243,
+                        84,
+                        257
+                    ],
+                    "index": 8,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                2,
+                                242,
+                                84,
+                                258
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        2,
+                                        242,
+                                        84,
+                                        258
+                                    ],
+                                    "type": "text",
+                                    "content": "④②②④②…",
+                                    "score": 0.691
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9124,
+                    "bbox": [
+                        60,
+                        10,
+                        392,
+                        30
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                8,
+                                392,
+                                31
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        9,
+                                        160,
+                                        30
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】计算信号",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        161,
+                                        12,
+                                        189,
+                                        29
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } ( t )",
+                                    "score": 0.8548
+                                },
+                                {
+                                    "bbox": [
+                                        189,
+                                        8,
+                                        206,
+                                        31
+                                    ],
+                                    "type": "text",
+                                    "content": "与",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        206,
+                                        11,
+                                        236,
+                                        28
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\widetilde { x } _ { 2 } ( t )",
+                                    "score": 0.91
+                                },
+                                {
+                                    "bbox": [
+                                        236,
+                                        10,
+                                        392,
+                                        30
+                                    ],
+                                    "type": "text",
+                                    "content": "当T=2和T=1时的卷积。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        59,
+                        8,
+                        392,
+                        31
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        70,
+                        49,
+                        152,
+                        96
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8198,
+                            "bbox": [
+                                70,
+                                49,
+                                152,
+                                96
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        49,
+                                        152,
+                                        96
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                49,
+                                                152,
+                                                96
+                                            ],
+                                            "type": "image",
+                                            "image_path": "7ed863326d4b5bf5b1ee320ce31c1a6e8e9e5f4a3610ea372c1d79cc9264dbf0.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.7176,
+                            "bbox": [
+                                86,
+                                98,
+                                124,
+                                111
+                            ],
+                            "index": 3,
+                            "type": "image_caption",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        85,
+                                        96,
+                                        125,
+                                        113
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                85,
+                                                96,
+                                                125,
+                                                113
+                                            ],
+                                            "type": "text",
+                                            "content": "三角波",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.8198
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        203,
+                        49,
+                        353,
+                        97
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8299,
+                            "bbox": [
+                                203,
+                                49,
+                                353,
+                                97
+                            ],
+                            "index": 4,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        203,
+                                        49,
+                                        353,
+                                        97
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                203,
+                                                49,
+                                                353,
+                                                97
+                                            ],
+                                            "type": "image",
+                                            "image_path": "ae0218744023f118482515e32b39b123e254af61f50c3eb668cac8068415157d.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.6402,
+                            "bbox": [
+                                235,
+                                98,
+                                319,
+                                113
+                            ],
+                            "index": 5,
+                            "type": "image_caption",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        235,
+                                        97,
+                                        320,
+                                        113
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                235,
+                                                97,
+                                                320,
+                                                113
+                                            ],
+                                            "type": "text",
+                                            "content": "周期冲激串信号",
+                                            "score": 0.997
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "score": 0.8299
+                },
+                {
+                    "score": 0.9304,
+                    "bbox": [
+                        26,
+                        116,
+                        333,
+                        133
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                25,
+                                115,
+                                331,
+                                134
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        25,
+                                        115,
+                                        123,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "解：周期冲激串",
+                                    "score": 0.979
+                                },
+                                {
+                                    "bbox": [
+                                        123,
+                                        117,
+                                        331,
+                                        133
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\tilde { x } _ { 2 } ( t ) = \\cdots + \\delta ( t + 1 ) + \\delta ( t ) + \\delta ( t - 1 ) + \\cdots",
+                                    "score": 0.9262
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        25,
+                        115,
+                        331,
+                        134
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        101,
+                        136,
+                        421,
+                        246
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.5727,
+                            "bbox": [
+                                101,
+                                136,
+                                421,
+                                246
+                            ],
+                            "index": 7,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        101,
+                                        136,
+                                        421,
+                                        246
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                101,
+                                                136,
+                                                421,
+                                                246
+                                            ],
+                                            "type": "image",
+                                            "image_path": "1f8c9ac3c8616e64726f02760347b08642e7b3b5e8d5cb526fa872b6e085cfef.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "score": 0.5727
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

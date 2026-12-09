@@ -1,0 +1,275 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8712,
+                "bbox": [
+                    184,
+                    24,
+                    746,
+                    60
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.882,
+                "bbox": [
+                    262,
+                    62,
+                    676,
+                    94
+                ],
+                "index": 2,
+                "latex": "y \" ( t ) + 6 y \" ( t ) + 8 y ( t ) = x ( t ) , t > 0"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8632,
+                "bbox": [
+                    219,
+                    100,
+                    828,
+                    138
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8977,
+                "bbox": [
+                    343,
+                    101,
+                    549,
+                    135
+                ],
+                "index": 4,
+                "latex": "\\scriptstyle \\gamma ( 0 ^ { - } ) = 1 , \\gamma ^ { \\prime } ( 0 ^ { - } ) = 2"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9331,
+                "bbox": [
+                    752,
+                    104,
+                    819,
+                    137
+                ],
+                "index": 5,
+                "latex": "y _ { \\mathrm { \\Omega / i } } \\left( t \\right)"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8247,
+                "bbox": [
+                    90,
+                    168,
+                    302,
+                    205
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.7188,
+                "bbox": [
+                    346,
+                    169,
+                    495,
+                    201
+                ],
+                "index": 7,
+                "latex": "s ^ { 2 } + 6 s + 8 = 0"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8704,
+                "bbox": [
+                    145,
+                    210,
+                    269,
+                    247
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8484,
+                "bbox": [
+                    341,
+                    212,
+                    543,
+                    248
+                ],
+                "index": 9,
+                "latex": "s _ { 1 } = - 2 , s _ { 2 } = - 4"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8449,
+                "bbox": [
+                    657,
+                    208,
+                    791,
+                    239
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8905,
+                "bbox": [
+                    334,
+                    259,
+                    583,
+                    300
+                ],
+                "index": 11,
+                "latex": "y _ { \\gamma _ { \\mathrm { i } } } ( t ) = K _ { 1 } \\mathrm { e } ^ { - 2 t } + K _ { 2 } \\mathrm { e } ^ { - 4 t }"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8125,
+                "bbox": [
+                    150,
+                    320,
+                    455,
+                    364
+                ],
+                "index": 12,
+                "latex": "y ( 0 ^ { - } ) { = } y _ { \\mathrm { z i } } ( 0 ^ { - } ) { = } K _ { 1 } { + } K _ { 2 } { = } 1 ;"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8494,
+                "bbox": [
+                    151,
+                    373,
+                    528,
+                    411
+                ],
+                "index": 13,
+                "latex": "y ^ { \\prime } ( 0 ^ { - } ) { = } y ^ { \\prime } { _ { z \\mathrm { i } } ( 0 ^ { - } ) } = - 2 K _ { 1 } { - } 4 K _ { 2 } { = } 2"
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.6406,
+                "bbox": [
+                    66,
+                    464,
+                    220,
+                    493
+                ],
+                "index": 14
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    184,
+                    23,
+                    745,
+                    59
+                ],
+                "score": 1.0,
+                "text": "【例】已知描述某连续LTI系统的微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    216,
+                    97,
+                    342,
+                    139
+                ],
+                "score": 1.0,
+                "text": "初始状态"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    550,
+                    100,
+                    751,
+                    137
+                ],
+                "score": 1.0,
+                "text": "，求零输入响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    821,
+                    123,
+                    829,
+                    136
+                ],
+                "score": 0.574,
+                "text": "U"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    89,
+                    165,
+                    302,
+                    206
+                ],
+                "score": 0.991,
+                "text": "解：特征方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    142,
+                    205,
+                    271,
+                    250
+                ],
+                "score": 1.0,
+                "text": "特征根为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    655,
+                    205,
+                    792,
+                    241
+                ],
+                "score": 0.98,
+                "text": "(两不等实根)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    65,
+                    464,
+                    219,
+                    493
+                ],
+                "score": 0.686,
+                "text": "②②②⑥②"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

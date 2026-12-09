@@ -1,0 +1,311 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.7105,
+                    "bbox": [
+                        71,
+                        7,
+                        286,
+                        20
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                71,
+                                7,
+                                285,
+                                20
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        7,
+                                        285,
+                                        20
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】利用M点的滑动平均系统滤除信号噪声。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "chart",
+                    "bbox": [
+                        64,
+                        34,
+                        294,
+                        99
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9439,
+                            "bbox": [
+                                64,
+                                34,
+                                294,
+                                99
+                            ],
+                            "index": 2,
+                            "type": "chart_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        64,
+                                        34,
+                                        294,
+                                        99
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                64,
+                                                34,
+                                                294,
+                                                99
+                                            ],
+                                            "type": "chart",
+                                            "image_path": "69e1d7f31bc7b6958d61d1f51a7efb13e85a7d078feb44c7dfb36eac3011bbc2.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9439
+                },
+                {
+                    "type": "chart",
+                    "bbox": [
+                        64,
+                        106,
+                        294,
+                        176
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9108,
+                            "bbox": [
+                                64,
+                                106,
+                                294,
+                                176
+                            ],
+                            "index": 3,
+                            "type": "chart_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        64,
+                                        106,
+                                        294,
+                                        176
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                64,
+                                                106,
+                                                294,
+                                                176
+                                            ],
+                                            "type": "chart",
+                                            "image_path": "6f73475835c29d8352398e335a463886ef9637cfc3adc16a4b930d2a6d7469b5.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.9108
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.6479,
+                    "bbox": [
+                        23,
+                        167,
+                        78,
+                        177
+                    ],
+                    "index": 4,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                167,
+                                79,
+                                177
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        167,
+                                        79,
+                                        177
+                                    ],
+                                    "type": "text",
+                                    "content": "④②②⑥②",
+                                    "score": 0.602
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.7105,
+                    "bbox": [
+                        71,
+                        7,
+                        286,
+                        20
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                71,
+                                7,
+                                285,
+                                20
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        7,
+                                        285,
+                                        20
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】利用M点的滑动平均系统滤除信号噪声。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        71,
+                        7,
+                        285,
+                        20
+                    ]
+                },
+                {
+                    "type": "chart",
+                    "bbox": [
+                        64,
+                        34,
+                        294,
+                        99
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9439,
+                            "bbox": [
+                                64,
+                                34,
+                                294,
+                                99
+                            ],
+                            "index": 2,
+                            "type": "chart_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        64,
+                                        34,
+                                        294,
+                                        99
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                64,
+                                                34,
+                                                294,
+                                                99
+                                            ],
+                                            "type": "chart",
+                                            "image_path": "69e1d7f31bc7b6958d61d1f51a7efb13e85a7d078feb44c7dfb36eac3011bbc2.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9439
+                },
+                {
+                    "type": "chart",
+                    "bbox": [
+                        64,
+                        106,
+                        294,
+                        176
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9108,
+                            "bbox": [
+                                64,
+                                106,
+                                294,
+                                176
+                            ],
+                            "index": 3,
+                            "type": "chart_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        64,
+                                        106,
+                                        294,
+                                        176
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                64,
+                                                106,
+                                                294,
+                                                176
+                                            ],
+                                            "type": "chart",
+                                            "image_path": "6f73475835c29d8352398e335a463886ef9637cfc3adc16a4b930d2a6d7469b5.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.9108
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

@@ -1,0 +1,81 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "连续LTI系统的零输入响应"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                296,
+                45,
+                700,
+                124
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "求解过程"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                387,
+                242,
+                512,
+                316
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1. 求出微分方程对应的特征根"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2. 根据特征根确定零输入响应的形式"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "3. 代入系统的初始状态，解出待定系数"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                193,
+                395,
+                698,
+                813
+            ]
+        }
+    ]
+]

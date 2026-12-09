@@ -1,0 +1,93 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "连续LTI系统响应的时域分析"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                282,
+                45,
+                714,
+                124
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/0d66c10a81d0d1fa70f3b059b6d217864c36fa099e0a84a0267d218525144ebe.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "sub_type": "flowchart",
+            "bbox": [
+                146,
+                299,
+                803,
+                491
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "\\spadesuit"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 基于求解线性常系数微分方程的方法"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "\\spadesuit"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 基于零输入响应与零状态响应的方法"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "equation_inline",
+                                "content": "\\diamond"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 连续LTI系统的时域特性—冲激响应"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                229,
+                621,
+                734,
+                926
+            ]
+        }
+    ]
+]

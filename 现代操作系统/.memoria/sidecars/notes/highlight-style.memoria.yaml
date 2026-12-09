@@ -1,0 +1,53 @@
+schema_version: 1
+file: notes/highlight-style.md
+knowledge_points:
+- id: highlight-palette
+  name: 高亮配色约定（本库）
+  range:
+    start:
+      snippet: '# 高亮配色约定（本库）'
+      line_hint: 1
+    end:
+      snippet: '- 不要把字样式命令嵌套起来（`]]` 按行内第一个收尾会截断）；要叠加粗体请用 Markdown 的 `**粗体**`。'
+      line_hint: 26
+  tags:
+  - 本库规范
+  - 排版
+  - 高亮
+links:
+- anchor_text: stack-replacement-algorithm
+  occurrence: 0
+  targets:
+  - stack-replacement-algorithm
+  edge_type: reference
+  instances:
+  - line: 19
+    wrapped: true
+  source_id: highlight-palette
+- anchor_text: belady-anomaly
+  occurrence: 0
+  targets:
+  - belady-anomaly
+  edge_type: reference
+  instances:
+  - line: 19
+    wrapped: true
+  source_id: highlight-palette
+- anchor_text: local-global-allocation-policy
+  occurrence: 0
+  targets:
+  - local-global-allocation-policy
+  edge_type: reference
+  instances:
+  - line: 20
+    wrapped: true
+  source_id: highlight-palette
+- anchor_text: page-size-tradeoff
+  occurrence: 0
+  targets:
+  - page-size-tradeoff
+  edge_type: reference
+  instances:
+  - line: 20
+    wrapped: true
+  source_id: highlight-palette

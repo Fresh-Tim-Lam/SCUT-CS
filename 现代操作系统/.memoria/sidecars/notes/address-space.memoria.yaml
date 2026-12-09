@@ -1,0 +1,102 @@
+schema_version: 1
+file: notes/address-space.md
+knowledge_points:
+- id: split-id-space-abandoned
+  name: 分离 I/D 空间：为什么现在不用了
+  range:
+    start:
+      snippet: '## 分离 I/D 空间：为什么现在不用了'
+      line_hint: 5
+    end:
+      snippet: 所以准确的说法不是「分离 I/D 不好」，而是[[\h:#DFF0D8:#1E5B2A|它被拆成了两半：地址空间那一半合并了，cache
+        那一半留了下来]]。留
+      line_hint: 87
+  tags:
+  - 地址空间
+  - 分离I/D
+  - 设计权衡
+  - 历史
+- id: id-separation-modern-survivals
+  name: 现代系统里的逻辑分离延伸形式
+  range:
+    start:
+      snippet: '### 6. 现代系统里的逻辑分离延伸形式'
+      line_hint: 89
+    end:
+      snippet: <!-- ⚠ 来源待核实：表中「ELF 的 .text / .data 分离」一行、以及 iTLB/dTLB 与 I/D-Cache
+        的哈佛式区分，均为智能体补
+      line_hint: 114
+  tags:
+  - 地址空间
+  - 分离I/D
+  - 段式管理
+  - TLB
+  - Cache
+  - 延伸形式
+links:
+- anchor_text: 内存映射文件
+  occurrence: 0
+  targets:
+  - memory-mapped-file
+  edge_type: reference
+  target_edges:
+    memory-mapped-file:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 26
+    wrapped: true
+  excluded: []
+  pool:
+  - memory-mapped-file
+- anchor_text: 段式管理里代码段与数据段
+  occurrence: 0
+  targets:
+  - segmentation
+  edge_type: reference
+  target_edges:
+    segmentation:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 104
+    wrapped: true
+  excluded: []
+  pool:
+  - segmentation
+- anchor_text: split-id-space
+  occurrence: 0
+  targets:
+  - split-id-space
+  edge_type: reference
+  instances:
+  - line: 9
+    wrapped: true
+  source_id: split-id-space-abandoned
+- anchor_text: shared-pages
+  occurrence: 0
+  targets:
+  - shared-pages
+  edge_type: reference
+  instances:
+  - line: 58
+    wrapped: true
+  source_id: split-id-space-abandoned
+- anchor_text: local-global-allocation-policy
+  occurrence: 0
+  targets:
+  - local-global-allocation-policy
+  edge_type: reference
+  instances:
+  - line: 72
+    wrapped: true
+  source_id: split-id-space-abandoned
+- anchor_text: split-id-space-abandoned
+  occurrence: 0
+  targets:
+  - split-id-space-abandoned
+  edge_type: reference
+  instances:
+  - line: 112
+    wrapped: true
+  source_id: id-separation-modern-survivals

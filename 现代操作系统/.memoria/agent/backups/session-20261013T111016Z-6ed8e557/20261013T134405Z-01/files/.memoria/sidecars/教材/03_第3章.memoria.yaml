@@ -1,0 +1,393 @@
+schema_version: 1
+file: 教材/03_第3章.md
+knowledge_points:
+- id: paging
+  name: 3.3.1 分页
+  range:
+    start:
+      snippet: '## 3.3.1 分页'
+      line_hint: 214
+    end:
+      snippet: 是1，则将在页表中查到的页框号复制到输出寄存器的高3位中，再加上输入虚拟地址中的低12位偏移量。如此就构成了15位的物理地址。输出寄存器的内容随即被作为物理地址
+      line_hint: 290
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 分页
+  - MMU
+  - 页框
+  - 缺页中断
+- id: page-table
+  name: 3.3.2 页表
+  range:
+    start:
+      snippet: '## 3.3.2 页表'
+      line_hint: 292
+    end:
+      snippet: 在深入到更多应用实现问题之前，值得再次强调的是：虚拟内存本质上是用来创造一个新的抽象概念——地址空间，这个概念是对物理内存的抽象，类似于进程是对物理处理器（CP
+      line_hint: 323
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 页表
+  - 页表项
+  - 保护位
+  - 脏位
+- id: tlb-paging-acceleration
+  name: 3.3.3 加速分页过程
+  range:
+    start:
+      snippet: '## 3.3.3 加速分页过程'
+      line_hint: 325
+    end:
+      snippet: 实际中遇到的情况可能会更加复杂，未命中的情况可能既不是软失效也不是硬失效。一些未命中相比其他未命中会更“软”（或更“硬”）。举例来说，假设页表遍历没有在进程的页
+      line_hint: 385
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - TLB
+  - 快表
+  - 软件TLB管理
+  - 页表遍历
+- id: page-replacement-algorithms
+  name: 3.4 页面置换算法
+  range:
+    start:
+      snippet: '## 3.4 页面置换算法'
+      line_hint: 433
+    end:
+      snippet: LRU和老化算法的第二个区别是老化算法的计数器只有有限位数（本例中是8位），这就限制了其对以往页面的记录。如果两个页面的计数器都是0，我们只能在两个页面中随机选
+      line_hint: 541
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 页面置换
+  - LRU
+  - FIFO
+  - 时钟算法
+  - 老化算法
+  - OPT
+- id: working-set-page-replacement
+  name: 3.4.8 工作集页面置换算法
+  range:
+    start:
+      snippet: '## 3.4.8 工作集页面置换算法'
+      line_hint: 543
+    end:
+      snippet: 然而，如果R是0同时生存时间小于或等于 $\tau$ ，则该页面仍然在工作集中。这样就要把该页面临时保留下来，但是要记录生存时间最长（“上次使用时间”的最小值）
+      line_hint: 587
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 工作集
+  - 请求调页
+  - 预先调页
+  - 颠簸
+- id: wsclock-page-replacement
+  name: 3.4.9 工作集时钟页面置换算法
+  range:
+    start:
+      snippet: '## 3.4.9 工作集时钟页面置换算法'
+      line_hint: 589
+    end:
+      snippet: 对于第二种情况，所有的页面都在工作集中，否则将至少调度了一个写操作。由于缺乏额外的信息，一个简单的方法就是随便置换一个干净的页面来使用，扫描中需要记录干净页面的
+      line_hint: 611
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - WSClock
+  - 工作集
+  - 时钟算法
+- id: local-global-allocation-policy
+  name: 3.5.1 局部分配策略与全局分配策略
+  range:
+    start:
+      snippet: '## 3.5.1 局部分配策略与全局分配策略'
+      line_hint: 650
+    end:
+      snippet: 另一方面，对于其他的页面置换算法，只有采用局部策略才有意义。特别是工作集和WSClock算法是针对某些特定进程的而且必须应用在这些进程的上下文中。实际上没有针对
+      line_hint: 684
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 页框分配
+  - 分配策略
+- id: page-size-tradeoff
+  name: 3.5.3 页面大小
+  range:
+    start:
+      snippet: '## 3.5.3 页面大小'
+      line_hint: 696
+    end:
+      snippet: 对于s = 1MB和每个页表项e = 8B，[[\h:#DFF0D8:#1E5B2A|最优页面大小是4KB]]。商用计算机使用的页面大小一般在512B到64KB
+      line_hint: 728
+  tags:
+  - 虚拟内存
+  - 分页
+  - 页面大小
+  - 内部碎片
+  - 开销权衡
+- id: split-id-space
+  name: 3.5.4 分离的指令空间和数据空间
+  range:
+    start:
+      snippet: '## 3.5.4 分离的指令空间和数据空间'
+      line_hint: 730
+    end:
+      snippet: 尽管现在的地址空间已经很大，但其大小曾是一个很严重的问题。即便是在今天[[\h:#D6E9F8:#0B4A6F|把地址空间划分成I和D层]]也很常见。[[现在的
+      line_hint: 741
+  tags:
+  - 虚拟内存
+  - 地址空间
+  - I空间
+  - D空间
+  - PDP-11
+- id: shared-pages
+  name: 3.5.5 共享页面
+  range:
+    start:
+      snippet: '## 3.5.5 共享页面'
+      line_hint: 743
+    end:
+      snippet: 只要这两个进程都仅仅是读数据，而不做更改，这种情况就可以保持下去。但只要有一个进程更新了一点数据，就会触发只读保护，并引发操作系统陷阱。然后会生成一个该页的副本
+      line_hint: 773
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 共享页面
+  - 写时复制
+  - fork
+  - 共享库
+- id: memory-mapped-file
+  name: 3.5.7 内存映射文件
+  range:
+    start:
+      snippet: '## 3.5.7 内存映射文件'
+      line_hint: 811
+    end:
+      snippet: 如果两个或两个以上的进程同时映射了同一个文件，它们就可以通过共享内存来通信。一个进程在共享内存上完成了写操作，此刻当另一个进程在映射到这个文件的虚拟地址空间上执
+      line_hint: 817
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 内存映射文件
+  - mmap
+  - 共享内存
+  - 共享库
+links:
+- anchor_text: 有一大类页面置换算法（包括LRU在内），缺页中断率都会随着分配的页面的增加而降低
+  occurrence: 0
+  targets:
+  - stack-replacement-algorithm
+  edge_type: reference
+  target_edges:
+    stack-replacement-algorithm:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 671
+    wrapped: true
+  excluded: []
+  pool:
+  - stack-replacement-algorithm
+- anchor_text: 现在的地址空间经常被划分到一级缓存里
+  occurrence: 0
+  targets:
+  - split-id-space-abandoned
+  edge_type: reference
+  target_edges:
+    split-id-space-abandoned:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 741
+    wrapped: true
+  excluded: []
+  pool:
+  - split-id-space-abandoned
+- anchor_text: 如果系统支持分离的I空间和D空间
+  occurrence: 0
+  targets:
+  - split-id-space
+  edge_type: reference
+  target_edges:
+    split-id-space:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 749
+    wrapped: true
+  excluded: []
+  pool:
+  - split-id-space
+- anchor_text: 共享库
+  occurrence: 0
+  targets:
+  - shared-pages
+  edge_type: reference
+  target_edges:
+    shared-pages:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 813
+    wrapped: true
+  excluded: []
+  pool:
+  - shared-pages
+- anchor_text: 一个较大的页面好于用一堆较小的页面
+  occurrence: 0
+  targets:
+  - page-size-tradeoff
+  edge_type: reference
+  target_edges:
+    page-size-tradeoff:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 251
+    wrapped: true
+  excluded: []
+  pool:
+  - page-size-tradeoff
+- anchor_text: 可用页号作为页表（page table）的索引
+  occurrence: 0
+  targets:
+  - page-table
+  edge_type: reference
+  target_edges:
+    page-table:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 283
+    wrapped: true
+  excluded: []
+  pool:
+  - page-table
+- anchor_text: 不同的划分对应不同的页面大小
+  occurrence: 0
+  targets:
+  - page-size-tradeoff
+  edge_type: reference
+  target_edges:
+    page-size-tradeoff:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 294
+    wrapped: true
+  excluded: []
+  pool:
+  - page-size-tradeoff
+- anchor_text: 大多数程序总是对少量的页面进行多次的访问
+  occurrence: 0
+  targets:
+  - working-set-page-replacement
+  edge_type: reference
+  target_edges:
+    working-set-page-replacement:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 344
+    wrapped: true
+  excluded: []
+  pool:
+  - working-set-page-replacement
+- anchor_text: 在3.5.1节我们会继续讨论这一点
+  occurrence: 0
+  targets:
+  - local-global-allocation-policy
+  edge_type: reference
+  target_edges:
+    local-global-allocation-policy:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 443
+    wrapped: true
+  excluded: []
+  pool:
+  - local-global-allocation-policy
+- anchor_text: 页面置换算法
+  occurrence: 0
+  targets:
+  - page-replacement-algorithms
+  edge_type: reference
+  target_edges:
+    page-replacement-algorithms:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 568
+    wrapped: true
+  excluded: []
+  pool:
+  - page-replacement-algorithms
+- anchor_text: 时钟算法
+  occurrence: 0
+  targets:
+  - page-replacement-algorithms
+  edge_type: reference
+  target_edges:
+    page-replacement-algorithms:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 591
+    wrapped: true
+  excluded: []
+  pool:
+  - page-replacement-algorithms
+- anchor_text: 当工作集的大小随进程运行时间发生变化时这种现象更加明显
+  occurrence: 0
+  targets:
+  - working-set-page-replacement
+  edge_type: reference
+  target_edges:
+    working-set-page-replacement:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 663
+    wrapped: true
+  excluded: []
+  pool:
+  - working-set-page-replacement
+- anchor_text: 页表
+  occurrence: 0
+  targets:
+  - page-table
+  edge_type: reference
+  target_edges:
+    page-table:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 704
+    wrapped: true
+  excluded: []
+  pool:
+  - page-table
+- anchor_text: 小页面能够更充分地利用TLB空间
+  occurrence: 0
+  targets:
+  - tlb-paging-acceleration
+  edge_type: reference
+  target_edges:
+    tlb-paging-acceleration:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 706
+    wrapped: true
+  excluded: []
+  pool:
+  - tlb-paging-acceleration
+edges:
+- type: reference
+  source_id: page-size-tradeoff
+  targets:
+  - local-global-allocation-policy
+  relevance: 0.7

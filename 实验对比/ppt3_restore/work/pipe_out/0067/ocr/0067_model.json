@@ -1,0 +1,191 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9439,
+                "bbox": [
+                    138,
+                    31,
+                    1234,
+                    84
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8429,
+                "bbox": [
+                    547,
+                    34,
+                    807,
+                    80
+                ],
+                "index": 2,
+                "latex": "{ \\mathrm { u } } ( t ) ^ { * } { \\mathrm { u } } ( t ) { = } r ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8946,
+                "bbox": [
+                    946,
+                    34,
+                    1213,
+                    81
+                ],
+                "index": 3,
+                "latex": "\\nu ( t ) = x ( t ) \\ast h ( t )"
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9673,
+                "bbox": [
+                    121,
+                    163,
+                    342,
+                    350
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9701,
+                "bbox": [
+                    459,
+                    160,
+                    731,
+                    348
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8005,
+                "bbox": [
+                    139,
+                    429,
+                    1070,
+                    478
+                ],
+                "index": 6,
+                "latex": "y ( t ) = x ( t ) ^ { * } h ( t ) = [ \\mathrm { ~ u ( } t ) - \\mathrm { u ( } t - 1 ) ] ^ { * } [ \\mathrm { ~ u ( } t ) - \\mathrm { u ( } t - 2 ) ]"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5781,
+                "bbox": [
+                    216,
+                    514,
+                    1188,
+                    566
+                ],
+                "index": 7,
+                "latex": "= \\mathrm { u } ( t ) ^ { \\ast } \\mathrm { u } ( t ) - \\mathrm { u } ( t - 1 ) ^ { \\ast } \\mathrm { u } ( t ) - \\mathrm { u } ( t ) ^ { \\ast } \\mathrm { u } ( t - 2 ) + \\mathrm { u } ( t - 1 ) ^ { \\ast } \\mathrm { u } ( t - 2 )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8832,
+                "bbox": [
+                    58,
+                    427,
+                    1191,
+                    651
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5023,
+                "bbox": [
+                    214,
+                    595,
+                    796,
+                    648
+                ],
+                "index": 9,
+                "latex": "= r ( t ) - r ( t - 1 ) - r ( t - 2 ) + r ( t - 3 )"
+            },
+            {
+                "cls_id": 9,
+                "label": "footer_image",
+                "score": 0.6445,
+                "bbox": [
+                    10,
+                    676,
+                    236,
+                    716
+                ],
+                "index": 10
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    138,
+                    30,
+                    546,
+                    83
+                ],
+                "score": 1.0,
+                "text": "【例】利用平移特性及"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    808,
+                    26,
+                    945,
+                    87
+                ],
+                "score": 1.0,
+                "text": "，计算"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1214,
+                    28,
+                    1237,
+                    85
+                ],
+                "score": 0.661,
+                "text": "。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    56,
+                    421,
+                    138,
+                    483
+                ],
+                "score": 0.97,
+                "text": "解:"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    8,
+                    675,
+                    236,
+                    717
+                ],
+                "score": 0.541,
+                "text": "④②②⑥②"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1290,
+            "height": 717
+        }
+    }
+]

@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "enabled": [
+    {
+      "id": "web-search",
+      "on": true,
+      "config": {}
+    },
+    {
+      "id": "web-fetch",
+      "on": true,
+      "config": {}
+    },
+    {
+      "id": "kb-write",
+      "on": true,
+      "config": {}
+    }
+  ]
+}

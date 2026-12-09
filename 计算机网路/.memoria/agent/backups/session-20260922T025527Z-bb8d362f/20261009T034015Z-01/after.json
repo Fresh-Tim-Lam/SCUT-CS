@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "txid": "20261009T034015Z-01",
+ "session_id": "session-20260922T025527Z-bb8d362f",
+ "plain": false,
+ "files": {
+  "notes/ethernet-shared-vs-switched.md": {
+   "existed": true,
+   "sha256": "ad7ede534d560c9358063d7d6e116c4f8844360dd26b82ef823d34d71fec584e",
+   "bytes": 7522
+  },
+  ".memoria/sidecars/notes/ethernet-shared-vs-switched.memoria.yaml": {
+   "existed": true,
+   "sha256": "ae8e217f5747b664ab43d066566cf034b5a4aa0ef0d2c604bafa317d981c6027",
+   "bytes": 1294
+  },
+  "notes/why-mac-decides-lan.md": {
+   "existed": true,
+   "sha256": "b4dcb96de03799f0e422e6a1cd8302f9d232bfe6766e954cd71cdda330665c76",
+   "bytes": 5440
+  },
+  ".memoria/sidecars/notes/why-mac-decides-lan.memoria.yaml": {
+   "existed": true,
+   "sha256": "922b7ce3d79bcdd2456680c5695c911b2283626203cb6497e6d895e11be68259",
+   "bytes": 1492
+  },
+  "problems/who-receives-the-frame.md": {
+   "existed": true,
+   "sha256": "2e730db67dff66c4e403018552e945a11b41a87b57541c9fa2aa8357298a6b58",
+   "bytes": 5313
+  },
+  ".memoria/sidecars/problems/who-receives-the-frame.memoria.yaml": {
+   "existed": true,
+   "sha256": "cf6dd264ddea6da22e81de17641552e82819dd44d20ee11e51ed313e4bce4a34",
+   "bytes": 1241
+  },
+  "notes/channel-utilization-and-delay.md": {
+   "existed": true,
+   "sha256": "681be3fc1bc589139a28ef83aa42e0fc709dcd01b85f81d5575ffad43485ffb2",
+   "bytes": 6019
+  },
+  ".memoria/sidecars/notes/channel-utilization-and-delay.memoria.yaml": {
+   "existed": true,
+   "sha256": "84c6d18a866256b2e963401c313ba5d9709330dfc50f67876939458af223dfc8",
+   "bytes": 1074
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "cf5c307f8f8c00165281195efa3cc3513e6139ba8b811b0550539e13ad9cfe72",
+   "bytes": 4039
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "bb1fe8132770de458ebe57db6eea003c68bde05848e0e9bc0749c817d6118cc4",
+   "bytes": 1231334
+  }
+ }
+}

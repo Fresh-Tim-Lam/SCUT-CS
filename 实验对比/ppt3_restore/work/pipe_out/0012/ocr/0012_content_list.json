@@ -1,0 +1,62 @@
+[
+    {
+        "type": "text",
+        "text": "2. 离散LTI系统的时域描述",
+        "text_level": 2,
+        "bbox": [
+            296,
+            39,
+            698,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "离散LTI系统一般用线性常系数差分方程描述",
+        "bbox": [
+            152,
+            214,
+            725,
+            288
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e42dc3bbe8cd988ca2c89b7f75468602f1c47e8472cacbec15084112e5318d05.jpg",
+        "text": "$$\n\\begin{array} { l } { { a _ { 0 } y [ k ] + a _ { 1 } y [ k - 1 ] + \\dots + a _ { n - 1 } y [ k - n + 1 ] + a _ { n } y [ k - n ] } } \\\\ { { \\ } } \\\\ { { = b _ { 0 } x [ k ] + b _ { 1 } x [ k - 1 ] + \\dots + b _ { m - 1 } x [ k - m + 1 ] + b _ { m } x [ k - m ] } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            146,
+            350,
+            828,
+            531
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "或简写成",
+        "bbox": [
+            146,
+            649,
+            268,
+            723
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3848d6a95c61c858c5ae93d6a336a9d80b8a49cc00463741ac2fda08555eb793.jpg",
+        "text": "$$\n\\sum _ { i = 0 } ^ { n } a _ { i } y [ k - i ] = \\sum _ { j = 0 } ^ { m } b _ { j } x [ k - j ]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            332,
+            593,
+            698,
+            774
+        ],
+        "page_idx": 0
+    }
+]

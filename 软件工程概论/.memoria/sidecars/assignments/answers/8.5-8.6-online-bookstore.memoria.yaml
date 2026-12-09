@@ -1,0 +1,156 @@
+schema_version: 1
+file: assignments/answers/8.5-8.6-online-bookstore.md
+knowledge_points:
+- id: bookstore-two-question-boundary
+  name: 0. 先把两道题分开
+  range:
+    start:
+      snippet: '## 0. 先把两道题分开'
+      line_hint: 7
+    end:
+      snippet: ⚠ 题面里既没有「数据库」也没有「并发」这两个词，但 8.4 那道题（`:1040`）要求的设计模型是**四部分**，任务管理与数据管理得自己补——不补，四部分
+      line_hint: 34
+  tags:
+  - 作业
+  - 第8章
+  - 面向对象设计
+  - 解题框架
+- id: bookstore-layered-organization
+  name: 1.1 第一步：定组织方案（分层打底 + 块状切分）
+  range:
+    start:
+      snippet: '### 1.1 第一步：定组织方案（分层打底 + 块状切分）'
+      line_hint: 38
+    end:
+      snippet: '[[\h:#f8d7da:#842029|只答「三层 + 理由」是 7.10 的答法，不是 8.5 的答法]]：7.10 要风格名（三层
+        B/S），8.5 要'
+      line_hint: 49
+  tags:
+  - 作业
+  - 第8章
+  - 体系结构
+  - 分层
+- id: bookstore-four-part-model
+  name: 1.2 四部分各装什么（Coad & Yourdon）
+  range:
+    start:
+      snippet: '### 1.2 四部分各装什么（Coad & Yourdon）'
+      line_hint: 51
+    end:
+      snippet: '| ④ 数据管理 | 一个持久化服务，收编客户/图书/订单/发票 | 8.7（`:758`，[[data-management-design]]）
+        |'
+      line_hint: 60
+  tags:
+  - 作业
+  - 第8章
+  - Coad-Yourdon
+  - 四部分模型
+- id: bookstore-structure-diagram
+  name: 1.3 软件结构图
+  range:
+    start:
+      snippet: '### 1.3 软件结构图'
+      line_hint: 62
+    end:
+      snippet: 图 8-12 那个三层结构里，子系统 A、B、E 构成一个「垂直切片」（`:455`）——本题的两个界面子系统 + 订单处理就是客户购书这条垂直切片，管理员后台
+      line_hint: 111
+  tags:
+  - 作业
+  - 第8章
+  - 结构图
+  - mermaid
+- id: bookstore-subsystem-dependencies
+  name: 1.4 子系统清单（职责 / 对外服务）
+  range:
+    start:
+      snippet: '### 1.4 子系统清单（职责 / 对外服务）'
+      line_hint: 113
+    end:
+      snippet: '**出环怎么消**（8.2.3 [[package-dependencies]]、8.2.2 [[interface-dependencies]]）：把被两边都'
+      line_hint: 146
+  tags:
+  - 作业
+  - 第8章
+  - 子系统
+  - 客户-供应商
+- id: bookstore-decomposition-criteria
+  name: 1.6 为什么这样切：五条判据
+  range:
+    start:
+      snippet: '### 1.6 为什么这样切：五条判据'
+      line_hint: 148
+    end:
+      snippet: 5. **依赖无环 + 单向**：见 1.5。
+      line_hint: 154
+  tags:
+  - 作业
+  - 第8章
+  - 高内聚低耦合
+  - 判据
+- id: bookstore-domain-class-diagram
+  name: 2.1 划界：哪些类该进问题域
+  range:
+    start:
+      snippet: '### 2.1 划界：哪些类该进问题域'
+      line_hint: 158
+    end:
+      snippet: '```'
+      line_hint: 237
+  tags:
+  - 作业
+  - 第8章
+  - 类图
+  - 问题域
+- id: bookstore-class-relations
+  name: 2.3 类清单
+  range:
+    start:
+      snippet: '### 2.3 类清单'
+      line_hint: 239
+    end:
+      snippet: '4. **未写明的多重性要给假设**：1 客户 : 0..* 订单；1 订单 : 1..* 条目；1 订单 : 1 寄送地址（下单时的地址**快照**，之后改地'
+      line_hint: 258
+  tags:
+  - 作业
+  - 第8章
+  - 类图
+  - 多重性
+- id: bookstore-design-augmentation
+  name: 2.5 设计阶段的增补（8.4 里本题用到的四条）
+  range:
+    start:
+      snippet: '### 2.5 设计阶段的增补（8.4 里本题用到的四条）'
+      line_hint: 260
+    end:
+      snippet: '- **(2) 复用已有的类**（`:575`）：金额用 `BigDecimal`、时间用 `Date`——这类库类**不进图**，在说明里点一句即可。'
+      line_hint: 267
+  tags:
+  - 作业
+  - 第8章
+  - 问题域部分设计
+- id: bookstore-common-mistakes
+  name: 3. 两题交界处的七个易错点
+  range:
+    start:
+      snippet: '## 3. 两题交界处的七个易错点'
+      line_hint: 269
+    end:
+      snippet: '| 8.5 只答三层 | 缺任务管理与数据管理两块 | 四部分补全，任务管理写并发与时钟 |'
+      line_hint: 279
+  tags:
+  - 作业
+  - 第8章
+  - 易错点
+- id: bookstore-self-check
+  name: 4. 自测
+  range:
+    start:
+      snippet: '## 4. 自测'
+      line_hint: 281
+    end:
+      snippet: 3. 8.6 能不能画「管理员」类？——他是参与者不是问题域对象；要记录审核人，就在 `Order` 上放 `auditorId` 属性，或引入「审核记录」类。
+      line_hint: 285
+  tags:
+  - 作业
+  - 第8章
+  - 自测

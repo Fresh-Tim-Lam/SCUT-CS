@@ -1,0 +1,543 @@
+schema_version: 1
+file: ppt/03_第三讲_变换、相机与投影.md
+knowledge_points:
+- id: ppt-l3-01-计算机图形学与虚拟现实
+  name: 计算机图形学与虚拟现实
+  range:
+    start:
+      snippet: '## 计算机图形学与虚拟现实'
+      line_hint: 6
+    end:
+      snippet: 华南理工大学计算机科学与工程学院 | 2026 年秋季学期
+      line_hint: 12
+- id: ppt-l3-02-本讲路线-从物体变换走到屏幕成像
+  name: 本讲路线：从物体变换走到屏幕成像
+  range:
+    start:
+      snippet: '## 本讲路线：从物体变换走到屏幕成像'
+      line_hint: 16
+    end:
+      snippet: 核心工具只有一个：用矩阵改变坐标，再按正确顺序组合。
+      line_hint: 22
+- id: ppt-l3-03-建模需要平移-把物体放到正确位置
+  name: 建模需要平移：把物体放到正确位置
+  range:
+    start:
+      snippet: '## 建模需要平移：把物体放到正确位置'
+      line_hint: 24
+    end:
+      snippet: 几何形状不变，只改变物体在场景中的位置。
+      line_hint: 30
+- id: ppt-l3-04-建模需要旋转-改变物体的朝向
+  name: 建模需要旋转：改变物体的朝向
+  range:
+    start:
+      snippet: '## 建模需要旋转：改变物体的朝向'
+      line_hint: 32
+    end:
+      snippet: 机器人仍是同一个机器人，但它相对世界坐标系的方向发生改变。
+      line_hint: 38
+- id: ppt-l3-05-建模需要缩放-改变物体的尺寸
+  name: 建模需要缩放：改变物体的尺寸
+  range:
+    start:
+      snippet: '## 建模需要缩放：改变物体的尺寸'
+      line_hint: 40
+    end:
+      snippet: 尺寸变化可以是均匀的，也可以沿不同轴使用不同倍率。
+      line_hint: 46
+- id: ppt-l3-06-观察需要投影-把三维世界变成二维图像
+  name: 观察需要投影：把三维世界变成二维图像
+  range:
+    start:
+      snippet: '## 观察需要投影：把三维世界变成二维图像'
+      line_hint: 48
+    end:
+      snippet: 相机位置和朝向决定我们看见什么；投影方式决定它如何落到图像平面。
+      line_hint: 60
+- id: ppt-l3-07-均匀缩放-两个坐标乘同一个倍率
+  name: 均匀缩放：两个坐标乘同一个倍率
+  range:
+    start:
+      snippet: '## 均匀缩放：两个坐标乘同一个倍率'
+      line_hint: 62
+    end:
+      snippet: $0 < s < 1$ 缩小，s > 1 放大；原点保持不动。
+      line_hint: 76
+- id: ppt-l3-08-非均匀缩放-每个方向可以使用不同倍率
+  name: 非均匀缩放：每个方向可以使用不同倍率
+  range:
+    start:
+      snippet: '## 非均匀缩放：每个方向可以使用不同倍率'
+      line_hint: 78
+    end:
+      snippet: '- ▶ 负倍率还会引入反射。'
+      line_hint: 88
+- id: ppt-l3-09-反射-负的缩放倍率翻转坐标轴
+  name: 反射：负的缩放倍率翻转坐标轴
+  range:
+    start:
+      snippet: '## 反射：负的缩放倍率翻转坐标轴'
+      line_hint: 90
+    end:
+      snippet: 反射会改变坐标系的朝向，也会改变winding。
+      line_hint: 106
+- id: ppt-l3-10-错切-一个坐标按另一个坐标线性偏移
+  name: 错切：一个坐标按另一个坐标线性偏移
+  range:
+    start:
+      snippet: '## 错切：一个坐标按另一个坐标线性偏移'
+      line_hint: 108
+    end:
+      snippet: $y = 0$ 时不移动； $y = 1$ 时水平移动 a。
+      line_hint: 126
+- id: ppt-l3-11-旋转-默认绕原点逆时针转动
+  name: 旋转：默认绕原点逆时针转动
+  range:
+    start:
+      snippet: '## 旋转：默认绕原点逆时针转动'
+      line_hint: 128
+    end:
+      snippet: 在右手二维坐标系中，θ > 0 表示逆时针。
+      line_hint: 142
+- id: ppt-l3-12-旋转矩阵来自两个基向量的像
+  name: 旋转矩阵来自两个基向量的像
+  range:
+    start:
+      snippet: '## 旋转矩阵来自两个基向量的像'
+      line_hint: 144
+    end:
+      snippet: R = [ R \boldsymbol {e} _ {x} R \boldsymbol {e} _ {y} ].
+      line_hint: 157
+- id: ppt-l3-13-二维线性变换就是一个-2-2-矩阵
+  name: 二维线性变换就是一个 2 2 矩阵
+  range:
+    start:
+      snippet: '## 二维线性变换就是一个 2 2 矩阵'
+      line_hint: 160
+    end:
+      snippet: 非对角项耦合坐标；负行列式翻转朝向。
+      line_hint: 180
+- id: ppt-l3-14-平移不是二维线性变换
+  name: 平移不是二维线性变换
+  range:
+    start:
+      snippet: '## 平移不是二维线性变换'
+      line_hint: 182
+    end:
+      snippet: 线性变换必须把原点映射到原点；平移会把原点送到 $( t _ { x } , t _ { y } )$
+      line_hint: 198
+- id: ppt-l3-15-齐次坐标给二维几何增加一个-w分量
+  name: 齐次坐标给二维几何增加一个 w分量
+  range:
+    start:
+      snippet: '## 齐次坐标给二维几何增加一个 w分量'
+      line_hint: 200
+    end:
+      snippet: 代价坐标与矩阵都增加一维。
+      line_hint: 220
+- id: ppt-l3-16-点和向量的-w不同-平移才会只作用于点
+  name: 点和向量的 w不同，平移才会只作用于点
+  range:
+    start:
+      snippet: '## 点和向量的 w不同，平移才会只作用于点'
+      line_hint: 222
+    end:
+      snippet: w= 2，需先解释或归一化。
+      line_hint: 242
+- id: ppt-l3-17-非零倍数表示同一个欧氏点
+  name: 非零倍数表示同一个欧氏点
+  range:
+    start:
+      snippet: '## 非零倍数表示同一个欧氏点'
+      line_hint: 244
+    end:
+      snippet: 透视投影会把深度写进 $w ;$ ；最后除以 $W _ { \ell }$ ，就得到屏幕上的近大远小。
+      line_hint: 260
+- id: ppt-l3-18-仿射变换-线性变换-平移
+  name: 仿射变换 = 线性变换 + 平移
+  range:
+    start:
+      snippet: '## 仿射变换 = 线性变换 + 平移'
+      line_hint: 262
+    end:
+      snippet: 统一缩放、旋转、错切、反射和平移都成为一次矩阵乘法。
+      line_hint: 274
+- id: ppt-l3-19-二维常用变换的齐次矩阵
+  name: 二维常用变换的齐次矩阵
+  range:
+    start:
+      snippet: '## 二维常用变换的齐次矩阵'
+      line_hint: 276
+    end:
+      snippet: 本讲使用列向量，因此右侧矩阵先执行。
+      line_hint: 298
+- id: ppt-l3-20-逆矩阵在代数和几何上都撤销变换
+  name: 逆矩阵在代数和几何上都撤销变换
+  range:
+    start:
+      snippet: '## 逆矩阵在代数和几何上都撤销变换'
+      line_hint: 300
+    end:
+      snippet: '- ▶ $S ( s _ { x } , s _ { y } ) ^ { - 1 } = S ( 1 / s _ { x } , 1 / s _ { y } ) ,$'
+      line_hint: 312
+- id: ppt-l3-21-组合变换-一个结果可能来自多步操作
+  name: 组合变换：一个结果可能来自多步操作
+  range:
+    start:
+      snippet: '## 组合变换：一个结果可能来自多步操作'
+      line_hint: 316
+    end:
+      snippet: 答案不只取决于“做了哪些变换”，还取决于执行顺序。
+      line_hint: 320
+- id: ppt-l3-22-先平移再旋转-整体矩阵是-RT
+  name: 先平移再旋转：整体矩阵是 RT
+  range:
+    start:
+      snippet: '## 先平移再旋转：整体矩阵是 RT'
+      line_hint: 322
+    end:
+      snippet: 轨迹平移后的物体也会绕原点旋转，因此最终位置随旋转改变。
+      line_hint: 332
+- id: ppt-l3-23-先旋转再平移-整体矩阵是-TR
+  name: 先旋转再平移：整体矩阵是 TR
+  range:
+    start:
+      snippet: '## 先旋转再平移：整体矩阵是 TR'
+      line_hint: 334
+    end:
+      snippet: 最后的平移沿世界坐标轴发生，不会被前面的旋转改变方向。
+      line_hint: 346
+- id: ppt-l3-24-变换顺序会改变最终结果
+  name: 变换顺序会改变最终结果
+  range:
+    start:
+      snippet: '## 变换顺序会改变最终结果'
+      line_hint: 348
+    end:
+      snippet: 矩阵乘法一般不满足交换律。
+      line_hint: 372
+- id: ppt-l3-25-矩阵从右向左作用
+  name: 矩阵从右向左作用
+  range:
+    start:
+      snippet: '## 矩阵从右向左作用'
+      line_hint: 374
+    end:
+      snippet: 变换组合既是数学规则，也是图形流水线的重要性能优化。
+      line_hint: 392
+- id: ppt-l3-26-绕任意点旋转-移到原点-旋转-再移回
+  name: 绕任意点旋转：移到原点，旋转，再移回
+  range:
+    start:
+      snippet: '## 绕任意点旋转：移到原点，旋转，再移回'
+      line_hint: 394
+    end:
+      snippet: 虽然操作顺序是“移、转、移回”，矩阵从右向左写。
+      line_hint: 406
+- id: ppt-l3-27-三维齐次坐标-点的-w-1-向量的-w-0
+  name: 三维齐次坐标：点的 w= 1，向量的 w= 0
+  range:
+    start:
+      snippet: '## 三维齐次坐标：点的 w= 1，向量的 w= 0'
+      line_hint: 408
+    end:
+      snippet: 三维仿射变换使用 $4 \times 4$ 矩阵。
+      line_hint: 430
+- id: ppt-l3-28-三维仿射矩阵先做线性变换-再做平移
+  name: 三维仿射矩阵先做线性变换，再做平移
+  range:
+    start:
+      snippet: '## 三维仿射矩阵先做线性变换，再做平移'
+      line_hint: 432
+    end:
+      snippet: 在线性部分完成之后，加上平移 $( t _ { x } , t _ { y } , t _ { z } )$
+      line_hint: 444
+- id: ppt-l3-29-三维缩放-平移与坐标基矩阵
+  name: 三维缩放、平移与坐标基矩阵
+  range:
+    start:
+      snippet: '## 三维缩放、平移与坐标基矩阵'
+      line_hint: 446
+    end:
+      snippet: F (\boldsymbol {u}, \boldsymbol {v}, \boldsymbol {w}, \boldsymbol {o}) = \left[ \begin{array}{c c c c} \boldsymbol {u} & \boldsymbol {v} & \boldsymbol {w} & \boldsymbol {o} \\ 0 & 0 & 0 & 1 \end{array} \right]
+      line_hint: 463
+- id: ppt-l3-30-绕坐标轴旋转-固定一轴-旋转另外两轴
+  name: 绕坐标轴旋转：固定一轴，旋转另外两轴
+  range:
+    start:
+      snippet: '## 绕坐标轴旋转：固定一轴，旋转另外两轴'
+      line_hint: 466
+    end:
+      snippet: 右手定则沿正轴看向原点时，正角方向由右手定则确定。
+      line_hint: 476
+- id: ppt-l3-31-欧拉角-用三次轴旋转描述任意姿态
+  name: 欧拉角：用三次轴旋转描述任意姿态
+  range:
+    start:
+      snippet: '## 欧拉角：用三次轴旋转描述任意姿态'
+      line_hint: 478
+    end:
+      snippet: 改变旋转顺序通常会得到不同姿态。
+      line_hint: 492
+- id: ppt-l3-32-Rodrigues-公式-绕任意轴旋转
+  name: Rodrigues 公式：绕任意轴旋转
+  range:
+    start:
+      snippet: '## Rodrigues 公式：绕任意轴旋转'
+      line_hint: 494
+    end:
+      snippet: \boldsymbol {p} _ {\text {clip}} = P V M \boldsymbol {p} _ {\text {object}}.
+      line_hint: 523
+- id: ppt-l3-33-定义相机需要位置-观察方向和上方向
+  name: 定义相机需要位置、观察方向和上方向
+  range:
+    start:
+      snippet: '## 定义相机需要位置、观察方向和上方向'
+      line_hint: 528
+    end:
+      snippet: 把相机移到原点，让上方向成为 +Y，观察方向成为 Z。
+      line_hint: 538
+- id: ppt-l3-34-相机与所有物体一起运动-照片保持不变
+  name: 相机与所有物体一起运动，照片保持不变
+  range:
+    start:
+      snippet: '## 相机与所有物体一起运动，照片保持不变'
+      line_hint: 540
+    end:
+      snippet: '- ▶ 观察方向为 Z。'
+      line_hint: 566
+- id: ppt-l3-35-为什么要标准化
+  name: 为什么要标准化？
+  range:
+    start:
+      snippet: '## 为什么要标准化？'
+      line_hint: 568
+    end:
+      snippet: 后续投影矩阵只需要针对这一台标准相机推导一次。
+      line_hint: 570
+- id: ppt-l3-36-View-矩阵是相机到世界矩阵的逆
+  name: View 矩阵是相机到世界矩阵的逆
+  range:
+    start:
+      snippet: '## View 矩阵是相机到世界矩阵的逆'
+      line_hint: 572
+    end:
+      snippet: 直觉 C描述“相机在世界哪里”；V做相反的事，把世界送进相机坐标系。
+      line_hint: 586
+- id: ppt-l3-37-View-先平移到原点-再旋转坐标基
+  name: View = 先平移到原点，再旋转坐标基
+  range:
+    start:
+      snippet: '## View = 先平移到原点，再旋转坐标基'
+      line_hint: 588
+    end:
+      snippet: $[ r \pmb { u } \pmb { b } ]$ 是正交矩阵，其逆等于转置。
+      line_hint: 600
+- id: ppt-l3-38-ModelView-直接描述-物体相对相机
+  name: ModelView 直接描述“物体相对相机”
+  range:
+    start:
+      snippet: '## ModelView 直接描述“物体相对相机”'
+      line_hint: 602
+    end:
+      snippet: $C ^ { - 1 } M$ 的真正含义是：物体相对相机的位置与朝向。
+      line_hint: 616
+- id: ppt-l3-39-投影把三维视体映射到二维成像过程
+  name: 投影把三维视体映射到二维成像过程
+  range:
+    start:
+      snippet: '## 投影把三维视体映射到二维成像过程'
+      line_hint: 618
+    end:
+      snippet: 目标把可见体积映射到规范立方体。
+      line_hint: 630
+- id: ppt-l3-40-同一场景-两种投影产生不同空间感
+  name: 同一场景，两种投影产生不同空间感
+  range:
+    start:
+      snippet: '## 同一场景，两种投影产生不同空间感'
+      line_hint: 632
+    end:
+      snippet: 大小与深度无关、平行性保留。
+      line_hint: 642
+- id: ppt-l3-41-正交投影的直觉-沿-Z平行投射
+  name: 正交投影的直觉：沿 Z平行投射
+  range:
+    start:
+      snippet: '## 正交投影的直觉：沿 Z平行投射'
+      line_hint: 644
+    end:
+      snippet: 深度仍用于裁剪和遮挡测试。
+      line_hint: 656
+- id: ppt-l3-42-一般正交投影-把长方体变成规范立方体
+  name: 一般正交投影：把长方体变成规范立方体
+  range:
+    start:
+      snippet: '## 一般正交投影：把长方体变成规范立方体'
+      line_hint: 658
+    end:
+      snippet: 顺序先平移到中心，再缩放到规范立方体。
+      line_hint: 680
+- id: ppt-l3-43-正交投影第一步-把视体中心移到原点
+  name: 正交投影第一步：把视体中心移到原点
+  range:
+    start:
+      snippet: '## 正交投影第一步：把视体中心移到原点'
+      line_hint: 682
+    end:
+      snippet: 此时长方体中心正确了，但三条边的长度还不一定是 2。
+      line_hint: 692
+- id: ppt-l3-44-正交投影第二步-把三条边缩放为-2
+  name: 正交投影第二步：把三条边缩放为 2
+  range:
+    start:
+      snippet: '## 正交投影第二步：把三条边缩放为 2'
+      line_hint: 694
+    end:
+      snippet: l \mapsto - 1, r \mapsto 1; b \mapsto - 1, t \mapsto 1; f \mapsto - 1, n \mapsto 1 _ {\circ}
+      line_hint: 707
+- id: ppt-l3-45-正交投影矩阵-平移与缩放的乘积
+  name: 正交投影矩阵：平移与缩放的乘积
+  range:
+    start:
+      snippet: '## 正交投影矩阵：平移与缩放的乘积'
+      line_hint: 710
+    end:
+      snippet: 相机观察 Z；n f是近平面、远平面的视空间z坐标，通常均为负数，因此 $n > f _ { \circ }$
+      line_hint: 718
+- id: ppt-l3-46-透视投影-远处更小-平行线可能汇聚
+  name: 透视投影：远处更小，平行线可能汇聚
+  range:
+    start:
+      snippet: '## 透视投影：远处更小，平行线可能汇聚'
+      line_hint: 720
+    end:
+      snippet: 所有投影线都通过相机中心。
+      line_hint: 730
+- id: ppt-l3-47-铁路并没有弯曲-汇聚来自透视成像
+  name: 铁路并没有弯曲：汇聚来自透视成像
+  range:
+    start:
+      snippet: '## 铁路并没有弯曲：汇聚来自透视成像'
+      line_hint: 732
+    end:
+      snippet: 透视投影一般不保持平行性；它保持的是直线和关联关系。
+      line_hint: 746
+- id: ppt-l3-48-透视推导先利用齐次坐标的等价性
+  name: 透视推导先利用齐次坐标的等价性
+  range:
+    start:
+      snippet: '## 透视推导先利用齐次坐标的等价性'
+      line_hint: 748
+    end:
+      snippet: 我们可以先构造一个四维结果，让最后的 w等于深度z，再通过齐次除法得到 $x / z$ 与 $y / z _ { \mathrm { { c } } }$
+      line_hint: 764
+- id: ppt-l3-49-两阶段思路-先压缩视锥-再做正交投影
+  name: 两阶段思路：先压缩视锥，再做正交投影
+  range:
+    start:
+      snippet: '## 两阶段思路：先压缩视锥，再做正交投影'
+      line_hint: 766
+    end:
+      snippet: 第一步产生近大远小；第二步只做平移和缩放。
+      line_hint: 779
+- id: ppt-l3-50-相似三角形给出x-y的透视缩放
+  name: 相似三角形给出x,y的透视缩放
+  range:
+    start:
+      snippet: '## 相似三角形给出x,y的透视缩放'
+      line_hint: 781
+    end:
+      snippet: n,z都是负的视空间坐标；点越远， $| z |$ 越大，倍率 $| n / z |$ 越小。
+      line_hint: 797
+- id: ppt-l3-51-齐次形式直接确定压缩矩阵的三行
+  name: 齐次形式直接确定压缩矩阵的三行
+  range:
+    start:
+      snippet: '## 齐次形式直接确定压缩矩阵的三行'
+      line_hint: 799
+    end:
+      snippet: 已知前两行产生 $\boldsymbol { n } \boldsymbol { x } , \boldsymbol { n } \boldsymbol { y } ;$ 最后一行产生 $w ^ { \prime } = z ;$ 只剩 $A , B _ { \circ }$
+      line_hint: 813
+- id: ppt-l3-52-近平面上的点在压缩后保持不变
+  name: 近平面上的点在压缩后保持不变
+  range:
+    start:
+      snippet: '## 近平面上的点在压缩后保持不变'
+      line_hint: 815
+    end:
+      snippet: \boxed {A n + B = n ^ {2}}.
+      line_hint: 832
+- id: ppt-l3-53-远平面的深度也保持为-f
+  name: 远平面的深度也保持为 f
+  range:
+    start:
+      snippet: '## 远平面的深度也保持为 f'
+      line_hint: 835
+    end:
+      snippet: 结果深度行是 $( 0 , 0 , n + f , - n f )$ 。
+      line_hint: 871
+- id: ppt-l3-54-视锥压缩矩阵已经完全确定
+  name: 视锥压缩矩阵已经完全确定
+  range:
+    start:
+      snippet: '## 视锥压缩矩阵已经完全确定'
+      line_hint: 873
+    end:
+      snippet: 矩阵先输出 clip 齐次坐标；随后除以 w才得到 NDC。
+      line_hint: 885
+- id: ppt-l3-55-例题-按顺序缩放-旋转-平移一个三维点
+  name: 例题：按顺序缩放、旋转、平移一个三维点
+  range:
+    start:
+      snippet: '## 例题：按顺序缩放、旋转、平移一个三维点'
+      line_hint: 887
+    end:
+      snippet: 先判断对列向量，M 应该写成 TRS 还是 SRT？
+      line_hint: 905
+- id: ppt-l3-56-例题第-1-步-逐步计算最容易检查
+  name: 例题第 1 步：逐步计算最容易检查
+  range:
+    start:
+      snippet: '## 例题第 1 步：逐步计算最容易检查'
+      line_hint: 907
+    end:
+      snippet: 旋转把 (2,0) 变成 (0,2)；最后才加平移。
+      line_hint: 919
+- id: ppt-l3-57-例题第-2-步-把三步合并成一个矩阵
+  name: 例题第 2 步：把三步合并成一个矩阵
+  range:
+    start:
+      snippet: '## 例题第 2 步：把三步合并成一个矩阵'
+      line_hint: 921
+    end:
+      snippet: 结论写成 $T R S _ { \nu }$ ，执行顺序却是 $S  R  T _ { \mathrm { { c } } }$
+      line_hint: 931
+- id: ppt-l3-58-例题延伸-交换顺序会得到完全不同的点
+  name: 例题延伸：交换顺序会得到完全不同的点
+  range:
+    start:
+      snippet: '## 例题延伸：交换顺序会得到完全不同的点'
+      line_hint: 933
+    end:
+      snippet: '- 5. 正交投影是平移加缩放；透视投影先压缩视锥，再做正交规范化。'
+      line_hint: 955
+- id: ppt-l3-59-先问-在哪个坐标系-再问-矩阵按什么顺序作用
+  name: 先问“在哪个坐标系”，再问“矩阵按什么顺序作用”。
+  range:
+    start:
+      snippet: '## 先问“在哪个坐标系”，再问“矩阵按什么顺序作用”。'
+      line_hint: 957
+    end:
+      snippet: '- 4. John F. Hughes et al., Computer Graphics: Principles and Practice, 3rd Edition.'
+      line_hint: 962
+- id: ppt-l3-60-Q-A
+  name: Q & A
+  range:
+    start:
+      snippet: '## Q & A'
+      line_hint: 964
+    end:
+      snippet: chxin@scut.edu.cn
+      line_hint: 966

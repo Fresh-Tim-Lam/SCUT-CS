@@ -1,0 +1,506 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        114,
+                        8,
+                        246,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                114,
+                                8,
+                                246,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        114,
+                                        8,
+                                        246,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        63,
+                        39,
+                        292,
+                        70
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                63,
+                                39,
+                                292,
+                                70
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        63,
+                                        39,
+                                        292,
+                                        70
+                                    ],
+                                    "type": "text",
+                                    "content": "在系统初始状态为零的条件下，以冲激信号 "
+                                },
+                                {
+                                    "bbox": [
+                                        63,
+                                        39,
+                                        292,
+                                        70
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\delta(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        63,
+                                        39,
+                                        292,
+                                        70
+                                    ],
+                                    "type": "text",
+                                    "content": " 激励系统所产生的输出响应，称为系统的冲激响应，以符号 "
+                                },
+                                {
+                                    "bbox": [
+                                        63,
+                                        39,
+                                        292,
+                                        70
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        63,
+                                        39,
+                                        292,
+                                        70
+                                    ],
+                                    "type": "text",
+                                    "content": " 表示。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        86,
+                        87,
+                        263,
+                        129
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                86,
+                                87,
+                                263,
+                                129
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        87,
+                                        263,
+                                        129
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                86,
+                                                87,
+                                                263,
+                                                129
+                                            ],
+                                            "type": "image",
+                                            "content": "```mermaid\ngraph LR\n  A[\"δ(t)\"] --> B[\"连续LTI系统\"]\n  B --> C[\"h(t)\"]\n```",
+                                            "image_path": "d120d196b3c3de4163bc243e8179caa808fa10d8936172eaa1a5444336c8c398.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        71,
+                        136,
+                        269,
+                        146
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                71,
+                                136,
+                                269,
+                                146
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        136,
+                                        269,
+                                        146
+                                    ],
+                                    "type": "text",
+                                    "content": "系统的冲激响应 "
+                                },
+                                {
+                                    "bbox": [
+                                        71,
+                                        136,
+                                        269,
+                                        146
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        71,
+                                        136,
+                                        269,
+                                        146
+                                    ],
+                                    "type": "text",
+                                    "content": " 反映了连续LTI系统的时域特性。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        71,
+                        152,
+                        287,
+                        163
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                71,
+                                152,
+                                287,
+                                163
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        152,
+                                        287,
+                                        163
+                                    ],
+                                    "type": "text",
+                                    "content": "其只与系统本身特性有关，而与系统的输入和输出无关。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        114,
+                        8,
+                        246,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                114,
+                                8,
+                                246,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        114,
+                                        8,
+                                        246,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        63,
+                        39,
+                        292,
+                        70
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                63,
+                                39,
+                                292,
+                                70
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        63,
+                                        39,
+                                        292,
+                                        70
+                                    ],
+                                    "type": "text",
+                                    "content": "在系统初始状态为零的条件下，以冲激信号 "
+                                },
+                                {
+                                    "bbox": [
+                                        63,
+                                        39,
+                                        292,
+                                        70
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\delta(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        63,
+                                        39,
+                                        292,
+                                        70
+                                    ],
+                                    "type": "text",
+                                    "content": " 激励系统所产生的输出响应，称为系统的冲激响应，以符号 "
+                                },
+                                {
+                                    "bbox": [
+                                        63,
+                                        39,
+                                        292,
+                                        70
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        63,
+                                        39,
+                                        292,
+                                        70
+                                    ],
+                                    "type": "text",
+                                    "content": " 表示。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        86,
+                        87,
+                        263,
+                        129
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                86,
+                                87,
+                                263,
+                                129
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        87,
+                                        263,
+                                        129
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                86,
+                                                87,
+                                                263,
+                                                129
+                                            ],
+                                            "type": "image",
+                                            "content": "```mermaid\ngraph LR\n  A[\"δ(t)\"] --> B[\"连续LTI系统\"]\n  B --> C[\"h(t)\"]\n```",
+                                            "image_path": "d120d196b3c3de4163bc243e8179caa808fa10d8936172eaa1a5444336c8c398.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        71,
+                        136,
+                        269,
+                        146
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                71,
+                                136,
+                                269,
+                                146
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        136,
+                                        269,
+                                        146
+                                    ],
+                                    "type": "text",
+                                    "content": "系统的冲激响应 "
+                                },
+                                {
+                                    "bbox": [
+                                        71,
+                                        136,
+                                        269,
+                                        146
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        71,
+                                        136,
+                                        269,
+                                        146
+                                    ],
+                                    "type": "text",
+                                    "content": " 反映了连续LTI系统的时域特性。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        71,
+                        152,
+                        287,
+                        163
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                71,
+                                152,
+                                287,
+                                163
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        152,
+                                        287,
+                                        163
+                                    ],
+                                    "type": "text",
+                                    "content": "其只与系统本身特性有关，而与系统的输入和输出无关。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

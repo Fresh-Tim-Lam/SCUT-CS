@@ -1,0 +1,90 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "连续LTI系统的零输入响应"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                299,
+                39,
+                698,
+                118
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "求解过程"
+                    }
+                ]
+            },
+            "bbox": [
+                387,
+                242,
+                509,
+                310
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "1. 求出微分方程对应的特征根"
+                    }
+                ]
+            },
+            "bbox": [
+                196,
+                401,
+                578,
+                468
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 根据特征根确定零输入响应的形式"
+                    }
+                ]
+            },
+            "bbox": [
+                193,
+                570,
+                667,
+                638
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "3. 代入系统的初始状态，解出待定系数"
+                    }
+                ]
+            },
+            "bbox": [
+                193,
+                745,
+                695,
+                813
+            ]
+        }
+    ]
+]

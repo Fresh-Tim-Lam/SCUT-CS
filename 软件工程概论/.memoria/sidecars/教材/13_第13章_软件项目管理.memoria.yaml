@@ -1,0 +1,572 @@
+schema_version: 1
+file: 教材/13_第13章_软件项目管理.md
+knowledge_points:
+- id: software-project-management-overview
+  name: 13.1 软件项目管理概述
+  range:
+    start:
+      snippet: '## 13.1 软件项目管理概述'
+      line_hint: 5
+    end:
+      snippet: '## 13.1 软件项目管理概述'
+      line_hint: 5
+- id: software-project-management-goals
+  name: 13.1.1 软件项目管理的目标
+  range:
+    start:
+      snippet: '### 13.1.1 软件项目管理的目标'
+      line_hint: 7
+    end:
+      snippet: 为项目的实施设置这三个目标，也是三条管理的防线，这些是合理的要求，并非要求过高，但在实际项目中突破这三条防线还是时有发生。甚至大型项目、重要的项目也会在这些关键目标上出现问题。1998年美国IEEE
+        Software杂志中的一篇文章（作者Reel，J.S.）指出，据统计有 $26\%$ 的软件项目彻底失败， $46\%$ 的项目成本和进度超出计划的预定期限。从中可见项目管理的必要性。
+      line_hint: 16
+- id: software-project-management-aspects
+  name: 13.1.2 软件项目管理涉及的几个方面
+  range:
+    start:
+      snippet: '### 13.1.2 软件项目管理涉及的几个方面'
+      line_hint: 18
+    end:
+      snippet: 3）成果要求管理，包括：[[requirements-management|需求管理]]；[[configuration-management|配置管理]]；[[quality-management|质量管理]]。
+      line_hint: 78
+- id: project-estimation
+  name: 13.2 项目估算
+  range:
+    start:
+      snippet: '## 13.2 项目估算'
+      line_hint: 80
+    end:
+      snippet: 如同任何重要和复杂的任务一样，计划是不可少的。软件工程项目的计划是指导项目开展的纲领性文件，必须认真对待。通常在确定项目目标和待开发的软件基本功能之后，就应该着手项目计划的制定工作。而**项目估算**是计划制定的基础和依据。
+      line_hint: 82
+- id: project-planning-and-estimation
+  name: 13.2.1 项目策划与项目估算
+  range:
+    start:
+      snippet: '### 13.2.1 项目策划与项目估算'
+      line_hint: 84
+    end:
+      snippet: $$
+      line_hint: 115
+- id: function-point-method
+  name: 13.2.2 软件规模估算的功能点方法
+  range:
+    start:
+      snippet: '### 13.2.2 软件规模估算的功能点方法'
+      line_hint: 117
+    end:
+      snippet: \mathrm{DFP} = 0. 9 5 \times 3 3 = 3 1. 3 5
+      line_hint: 379
+- id: software-cost-estimation
+  name: 13.2.3 软件开发成本估算
+  range:
+    start:
+      snippet: '### 13.2.3 软件开发成本估算'
+      line_hint: 382
+    end:
+      snippet: 注意，与初始 COCOMO 模型不同，由于 COCOMO Ⅱ 模型推出时间不久，尚未公布它的成本属性调节因子数值。为适合特定软件组织的使用，最好对
+        COCOMO Ⅱ 进行适当剪裁。
+      line_hint: 647
+- id: risk-management
+  name: 13.3 风险管理
+  range:
+    start:
+      snippet: '## 13.3 风险管理'
+      line_hint: 649
+    end:
+      snippet: 以下将系统地讨论软件风险的概念、软件[[risk-management-tasks|风险管理的任务]]、软件[[risk-assessment|风险评估]]以及[[risk-control|风险控制]]等问题。
+      line_hint: 655
+- id: software-risk-definition
+  name: 13.3.1 什么是软件风险
+  range:
+    start:
+      snippet: '### 13.3.1 什么是软件风险'
+      line_hint: 657
+    end:
+      snippet: 3) 不可预知风险：事先完全无法预料，突如其来的风险。
+      line_hint: 714
+- id: risk-management-tasks
+  name: 13.3.2 风险管理的任务
+  range:
+    start:
+      snippet: '### 13.3.2 风险管理的任务'
+      line_hint: 716
+    end:
+      snippet: 图 13-4 风险管理活动
+      line_hint: 810
+- id: risk-assessment
+  name: 13.3.3 风险评估
+  range:
+    start:
+      snippet: '### 13.3.3 风险评估'
+      line_hint: 812
+    end:
+      snippet: 图 13-5 风险显露计算实例
+      line_hint: 922
+- id: risk-control
+  name: 13.3.4 风险控制
+  range:
+    start:
+      snippet: '### 13.3.4 风险控制'
+      line_hint: 924
+    end:
+      snippet: 风险分析时已进行风险排序的调整的情况。
+      line_hint: 991
+- id: risk-management-recommendations
+  name: 13.3.5 做好风险管理的建议
+  range:
+    start:
+      snippet: '### 13.3.5 做好风险管理的建议'
+      line_hint: 993
+    end:
+      snippet: 12）在组织级上采用风险数据库，以便于项目之间借鉴风险数据。
+      line_hint: 1017
+- id: schedule-management
+  name: 13.4 进度管理
+  range:
+    start:
+      snippet: '## 13.4 进度管理'
+      line_hint: 1019
+    end:
+      snippet: '## 13.4 进度管理'
+      line_hint: 1019
+- id: schedule-control-problems
+  name: 13.4.1 进度控制问题
+  range:
+    start:
+      snippet: '### 13.4.1 进度控制问题'
+      line_hint: 1021
+    end:
+      snippet: 注：A，表示审批；B，表示检查；C，表示设计；P，表示实现。
+      line_hint: 1114
+- id: gantt-chart
+  name: 13.4.2 甘特图
+  range:
+    start:
+      snippet: '### 13.4.2 甘特图'
+      line_hint: 1116
+    end:
+      snippet: 图 13-8 某项目甘特图实例
+      line_hint: 1148
+- id: time-scaled-network-diagram
+  name: 13.4.3 时标网状图
+  range:
+    start:
+      snippet: '### 13.4.3 时标网状图'
+      line_hint: 1150
+    end:
+      snippet: 图13-9 **时标网状图**
+      line_hint: 1176
+- id: pert-chart
+  name: 13.4.4 PERT图
+  range:
+    start:
+      snippet: '### 13.4.4 PERT图'
+      line_hint: 1178
+    end:
+      snippet: 鉴于 PERT 图在软件以及其他领域中广泛和有效地使用，国内一些软件组织已将其开发成专用的项目工期控制软件，以商品化工具软件的形式在市场上销售。
+      line_hint: 1281
+- id: requirements-management
+  name: 13.5 需求管理
+  range:
+    start:
+      snippet: '## 13.5 需求管理'
+      line_hint: 1283
+    end:
+      snippet: '**需求管理**正是要解决对于软件人员来说十分棘手的上述问题。解决好需求管理问题是不成熟的软件组织走向成熟迈出的第一步。也就是说，需求管理所提出的要求应被理解为成熟的软件组织应具有的初步、最起码的要求。'
+      line_hint: 1289
+- id: system-and-software-requirements
+  name: 13.5.1 系统需求与软件需求
+  range:
+    start:
+      snippet: '### 13.5.1 系统需求与软件需求'
+      line_hint: 1291
+    end:
+      snippet: 3）兴奋需求：客户完全没有想到的需求，如果产品中未将其实现，客户并不抱怨；但若真的实现了，就会超出客户的想象，他们会感到十分惊讶和非常满意。
+      line_hint: 1396
+- id: requirements-engineering
+  name: 13.5.2 需求工程
+  range:
+    start:
+      snippet: '### 13.5.2 需求工程'
+      line_hint: 1398
+    end:
+      snippet: '- 需求文档版本控制。'
+      line_hint: 1466
+- id: requirements-change
+  name: 13.5.3 需求变更
+  range:
+    start:
+      snippet: '### 13.5.3 需求变更'
+      line_hint: 1468
+    end:
+      snippet: 6）严格实施变更控制，使产品质量不致因需求变更受到影响。
+      line_hint: 1583
+- id: requirements-change-control
+  name: 13.5.4 需求变更控制
+  range:
+    start:
+      snippet: '### 13.5.4 需求变更控制'
+      line_hint: 1585
+    end:
+      snippet: ⑦ 变更控制：在④～⑥各阶段中可能出现需求变更。当出现需求变更时，一方面要修改框③中的项目计划和建议，同时要更新所有相关的文档、代码和重新测试。
+      line_hint: 1816
+- id: traceability-management
+  name: 13.5.5 可追溯性管理
+  range:
+    start:
+      snippet: '### 13.5.5 可追溯性管理'
+      line_hint: 1818
+    end:
+      snippet: '- 每增加一项需求，应在追溯矩阵中得到体现。'
+      line_hint: 1880
+- id: configuration-management
+  name: 13.6 配置管理
+  range:
+    start:
+      snippet: '## 13.6 配置管理'
+      line_hint: 1882
+    end:
+      snippet: 软件工程项目随着工作的进展会产生多种信息，包括技术资料、管理资料等，例如需求规格说明、设计说明、源程序、目标程序、用户手册、测试用例、测试结果以及合同、计划、会议录和报告等。即使一个中型项目，这些资料的数量也会超过几十种，大型项目则可达几百甚至上千种。如何管好这些资料是项目管理面临的重要问题。另一方面，还必须考虑到，这些资料和信息不仅不断地产生，而且还在不断地演化和变更。如果稍有不慎就会发生资料和信息搞乱，甚至丢失的现象。如何遵循一套严谨、科学的管理办法，使信息和资料的产生、存放、查找和使用既有效又高效，不致发生混乱和差错的现象，这正是**配置管理**所要解决的问题。
+      line_hint: 1884
+- id: software-configuration-management
+  name: 13.6.1 什么是软件配置管理
+  range:
+    start:
+      snippet: '### 13.6.1 什么是软件配置管理'
+      line_hint: 1886
+    end:
+      snippet: 这些问题的解决正是软件配置管理应完成的任务：配置标识、版本管理、变更管理、[[configuration-audit|配置审核]]及配置报告。
+      line_hint: 1921
+- id: software-configuration-identification
+  name: 13.6.2 软件配置标识
+  range:
+    start:
+      snippet: '### 13.6.2 软件配置标识'
+      line_hint: 1923
+    end:
+      snippet: 配置对象间的相互联系可以使用模块互连语言（Model Interconnection Language，MIL）表达。MIL 描述了配置对象中的相互依赖，可自动构造系统的任意版本。
+      line_hint: 2011
+- id: change-management
+  name: 13.6.3 变更管理
+  range:
+    start:
+      snippet: '### 13.6.3 变更管理'
+      line_hint: 2013
+    end:
+      snippet: 这种变更报告和审查制度，对变更控制来说起了一个安全保证作用。在一个软件配置项成为基线之前，可以对所有合理的项目和技术申请进行非正式的变更；一旦某个软件配置项经过正式的技术评审并得到批准，它就成了基线。以后如果需要对它变更，就必须得到项目负责人的批准（限于局部的修改），或者由于这种变更要影响到其他软件配置项，就必须按图13-26给出的变更管理过程，经过CCB的审查，变更方可实施。
+      line_hint: 2197
+- id: version-control
+  name: 13.6.4 版本控制
+  range:
+    start:
+      snippet: '### 13.6.4 版本控制'
+      line_hint: 2199
+    end:
+      snippet: 图13-32 系统发行策略
+      line_hint: 2282
+- id: system-build
+  name: 13.6.5 系统建立
+  range:
+    start:
+      snippet: '### 13.6.5 系统建立'
+      line_hint: 2284
+    end:
+      snippet: 提供这一联系的办法是采用一个系统模型，或使用模块连接语言描述软件结构，同时利用这一描述生成系统建立指令。模块连接语言能够描述系统的模块结构，但并不包括算法细节或控制级的细节，这便可以对要定义的系统成功地实现结构组合，还可表达系统中实体间的依赖关系。由于这种语言能表明依赖性，因而可将其用来描述系统配置。
+      line_hint: 2302
+- id: configuration-audit
+  name: 13.6.6 配置审核
+  range:
+    start:
+      snippet: '### 13.6.6 配置审核'
+      line_hint: 2304
+    end:
+      snippet: 在某些情形下，这些审查问题是作为正式技术评审的一部分提出的。但是当软件配置管理成为一项正式活动时，软件配置审查就被分开，而由质量保证小组执行了。
+      line_hint: 2323
+- id: configuration-status-reporting
+  name: 13.6.7 配置状态报告
+  range:
+    start:
+      snippet: '### 13.6.7 配置状态报告'
+      line_hint: 2325
+    end:
+      snippet: 图 13-33 配置状态报告
+      line_hint: 2356
+- id: quality-management
+  name: 13.7 质量管理
+  range:
+    start:
+      snippet: '## 13.7 质量管理'
+      line_hint: 2358
+    end:
+      snippet: 假定所有的复杂性参数均按中等考虑。
+      line_hint: 2467
+links:
+- anchor_text: software-maintainability
+  occurrence: 0
+  targets:
+  - software-maintainability
+  edge_type: reference
+  instances:
+  - line: 11
+    wrapped: true
+  source_id: software-project-management-goals
+- anchor_text: project-estimation
+  occurrence: 0
+  targets:
+  - project-estimation
+  edge_type: reference
+  instances:
+  - line: 60
+    wrapped: true
+  - line: 2453
+    wrapped: true
+  source_id: software-project-management-aspects
+- anchor_text: software-life-cycle
+  occurrence: 0
+  targets:
+  - software-life-cycle
+  edge_type: reference
+  instances:
+  - line: 66
+    wrapped: true
+  - line: 665
+    wrapped: true
+  - line: 1888
+    wrapped: true
+  - line: 2054
+    wrapped: true
+  - line: 2306
+    wrapped: true
+  source_id: software-project-management-aspects
+- anchor_text: risk-management
+  occurrence: 0
+  targets:
+  - risk-management
+  edge_type: reference
+  instances:
+  - line: 76
+    wrapped: true
+  - line: 98
+    wrapped: true
+  - line: 661
+    wrapped: true
+  - line: 926
+    wrapped: true
+  source_id: software-project-management-aspects
+- anchor_text: schedule-management
+  occurrence: 0
+  targets:
+  - schedule-management
+  edge_type: reference
+  instances:
+  - line: 76
+    wrapped: true
+  source_id: software-project-management-aspects
+- anchor_text: requirements-management
+  occurrence: 0
+  targets:
+  - requirements-management
+  edge_type: reference
+  instances:
+  - line: 78
+    wrapped: true
+  - line: 1305
+    wrapped: true
+  - line: 1402
+    wrapped: true
+  source_id: software-project-management-aspects
+- anchor_text: configuration-management
+  occurrence: 0
+  targets:
+  - configuration-management
+  edge_type: reference
+  instances:
+  - line: 78
+    wrapped: true
+  - line: 718
+    wrapped: true
+  - line: 926
+    wrapped: true
+  - line: 1925
+    wrapped: true
+  - line: 2033
+    wrapped: true
+  - line: 2264
+    wrapped: true
+  - line: 2286
+    wrapped: true
+  - line: 2320
+    wrapped: true
+  - line: 2450
+    wrapped: true
+  source_id: software-project-management-aspects
+- anchor_text: quality-management
+  occurrence: 0
+  targets:
+  - quality-management
+  edge_type: reference
+  instances:
+  - line: 78
+    wrapped: true
+  - line: 1390
+    wrapped: true
+  source_id: software-project-management-aspects
+- anchor_text: system-requirement-specification
+  occurrence: 0
+  targets:
+  - system-requirement-specification
+  edge_type: reference
+  instances:
+  - line: 315
+    wrapped: true
+  source_id: function-point-method
+- anchor_text: requirements-change
+  occurrence: 0
+  targets:
+  - requirements-change
+  edge_type: reference
+  instances:
+  - line: 558
+    wrapped: true
+  - line: 675
+    wrapped: true
+  - line: 971
+    wrapped: true
+  - line: 1287
+    wrapped: true
+  - line: 1443
+    wrapped: true
+  - line: 1822
+    wrapped: true
+  source_id: software-cost-estimation
+- anchor_text: risk-management-tasks
+  occurrence: 0
+  targets:
+  - risk-management-tasks
+  edge_type: reference
+  instances:
+  - line: 655
+    wrapped: true
+  source_id: risk-management
+- anchor_text: risk-assessment
+  occurrence: 0
+  targets:
+  - risk-assessment
+  edge_type: reference
+  instances:
+  - line: 655
+    wrapped: true
+  - line: 741
+    wrapped: true
+  - line: 926
+    wrapped: true
+  source_id: risk-management
+- anchor_text: risk-control
+  occurrence: 0
+  targets:
+  - risk-control
+  edge_type: reference
+  instances:
+  - line: 655
+    wrapped: true
+  - line: 741
+    wrapped: true
+  - line: 814
+    wrapped: true
+  source_id: risk-management
+- anchor_text: software-configuration-identification
+  occurrence: 0
+  targets:
+  - software-configuration-identification
+  edge_type: reference
+  instances:
+  - line: 926
+    wrapped: true
+  source_id: risk-control
+- anchor_text: gantt-chart
+  occurrence: 0
+  targets:
+  - gantt-chart
+  edge_type: reference
+  instances:
+  - line: 1152
+    wrapped: true
+  - line: 1212
+    wrapped: true
+  source_id: time-scaled-network-diagram
+- anchor_text: time-scaled-network-diagram
+  occurrence: 0
+  targets:
+  - time-scaled-network-diagram
+  edge_type: reference
+  instances:
+  - line: 1212
+    wrapped: true
+  source_id: pert-chart
+- anchor_text: requirements-change-control
+  occurrence: 0
+  targets:
+  - requirements-change-control
+  edge_type: reference
+  instances:
+  - line: 1421
+    wrapped: true
+  - line: 1877
+    wrapped: true
+  source_id: requirements-engineering
+- anchor_text: version-control
+  occurrence: 0
+  targets:
+  - version-control
+  edge_type: reference
+  instances:
+  - line: 1424
+    wrapped: true
+  source_id: requirements-engineering
+- anchor_text: configuration-status-reporting
+  occurrence: 0
+  targets:
+  - configuration-status-reporting
+  edge_type: reference
+  instances:
+  - line: 1888
+    wrapped: true
+  source_id: software-configuration-management
+- anchor_text: change-management
+  occurrence: 0
+  targets:
+  - change-management
+  edge_type: reference
+  instances:
+  - line: 1909
+    wrapped: true
+  source_id: software-configuration-management
+- anchor_text: configuration-audit
+  occurrence: 0
+  targets:
+  - configuration-audit
+  edge_type: reference
+  instances:
+  - line: 1921
+    wrapped: true
+  - line: 2337
+    wrapped: true
+  source_id: software-configuration-management
+- anchor_text: architecture-design
+  occurrence: 0
+  targets:
+  - architecture-design
+  edge_type: reference
+  instances:
+  - line: 1979
+    wrapped: true
+  source_id: software-configuration-identification
+- anchor_text: software-engineering-standards
+  occurrence: 0
+  targets:
+  - software-engineering-standards
+  edge_type: reference
+  instances:
+  - line: 2318
+    wrapped: true
+  source_id: configuration-audit

@@ -1,0 +1,19 @@
+schema_version: 1
+file: 教材/03_第3章_模拟信号的数字编码.md
+knowledge_points: []
+links:
+- anchor_text: 不是唯一的
+  occurrence: 0
+  targets:
+  - 通带抽样定理
+  edge_type: reference
+  target_edges:
+    通带抽样定理:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 219
+    wrapped: true
+  pool:
+  - 通带抽样定理
+  excluded: []

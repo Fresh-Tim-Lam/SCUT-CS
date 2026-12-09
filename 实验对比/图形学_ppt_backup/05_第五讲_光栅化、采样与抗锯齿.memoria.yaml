@@ -1,0 +1,813 @@
+schema_version: 1
+file: ppt/05_第五讲_光栅化、采样与抗锯齿.md
+knowledge_points:
+- id: ppt-l5-01-计算机图形学与虚拟现实
+  name: 计算机图形学与虚拟现实
+  range:
+    start:
+      snippet: '## 计算机图形学与虚拟现实'
+      line_hint: 6
+    end:
+      snippet: 华南理工大学计算机科学与工程学院 | 2026 年秋季学期
+      line_hint: 12
+- id: ppt-l5-02-上节课回顾
+  name: 上节课回顾
+  range:
+    start:
+      snippet: '## 上节课回顾'
+      line_hint: 14
+    end:
+      snippet: '- 透视投影'
+      line_hint: 22
+- id: ppt-l5-03-本讲内容
+  name: 本讲内容
+  range:
+    start:
+      snippet: '## 本讲内容'
+      line_hint: 24
+    end:
+      snippet: 遮挡与可见性
+      line_hint: 35
+- id: ppt-l5-04-透视投影
+  name: 透视投影
+  range:
+    start:
+      snippet: '## 透视投影'
+      line_hint: 37
+    end:
+      snippet: $$
+      line_hint: 71
+- id: ppt-l5-05-MVP-之后还需要什么
+  name: MVP 之后还需要什么
+  range:
+    start:
+      snippet: '## MVP 之后还需要什么'
+      line_hint: 73
+    end:
+      snippet: 规范立方体接下来到哪里？
+      line_hint: 82
+- id: ppt-l5-06-规范立方体到屏幕
+  name: 规范立方体到屏幕
+  range:
+    start:
+      snippet: '## 规范立方体到屏幕'
+      line_hint: 84
+    end:
+      snippet: '- 在 xy 平面中变换：[ 1, 1]^{2} 到 [0, width]  [0, height]'
+      line_hint: 126
+- id: ppt-l5-07-视口变换矩阵
+  name: 视口变换矩阵
+  range:
+    start:
+      snippet: '## 视口变换矩阵'
+      line_hint: 130
+    end:
+      snippet: M _ {v i e w p o r t} = \left( \begin{array}{c c c c} \frac {w i d t h}{2} & 0 & 0 & \frac {w i d t h}{2} \\ 0 & \frac {h e i g h t}{2} & 0 & \frac {h e i g h t}{2} \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{array} \right)
+      line_hint: 137
+- id: ppt-l5-08-进入三角形光栅化
+  name: 进入三角形光栅化
+  range:
+    start:
+      snippet: '## 进入三角形光栅化'
+      line_hint: 140
+    end:
+      snippet: '![](.memoria/images/5f5cc54cf311828c7c1bf3425aa53e3f4a2293cd01aaf1a7c1e99f811823eb75.jpg)'
+      line_hint: 142
+- id: ppt-l5-09-数控-Sharpie-绘图机
+  name: 数控 Sharpie 绘图机
+  range:
+    start:
+      snippet: '## 数控 Sharpie 绘图机'
+      line_hint: 146
+    end:
+      snippet: '![](.memoria/images/632505befcc4cc8a2ec8ac1117cdb44b4995583e720515526e1edd55a35bc6b2.jpg)'
+      line_hint: 148
+- id: ppt-l5-10-激光切割机
+  name: 激光切割机
+  range:
+    start:
+      snippet: '## 激光切割机'
+      line_hint: 150
+    end:
+      snippet: '![](.memoria/images/427c7f8a159863d514f65bb1ed9121c406d8361745f011ee060f25392b6b5423.jpg)'
+      line_hint: 152
+- id: ppt-l5-11-示波器
+  name: 示波器
+  range:
+    start:
+      snippet: '## 示波器'
+      line_hint: 156
+    end:
+      snippet: '![](.memoria/images/11264e344deab9b40275141510e6ded17bef4c2bb276bacd2da900a77f4efb16.jpg)'
+      line_hint: 158
+- id: ppt-l5-12-示波器艺术
+  name: 示波器艺术
+  range:
+    start:
+      snippet: '## 示波器艺术'
+      line_hint: 160
+    end:
+      snippet: '![](.memoria/images/e4eabe9c196610639eeb47cd02dba1e49086fbf91354532cf3316d6d237b3525.jpg)'
+      line_hint: 164
+- id: ppt-l5-13-阴极射线管
+  name: 阴极射线管
+  range:
+    start:
+      snippet: '## 阴极射线管'
+      line_hint: 166
+    end:
+      snippet: '![](.memoria/images/d059d9b5bfb423ea89b6584a920c0159dd94e473feaa9984f694b9682f96cdff.jpg)'
+      line_hint: 168
+- id: ppt-l5-14-电视机-光栅-CRT-显示器
+  name: 电视机：光栅 CRT 显示器
+  range:
+    start:
+      snippet: '## 电视机：光栅 CRT 显示器'
+      line_hint: 170
+    end:
+      snippet: 光栅扫描（调制亮度）
+      line_hint: 178
+- id: ppt-l5-15-帧缓冲
+  name: 帧缓冲
+  range:
+    start:
+      snippet: '## 帧缓冲'
+      line_hint: 180
+    end:
+      snippet: Image = 2D array of colors
+      line_hint: 184
+- id: ppt-l5-16-平板显示器
+  name: 平板显示器
+  range:
+    start:
+      snippet: '## 平板显示器'
+      line_hint: 186
+    end:
+      snippet: 彩色 LCD、OLED 等
+      line_hint: 194
+- id: ppt-l5-17-液晶显示器-LCD-像素
+  name: 液晶显示器（LCD）像素
+  range:
+    start:
+      snippet: '## 液晶显示器（LCD）像素'
+      line_hint: 196
+    end:
+      snippet: 由部分扭转实现
+      line_hint: 206
+- id: ppt-l5-18-LED-阵列显示
+  name: LED 阵列显示
+  range:
+    start:
+      snippet: '## LED 阵列显示'
+      line_hint: 210
+    end:
+      snippet: 发光二极管阵列
+      line_hint: 214
+- id: ppt-l5-19-电子墨水显示
+  name: 电子墨水显示
+  range:
+    start:
+      snippet: '## 电子墨水显示'
+      line_hint: 216
+    end:
+      snippet: '![](.memoria/images/b4277dc510df4fbc76f509d255adb3acdfbf1a9c1385c67586839afe2809fad7.jpg)'
+      line_hint: 220
+- id: ppt-l5-20-多边形网格
+  name: 多边形网格
+  range:
+    start:
+      snippet: '## 多边形网格'
+      line_hint: 226
+    end:
+      snippet: '![](.memoria/images/bf0fad6abddc1245de256d1d9536178b81e0198e4583c7c1652eb95f98e84fab.jpg)'
+      line_hint: 228
+- id: ppt-l5-21-三角形网格
+  name: 三角形网格
+  range:
+    start:
+      snippet: '## 三角形网格'
+      line_hint: 230
+    end:
+      snippet: '![](.memoria/images/146cfffdffd398eb68bf7d4530d7c032f7af532a97a764ceadf7b170b559106b.jpg)'
+      line_hint: 232
+- id: ppt-l5-22-三角形网格的连接
+  name: 三角形网格的连接
+  range:
+    start:
+      snippet: '## 三角形网格的连接'
+      line_hint: 234
+    end:
+      snippet: '![](.memoria/images/eaa9b8a6fa5e152bea3d7e981a0ed11942e91287c5826760eda344b3732ffd49.jpg)'
+      line_hint: 236
+- id: ppt-l5-23-三角形-基本形状图元
+  name: 三角形：基本形状图元
+  range:
+    start:
+      snippet: '## 三角形：基本形状图元'
+      line_hint: 238
+    end:
+      snippet: '- 在三角形上插值顶点处数值的方法明确（重心插值）'
+      line_hint: 249
+- id: ppt-l5-24-哪些像素值可以近似一个三角形
+  name: 哪些像素值可以近似一个三角形？
+  range:
+    start:
+      snippet: '## 哪些像素值可以近似一个三角形？'
+      line_hint: 253
+    end:
+      snippet: 输出：近似该三角形的一组像素值
+      line_hint: 259
+- id: ppt-l5-25-采样函数
+  name: 采样函数
+  range:
+    start:
+      snippet: '## 采样函数'
+      line_hint: 263
+    end:
+      snippet: 我们会采样时间（1D）、面积（2D）、方向（2D）、体积（3D）等。
+      line_hint: 271
+- id: ppt-l5-26-光栅化是二维采样
+  name: 光栅化是二维采样
+  range:
+    start:
+      snippet: '## 光栅化是二维采样'
+      line_hint: 273
+    end:
+      snippet: '![](.memoria/images/0f0a9d6328f5b0c2445413b57e501b3e360289278ca725344fc3c6f6c1d7bd4d.jpg)'
+      line_hint: 275
+- id: ppt-l5-27-判断像素中心
+  name: 判断像素中心
+  range:
+    start:
+      snippet: '## 判断像素中心'
+      line_hint: 277
+    end:
+      snippet: '![](.memoria/images/231eff2e3cb04eaa87d69b08cc16a4b6132079786b5d8ec176b3f396e84a431a.jpg)'
+      line_hint: 279
+- id: ppt-l5-28-像素中心测试
+  name: 像素中心测试
+  range:
+    start:
+      snippet: '## 像素中心测试'
+      line_hint: 281
+    end:
+      snippet: '![](.memoria/images/779b0870b80bf307256c8e78c067c280085017860f208b4b87fa07f0f635332b.jpg)'
+      line_hint: 283
+- id: ppt-l5-29-定义二值函数-mathrm-i-n-s-i-d-e-mathrm-t-r
+  name: 定义二值函数： $\mathrm { i n s i d e } ( \mathrm { t r i } , x , y )$
+  range:
+    start:
+      snippet: '## 定义二值函数： $\mathrm { i n s i d e } ( \mathrm { t r i } , x , y )$'
+      line_hint: 285
+    end:
+      snippet: $\operatorname { i n s i d e } ( t , x , y ) = { \left\{ \begin{array} { l l } { 1 , } \\ { 0 , } \end{array} \right. }$ 点(x,y) 在三角形t 内否则
+      line_hint: 289
+- id: ppt-l5-30-回顾-采样位置
+  name: 回顾：采样位置
+  range:
+    start:
+      snippet: '## 回顾：采样位置'
+      line_hint: 293
+    end:
+      snippet: 像素 (x, y) 的采样位置
+      line_hint: 295
+- id: ppt-l5-31-计算-inside-tri-x-y
+  name: 计算 inside(tri, x, y)
+  range:
+    start:
+      snippet: '## 计算 inside(tri, x, y)'
+      line_hint: 299
+    end:
+      snippet: 在内部？回顾：三个叉积！
+      line_hint: 303
+- id: ppt-l5-32-边界情况-字面意义
+  name: 边界情况（字面意义）
+  range:
+    start:
+      snippet: '## 边界情况（字面意义）'
+      line_hint: 305
+    end:
+      snippet: 这个采样点由三角形 1、三角形 2，还是两者共同覆盖？
+      line_hint: 307
+- id: ppt-l5-33-检查屏幕上的所有像素
+  name: 检查屏幕上的所有像素？
+  range:
+    start:
+      snippet: '## 检查屏幕上的所有像素？'
+      line_hint: 311
+    end:
+      snippet: 使用包围盒！
+      line_hint: 315
+- id: ppt-l5-34-增量式三角形遍历-更快
+  name: 增量式三角形遍历（更快？）
+  range:
+    start:
+      snippet: '## 增量式三角形遍历（更快？）'
+      line_hint: 317
+    end:
+      snippet: 真实显示器上的
+      line_hint: 323
+- id: ppt-l5-35-真实-LCD-像素
+  name: 真实 LCD 像素
+  range:
+    start:
+      snippet: '## 真实 LCD 像素'
+      line_hint: 327
+    end:
+      snippet: 注意红，绿，蓝子像素的几何结构！本课程假设像素是有色的全彩方块
+      line_hint: 337
+- id: ppt-l5-36-其他显示方法
+  name: 其他显示方法
+  range:
+    start:
+      snippet: '## 其他显示方法'
+      line_hint: 339
+    end:
+      snippet: 彩色印刷：观察半色调图案
+      line_hint: 343
+- id: ppt-l5-37-假设显示器像素发出方形光
+  name: 假设显示器像素发出方形光
+  range:
+    start:
+      snippet: '## 假设显示器像素发出方形光'
+      line_hint: 345
+    end:
+      snippet: \* LCD 像素实际上并不会以颜色均匀的方形区域发光，不过这种近似足以用于当前讨论
+      line_hint: 351
+- id: ppt-l5-38-显示器发出采样信号
+  name: 显示器发出采样信号
+  range:
+    start:
+      snippet: '## 显示器发出采样信号'
+      line_hint: 355
+    end:
+      snippet: '![](.memoria/images/1dce5bbcad1e343cad4741a0f2cff23c0edcc87f963e3fa90792f988d008ff7f.jpg)'
+      line_hint: 357
+- id: ppt-l5-39-这幅图有什么问题
+  name: 这幅图有什么问题？
+  range:
+    start:
+      snippet: '## 这幅图有什么问题？'
+      line_hint: 361
+    end:
+      snippet: '![](.memoria/images/b82d8409ea60cf88046d23ac433e72062ed62af974d5ac0c0062f1d42e9cda46.jpg)'
+      line_hint: 363
+- id: ppt-l5-40-走样
+  name: 走样
+  range:
+    start:
+      snippet: '## 走样'
+      line_hint: 365
+    end:
+      snippet: 这是我们能做到的最好效果吗？
+      line_hint: 367
+- id: ppt-l5-41-走样-锯齿
+  name: 走样（锯齿）
+  range:
+    start:
+      snippet: '## 走样（锯齿）'
+      line_hint: 369
+    end:
+      snippet: '![](.memoria/images/3e97b8b03655546990f44ed41dddc74f53181b15cf96e07ee7d3327d0f3f019a.jpg)'
+      line_hint: 371
+- id: ppt-l5-42-上节课回顾
+  name: 上节课回顾
+  range:
+    start:
+      snippet: '## 上节课回顾'
+      line_hint: 373
+    end:
+      snippet: 走样
+      line_hint: 383
+- id: ppt-l5-43-本讲内容
+  name: 本讲内容
+  range:
+    start:
+      snippet: '## 本讲内容'
+      line_hint: 385
+    end:
+      snippet: Z 缓冲
+      line_hint: 394
+- id: ppt-l5-44-像素中心内外测试
+  name: 像素中心内外测试
+  range:
+    start:
+      snippet: '## 像素中心内外测试'
+      line_hint: 396
+    end:
+      snippet: '![](.memoria/images/c63ccfa5f7aced865d340d8eb990102a867ca4279dbe349b950af334505a159c.jpg)'
+      line_hint: 398
+- id: ppt-l5-45-连续三角形函数
+  name: 连续三角形函数
+  range:
+    start:
+      snippet: '## 连续三角形函数'
+      line_hint: 402
+    end:
+      snippet: '![](.memoria/images/31a09817236994a63a3a125ae3e8fd8e32611324f5478a36c350ea99b0d33ddd.jpg)'
+      line_hint: 404
+- id: ppt-l5-46-走样
+  name: 走样
+  range:
+    start:
+      snippet: '## 走样'
+      line_hint: 408
+    end:
+      snippet: '![](.memoria/images/bbfd90afa618c9aebb5a51b92284b07d8ad501020c9872e087f7f47bb32165a1.jpg)'
+      line_hint: 410
+- id: ppt-l5-47-空间采样
+  name: 空间采样
+  range:
+    start:
+      snippet: '## 空间采样'
+      line_hint: 418
+    end:
+      snippet: '![](.memoria/images/270b72a9cd86866cd4bfa4f6e1db1fc110c158d755b925c50b36e105974a89e5.jpg)'
+      line_hint: 420
+- id: ppt-l5-48-图像传感器采样
+  name: 图像传感器采样
+  range:
+    start:
+      snippet: '## 图像传感器采样'
+      line_hint: 422
+    end:
+      snippet: '![](.memoria/images/f089a58806c63a640054e8f87cccbe238d4e969bb5e217081660584d3b1b8b08.jpg)'
+      line_hint: 424
+- id: ppt-l5-49-时间采样
+  name: 时间采样
+  range:
+    start:
+      snippet: '## 时间采样'
+      line_hint: 426
+    end:
+      snippet: '![](.memoria/images/c430d145088d3ad6fe8ed56e0d2742bb52080540b31c89020749fe787f11d4e2.jpg)'
+      line_hint: 428
+- id: ppt-l5-50-采样伪影
+  name: 采样伪影
+  range:
+    start:
+      snippet: '## 采样伪影'
+      line_hint: 430
+    end:
+      snippet: 计算机图形学中
+      line_hint: 434
+- id: ppt-l5-51-锯齿-阶梯状图案
+  name: 锯齿（阶梯状图案）
+  range:
+    start:
+      snippet: '## 锯齿（阶梯状图案）'
+      line_hint: 436
+    end:
+      snippet: 这也是“走样”的一个例子：一种采样误差
+      line_hint: 440
+- id: ppt-l5-52-成像中的摩尔纹
+  name: 成像中的摩尔纹
+  range:
+    start:
+      snippet: '## 成像中的摩尔纹'
+      line_hint: 442
+    end:
+      snippet: ' 跳过奇数行和列'
+      line_hint: 446
+- id: ppt-l5-53-车轮错觉
+  name: 车轮错觉
+  range:
+    start:
+      snippet: '## 车轮错觉'
+      line_hint: 448
+    end:
+      snippet: '![](.memoria/images/af216bb49d31b1827622f1d90bd1c50d6c00cf55303e2a9c9a13cd931af3d73a.jpg)'
+      line_hint: 450
+- id: ppt-l5-54-计算机图形学中的采样伪影
+  name: 计算机图形学中的采样伪影
+  range:
+    start:
+      snippet: '## 计算机图形学中的采样伪影'
+      line_hint: 452
+    end:
+      snippet: 采样
+      line_hint: 469
+- id: ppt-l5-55-光栅化-空间中的点采样
+  name: 光栅化：空间中的点采样
+  range:
+    start:
+      snippet: '## 光栅化：空间中的点采样'
+      line_hint: 471
+    end:
+      snippet: 注意光栅化三角形的锯齿像素值为纯红或纯白
+      line_hint: 475
+- id: ppt-l5-56-光栅化-抗锯齿采样
+  name: 光栅化：抗锯齿采样
+  range:
+    start:
+      snippet: '## 光栅化：抗锯齿采样'
+      line_hint: 477
+    end:
+      snippet: 注意光栅化三角形的抗锯齿边缘像素值可取中间值
+      line_hint: 485
+- id: ppt-l5-57-点采样
+  name: 点采样
+  range:
+    start:
+      snippet: '## 点采样'
+      line_hint: 487
+    end:
+      snippet: '![](.memoria/images/234f6758b64e844a87329315d440ca4c525d21ca17f55dc2fb4392d8a136b39e.jpg)'
+      line_hint: 489
+- id: ppt-l5-58-抗锯齿
+  name: 抗锯齿
+  range:
+    start:
+      snippet: '## 抗锯齿'
+      line_hint: 491
+    end:
+      snippet: '![](.memoria/images/72500cb513df206919fad15f4225380bf7a6cbfa84187b891d9dfd9694c5e681.jpg)'
+      line_hint: 493
+- id: ppt-l5-59-两种结果对比
+  name: 两种结果对比
+  range:
+    start:
+      snippet: '## 两种结果对比'
+      line_hint: 495
+    end:
+      snippet: '![](.memoria/images/eaa8b3ee525d2df7aa26499354d2c642adf5695e23e8b8150832d9af0e939318.jpg)'
+      line_hint: 497
+- id: ppt-l5-60-抗锯齿与模糊的走样
+  name: 抗锯齿与模糊的走样
+  range:
+    start:
+      snippet: '## 抗锯齿与模糊的走样'
+      line_hint: 499
+    end:
+      snippet: （先采样再滤波，错误！）（先滤波再采样）
+      line_hint: 503
+- id: ppt-l5-61-但为什么
+  name: 但为什么？
+  range:
+    start:
+      snippet: '## 但为什么？'
+      line_hint: 505
+    end:
+      snippet: 并看看如何实现抗锯齿光栅化
+      line_hint: 512
+- id: ppt-l5-62-频域
+  name: 频域
+  range:
+    start:
+      snippet: '## 频域'
+      line_hint: 514
+    end:
+      snippet: f = 2
+      line_hint: 531
+- id: ppt-l5-63-傅里叶变换
+  name: 傅里叶变换
+  range:
+    start:
+      snippet: '## 傅里叶变换'
+      line_hint: 534
+    end:
+      snippet: f (x) = \frac {A}{2} + \frac {2 A \cos (t \omega)}{\pi} - \frac {2 A \cos (3 t \omega)}{3 \pi} + \frac {2 A \cos (5 t \omega)}{5 \pi} - \frac {2 A \cos (7 t \omega)}{7 \pi} + \dots
+      line_hint: 545
+- id: ppt-l5-64-频域分解
+  name: 频域分解
+  range:
+    start:
+      snippet: '## 频域分解'
+      line_hint: 548
+    end:
+      snippet: 某些频率成分
+      line_hint: 588
+- id: ppt-l5-65-图像频率内容
+  name: 图像频率内容
+  range:
+    start:
+      snippet: '## 图像频率内容'
+      line_hint: 590
+    end:
+      snippet: '![](.memoria/images/78e6a53fdaa579c01f89039f7ff2560e4f9cb486ebe59df07373ac6effb8f3c3.jpg)'
+      line_hint: 592
+- id: ppt-l5-66-只去掉低频
+  name: 只去掉低频
+  range:
+    start:
+      snippet: '## 只去掉低频'
+      line_hint: 594
+    end:
+      snippet: 高通滤波器
+      line_hint: 598
+- id: ppt-l5-67-去掉高频
+  name: 去掉高频
+  range:
+    start:
+      snippet: '## 去掉高频'
+      line_hint: 600
+    end:
+      snippet: 低通滤波器
+      line_hint: 604
+- id: ppt-l5-68-滤除低频和高频
+  name: 滤除低频和高频
+  range:
+    start:
+      snippet: '## 滤除低频和高频'
+      line_hint: 606
+    end:
+      snippet: （= 平均）
+      line_hint: 614
+- id: ppt-l5-69-卷积
+  name: 卷积
+  range:
+    start:
+      snippet: '## 卷积'
+      line_hint: 616
+    end:
+      snippet: 结果
+      line_hint: 661
+- id: ppt-l5-70-卷积定理
+  name: 卷积定理
+  range:
+    start:
+      snippet: '## 卷积定理'
+      line_hint: 665
+    end:
+      snippet: 卷积定理
+      line_hint: 681
+- id: ppt-l5-71-盒式滤波器
+  name: 盒式滤波器
+  range:
+    start:
+      snippet: '## 盒式滤波器'
+      line_hint: 683
+    end:
+      snippet: '| 1 | 1 | 1 |  |'
+      line_hint: 688
+- id: ppt-l5-72-盒函数-低通-滤波器
+  name: 盒函数 = “低通”滤波器
+  range:
+    start:
+      snippet: '## 盒函数 = “低通”滤波器'
+      line_hint: 690
+    end:
+      snippet: '![](.memoria/images/54663ba030d43eca9355f24b3b71142f039b2027bbe6c7ca19920e32363a8595.jpg)'
+      line_hint: 692
+- id: ppt-l5-73-更宽的滤波核-更低的频率
+  name: 更宽的滤波核 = 更低的频率
+  range:
+    start:
+      snippet: '## 更宽的滤波核 = 更低的频率'
+      line_hint: 694
+    end:
+      snippet: 频率成分
+      line_hint: 700
+- id: ppt-l5-74-采样-重复频率成分
+  name: 采样 = 重复频率成分
+  range:
+    start:
+      snippet: '## 采样 = 重复频率成分'
+      line_hint: 702
+    end:
+      snippet: '![](.memoria/images/b91a15e0dfbd6248fd06a59f7e3b9ec38d9943566c477c35b9d6eaf777d807b8.jpg)'
+      line_hint: 704
+- id: ppt-l5-75-走样-混合的频率成分
+  name: 走样 = 混合的频率成分
+  range:
+    start:
+      snippet: '## 走样 = 混合的频率成分'
+      line_hint: 706
+    end:
+      snippet: 稀疏采样：
+      line_hint: 710
+- id: ppt-l5-76-如何减少走样误差
+  name: 如何减少走样误差？
+  range:
+    start:
+      snippet: '## 如何减少走样误差？'
+      line_hint: 716
+    end:
+      snippet: 即在采样前滤除高频
+      line_hint: 728
+- id: ppt-l5-77-抗锯齿-限制后再重复
+  name: 抗锯齿 = 限制后再重复
+  range:
+    start:
+      snippet: '## 抗锯齿 = 限制后再重复'
+      line_hint: 730
+    end:
+      snippet: 滤波 然后稀疏采样
+      line_hint: 734
+- id: ppt-l5-78-规则采样
+  name: 规则采样
+  range:
+    start:
+      snippet: '## 规则采样'
+      line_hint: 736
+    end:
+      snippet: '![](.memoria/images/030cb73cf11a0426885c8c69faf825557b4913f0059ca944c5f4b97363b80379.jpg)'
+      line_hint: 738
+- id: ppt-l5-79-抗锯齿采样
+  name: 抗锯齿采样
+  range:
+    start:
+      snippet: '## 抗锯齿采样'
+      line_hint: 742
+    end:
+      snippet: （移除奈奎斯特频率以上的成分）
+      line_hint: 748
+- id: ppt-l5-80-一种实用的预滤波
+  name: 一种实用的预滤波
+  range:
+    start:
+      snippet: '## 一种实用的预滤波'
+      line_hint: 752
+    end:
+      snippet: 空间域频域
+      line_hint: 758
+- id: ppt-l5-81-方案
+  name: 方案：
+  range:
+    start:
+      snippet: '## 方案：'
+      line_hint: 762
+    end:
+      snippet: '- 然后在每个像素中心采样'
+      line_hint: 766
+- id: ppt-l5-82-通过计算像素平均值实现抗锯齿
+  name: 通过计算像素平均值实现抗锯齿
+  range:
+    start:
+      snippet: '## 通过计算像素平均值实现抗锯齿'
+      line_hint: 768
+    end:
+      snippet: （MSAA）
+      line_hint: 800
+- id: ppt-l5-83-超采样
+  name: 超采样
+  range:
+    start:
+      snippet: '## 超采样'
+      line_hint: 802
+    end:
+      snippet: 4 4 超采样
+      line_hint: 808
+- id: ppt-l5-84-点采样-每个像素一个样本
+  name: 点采样：每个像素一个样本
+  range:
+    start:
+      snippet: '## 点采样：每个像素一个样本'
+      line_hint: 810
+    end:
+      snippet: '![](.memoria/images/99a5ade4a56c6766e2ece2ab7b1ca52644992d190885e738705e43bd9df9e8ec.jpg)'
+      line_hint: 812
+- id: ppt-l5-85-超采样-第-1-步
+  name: 超采样：第 1 步
+  range:
+    start:
+      snippet: '## 超采样：第 1 步'
+      line_hint: 814
+    end:
+      snippet: 2 2 超采样
+      line_hint: 820
+- id: ppt-l5-86-超采样-第-2-步
+  name: 超采样：第 2 步
+  range:
+    start:
+      snippet: '## 超采样：第 2 步'
+      line_hint: 822
+    end:
+      snippet: 对每个像素“内部”的 N N 个样本求平均。
+      line_hint: 836
+- id: ppt-l5-87-超采样-结果
+  name: 超采样：结果
+  range:
+    start:
+      snippet: '## 超采样：结果'
+      line_hint: 840
+    end:
+      snippet: '|  | 25% | 50% | 50% | 50% |  |  |'
+      line_hint: 848
+- id: ppt-l5-88-点采样
+  name: 点采样
+  range:
+    start:
+      snippet: '## 点采样'
+      line_hint: 850
+    end:
+      snippet: '![](.memoria/images/d3fd124256e29d17aef1104f409b4d0447fad69633978db8c89a04b1e29e679f.jpg)'
+      line_hint: 852
+- id: ppt-l5-89-4-4-超采样
+  name: 4 4 超采样
+  range:
+    start:
+      snippet: '## 4 4 超采样'
+      line_hint: 854
+    end:
+      snippet: '![](.memoria/images/ed6bbfe173841e7770ce86e911b5e9c8ac9944cb743ae2d39057f8febdb943f3.jpg)'
+      line_hint: 856
+- id: ppt-l5-90-当代抗锯齿
+  name: 当代抗锯齿
+  range:
+    start:
+      snippet: '## 当代抗锯齿'
+      line_hint: 858
+    end:
+      snippet: '- DLSS（深度学习超采样）'
+      line_hint: 873

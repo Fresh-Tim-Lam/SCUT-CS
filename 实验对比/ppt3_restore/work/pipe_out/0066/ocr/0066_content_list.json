@@ -1,0 +1,78 @@
+[
+    {
+        "type": "text",
+        "text": "【例】计算信号 $x _ { 1 } ( t )$ 与 $\\widetilde { x } _ { 2 } ( t )$ 当T=2和T=1时的卷积。",
+        "bbox": [
+            129,
+            38,
+            844,
+            116
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/7ed863326d4b5bf5b1ee320ce31c1a6e8e9e5f4a3610ea372c1d79cc9264dbf0.jpg",
+        "image_caption": [
+            "三角波"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            150,
+            190,
+            327,
+            373
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/ae0218744023f118482515e32b39b123e254af61f50c3eb668cac8068415157d.jpg",
+        "image_caption": [
+            "周期冲激串信号"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            437,
+            190,
+            760,
+            377
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "解：周期冲激串 $\\tilde { x } _ { 2 } ( t ) = \\cdots + \\delta ( t + 1 ) + \\delta ( t ) + \\delta ( t - 1 ) + \\cdots$",
+        "bbox": [
+            56,
+            451,
+            717,
+            517
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/1f8c9ac3c8616e64726f02760347b08642e7b3b5e8d5cb526fa872b6e085cfef.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            217,
+            529,
+            907,
+            957
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "④②②④②…",
+        "bbox": [
+            6,
+            945,
+            181,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

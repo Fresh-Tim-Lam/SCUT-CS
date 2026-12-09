@@ -1,0 +1,24 @@
+schema_version: 1
+file: notes/mac-address-uniqueness.md
+knowledge_points:
+- id: mac-address-uniqueness
+  name: 为什么 MAC 地址必须全球唯一（而 IP 地址可以重号）
+  range:
+    start:
+      snippet: '# 为什么 MAC 地址必须全球唯一（而 IP 地址可以重号）'
+      line_hint: 1
+    end:
+      snippet: <!-- ⚠ 来源待核实：第 5 节对照表是对全文各条结论的压缩汇总，行内各项分别有上文出处，但「一表记住」这一形式与「回答什么」一栏的措辞为本文件所加，教材未
+      line_hint: 75
+  tags:
+  - 链路层
+  - MAC地址
+  - 地址唯一性
+  - OUI
+  - IP地址对比
+edges:
+- type: reference
+  source_id: mac-address-uniqueness
+  targets:
+  - mac-decides-lan
+  relevance: 0.7

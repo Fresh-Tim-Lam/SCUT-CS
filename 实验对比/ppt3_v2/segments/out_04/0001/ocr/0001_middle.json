@@ -1,0 +1,292 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.6957,
+                    "bbox": [
+                        74,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法",
+                                    "score": 0.981
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.759,
+                    "bbox": [
+                        248,
+                        60,
+                        270,
+                        75
+                    ],
+                    "index": 2,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                248,
+                                60,
+                                270,
+                                75
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        248,
+                                        60,
+                                        270,
+                                        75
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\nu _ { \\mathrm { z i } } ( t )",
+                                    "image_path": "f4fc009821f0c35a1eaf624c34898608c2efb6be9163163d11949a7cd3c7fdde.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.5051,
+                    "bbox": [
+                        259,
+                        90,
+                        277,
+                        104
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                259,
+                                90,
+                                277,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        259,
+                                        90,
+                                        277,
+                                        104
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "h ( t )",
+                                    "image_path": "486a89dd1519da4cf6fce33de77bb8de399bc4279fa3ce2f1267a7d75fb3c2ac.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8592,
+                    "bbox": [
+                        248,
+                        119,
+                        270,
+                        134
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                248,
+                                119,
+                                270,
+                                134
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        248,
+                                        119,
+                                        270,
+                                        134
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\nu _ { \\mathrm { z s } } ( t )",
+                                    "image_path": "e4a977bdfb0cf5cc1c42b28f24526ab9ea2f44381cc097c669daf3410dd47c91.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.6957,
+                    "bbox": [
+                        74,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法",
+                                    "score": 0.981
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.759,
+                    "bbox": [
+                        248,
+                        60,
+                        270,
+                        75
+                    ],
+                    "index": 2,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                248,
+                                60,
+                                270,
+                                75
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        248,
+                                        60,
+                                        270,
+                                        75
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\nu _ { \\mathrm { z i } } ( t )",
+                                    "image_path": "f4fc009821f0c35a1eaf624c34898608c2efb6be9163163d11949a7cd3c7fdde.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.5051,
+                    "bbox": [
+                        259,
+                        90,
+                        277,
+                        104
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                259,
+                                90,
+                                277,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        259,
+                                        90,
+                                        277,
+                                        104
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "h ( t )",
+                                    "image_path": "486a89dd1519da4cf6fce33de77bb8de399bc4279fa3ce2f1267a7d75fb3c2ac.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8592,
+                    "bbox": [
+                        248,
+                        119,
+                        270,
+                        134
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                248,
+                                119,
+                                270,
+                                134
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        248,
+                                        119,
+                                        270,
+                                        134
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\nu _ { \\mathrm { z s } } ( t )",
+                                    "image_path": "e4a977bdfb0cf5cc1c42b28f24526ab9ea2f44381cc097c669daf3410dd47c91.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

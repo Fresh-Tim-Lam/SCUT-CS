@@ -1,0 +1,85 @@
+[
+    {
+        "type": "text",
+        "text": "2. 基于零输入响应与零状态响应的方法",
+        "text_level": 2,
+        "bbox": [
+            204,
+            39,
+            792,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "零输入响应",
+        "text_level": 2,
+        "bbox": [
+            88,
+            203,
+            243,
+            271
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "描述连续LTI系统的线性常系数微分方程为",
+        "bbox": [
+            157,
+            299,
+            703,
+            372
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a7121810e7971539cf7d318f2402d45508e651b8f18ee10ec993d7b21664f975.jpg",
+        "text": "$$\n\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\ast } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { \\ast } ( t ) + b _ { 0 } x ( t ) } } \\\\ { { \\nmid \\lambda x ( t ) = 0 } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            199,
+            384,
+            747,
+            638
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "当输",
+        "bbox": [
+            160,
+            576,
+            293,
+            632
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ed023c88466c001843e9ca5b262876b8733555b1d9e09774b09290ebd5dffa15.jpg",
+        "text": "$$\ny ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            207,
+            672,
+            770,
+            745
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "上式为齐次方程，因此零输入响应具有齐次解的形式",
+        "bbox": [
+            121,
+            790,
+            800,
+            864
+        ],
+        "page_idx": 0
+    }
+]

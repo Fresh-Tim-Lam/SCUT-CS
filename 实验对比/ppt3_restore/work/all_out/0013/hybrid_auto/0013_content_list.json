@@ -1,0 +1,69 @@
+[
+    {
+        "type": "text",
+        "text": "2. 离散LTI系统的时域描述",
+        "text_level": 2,
+        "bbox": [
+            296,
+            39,
+            700,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "离散LTI系统具有线性特性和非时变特性，因此有:",
+        "bbox": [
+            141,
+            214,
+            786,
+            288
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "※ 差分特性",
+        "bbox": [
+            146,
+            367,
+            321,
+            435
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "若 \\(x[k] \\longrightarrow y[k]\\) 则有 \\(\\nabla [0,1]",
+        "bbox": [
+            149,
+            485,
+            814,
+            587
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "※ 求和特性",
+        "bbox": [
+            146,
+            666,
+            318,
+            728
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "若 \\(x[k] \\longrightarrow y[k]\\) 则有 \\(\\sum\\_{n \\(\\sum\\_{n=0}^{\\infty} x\\_{n}^{n}\\)",
+        "bbox": [
+            149,
+            785,
+            814,
+            903
+        ],
+        "page_idx": 0
+    }
+]

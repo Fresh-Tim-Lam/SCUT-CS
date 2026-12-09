@@ -1,0 +1,104 @@
+schema_version: 1
+file: assignments/answers/7.10-elective-system-architecture.md
+knowledge_points:
+- id: elective-system-architecture
+  name: 0. 题目要什么、我手里有什么
+  range:
+    start:
+      snippet: '## 0. 题目要什么、我手里有什么'
+      line_hint: 9
+    end:
+      snippet: '> ⚠ 别把「学籍档案系统」搬进业务逻辑层。它在系统边界**外**（见 [[elective-system-requirement-model]]
+        §1.1）；'
+      line_hint: 32
+  tags:
+  - 习题7.10
+  - 体系结构设计
+  - 选课系统
+  - 分析到设计
+- id: elective-system-style-selection
+  name: 1. 第一步：定风格
+  range:
+    start:
+      snippet: '## 1. 第一步：定风格'
+      line_hint: 34
+    end:
+      snippet: '`教材/07:503` 说得很直白：二层 C/S 的**根本问题**是必须把三个逻辑层（数据管理、应用逻辑、表示）映射到**两个**系统上。选瘦客户机
+        → 规则'
+      line_hint: 70
+  tags:
+  - 体系结构风格
+  - 三层B/S
+  - 风格选择
+  - 判据
+- id: elective-system-architecture-structure
+  name: 2. 第二步：画结构
+  range:
+    start:
+      snippet: '## 2. 第二步：画结构'
+      line_hint: 72
+    end:
+      snippet: '> 📌 三层不等于三台机器。初装可以一台机器跑三个进程；但**逻辑分层不能因为物理合并而消失**（同一进程里也得是三个包、依赖单向）。反过来，也只能靠逻辑分层才'
+      line_hint: 135
+  tags:
+  - 体系结构图
+  - mermaid
+  - 分层约束
+  - 部署
+- id: elective-system-component-responsibility
+  name: 3. 构件与连接子的职责
+  range:
+    start:
+      snippet: '## 3. 构件与连接子的职责'
+      line_hint: 137
+    end:
+      snippet: '| 对外接口调用 | B6 ↔ 学籍档案系统 | 同步查询 + 批量推送 | 超时、重试、**幂等**（见 §4.3） |'
+      line_hint: 170
+  tags:
+  - 构件
+  - 连接子
+  - 职责划分
+  - 分层约束
+- id: elective-system-architecture-traceability
+  name: 4. 第三步：给理由（追溯 + 并发）
+  range:
+    start:
+      snippet: '## 4. 第三步：给理由（追溯 + 并发）'
+      line_hint: 172
+    end:
+      snippet: 判据：**跨系统的写不可能有原子性，只能有「最终一致 + 可重试 + 幂等」**；把「我还要发出去」这件事当成数据（消息表）落库，才不会出现「成绩存了但没归档，
+      line_hint: 230
+  tags:
+  - 追溯
+  - 并发控制
+  - 乐观锁
+  - 适配器
+  - 最终一致
+- id: elective-system-architecture-pitfalls
+  name: 5. 三个易错点
+  range:
+    start:
+      snippet: '## 5. 三个易错点'
+      line_hint: 232
+    end:
+      snippet: '> ⚠ 第四种必扣分的：**整篇没有「并发」二字**。选课系统的难点不在界面，而在名额是共享资源；不写事务或锁，就说明还没意识到这是一个多用户并发系统。'
+      line_hint: 238
+  tags:
+  - 易错点
+  - 系统边界
+  - 越层
+  - 并发
+- id: elective-system-architecture-selfcheck
+  name: 6. 自测（先自答，再看提示）
+  range:
+    start:
+      snippet: '## 6. 自测（先自答，再看提示）'
+      line_hint: 240
+    end:
+      snippet: —— 只改 B6（适配构件）；B1/B4 不动。这就是「对外部变化封闭」的判据。
+      line_hint: 249
+  tags:
+  - 自测
+  - 风格辨析
+  - 并发
+  - 分层

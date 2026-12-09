@@ -1,0 +1,760 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.6226,
+                    "bbox": [
+                        71,
+                        7,
+                        286,
+                        21
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                71,
+                                7,
+                                285,
+                                20
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        7,
+                                        285,
+                                        20
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】利用M点的滑动平均系统滤除信号噪声。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "type": "code",
+                    "bbox": [
+                        68,
+                        31,
+                        231,
+                        177
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9449,
+                            "bbox": [
+                                68,
+                                31,
+                                231,
+                                177
+                            ],
+                            "index": 2,
+                            "type": "code_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        33,
+                                        221,
+                                        42
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                33,
+                                                221,
+                                                42
+                                            ],
+                                            "type": "text",
+                                            "content": "% Signal Smoothing by Moving Average Filter",
+                                            "score": 0.99
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        42,
+                                        100,
+                                        51
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                42,
+                                                100,
+                                                51
+                                            ],
+                                            "type": "text",
+                                            "content": "N = 201;",
+                                            "score": 0.904
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        52,
+                                        144,
+                                        61
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                52,
+                                                144,
+                                                61
+                                            ],
+                                            "type": "text",
+                                            "content": "n = 1.0*rand(1,N)-0.5;",
+                                            "score": 0.981
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        61,
+                                        101,
+                                        70
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                61,
+                                                101,
+                                                70
+                                            ],
+                                            "type": "text",
+                                            "content": "k=0:N-1;",
+                                            "score": 1.0
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        71,
+                                        204,
+                                        80
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                71,
+                                                204,
+                                                80
+                                            ],
+                                            "type": "text",
+                                            "content": "s=2*k.*(0.9.^k)+2.0*cos(0.02*pi*k)+5.0;",
+                                            "score": 1.0
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        81,
+                                        95,
+                                        90
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                81,
+                                                95,
+                                                90
+                                            ],
+                                            "type": "text",
+                                            "content": "x=s+n;",
+                                            "score": 0.997
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        90,
+                                        118,
+                                        99
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                90,
+                                                118,
+                                                99
+                                            ],
+                                            "type": "text",
+                                            "content": "subplot(2,1,1);",
+                                            "score": 1.0
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        100,
+                                        167,
+                                        108
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                100,
+                                                167,
+                                                108
+                                            ],
+                                            "type": "text",
+                                            "content": "plot(k,n,'k-', k,s,'b--', k,x,'m-');",
+                                            "score": 0.967
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        109,
+                                        230,
+                                        118
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                109,
+                                                230,
+                                                118
+                                            ],
+                                            "type": "text",
+                                            "content": "xlabel('Time index k'); legend('n[k]','s[k]', 'x[k]');",
+                                            "score": 0.982
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        118,
+                                        178,
+                                        127
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                118,
+                                                178,
+                                                127
+                                            ],
+                                            "type": "text",
+                                            "content": "M =5; b = ones(M,1)/M; a =[1];",
+                                            "score": 0.938
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        127,
+                                        123,
+                                        137
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                127,
+                                                123,
+                                                137
+                                            ],
+                                            "type": "text",
+                                            "content": "y = filter(b,a,x);",
+                                            "score": 0.981
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        138,
+                                        119,
+                                        146
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                138,
+                                                119,
+                                                146
+                                            ],
+                                            "type": "text",
+                                            "content": "subplot(2,1,2);",
+                                            "score": 1.0
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        147,
+                                        135,
+                                        156
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                147,
+                                                135,
+                                                156
+                                            ],
+                                            "type": "text",
+                                            "content": "plot(k,s,'b-', k,y,'r-');",
+                                            "score": 0.975
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        156,
+                                        208,
+                                        165
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                156,
+                                                208,
+                                                165
+                                            ],
+                                            "type": "text",
+                                            "content": "xlabel('Time index k'); legend('s[k]','y[k]);",
+                                            "score": 0.973
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9449,
+                    "sub_type": "code",
+                    "guess_lang": "matlab"
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.6226,
+                    "bbox": [
+                        71,
+                        7,
+                        286,
+                        21
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                71,
+                                7,
+                                285,
+                                20
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        7,
+                                        285,
+                                        20
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】利用M点的滑动平均系统滤除信号噪声。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "type": "code",
+                    "bbox": [
+                        68,
+                        31,
+                        231,
+                        177
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9449,
+                            "bbox": [
+                                68,
+                                31,
+                                231,
+                                177
+                            ],
+                            "index": 2,
+                            "type": "code_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        33,
+                                        221,
+                                        42
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                33,
+                                                221,
+                                                42
+                                            ],
+                                            "type": "text",
+                                            "content": "% Signal Smoothing by Moving Average Filter",
+                                            "score": 0.99
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        42,
+                                        100,
+                                        51
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                42,
+                                                100,
+                                                51
+                                            ],
+                                            "type": "text",
+                                            "content": "N = 201;",
+                                            "score": 0.904
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        52,
+                                        144,
+                                        61
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                52,
+                                                144,
+                                                61
+                                            ],
+                                            "type": "text",
+                                            "content": "n = 1.0*rand(1,N)-0.5;",
+                                            "score": 0.981
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        61,
+                                        101,
+                                        70
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                61,
+                                                101,
+                                                70
+                                            ],
+                                            "type": "text",
+                                            "content": "k=0:N-1;",
+                                            "score": 1.0
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        71,
+                                        204,
+                                        80
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                71,
+                                                204,
+                                                80
+                                            ],
+                                            "type": "text",
+                                            "content": "s=2*k.*(0.9.^k)+2.0*cos(0.02*pi*k)+5.0;",
+                                            "score": 1.0
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        81,
+                                        95,
+                                        90
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                81,
+                                                95,
+                                                90
+                                            ],
+                                            "type": "text",
+                                            "content": "x=s+n;",
+                                            "score": 0.997
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        90,
+                                        118,
+                                        99
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                90,
+                                                118,
+                                                99
+                                            ],
+                                            "type": "text",
+                                            "content": "subplot(2,1,1);",
+                                            "score": 1.0
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        100,
+                                        167,
+                                        108
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                100,
+                                                167,
+                                                108
+                                            ],
+                                            "type": "text",
+                                            "content": "plot(k,n,'k-', k,s,'b--', k,x,'m-');",
+                                            "score": 0.967
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        109,
+                                        230,
+                                        118
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                109,
+                                                230,
+                                                118
+                                            ],
+                                            "type": "text",
+                                            "content": "xlabel('Time index k'); legend('n[k]','s[k]', 'x[k]');",
+                                            "score": 0.982
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        118,
+                                        178,
+                                        127
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                118,
+                                                178,
+                                                127
+                                            ],
+                                            "type": "text",
+                                            "content": "M =5; b = ones(M,1)/M; a =[1];",
+                                            "score": 0.938
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        127,
+                                        123,
+                                        137
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                127,
+                                                123,
+                                                137
+                                            ],
+                                            "type": "text",
+                                            "content": "y = filter(b,a,x);",
+                                            "score": 0.981
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        138,
+                                        119,
+                                        146
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                138,
+                                                119,
+                                                146
+                                            ],
+                                            "type": "text",
+                                            "content": "subplot(2,1,2);",
+                                            "score": 1.0
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        147,
+                                        135,
+                                        156
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                147,
+                                                135,
+                                                156
+                                            ],
+                                            "type": "text",
+                                            "content": "plot(k,s,'b-', k,y,'r-');",
+                                            "score": 0.975
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        70,
+                                        156,
+                                        208,
+                                        165
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                156,
+                                                208,
+                                                165
+                                            ],
+                                            "type": "text",
+                                            "content": "xlabel('Time index k'); legend('s[k]','y[k]);",
+                                            "score": 0.973
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9449,
+                    "sub_type": "code",
+                    "guess_lang": "matlab"
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

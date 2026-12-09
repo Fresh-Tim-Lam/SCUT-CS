@@ -1,0 +1,273 @@
+schema_version: 1
+file: ppt/01_第一讲_从像素到虚拟世界.md
+knowledge_points:
+- id: ppt-l1-01-计算机图形学与虚拟现实
+  name: 计算机图形学与虚拟现实
+  range:
+    start:
+      snippet: '## 计算机图形学与虚拟现实'
+      line_hint: 6
+    end:
+      snippet: 华南理工大学计算机科学与工程学院 | 2026 年秋
+      line_hint: 12
+- id: ppt-l1-02-先看两幅-照片
+  name: 先看两幅“照片”
+  range:
+    start:
+      snippet: '## 先看两幅“照片”'
+      line_hint: 16
+    end:
+      snippet: 哪些是相机拍到的？哪些是计算出来的？我们凭什么判断？
+      line_hint: 26
+- id: ppt-l1-03-01-边界
+  name: 01 ∙边界
+  range:
+    start:
+      snippet: '## 01 ∙边界'
+      line_hint: 28
+    end:
+      snippet: 能用一句话说明计算机图形学研究什么，并区分 CG、CV与图像处理。
+      line_hint: 30
+- id: ppt-l1-04-02-地图
+  name: 02 ∙地图
+  range:
+    start:
+      snippet: '## 02 ∙地图'
+      line_hint: 32
+    end:
+      snippet: 能解释光栅化、几何、光的传播、动画与模拟四条主线。
+      line_hint: 34
+- id: ppt-l1-05-03-路线
+  name: 03 ∙路线
+  range:
+    start:
+      snippet: '## 03 ∙路线'
+      line_hint: 36
+    end:
+      snippet: 建模变换可见性光照采样运动
+      line_hint: 42
+- id: ppt-l1-06-用计算表示一个世界-并生成-操纵与呈现视觉信息
+  name: 用计算表示一个世界，并生成、操纵与呈现视觉信息。
+  range:
+    start:
+      snippet: '## 用计算表示一个世界，并生成、操纵与呈现视觉信息。'
+      line_hint: 44
+    end:
+      snippet: 图形学既关心最终像素，也关心像素背后的形状、光、时间、物理与交互。
+      line_hint: 50
+- id: ppt-l1-07-从世界到像素-六个连续问题
+  name: 从世界到像素：六个连续问题
+  range:
+    start:
+      snippet: '## 从世界到像素：六个连续问题'
+      line_hint: 52
+    end:
+      snippet: 用有限计算近似无限细节
+      line_hint: 66
+- id: ppt-l1-08-CG-CV-与图像处理-方向不同-边界相连
+  name: CG、CV 与图像处理：方向不同，边界相连
+  range:
+    start:
+      snippet: '## CG、CV 与图像处理：方向不同，边界相连'
+      line_hint: 68
+    end:
+      snippet: AR 先用视觉理解真实世界，再用图形学生成虚拟内容，最后通过图像处理完成融合。
+      line_hint: 74
+- id: ppt-l1-09-创造
+  name: 创造
+  range:
+    start:
+      snippet: '## 创造'
+      line_hint: 76
+    end:
+      snippet: 把想象变成可观察、可交互的世界
+      line_hint: 78
+- id: ppt-l1-10-理解
+  name: 理解
+  range:
+    start:
+      snippet: '## 理解'
+      line_hint: 80
+    end:
+      snippet: 用数学和物理解释视觉现象
+      line_hint: 82
+- id: ppt-l1-11-连接
+  name: 连接
+  range:
+    start:
+      snippet: '## 连接'
+      line_hint: 84
+    end:
+      snippet: Computer Graphics is awesome.
+      line_hint: 98
+- id: ppt-l1-12-图形学已经成为基础设施
+  name: 图形学已经成为基础设施
+  range:
+    start:
+      snippet: '## 图形学已经成为基础设施'
+      line_hint: 100
+    end:
+      snippet: 只要需要“看见尚不存在、不可直接观察或难以理解的东西”，就需要图形学。
+      line_hint: 118
+- id: ppt-l1-13-游戏与影视-同一目标-不同预算
+  name: 游戏与影视：同一目标，不同预算
+  range:
+    start:
+      snippet: '## 游戏与影视：同一目标，不同预算'
+      line_hint: 120
+    end:
+      snippet: '- ▶ 光照真实性、细节与可控性优先'
+      line_hint: 134
+- id: ppt-l1-14-CAD-CAM-图形不仅要好看-还要可制造
+  name: CAD/CAM：图形不仅要好看，还要可制造
+  range:
+    start:
+      snippet: '## CAD/CAM：图形不仅要好看，还要可制造'
+      line_hint: 136
+    end:
+      snippet: '- ▶ 验证：避免视觉编码误导结论'
+      line_hint: 155
+- id: ppt-l1-15-XR-与-GUI-生成图像只是交互闭环的一半
+  name: XR 与 GUI：生成图像只是交互闭环的一半
+  range:
+    start:
+      snippet: '## XR 与 GUI：生成图像只是交互闭环的一半'
+      line_hint: 159
+    end:
+      snippet: 感知 / 输入状态更新渲染 / 显示人的反应
+      line_hint: 169
+- id: ppt-l1-16-从-显示-到-交互-两个关键瞬间
+  name: 从“显示”到“交互”：两个关键瞬间
+  range:
+    start:
+      snippet: '## 从“显示”到“交互”：两个关键瞬间'
+      line_hint: 173
+    end:
+      snippet: 图元、约束、层次与交互编辑：现代 CAD 与GUI 的观念雏形。
+      line_hint: 189
+- id: ppt-l1-17-更真实-背后的算法积累
+  name: “更真实”背后的算法积累
+  range:
+    start:
+      snippet: '## “更真实”背后的算法积累'
+      line_hint: 191
+    end:
+      snippet: 重要真实感来自模型、算法与算力的共同进步
+      line_hint: 201
+- id: ppt-l1-18-现代图形学-从生成像素到生成世界
+  name: 现代图形学：从生成像素到生成世界
+  range:
+    start:
+      snippet: '## 现代图形学：从生成像素到生成世界'
+      line_hint: 203
+    end:
+      snippet: 坐标、几何、投影、采样、光照与运动仍决定结果是否正确、可控、可泛化。
+      line_hint: 209
+- id: ppt-l1-19-一张地图-构造整个虚拟世界
+  name: 一张地图：构造整个虚拟世界
+  range:
+    start:
+      snippet: '## 一张地图：构造整个虚拟世界'
+      line_hint: 211
+    end:
+      snippet: 而不是某个图形 API 的语法
+      line_hint: 219
+- id: ppt-l1-20-01-光栅化-三角形如何落到像素上
+  name: 01 ∙光栅化：三角形如何落到像素上
+  range:
+    start:
+      snippet: '## 01 ∙光栅化：三角形如何落到像素上'
+      line_hint: 221
+    end:
+      snippet: 怎样采样，才能既快又少锯齿？
+      line_hint: 234
+- id: ppt-l1-21-02-几何-计算机怎样表示形状
+  name: 02 ∙几何：计算机怎样表示形状？
+  range:
+    start:
+      snippet: '## 02 ∙几何：计算机怎样表示形状？'
+      line_hint: 236
+    end:
+      snippet: '- ▶ 操作：变形、细分、简化、布尔运算'
+      line_hint: 242
+- id: ppt-l1-22-03-光的传播-像素为什么是这个颜色
+  name: 03 ∙光的传播：像素为什么是这个颜色？
+  range:
+    start:
+      snippet: '## 03 ∙光的传播：像素为什么是这个颜色？'
+      line_hint: 244
+    end:
+      snippet: 局部近似追求速度；全局光照追求物理一致性。
+      line_hint: 257
+- id: ppt-l1-23-04-动画与模拟-世界如何随时间变化
+  name: 04 ∙动画与模拟：世界如何随时间变化？
+  range:
+    start:
+      snippet: '## 04 ∙动画与模拟：世界如何随时间变化？'
+      line_hint: 259
+    end:
+      snippet: '- ▶ 把公式落实为可验证程序的能力'
+      line_hint: 281
+- id: ppt-l1-24-先修知识-不要求全会-但要愿意补齐
+  name: 先修知识：不要求全会，但要愿意补齐
+  range:
+    start:
+      snippet: '## 先修知识：不要求全会，但要愿意补齐'
+      line_hint: 285
+    end:
+      snippet: 第一步下节课统一复习向量与线性代数。
+      line_hint: 305
+- id: ppt-l1-25-从坐标到光照-本课程的学习路线
+  name: 从坐标到光照：本课程的学习路线
+  range:
+    start:
+      snippet: '## 从坐标到光照：本课程的学习路线'
+      line_hint: 307
+    end:
+      snippet: '- ▶ 伪造实验数据、引用或完成过程'
+      line_hint: 325
+- id: ppt-l1-26-工具可以替你生成代码-但不能替你承担理解与验证
+  name: 工具可以替你生成代码，但不能替你承担理解与验证。
+  range:
+    start:
+      snippet: '## 工具可以替你生成代码，但不能替你承担理解与验证。'
+      line_hint: 327
+    end:
+      snippet: 写下“哪里错、为什么错”
+      line_hint: 331
+- id: ppt-l1-27-图形学最好的调试器常常就是图像本身
+  name: 图形学最好的调试器常常就是图像本身
+  range:
+    start:
+      snippet: '## 图形学最好的调试器常常就是图像本身'
+      line_hint: 333
+    end:
+      snippet: 把坐标轴、法线、包围盒、采样点、光线路径和中间缓冲区画出来。
+      line_hint: 335
+- id: ppt-l1-28-课堂小测-一张图里藏着哪些问题
+  name: 课堂小测：一张图里藏着哪些问题？
+  range:
+    start:
+      snippet: '## 课堂小测：一张图里藏着哪些问题？'
+      line_hint: 337
+    end:
+      snippet: '- 4. 原理比 API 更耐用。掌握数学、物理与算法后，具体工具可以快速迁移。'
+      line_hint: 355
+- id: ppt-l1-29-下节课-向量与线性代数
+  name: 下节课：向量与线性代数
+  range:
+    start:
+      snippet: '## 下节课：向量与线性代数'
+      line_hint: 359
+    end:
+      snippet: '- 6. J. D. Foley et al., Computer Graphics: Principles and Practice, 2nd ed., Addison‐Wesley.'
+      line_hint: 378
+- id: ppt-l1-30-Q-A
+  name: Q & A
+  range:
+    start:
+      snippet: '## Q & A'
+      line_hint: 380
+    end:
+      snippet: chhxian@scut.edu.cn
+      line_hint: 382

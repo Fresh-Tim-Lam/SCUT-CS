@@ -1,0 +1,200 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.851,
+                "bbox": [
+                    315,
+                    21,
+                    686,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8961,
+                "bbox": [
+                    105,
+                    92,
+                    923,
+                    178
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5282,
+                "bbox": [
+                    612,
+                    95,
+                    833,
+                    126
+                ],
+                "index": 3,
+                "latex": "y ^ { \\prime } ( t ) + 3 y ( t ) = 2 x ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5447,
+                "bbox": [
+                    863,
+                    96,
+                    920,
+                    123
+                ],
+                "index": 4,
+                "latex": "t > 0"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7955,
+                "bbox": [
+                    291,
+                    203,
+                    663,
+                    240
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6805,
+                "bbox": [
+                    147,
+                    270,
+                    714,
+                    311
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7164,
+                "bbox": [
+                    474,
+                    273,
+                    712,
+                    310
+                ],
+                "index": 7,
+                "latex": "h ^ { \\prime } ( t ) + 3 h ( t ) = 2 8 ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.728,
+                "bbox": [
+                    146,
+                    339,
+                    791,
+                    375
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5117,
+                "bbox": [
+                    734,
+                    341,
+                    778,
+                    374
+                ],
+                "index": 9,
+                "latex": "h ( t )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    316,
+                    21,
+                    684,
+                    61
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统的冲激响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    108,
+                    94,
+                    611,
+                    124
+                ],
+                "score": 1.0,
+                "text": "【例】描述某连续LTI系统的微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    193,
+                    145,
+                    468,
+                    175
+                ],
+                "score": 1.0,
+                "text": "试求系统的冲激响应。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    291,
+                    202,
+                    662,
+                    239
+                ],
+                "score": 0.985,
+                "text": "如何确定齐次解的待定系数?"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    148,
+                    271,
+                    443,
+                    308
+                ],
+                "score": 1.0,
+                "text": "将齐次解代入微分方程"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    147,
+                    339,
+                    733,
+                    374
+                ],
+                "score": 1.0,
+                "text": "使方程两边同类项平衡，求出待定系数，得到"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    779,
+                    339,
+                    789,
+                    374
+                ],
+                "score": 0.911,
+                "text": "o"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

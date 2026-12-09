@@ -1,0 +1,24 @@
+{
+  "file": "03_第3章_软件需求获取与结构化分析方法.md",
+  "kps": [
+    {"line": 11, "name": "3.1 需求获取与需求分析阶段的任务", "id": "requirement-elicitation-analysis-tasks"},
+    {"line": 13, "name": "3.1.1 需求获取的任务和原则", "id": "requirement-elicitation-tasks-principles"},
+    {"line": 44, "name": "3.1.2 需求获取的过程", "id": "requirement-elicitation-process"},
+    {"line": 143, "name": "3.1.3 软件需求分析阶段的任务", "id": "software-requirement-analysis-tasks"},
+    {"line": 236, "name": "3.2 结构化分析方法", "id": "structured-analysis-method"},
+    {"line": 264, "name": "3.2.1 功能建模", "id": "functional-modeling"},
+    {"line": 546, "name": "3.2.2 数据建模", "id": "data-modeling"},
+    {"line": 670, "name": "3.2.3 行为建模", "id": "behavioral-modeling"},
+    {"line": 805, "name": "3.2.4 数据字典", "id": "data-dictionary"},
+    {"line": 989, "name": "3.2.5 加工规格说明", "id": "process-specification"},
+    {"line": 1079, "name": "3.3 系统需求规格说明", "id": "system-requirement-specification"},
+    {"line": 1087, "name": "3.3.1 软件需求规格说明模板", "id": "requirement-specification-template"},
+    {"line": 1254, "name": "3.3.2 SRS 和 DRD 的质量要求", "id": "srs-drd-quality-requirements"},
+    {"line": 1312, "name": "3.4 需求评审", "id": "requirement-review"},
+    {"line": 1322, "name": "3.4.1 正式的需求评审", "id": "formal-requirement-review"},
+    {"line": 1374, "name": "3.4.2 需求评审中的常见风险", "id": "requirement-review-risks"},
+    {"line": 1384, "name": "3.5 需求管理", "id": "requirement-management"},
+    {"line": 1396, "name": "3.5.1 需求跟踪", "id": "requirement-tracing"},
+    {"line": 1422, "name": "3.5.2 需求变更管理", "id": "requirement-change-management"}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "file": "06_第6章_面向对象分析.md",
+  "kps": [
+    {"line": 9, "name": "6.1 面向对象分析概述", "id": "object-oriented-analysis-overview"},
+    {"line": 13, "name": "6.1.1 确定系统边界", "id": "system-boundary-determination"},
+    {"line": 45, "name": "6.1.2 面向对象分析的3种模型", "id": "object-oriented-analysis-models"},
+    {"line": 57, "name": "6.2 建立用例模型", "id": "use-case-model-construction"},
+    {"line": 71, "name": "6.2.1 确定业务参与者", "id": "business-actor-identification"},
+    {"line": 112, "name": "6.2.2 确定业务需求用例", "id": "business-use-case-identification"},
+    {"line": 209, "name": "6.2.3 创建用例图", "id": "use-case-diagram-creation"},
+    {"line": 220, "name": "6.3 建立对象模型", "id": "object-model-construction"},
+    {"line": 224, "name": "6.3.1 对象模型的5个层次", "id": "object-model-layers"},
+    {"line": 242, "name": "6.3.2 划分主题", "id": "subject-partitioning"},
+    {"line": 252, "name": "6.3.3 确定类与对象", "id": "class-object-identification"},
+    {"line": 315, "name": "6.3.4 确定结构", "id": "structure-identification"},
+    {"line": 368, "name": "6.3.5 确定属性", "id": "attribute-identification"},
+    {"line": 399, "name": "6.3.6 确定服务", "id": "service-identification"},
+    {"line": 423, "name": "6.3.7 建立类图", "id": "class-diagram-construction"},
+    {"line": 588, "name": "6.4 建立动态模型", "id": "dynamic-model-construction"},
+    {"line": 592, "name": "6.4.1 顺序图", "id": "sequence-diagram"},
+    {"line": 621, "name": "6.4.2 通信图", "id": "communication-diagram"},
+    {"line": 625, "name": "6.4.3 状态图", "id": "dynamic-state-diagram"}
+  ]
+}

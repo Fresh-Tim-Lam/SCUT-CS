@@ -1,0 +1,127 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8095,
+                "bbox": [
+                    343,
+                    21,
+                    659,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6053,
+                "bbox": [
+                    119,
+                    120,
+                    256,
+                    156
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9509,
+                "bbox": [
+                    241,
+                    173,
+                    718,
+                    210
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9395,
+                "bbox": [
+                    244,
+                    247,
+                    712,
+                    302
+                ],
+                "index": 4,
+                "latex": "y ( \\iota ) = \\widehat { \\vert x ( \\iota ) \\vert } ^ { * } h ( \\iota ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( \\iota - \\tau ) \\mathrm { d } \\tau"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9506,
+                "bbox": [
+                    231,
+                    333,
+                    729,
+                    429
+                ],
+                "index": 5
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    344,
+                    21,
+                    658,
+                    62
+                ],
+                "score": 1.0,
+                "text": "信号卷积积分的计算"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    118,
+                    118,
+                    255,
+                    156
+                ],
+                "score": 0.921,
+                "text": "解析方法："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    241,
+                    172,
+                    717,
+                    209
+                ],
+                "score": 1.0,
+                "text": "直接按照卷积积分的表达式进行计算"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    233,
+                    335,
+                    713,
+                    376
+                ],
+                "score": 0.98,
+                "text": "若信号x(t)与h(t)可用解析函数式表达，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    233,
+                    392,
+                    725,
+                    426
+                ],
+                "score": 1.0,
+                "text": "则可以利用解析方法来计算卷积积分。"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

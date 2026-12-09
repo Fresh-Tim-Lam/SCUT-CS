@@ -1,0 +1,114 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "连续LTI系统的冲激响应"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                313,
+                39,
+                681,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】描述某连续LTI系统的微分方程为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y ^ { \\prime } ( t ) + 3 y ( t ) = 2 x ( t )"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t > 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": "试求系统的冲激响应。"
+                    }
+                ]
+            },
+            "bbox": [
+                102,
+                186,
+                919,
+                361
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "如何确定齐次解的待定系数?"
+                    }
+                ]
+            },
+            "bbox": [
+                288,
+                412,
+                659,
+                485
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "将齐次解代入微分方程 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h ^ { \\prime } ( t ) + 3 h ( t ) = 2 8 ( t )"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                548,
+                711,
+                627
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "使方程两边同类项平衡，求出待定系数，得到 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "o"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                689,
+                786,
+                762
+            ]
+        }
+    ]
+]

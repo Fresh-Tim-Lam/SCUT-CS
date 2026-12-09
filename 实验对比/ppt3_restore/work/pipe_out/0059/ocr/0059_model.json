@@ -1,0 +1,164 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9345,
+                "bbox": [
+                    185,
+                    20,
+                    538,
+                    60
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7086,
+                "bbox": [
+                    335,
+                    22,
+                    524,
+                    58
+                ],
+                "index": 2,
+                "latex": "y ( t ) = x ( t ) ^ { * } h ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9457,
+                "bbox": [
+                    628,
+                    13,
+                    912,
+                    66
+                ],
+                "index": 3,
+                "latex": "y ( t ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\tau ) \\mathrm { d } \\tau"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9615,
+                "bbox": [
+                    111,
+                    107,
+                    320,
+                    142
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9641,
+                "bbox": [
+                    154,
+                    154,
+                    327,
+                    292
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9576,
+                "bbox": [
+                    379,
+                    155,
+                    546,
+                    294
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9647,
+                "bbox": [
+                    588,
+                    155,
+                    857,
+                    292
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9803,
+                "bbox": [
+                    160,
+                    329,
+                    786,
+                    389
+                ],
+                "index": 8
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    183,
+                    18,
+                    334,
+                    61
+                ],
+                "score": 1.0,
+                "text": "【例】计算"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    525,
+                    19,
+                    539,
+                    61
+                ],
+                "score": 0.737,
+                "text": "。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    110,
+                    106,
+                    320,
+                    142
+                ],
+                "score": 0.95,
+                "text": "解：综上可得："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    164,
+                    331,
+                    781,
+                    355
+                ],
+                "score": 1.0,
+                "text": "两不等宽矩形的卷积为等腰梯形，下底为两信号宽度之和，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    167,
+                    360,
+                    758,
+                    384
+                ],
+                "score": 1.0,
+                "text": "上底为两信号宽度之差，高为两信号最大重合时的面积。"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

@@ -1,0 +1,147 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9585,
+                "bbox": [
+                    205,
+                    21,
+                    795,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6596,
+                "bbox": [
+                    91,
+                    106,
+                    246,
+                    143
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8123,
+                "bbox": [
+                    127,
+                    383,
+                    215,
+                    425
+                ],
+                "index": 4,
+                "latex": "\\frac { \\varDelta \\tau } { \\varsigma }  0"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6251,
+                "bbox": [
+                    280,
+                    258,
+                    480,
+                    309
+                ],
+                "index": 6,
+                "latex": "\\boxed { x ( k \\varDelta \\tau ) \\varDelta \\tau } \\cdot \\underline { { \\delta ( t - k \\varDelta \\tau ) } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8218,
+                "bbox": [
+                    264,
+                    319,
+                    481,
+                    370
+                ],
+                "index": 7,
+                "latex": "\\displaystyle { \\widehat { \\sum _ { k = \\infty } x ( k \\Delta \\tau ) \\Delta \\tau } } \\Big \\langle \\delta ( \\iota - k \\Delta \\tau )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4552,
+                "bbox": [
+                    331,
+                    378,
+                    478,
+                    417
+                ],
+                "index": 8,
+                "latex": "\\begin{array} { r } { \\mathcal { D } _ { \\mathcal { X } } ( \\tau ) \\delta ( t - \\tau ) \\mathrm { d } \\tau } \\end{array}"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5905,
+                "bbox": [
+                    664,
+                    258,
+                    864,
+                    308
+                ],
+                "index": 9,
+                "latex": "\\textcircled { x ( k \\Delta \\tau ) \\Delta \\tau } h ( \\iota - k \\Delta \\tau )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5466,
+                "bbox": [
+                    661,
+                    313,
+                    872,
+                    363
+                ],
+                "index": 10,
+                "latex": "\\sum \\limits _ { k = 1 } ^ { \\infty } x ( k \\Delta \\tau ) \\Delta t \\cdot \\frac { h ( 1 - k \\Delta \\tau ) } { 2 }"
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8391,
+                "bbox": [
+                    121,
+                    141,
+                    874,
+                    493
+                ],
+                "index": 11
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    206,
+                    21,
+                    794,
+                    62
+                ],
+                "score": 0.982,
+                "text": "2. 基于零输入响应与零状态响应的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    89,
+                    103,
+                    246,
+                    144
+                ],
+                "score": 1.0,
+                "text": "零状态响应"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

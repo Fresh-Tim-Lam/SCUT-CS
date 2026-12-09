@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "txid": "20261027T010948Z-01",
+ "files": {
+  "教材/03_第3章_模拟信号的数字编码.md": {
+   "existed": true,
+   "sha256": "900ea0afb815f907a82108345f2ca04fd3bab854be6117b5208cc1e9fa3f2d4a",
+   "bytes": 186620
+  },
+  ".memoria/sidecars/教材/03_第3章_模拟信号的数字编码.memoria.yaml": {
+   "existed": true,
+   "sha256": "5593fa35155f3fce29c151033c8a9185ff280ab62c4ed1a5b61643bc98e3ec71",
+   "bytes": 403
+  },
+  "notes/qa-notes.md": {
+   "existed": true,
+   "sha256": "1cea64e9beeae93515c24ed6c3abc61763873c0fb5f45c5e77e09544fa45cca2",
+   "bytes": 45540
+  },
+  ".memoria/sidecars/notes/qa-notes.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "5a32fec1ec7e142af37b4bdcaa65dcfe14a0b34ef84e40fc92fd2444765f4ad6",
+   "bytes": 7533
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "76918496e26c4f8c96d43643e6f609667158f16cd13d08986767d1bfd7589aae",
+   "bytes": 965674
+  }
+ }
+}

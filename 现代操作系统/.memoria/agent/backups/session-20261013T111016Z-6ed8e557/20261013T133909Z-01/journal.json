@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "txid": "20261013T133909Z-01",
+ "session_id": "session-20261013T111016Z-6ed8e557",
+ "ts": 1791898749389,
+ "plugin": null,
+ "tool_id": "review.cards_upsert",
+ "files": [
+  {
+   "rel_path": ".memoria/agent/review/cards.json",
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  }
+ ]
+}

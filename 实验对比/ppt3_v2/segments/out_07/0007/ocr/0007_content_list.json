@@ -1,0 +1,65 @@
+[
+    {
+        "type": "image",
+        "img_path": "images/b7520687029672975913e057c1203a1ec89ad805ebaca35af373fdc19fccbe4b.jpg",
+        "image_caption": [
+            "三角波"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            196,
+            203,
+            404,
+            440
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/3337eef3c9ca256a696c547da4dac58ff81f03ca652ae96f4c5f568653885835.jpg",
+        "image_caption": [
+            "周期冲激串信号"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            462,
+            186,
+            844,
+            457
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "解： 周期冲激串信号 $\\tilde { x } _ { 2 } ( \\iota ) = \\cdots + \\delta ( \\iota + T ) + \\delta ( \\iota ) + \\delta ( \\iota - T ) + \\cdots$ 利用卷积的平移特性 $x ( t ) \\ast \\delta \\left( t - T \\right) = \\underline { { x ( t - T ) } }$ 求出三角波分别与 $\\widetilde { x } _ { 2 } ( t )$ 中各冲激信号的卷积，利用卷积分配律将各个卷积结果相加即可。",
+        "bbox": [
+            113,
+            598,
+            817,
+            932
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "",
+        "bbox": [
+            72,
+            5,
+            141,
+            135
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "【例】计算信号x1(t)与x2(t)当T=2和T=1时的卷积。",
+        "bbox": [
+            171,
+            39,
+            803,
+            112
+        ],
+        "page_idx": 0
+    }
+]

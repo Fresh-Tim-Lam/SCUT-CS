@@ -1,0 +1,834 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        66,
+                        9,
+                        268,
+                        21
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                66,
+                                9,
+                                268,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        66,
+                                        9,
+                                        268,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】已知描述某连续LTI系统的微分方程为"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        94,
+                        22,
+                        242,
+                        33
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                94,
+                                22,
+                                242,
+                                33
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        94,
+                                        22,
+                                        242,
+                                        33
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ^ {\\prime \\prime} (t) + 6 y ^ {\\prime} (t) + 8",
+                                    "image_path": "615c832b277bced53aa11146afc35097247816545d712bfa3a27c8b2ff094abc.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        78,
+                        36,
+                        301,
+                        49
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                78,
+                                36,
+                                301,
+                                49
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        78,
+                                        36,
+                                        301,
+                                        49
+                                    ],
+                                    "type": "text",
+                                    "content": "初始状态 "
+                                },
+                                {
+                                    "bbox": [
+                                        78,
+                                        36,
+                                        301,
+                                        49
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y(0^{-})=1, y'(0^{-})=2"
+                                },
+                                {
+                                    "bbox": [
+                                        78,
+                                        36,
+                                        301,
+                                        49
+                                    ],
+                                    "type": "text",
+                                    "content": " ，求零输入响应 "
+                                },
+                                {
+                                    "bbox": [
+                                        78,
+                                        36,
+                                        301,
+                                        49
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y_{xi}(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        78,
+                                        36,
+                                        301,
+                                        49
+                                    ],
+                                    "type": "text",
+                                    "content": " 。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        32,
+                        60,
+                        178,
+                        73
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                60,
+                                178,
+                                73
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        60,
+                                        178,
+                                        73
+                                    ],
+                                    "type": "text",
+                                    "content": "解：特征方程为 "
+                                },
+                                {
+                                    "bbox": [
+                                        32,
+                                        60,
+                                        178,
+                                        73
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s^2 + 6s + 8 = 0"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        52,
+                        75,
+                        96,
+                        88
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                75,
+                                96,
+                                88
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        75,
+                                        96,
+                                        88
+                                    ],
+                                    "type": "text",
+                                    "content": "特征根为"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        122,
+                        76,
+                        194,
+                        88
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                122,
+                                76,
+                                194,
+                                88
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        122,
+                                        76,
+                                        194,
+                                        88
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "s _ {1} = - 2, s _ {2} = - 4",
+                                    "image_path": "e87ed7a4f0bc969e3bc90bdf55a0c10acb2bf7c29734f1abb97c730b33298286.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "bbox": [
+                        236,
+                        75,
+                        284,
+                        84
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                236,
+                                75,
+                                284,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        236,
+                                        75,
+                                        284,
+                                        84
+                                    ],
+                                    "type": "text",
+                                    "content": "(两不等实根)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        120,
+                        93,
+                        209,
+                        107
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                120,
+                                93,
+                                209,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        120,
+                                        93,
+                                        209,
+                                        107
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ {z i} (t) = K _ {1} \\mathrm{e} ^ - 2",
+                                    "image_path": "21350e85c9294ba6d4b9e8e5ad7cda0f4cd5317c7bb390712b4ab0e3cc0794a0.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                },
+                {
+                    "bbox": [
+                        54,
+                        115,
+                        163,
+                        130
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                115,
+                                163,
+                                130
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        115,
+                                        163,
+                                        130
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y (0 ^ {-}) = y _ {\\mathrm{zi}} (0 ^ {-}) = K _ 1 = 1",
+                                    "image_path": "fef3b0d5295755d1a03b243ceb0884e0e7278896157b104686c14c214797b6fd.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8
+                },
+                {
+                    "bbox": [
+                        54,
+                        134,
+                        189,
+                        147
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                134,
+                                189,
+                                147
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        134,
+                                        189,
+                                        147
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ^ {\\prime} (0 ^ {-}) = y _ {\\mathrm{zi}} ^ {\\prime} (0 = - 2 K _ {1} - 4 K _ {2} = 2",
+                                    "image_path": "f86f3df95977fd0c1da6efef7ed7f68c4ab5f77fe444e6d36cc0bc4d9ec6d90f.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        23,
+                        166,
+                        78,
+                        176
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                166,
+                                78,
+                                176
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        166,
+                                        78,
+                                        176
+                                    ],
+                                    "type": "text",
+                                    "content": "◀ ▶ ▶ ▶ ▶ ▶"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 10
+                }
+            ],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        66,
+                        9,
+                        268,
+                        21
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                66,
+                                9,
+                                268,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        66,
+                                        9,
+                                        268,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】已知描述某连续LTI系统的微分方程为"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        94,
+                        22,
+                        242,
+                        33
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                94,
+                                22,
+                                242,
+                                33
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        94,
+                                        22,
+                                        242,
+                                        33
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ^ {\\prime \\prime} (t) + 6 y ^ {\\prime} (t) + 8",
+                                    "image_path": "615c832b277bced53aa11146afc35097247816545d712bfa3a27c8b2ff094abc.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1
+                },
+                {
+                    "bbox": [
+                        78,
+                        36,
+                        301,
+                        49
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                78,
+                                36,
+                                301,
+                                49
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        78,
+                                        36,
+                                        301,
+                                        49
+                                    ],
+                                    "type": "text",
+                                    "content": "初始状态 "
+                                },
+                                {
+                                    "bbox": [
+                                        78,
+                                        36,
+                                        301,
+                                        49
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y(0^{-})=1, y'(0^{-})=2"
+                                },
+                                {
+                                    "bbox": [
+                                        78,
+                                        36,
+                                        301,
+                                        49
+                                    ],
+                                    "type": "text",
+                                    "content": " ，求零输入响应 "
+                                },
+                                {
+                                    "bbox": [
+                                        78,
+                                        36,
+                                        301,
+                                        49
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y_{xi}(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        78,
+                                        36,
+                                        301,
+                                        49
+                                    ],
+                                    "type": "text",
+                                    "content": " 。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        32,
+                        60,
+                        178,
+                        73
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                60,
+                                178,
+                                73
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        60,
+                                        178,
+                                        73
+                                    ],
+                                    "type": "text",
+                                    "content": "解：特征方程为 "
+                                },
+                                {
+                                    "bbox": [
+                                        32,
+                                        60,
+                                        178,
+                                        73
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s^2 + 6s + 8 = 0"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        52,
+                        75,
+                        96,
+                        88
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                75,
+                                96,
+                                88
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        75,
+                                        96,
+                                        88
+                                    ],
+                                    "type": "text",
+                                    "content": "特征根为"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        122,
+                        76,
+                        194,
+                        88
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                122,
+                                76,
+                                194,
+                                88
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        122,
+                                        76,
+                                        194,
+                                        88
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "s _ {1} = - 2, s _ {2} = - 4",
+                                    "image_path": "e87ed7a4f0bc969e3bc90bdf55a0c10acb2bf7c29734f1abb97c730b33298286.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                },
+                {
+                    "bbox": [
+                        236,
+                        75,
+                        284,
+                        84
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                236,
+                                75,
+                                284,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        236,
+                                        75,
+                                        284,
+                                        84
+                                    ],
+                                    "type": "text",
+                                    "content": "(两不等实根)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        120,
+                        93,
+                        209,
+                        107
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                120,
+                                93,
+                                209,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        120,
+                                        93,
+                                        209,
+                                        107
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ {z i} (t) = K _ {1} \\mathrm{e} ^ - 2",
+                                    "image_path": "21350e85c9294ba6d4b9e8e5ad7cda0f4cd5317c7bb390712b4ab0e3cc0794a0.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                },
+                {
+                    "bbox": [
+                        54,
+                        115,
+                        163,
+                        130
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                115,
+                                163,
+                                130
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        115,
+                                        163,
+                                        130
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y (0 ^ {-}) = y _ {\\mathrm{zi}} (0 ^ {-}) = K _ 1 = 1",
+                                    "image_path": "fef3b0d5295755d1a03b243ceb0884e0e7278896157b104686c14c214797b6fd.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 8
+                },
+                {
+                    "bbox": [
+                        54,
+                        134,
+                        189,
+                        147
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                134,
+                                189,
+                                147
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        134,
+                                        189,
+                                        147
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ^ {\\prime} (0 ^ {-}) = y _ {\\mathrm{zi}} ^ {\\prime} (0 = - 2 K _ {1} - 4 K _ {2} = 2",
+                                    "image_path": "f86f3df95977fd0c1da6efef7ed7f68c4ab5f77fe444e6d36cc0bc4d9ec6d90f.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 9
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

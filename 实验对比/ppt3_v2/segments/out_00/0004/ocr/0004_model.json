@@ -1,0 +1,174 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9647,
+                "bbox": [
+                    300,
+                    22,
+                    703,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9527,
+                "bbox": [
+                    137,
+                    134,
+                    398,
+                    359
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7926,
+                "bbox": [
+                    449,
+                    128,
+                    599,
+                    166
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7864,
+                "bbox": [
+                    629,
+                    128,
+                    760,
+                    166
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9188,
+                "bbox": [
+                    449,
+                    194,
+                    665,
+                    232
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9516,
+                "bbox": [
+                    453,
+                    275,
+                    722,
+                    356
+                ],
+                "index": 6,
+                "latex": "L \\frac { \\mathrm { d } i ( t ) } { \\mathrm { d } t } + R i ( t ) = x ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9539,
+                "bbox": [
+                    110,
+                    409,
+                    869,
+                    445
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.6228,
+                "bbox": [
+                    65,
+                    465,
+                    220,
+                    493
+                ],
+                "index": 8
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    301,
+                    21,
+                    702,
+                    62
+                ],
+                "score": 0.995,
+                "text": "1. 连续LTI系统的时域描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    448,
+                    125,
+                    600,
+                    167
+                ],
+                "score": 0.949,
+                "text": "输入：x(t);"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    626,
+                    125,
+                    760,
+                    167
+                ],
+                "score": 1.0,
+                "text": "输出：i(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    446,
+                    190,
+                    666,
+                    235
+                ],
+                "score": 1.0,
+                "text": "根据KVL，可得"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    111,
+                    409,
+                    867,
+                    444
+                ],
+                "score": 1.0,
+                "text": "LR一阶电路系统的输入-输出关系，可由一阶微分方程描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    64,
+                    465,
+                    220,
+                    493
+                ],
+                "score": 0.54,
+                "text": "②②②⑥②一"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

@@ -1,0 +1,60 @@
+schema_version: 1
+file: 教材/15_第15章_软件人员的职业道德和社会责任.md
+knowledge_points:
+- id: software-industry-social-status
+  name: 15.1 当前软件产品和软件产业的社会地位
+  range:
+    start:
+      snippet: '## 15.1 当前软件产品和软件产业的社会地位'
+      line_hint: 9
+    end:
+      snippet: 本书 1.7 节所介绍的软件工程知识体系指南 SWEBOK 中的软件工程专业实践知识域中已涉及这方面的内容，包括软件工程人员的职业道德、团结协作能力以及学习和交流沟通能力的培养。[[\h|可见在
+        20 多年前国际上已经开始注意到软件人员的非技能素质要求]]。
+      line_hint: 23
+- id: software-personnel-misconduct-examples
+  name: 15.2 软件人员不良行为表现的实例
+  range:
+    start:
+      snippet: '## 15.2 软件人员不良行为表现的实例'
+      line_hint: 25
+    end:
+      snippet: 事实上，无须怀疑，机器人犯罪的背后必定隐藏着坏人或不良软件开发人员在作案。
+      line_hint: 55
+- id: software-engineer-ethics-cultivation
+  name: 15.3 软件工程人员的职业道德修养
+  range:
+    start:
+      snippet: '## 15.3 软件工程人员的职业道德修养'
+      line_hint: 57
+    end:
+      snippet: '## 15.3 软件工程人员的职业道德修养'
+      line_hint: 57
+- id: ethics-and-social-responsibility
+  name: 15.3.1 职业道德和社会责任
+  range:
+    start:
+      snippet: '### 15.3.1 职业道德和社会责任'
+      line_hint: 59
+    end:
+      snippet: 为了推动职业道德的实施，在国外有的行业制定了具体的措施。比如美国公共会计师和律师必须通过职业道德考试，取得合格证书以后才能上岗工作。也有对将要参加工作的人员给予预警的做法：加拿大某工程学院为每名毕业生——这些未来的工程师，配发一枚铁戒指，让他们时刻不忘肩负的责任（这枚铁戒指是一次倒塌的铁桥材料制作的，在那次铁桥事故中曾有57人不幸遇难）。
+      line_hint: 69
+- id: professional-ethics-cultivation-aspects
+  name: 15.3.2 软件工程人员职业道德修养的若干方面
+  range:
+    start:
+      snippet: '### 15.3.2 软件工程人员职业道德修养的若干方面'
+      line_hint: 71
+    end:
+      snippet: ⑦ 决不使用计算机技术去助长偏见或制造麻烦。
+      line_hint: 114
+- id: code-of-conduct-implementation
+  name: 15.4 在软件业中组织职业道德规范的贯彻实施
+  range:
+    start:
+      snippet: '## 15.4 在软件业中组织职业道德规范的贯彻实施'
+      line_hint: 116
+    end:
+      snippet: '| 29 | 2019年 | 印度 | 印度特伦甘纳邦全邦的统一考试中负责处理考务的软件公司因其开发的软件在判卷和录入中发生错误,使得有100万学生参加的考试竟有超过三分之一的人不及格
+        | 在印度,这种标准化考试被认为是学生进入社会、出人头地的重要渠道。这次考试的结果完全超出人们的预料,考试成绩公布后引发20人因深感受挫而自杀 |'
+      line_hint: 174
+links: []

@@ -1,0 +1,31 @@
+{
+  "file": "08_第8章_面向对象设计.md",
+  "kps": [
+    {"line": 5, "name": "8.1 面向对象设计过程与准则", "id": "oo-design-process-principles"},
+    {"line": 7, "name": "8.1.1 面向对象设计过程", "id": "object-oriented-design-process"},
+    {"line": 55, "name": "8.1.2 面向对象设计准则", "id": "object-oriented-design-principles"},
+    {"line": 91, "name": "8.2 体系结构模块及依赖性", "id": "architecture-modules-dependencies"},
+    {"line": 108, "name": "8.2.1 类及其依赖性", "id": "class-dependencies"},
+    {"line": 209, "name": "8.2.2 接口及其依赖性", "id": "interface-dependencies"},
+    {"line": 270, "name": "8.2.3 包及其依赖性", "id": "package-dependencies"},
+    {"line": 358, "name": "8.2.4 构件及其依赖性", "id": "component-dependencies"},
+    {"line": 414, "name": "8.3 系统分解", "id": "system-decomposition"},
+    {"line": 418, "name": "8.3.1 子系统和类", "id": "subsystems-and-classes"},
+    {"line": 445, "name": "8.3.2 服务和子系统接口", "id": "service-subsystem-interface"},
+    {"line": 451, "name": "8.3.3 子系统分层和划分", "id": "subsystem-layering-partitioning"},
+    {"line": 519, "name": "8.3.4 Coad & Yourdon 的面向对象设计模型", "id": "coad-yourdon-design-model"},
+    {"line": 545, "name": "8.3.5 子系统之间的两种交互方式", "id": "subsystem-interaction-modes"},
+    {"line": 554, "name": "8.3.6 组织系统的两种方案", "id": "system-organization-schemes"},
+    {"line": 563, "name": "8.4 问题域部分的设计", "id": "problem-domain-design"},
+    {"line": 653, "name": "8.5 人机交互部分的设计", "id": "human-computer-interaction-design"},
+    {"line": 659, "name": "8.5.1 用户界面设计步骤", "id": "user-interface-design-steps"},
+    {"line": 674, "name": "8.5.2 Web 应用系统的界面设计", "id": "web-application-interface-design"},
+    {"line": 715, "name": "8.6 任务管理部分的设计", "id": "task-management-design"},
+    {"line": 758, "name": "8.7 数据管理部分的设计", "id": "data-management-design"},
+    {"line": 778, "name": "8.8 对象设计", "id": "object-design"},
+    {"line": 791, "name": "8.8.1 使用模式设计对象", "id": "object-design-with-patterns"},
+    {"line": 916, "name": "8.8.2 接口规格说明设计", "id": "interface-specification-design"},
+    {"line": 964, "name": "8.8.3 重构对象设计模型", "id": "refactoring-object-design-model"},
+    {"line": 976, "name": "8.9 优化对象设计模型", "id": "object-design-model-optimization"}
+  ]
+}

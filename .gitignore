@@ -1,0 +1,53 @@
+# ===================================================================
+# SCUT-CS 资料整理仓库 .gitignore
+# 发布范围：源码 + 转换产物 + 干净图片（约 2 GB）
+# 排除：巨量二进制依赖、临时工作区、Memoria 构建产物、原始录屏
+# ===================================================================
+
+# === MinerU 模型与依赖（本地装，不入库） ===
+models_cache/
+mineru_deps/
+ocr_deps/
+
+# === 实验对比中的临时工作区 ===
+实验对比/**/*_stage/
+实验对比/**/*_hybrid_full/
+实验对比/**/ppt3_v2/
+实验对比/**/ppt3_restore/
+实验对比/**/scan1/
+实验对比/**/images/          # 各 stage 下的临时图片副本
+
+# === 历史一次性质检/对比目录（纯临时产物） ===
+实验对比/hybrid_review_*/
+实验对比/hybrid_scan_*/
+实验对比/hybrid_seg*/
+实验对比/pipeline_*/
+实验对比/vlm_scan_*/
+实验对比/vlm_seg*/
+实验对比/sg_backup/
+实验对比/图形学_ppt_backup/
+实验对比/图片对比/
+实验对比/原页/
+实验对比/probe/
+实验对比/probe_mineru/
+
+# === Memoria 构建产物（本地构建自动生成） ===
+**/.memoria/build/
+**/.memoria/cache/
+**/.memoria/images/registry.json
+
+# === 原始录屏（保留课件_clean/ 清洗后的版本） ===
+软件工程课件/
+操作系统课件/
+软件工程课件_discarded/
+
+# === Python / 系统缓存 ===
+**/__pycache__/
+**/*.pyc
+**/*.bak
+**/*.bak-*
+**/*.log
+
+# === 系统 ===
+.DS_Store
+Thumbs.db

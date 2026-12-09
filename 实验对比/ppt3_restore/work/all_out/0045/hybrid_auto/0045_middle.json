@@ -1,0 +1,420 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        114,
+                        8,
+                        246,
+                        21
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                114,
+                                8,
+                                246,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        114,
+                                        8,
+                                        246,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        38,
+                        33,
+                        331,
+                        63
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                33,
+                                331,
+                                63
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        33,
+                                        331,
+                                        63
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】描述某连续LTI系统的微分方程为 \\( y'(t) + 3y(t) = 0\\] 试求系统的冲激响应。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        105,
+                        73,
+                        238,
+                        85
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                105,
+                                73,
+                                238,
+                                85
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        105,
+                                        73,
+                                        238,
+                                        85
+                                    ],
+                                    "type": "text",
+                                    "content": "如何确定齐次解的待定系数？"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        53,
+                        96,
+                        256,
+                        111
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                96,
+                                256,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        96,
+                                        256,
+                                        111
+                                    ],
+                                    "type": "text",
+                                    "content": "将齐次解代入微分方程 "
+                                },
+                                {
+                                    "bbox": [
+                                        53,
+                                        96,
+                                        256,
+                                        111
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h^{\\prime}(t) + 3h(t) = 3h(t) = 2\\delta(t)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        53,
+                        121,
+                        284,
+                        139
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                121,
+                                284,
+                                139
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        121,
+                                        284,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": "使方程两边同类项平衡，求出待定系数，得到 "
+                                },
+                                {
+                                    "bbox": [
+                                        53,
+                                        121,
+                                        284,
+                                        139
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        53,
+                                        121,
+                                        284,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": " 。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        114,
+                        8,
+                        246,
+                        21
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                114,
+                                8,
+                                246,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        114,
+                                        8,
+                                        246,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        38,
+                        33,
+                        331,
+                        63
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                33,
+                                331,
+                                63
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        33,
+                                        331,
+                                        63
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】描述某连续LTI系统的微分方程为 \\( y'(t) + 3y(t) = 0\\] 试求系统的冲激响应。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        105,
+                        73,
+                        238,
+                        85
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                105,
+                                73,
+                                238,
+                                85
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        105,
+                                        73,
+                                        238,
+                                        85
+                                    ],
+                                    "type": "text",
+                                    "content": "如何确定齐次解的待定系数？"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        53,
+                        96,
+                        256,
+                        111
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                96,
+                                256,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        96,
+                                        256,
+                                        111
+                                    ],
+                                    "type": "text",
+                                    "content": "将齐次解代入微分方程 "
+                                },
+                                {
+                                    "bbox": [
+                                        53,
+                                        96,
+                                        256,
+                                        111
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h^{\\prime}(t) + 3h(t) = 3h(t) = 2\\delta(t)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        53,
+                        121,
+                        284,
+                        139
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                121,
+                                284,
+                                139
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        121,
+                                        284,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": "使方程两边同类项平衡，求出待定系数，得到 "
+                                },
+                                {
+                                    "bbox": [
+                                        53,
+                                        121,
+                                        284,
+                                        139
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        53,
+                                        121,
+                                        284,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": " 。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

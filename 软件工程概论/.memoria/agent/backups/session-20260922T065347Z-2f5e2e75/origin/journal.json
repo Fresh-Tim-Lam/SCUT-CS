@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "session_id": "session-20260922T065347Z-2f5e2e75",
+ "txid": "origin",
+ "files": {
+  "教材/02_第2章_软件生存期模型.md": {
+   "existed": true,
+   "sha256": "75aac6d01c97eeec2c1f7883ef3f8e3132ffe13af90901d77b59be2a37ab5306",
+   "bytes": 40926
+  },
+  ".memoria/sidecars/教材/02_第2章_软件生存期模型.memoria.yaml": {
+   "existed": true,
+   "sha256": "675961e9a3bd26d88454a6a966cdbfdd1e95010aea586b7c768df7ae51f5fdaa",
+   "bytes": 5487
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "0e8adae61bd12971fa6719ea69340e9c6ceb2e483c5bfbbe2adde015117f8db7",
+   "bytes": 4915
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "11a9f3c2a4bdf3dc399acc383674ba82ac1553bdb39d6c048fa51257cfa8ee57",
+   "bytes": 2236577
+  },
+  ".memoria/agent/local.zh-CN.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/.memoria/agent/local.zh-CN.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/03_第3章_软件需求获取与结构化分析方法.md": {
+   "existed": true,
+   "sha256": "eead5c723cdf7a28f989c5008c185e84cdd8b48dab98565e1843a52032dc2b06",
+   "bytes": 89717
+  },
+  ".memoria/sidecars/教材/03_第3章_软件需求获取与结构化分析方法.memoria.yaml": {
+   "existed": true,
+   "sha256": "98db46d92e62bbb32613199ad93e1c9b0d59b6cdf4ada0912e6404c815893d21",
+   "bytes": 11433
+  }
+ }
+}

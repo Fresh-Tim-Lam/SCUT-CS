@@ -1,0 +1,516 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9552,
+                    "bbox": [
+                        74,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法",
+                                    "score": 0.976
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9213,
+                    "bbox": [
+                        32,
+                        36,
+                        88,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                34,
+                                88,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        34,
+                                        88,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "零输入响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9566,
+                    "bbox": [
+                        57,
+                        53,
+                        254,
+                        66
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                53,
+                                253,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        53,
+                                        253,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "描述连续LTI系统的线性常系数微分方程为",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8982,
+                    "bbox": [
+                        72,
+                        68,
+                        270,
+                        113
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                68,
+                                270,
+                                113
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        68,
+                                        270,
+                                        113
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\ast } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { \\ast } ( t ) + b _ { 0 } x ( t ) } } \\\\ { { \\nmid \\lambda x ( t ) = 0 } } \\end{array}",
+                                    "image_path": "a7121810e7971539cf7d318f2402d45508e651b8f18ee10ec993d7b21664f975.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7577,
+                    "bbox": [
+                        58,
+                        102,
+                        106,
+                        112
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                100,
+                                72,
+                                113
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        100,
+                                        72,
+                                        113
+                                    ],
+                                    "type": "text",
+                                    "content": "当输",
+                                    "score": 0.88
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9245,
+                    "bbox": [
+                        75,
+                        119,
+                        278,
+                        132
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                75,
+                                119,
+                                278,
+                                132
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        119,
+                                        278,
+                                        132
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) = 0",
+                                    "image_path": "ed023c88466c001843e9ca5b262876b8733555b1d9e09774b09290ebd5dffa15.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9284,
+                    "bbox": [
+                        44,
+                        140,
+                        289,
+                        153
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                44,
+                                140,
+                                288,
+                                153
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        140,
+                                        288,
+                                        153
+                                    ],
+                                    "type": "text",
+                                    "content": "上式为齐次方程，因此零输入响应具有齐次解的形式",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.9552,
+                    "bbox": [
+                        74,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法",
+                                    "score": 0.976
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9213,
+                    "bbox": [
+                        32,
+                        36,
+                        88,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                34,
+                                88,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        34,
+                                        88,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "零输入响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9566,
+                    "bbox": [
+                        57,
+                        53,
+                        254,
+                        66
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                53,
+                                253,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        53,
+                                        253,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "描述连续LTI系统的线性常系数微分方程为",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        56,
+                        53,
+                        253,
+                        65
+                    ]
+                },
+                {
+                    "score": 0.8982,
+                    "bbox": [
+                        72,
+                        68,
+                        270,
+                        113
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                68,
+                                270,
+                                113
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        68,
+                                        270,
+                                        113
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\ast } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { \\ast } ( t ) + b _ { 0 } x ( t ) } } \\\\ { { \\nmid \\lambda x ( t ) = 0 } } \\end{array}",
+                                    "image_path": "a7121810e7971539cf7d318f2402d45508e651b8f18ee10ec993d7b21664f975.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7577,
+                    "bbox": [
+                        58,
+                        102,
+                        106,
+                        112
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                100,
+                                72,
+                                113
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        100,
+                                        72,
+                                        113
+                                    ],
+                                    "type": "text",
+                                    "content": "当输",
+                                    "score": 0.88
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        57,
+                        100,
+                        72,
+                        113
+                    ]
+                },
+                {
+                    "score": 0.9245,
+                    "bbox": [
+                        75,
+                        119,
+                        278,
+                        132
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                75,
+                                119,
+                                278,
+                                132
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        75,
+                                        119,
+                                        278,
+                                        132
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) = 0",
+                                    "image_path": "ed023c88466c001843e9ca5b262876b8733555b1d9e09774b09290ebd5dffa15.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9284,
+                    "bbox": [
+                        44,
+                        140,
+                        289,
+                        153
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                44,
+                                140,
+                                288,
+                                153
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        140,
+                                        288,
+                                        153
+                                    ],
+                                    "type": "text",
+                                    "content": "上式为齐次方程，因此零输入响应具有齐次解的形式",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        44,
+                        140,
+                        288,
+                        153
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

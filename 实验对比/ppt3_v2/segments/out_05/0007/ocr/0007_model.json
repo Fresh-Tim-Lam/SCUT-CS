@@ -1,0 +1,178 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.909,
+                "bbox": [
+                    199,
+                    19,
+                    522,
+                    80
+                ],
+                "index": 1,
+                "latex": "\\underbrace { y ^ { \\prime } ( t ) + 3 y ( t ) } _ { \\mathrm { ~ } } = 2 x ( t ) + \\underbrace { \\widehat { ( x ^ { \\prime } ( t ) ) } } _ { \\mathrm { ~ } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5392,
+                "bbox": [
+                    276,
+                    104,
+                    577,
+                    143
+                ],
+                "index": 2,
+                "latex": "\\underline { { { h } } } ^ { * } ( t ) + 3 h ( t ) = 2 8 ( t ) + 8 ^ { \\prime } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7359,
+                "bbox": [
+                    568,
+                    167,
+                    746,
+                    206
+                ],
+                "index": 3,
+                "latex": "h ( t ) = \\underline { { A \\mathrm { e } } } ^ { - 3 \\ : t } \\mathrm { u } ( t )"
+            },
+            {
+                "cls_id": 1,
+                "label": "algorithm",
+                "score": 0.6971,
+                "bbox": [
+                    154,
+                    17,
+                    901,
+                    491
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6656,
+                "bbox": [
+                    307,
+                    228,
+                    586,
+                    262
+                ],
+                "index": 5,
+                "latex": "h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota ) + \\delta ^ { \\prime } ( \\iota )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5687,
+                "bbox": [
+                    315,
+                    276,
+                    549,
+                    313
+                ],
+                "index": 6,
+                "latex": "\\varXi _ { \\bullet } ( t ) = 2 8 ( t ) + 8 ^ { \\prime } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6448,
+                "bbox": [
+                    313,
+                    382,
+                    614,
+                    433
+                ],
+                "index": 7,
+                "latex": "h ( t ) = A \\mathrm { e } ^ { - 3 \\ t } \\mathsf { u } ( t ) + \\widehat { \\frac { B \\delta ( t ) ) } { \\mathrm { e } ^ { 2 } } }"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    153,
+                    18,
+                    198,
+                    75
+                ],
+                "score": 1.0,
+                "text": "若"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    546,
+                    33,
+                    892,
+                    63
+                ],
+                "score": 0.919,
+                "text": "t>0 则冲激响应有何变化？"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    248,
+                    171,
+                    561,
+                    201
+                ],
+                "score": 0.91,
+                "text": "特征根s = -3，如果仍设"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    239,
+                    223,
+                    306,
+                    266
+                ],
+                "score": 1.0,
+                "text": "代入"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    587,
+                    223,
+                    669,
+                    265
+                ],
+                "score": 0.97,
+                "text": "得到："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    607,
+                    279,
+                    858,
+                    310
+                ],
+                "score": 0.963,
+                "text": "方程两端无法平衡！"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    240,
+                    334,
+                    846,
+                    367
+                ],
+                "score": 1.0,
+                "text": "若使其平衡，h(t)需要加上u(t)的导数项，即δ(t)"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

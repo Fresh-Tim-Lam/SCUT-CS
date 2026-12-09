@@ -1,0 +1,13 @@
+{
+  "file": "02_第2章_软件生存期模型.md",
+  "kps": [
+    {"line": 5, "name": "2.1 瀑布模型", "id": "waterfall-model"},
+    {"line": 121, "name": "2.2 快速原型模型", "id": "rapid-prototyping-model"},
+    {"line": 158, "name": "2.3 增量模型", "id": "incremental-model"},
+    {"line": 236, "name": "2.4 螺旋模型", "id": "spiral-model"},
+    {"line": 297, "name": "2.5 喷泉模型", "id": "fountain-model"},
+    {"line": 322, "name": "2.6 统一过程", "id": "unified-process"},
+    {"line": 397, "name": "2.7 基于构件的开发模型", "id": "component-based-development-model"},
+    {"line": 454, "name": "2.8 敏捷过程", "id": "agile-process"}
+  ]
+}

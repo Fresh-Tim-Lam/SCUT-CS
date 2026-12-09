@@ -1,0 +1,199 @@
+schema_version: 1
+file: 教材/09_第9章_软件实现.md
+knowledge_points:
+- id: programming-language
+  name: 9.1 程序设计语言
+  range:
+    start:
+      snippet: '## 9.1 程序设计语言'
+      line_hint: 5
+    end:
+      snippet: 程序编码阶段的任务是将软件的详细设计转换成用程序设计语言实现的程序代码。因此，[[programming-language-performance|程序设计语言的性能]]和设计风格对于程序设计的效能和质量有着直接的关系。语言的工程特性对软件开发项目的成功与否也有着重要的影响。本节介绍程序设计语言的性能、分类和选择。
+      line_hint: 7
+- id: programming-language-performance
+  name: 9.1.1 程序设计语言的性能
+  range:
+    start:
+      snippet: '### 9.1.1 程序设计语言的性能'
+      line_hint: 9
+    end:
+      snippet: 源程序的可维护性对复杂的软件开发项目尤其重要。把设计变换为源程序、针对修改后的设计相应地修改源程序，都需要首先读懂源程序。[[\h|因此，源程序的可读性、语言自身的文档化特性是影响维护性的重要因素]]。
+      line_hint: 91
+- id: programming-language-classification
+  name: 9.1.2 程序设计语言的分类
+  range:
+    start:
+      snippet: '### 9.1.2 程序设计语言的分类'
+      line_hint: 93
+    end:
+      snippet: 软件规格说明是对软件应满足的需求、功能、性能及其他重要方面的陈述，是软件开发的基础。由于自然语言为开发者和用户所熟悉，易于使用，[[\h|因此广泛采用自然语言来描述规格说明]]。但也会不可避免地将自然语言的歧义性、不精确性引入到软件规格说明中，从而给软件开发和软件质量带来隐患。形式化规格说明语言则很好地解决了上述问题，而且还是软件自动化的基础。从形式化的需求规格说明和功能说明出发，可以自动或半自动地转换成某种可执行的语言。需求规格说明和功能说明是面向问题、非过程化的，因此属于4GL。这一类语言有Z、NPL、Specint等。
+      line_hint: 158
+- id: programming-language-selection
+  name: 9.1.3 程序设计语言的选择
+  range:
+    start:
+      snippet: '### 9.1.3 程序设计语言的选择'
+      line_hint: 160
+    end:
+      snippet: 6）软件可移植性：如果系统的生存周期比较长，应选择一种标准化程度高、程序可移植性好的编程语言，以使所开发的软件将来能够移植到不同的硬件环境中运行。
+      line_hint: 171
+- id: programming-style
+  name: 9.2 程序设计风格
+  range:
+    start:
+      snippet: '## 9.2 程序设计风格'
+      line_hint: 173
+    end:
+      snippet: 本节对程序设计风格的 4 个方面，即[[source-code-documentation|源程序文档化]]、数据说明的方法、语句结构和输入/输出方法中值得注意的问题进行概要的讨论，力图从编码原则的角度探讨提高程序的可读性、改善程序质量的方法和途径。
+      line_hint: 177
+- id: source-code-documentation
+  name: 9.2.1 源程序文档化
+  range:
+    start:
+      snippet: '### 9.2.1 源程序文档化'
+      line_hint: 179
+    end:
+      snippet: '```'
+      line_hint: 261
+- id: data-declaration-standards
+  name: 9.2.2 数据说明标准化
+  range:
+    start:
+      snippet: '### 9.2.2 数据说明标准化'
+      line_hint: 263
+    end:
+      snippet: 3）对于复杂的数据结构，[[\h|应当使用注释对其进行说明]]。
+      line_hint: 285
+- id: statement-structure-simplicity
+  name: 9.2.3 语句结构简单化
+  range:
+    start:
+      snippet: '### 9.2.3 语句结构简单化'
+      line_hint: 287
+    end:
+      snippet: 含义会更直接。
+      line_hint: 473
+- id: input-output-standards
+  name: 9.2.4 输入/输出规范化
+  range:
+    start:
+      snippet: '### 9.2.4 输入/输出规范化'
+      line_hint: 475
+    end:
+      snippet: 输入/输出风格还受到许多其他因素的影响。如输入/输出设备（例如终端的类型，图形设备，数字化转换设备等）、用户的熟练程度以及通信环境等。
+      line_hint: 501
+- id: coding-standards
+  name: 9.3 编码规范
+  range:
+    start:
+      snippet: '## 9.3 编码规范'
+      line_hint: 503
+    end:
+      snippet: 3）使用宏时，不允许参数发生变化。
+      line_hint: 744
+- id: efficiency-performance-analysis
+  name: 9.4 程序效率与性能分析
+  range:
+    start:
+      snippet: '## 9.4 程序效率与性能分析'
+      line_hint: 746
+    end:
+      snippet: 一般说来，任何对效率无重要改善，且对程序的简单性、可读性和正确性不利的程序设计方法都是不可取的。
+      line_hint: 754
+- id: algorithm-efficiency-impact
+  name: 9.4.1 算法对效率的影响
+  range:
+    start:
+      snippet: '### 9.4.1 算法对效率的影响'
+      line_hint: 756
+    end:
+      snippet: 许多编译程序具有优化功能，可以自动生成高效率的目标代码。它可剔除重复的表达式计算，采用循环求值法、快速的算术运算，以及采用一些能够提高目标代码运行效率的算法来提高效率。对于效率至上的应用来说，这样的编译程序是很有效的。
+      line_hint: 771
+- id: memory-efficiency-factors
+  name: 9.4.2 影响存储器效率的因素
+  range:
+    start:
+      snippet: '### 9.4.2 影响存储器效率的因素'
+      line_hint: 773
+    end:
+      snippet: 采用[[structured-programming|结构化程序设计]]，将程序功能合理分块，使每个模块或一组密切相关模块的程序体积大小与每页的容量相匹配，可减少页面调度，减少内外存交换，提高存储效率。
+      line_hint: 777
+- id: input-output-factors
+  name: 9.4.3 影响输入/输出的因素
+  range:
+    start:
+      snippet: '### 9.4.3 影响输入/输出的因素'
+      line_hint: 779
+    end:
+      snippet: 9.9 使用你熟悉的语言编写出习题 4.16 的程序，[[\h:red|注意编码风格]]。
+      line_hint: 831
+links:
+- anchor_text: programming-language-performance
+  occurrence: 0
+  targets:
+  - programming-language-performance
+  edge_type: reference
+  instances:
+  - line: 7
+    wrapped: true
+  source_id: programming-language
+- anchor_text: program-flowchart
+  occurrence: 0
+  targets:
+  - program-flowchart
+  edge_type: reference
+  instances:
+  - line: 144
+    wrapped: true
+  source_id: programming-language-classification
+- anchor_text: software-life-cycle
+  occurrence: 0
+  targets:
+  - software-life-cycle
+  edge_type: reference
+  instances:
+  - line: 175
+    wrapped: true
+  source_id: programming-style
+- anchor_text: source-code-documentation
+  occurrence: 0
+  targets:
+  - source-code-documentation
+  edge_type: reference
+  instances:
+  - line: 177
+    wrapped: true
+  source_id: programming-style
+- anchor_text: programming-language
+  occurrence: 0
+  targets:
+  - programming-language
+  edge_type: reference
+  instances:
+  - line: 191
+    wrapped: true
+  - line: 291
+    wrapped: true
+  - line: 497
+    wrapped: true
+  - line: 808
+    wrapped: true
+  source_id: source-code-documentation
+- anchor_text: structured-programming
+  occurrence: 0
+  targets:
+  - structured-programming
+  edge_type: reference
+  instances:
+  - line: 777
+    wrapped: true
+  source_id: memory-efficiency-factors
+- anchor_text: programming-style
+  occurrence: 0
+  targets:
+  - programming-style
+  edge_type: reference
+  instances:
+  - line: 790
+    wrapped: true
+  source_id: input-output-factors

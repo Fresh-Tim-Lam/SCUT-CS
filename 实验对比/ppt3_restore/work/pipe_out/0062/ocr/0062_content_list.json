@@ -1,0 +1,95 @@
+[
+    {
+        "type": "text",
+        "text": "信号卷积积分的性质",
+        "text_level": 2,
+        "bbox": [
+            340,
+            39,
+            656,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "等效特性： $\\underbrace { x _ { 1 } ( t ) * x _ { 2 } ( t ) } _ { \\substack { \\longrightarrow } } = \\underbrace { x _ { 1 } ^ { ( \\star \\bigtriangledown ) } ( t ) } _ { \\substack { \\longrightarrow } } * \\underbrace { x _ { 2 } ^ { ( \\star ) } ( t ) } _ { \\substack { \\longrightarrow } } = \\widehat { x _ { 1 } ^ { ( \\star ) } ( t ) } * \\widehat { x _ { 2 } ^ { ( \\star ) } ( t ) }$",
+        "bbox": [
+            91,
+            169,
+            864,
+            316
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "微分特性：",
+        "bbox": [
+            94,
+            333,
+            263,
+            406
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "若x(t) $* h ( t ) = y ( t )$ ，则 $x ^ { \\prime } ( t ) \\ast h ( t ) = x ( t ) \\ast \\underline { { h ^ { \\prime } ( t ) } } = y ^ { \\prime } ( t )$",
+        "bbox": [
+            204,
+            435,
+            872,
+            519
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0eb28a14bb756ac8a14a87691e0f397af579484cda491188256f98594d171233.jpg",
+        "text": "$$\nx ( t ) \\xrightarrow { * } \\delta ( t ) = x ( t ) \\implies \\underbracket { x ( t ) ^ { * } \\delta ^ { * } ( t ) = x ^ { * } ( t ) }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            293,
+            525,
+            800,
+            655
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "积分特性：",
+        "bbox": [
+            102,
+            638,
+            271,
+            711
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "若x $( t ) ^ { * } h ( t ) = y ( t )$ ，则 $\\underline { { { x } } } ^ { ( - 1 ) } ( t ) * h ( t ) = x ( t ) * \\widetilde { h ^ { ( - 1 ) } } ( t ) = \\widehat { { y } } ^ { ( - 1 ) } ( t )$",
+        "bbox": [
+            149,
+            717,
+            891,
+            830
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e215e87a301b0425588c35cae250f0c1e6a6aa773151079d98834b5b85a53af6.jpg",
+        "text": "$$\nx ( t ) ^ { * } \\textrm { \\& } ( t ) = x ( t ) \\implies x ( t ) ^ { * } \\textrm { u } ( t ) = \\int _ { \\infty } ^ { t } x ( \\tau ) \\textrm { d } \\tau = x ^ { ( - 1 ) } ( t )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            196,
+            836,
+            872,
+            949
+        ],
+        "page_idx": 0
+    }
+]

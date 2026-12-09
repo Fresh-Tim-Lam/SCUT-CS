@@ -1,0 +1,609 @@
+[
+    {
+        "type": "text",
+        "text": "计算机图形学与虚拟现实",
+        "text_level": 2,
+        "bbox": [
+            49,
+            279,
+            519,
+            507
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第五讲：光栅化、采样与抗锯齿",
+        "bbox": [
+            49,
+            514,
+            558,
+            573
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "冼楚华",
+        "bbox": [
+            49,
+            687,
+            140,
+            731
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "华南理工大学计算机科学与工程学院 | 2026 年秋季学期",
+        "bbox": [
+            49,
+            735,
+            690,
+            779
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "chart",
+        "img_path": "images/8a4580ec0e438c15274f6edc58d1b8878779ad19f91ca11dcca9b51289b1bd65.jpg",
+        "content": "| X | Y |\n| --- | --- |\n| ~1 | ~1 |\n| ~2 | ~2 |\n| ~3 | ~3 |\n| ~4 | ~4 |\n| ~5 | ~5 |",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "sub_type": "scatter",
+        "bbox": [
+            665,
+            404,
+            969,
+            933
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "COMPUTER GRAPHICS",
+        "bbox": [
+            58,
+            113,
+            414,
+            154
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "上节课回顾",
+        "text_level": 2,
+        "bbox": [
+            290,
+            99,
+            709,
+            213
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "观测变换观测",
+        "text_level": 2,
+        "bbox": [
+            74,
+            334,
+            309,
+            393
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "视图 / 相机变换",
+            "投影变换"
+        ],
+        "bbox": [
+            107,
+            415,
+            350,
+            540
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "正交投影",
+            "透视投影"
+        ],
+        "bbox": [
+            140,
+            569,
+            298,
+            691
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学",
+        "bbox": [
+            19,
+            959,
+            93,
+            981
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "第五讲",
+        "bbox": [
+            488,
+            959,
+            527,
+            981
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "",
+        "bbox": [
+            961,
+            963,
+            969,
+            977
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "本 讲内 容",
+        "text_level": 2,
+        "bbox": [
+            406,
+            99,
+            591,
+            334
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "完成观测变换",
+        "bbox": [
+            74,
+            290,
+            309,
+            345
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "视口变换",
+        "bbox": [
+            107,
+            367,
+            267,
+            411
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "光栅化",
+        "bbox": [
+            74,
+            463,
+            215,
+            514
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "不同的光栅显示器",
+            "三角形光栅化"
+        ],
+        "bbox": [
+            107,
+            536,
+            375,
+            650
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "遮挡与可见性",
+        "bbox": [
+            74,
+            705,
+            309,
+            753
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学",
+        "bbox": [
+            19,
+            959,
+            93,
+            981
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "第五讲",
+        "bbox": [
+            488,
+            959,
+            524,
+            981
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "",
+        "bbox": [
+            961,
+            959,
+            969,
+            977
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "透 视 投 影",
+        "text_level": 2,
+        "bbox": [
+            295,
+            99,
+            701,
+            213
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "近裁剪面的 l, r, b, t 是什么？",
+        "bbox": [
+            71,
+            235,
+            488,
+            286
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "若已直接给出这些参数，就没有问",
+            "题。",
+            "有时人们更愿意使用："
+        ],
+        "bbox": [
+            107,
+            308,
+            566,
+            419
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "垂直视场角（fovY）和",
+        "bbox": [
+            149,
+            422,
+            422,
+            466
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "宽高比",
+        "bbox": [
+            149,
+            466,
+            234,
+            507
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（假设对称，即 l = r,b = t）",
+        "bbox": [
+            162,
+            511,
+            533,
+            555
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/20e91539c8d614a4f7c175aa7a0f4f731b961b5820b6a1ba73efb99ee3d05ad0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "Pure geometric diagram of interconnected nodes and lines without any text, numbers, or symbols",
+        "sub_type": "natural_image",
+        "bbox": [
+            596,
+            257,
+            779,
+            477
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/931a481c2b15faef35c7516027d6b44ac5d729ba9e8021fe42ec713a715896c9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "Pure geometric diagram of a cube with internal lines and nodes, no text or symbols present",
+        "sub_type": "natural_image",
+        "bbox": [
+            809,
+            330,
+            950,
+            463
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/df5f0f68fa95de6b0267e76e2f1f972cbb40ad4a798d7af0d7f5bd876fb9ba80.jpg",
+        "image_caption": [
+            "宽高比 = 宽度 / 高度"
+        ],
+        "image_footnote": [],
+        "content": "垂直\n视场角\n(FOVY)\n宽度\n高度",
+        "sub_type": "text_image",
+        "bbox": [
+            243,
+            569,
+            715,
+            908
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学",
+        "bbox": [
+            19,
+            959,
+            93,
+            981
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "footer",
+        "text": "第五讲",
+        "bbox": [
+            488,
+            959,
+            527,
+            981
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "",
+        "bbox": [
+            961,
+            959,
+            972,
+            977
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "透 视 投 影",
+        "text_level": 2,
+        "bbox": [
+            295,
+            99,
+            701,
+            213
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "如何由 fovY 和宽高比得到 l, r, b, t？",
+        "bbox": [
+            71,
+            283,
+            602,
+            334
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "很简单",
+        "bbox": [
+            107,
+            352,
+            240,
+            400
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/7aed62f26a131d98b09bc30fb30f3acdf401e43f1bcf83538ac2a4533d04acd7.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "Y\n(0, t, n)\nfovY / 2\nZ\n|n|",
+        "sub_type": "text_image",
+        "bbox": [
+            30,
+            477,
+            668,
+            805
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\tan {\\frac {f o v Y}{2}} = \\frac {t}{| n |}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            685,
+            511,
+            936,
+            632
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "equation",
+        "text": "$$\na s p e c t = \\frac {r}{t}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            723,
+            650,
+            900,
+            746
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学",
+        "bbox": [
+            19,
+            959,
+            93,
+            981
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "footer",
+        "text": "第五讲",
+        "bbox": [
+            488,
+            959,
+            527,
+            981
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "",
+        "bbox": [
+            961,
+            959,
+            972,
+            977
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "MVP 之后还需要什么",
+        "text_level": 2,
+        "bbox": [
+            337,
+            113,
+            660,
+            283
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "模型变换（放置物体）",
+            "视图变换（放置相机）",
+            "投影变换"
+        ],
+        "bbox": [
+            74,
+            279,
+            417,
+            540
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "正交投影（长方体到“规范”立方体 [ 1,1]<sup>3</sup>）",
+            "透视投影（视锥体到“规范”立方体）"
+        ],
+        "bbox": [
+            107,
+            562,
+            701,
+            676
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "规范立方体接下来到哪里？",
+        "bbox": [
+            74,
+            731,
+            480,
+            779
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学",
+        "bbox": [
+            19,
+            959,
+            93,
+            981
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "footer",
+        "text": "第五讲",
+        "bbox": [
+            488,
+            959,
+            524,
+            981
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "",
+        "bbox": [
+            961,
+            959,
+            969,
+            977
+        ],
+        "page_idx": 5
+    }
+]

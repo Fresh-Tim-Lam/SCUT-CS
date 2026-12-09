@@ -1,0 +1,186 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9035,
+                "bbox": [
+                    343,
+                    20,
+                    660,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9307,
+                "bbox": [
+                    275,
+                    101,
+                    726,
+                    155
+                ],
+                "index": 2,
+                "latex": "y ( t ) = x ( t ) * h ( t ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\tau ) \\mathrm { d } \\tau"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8048,
+                "bbox": [
+                    120,
+                    100,
+                    727,
+                    210
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9348,
+                "bbox": [
+                    127,
+                    223,
+                    581,
+                    260
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6732,
+                "bbox": [
+                    128,
+                    268,
+                    818,
+                    350
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6777,
+                "bbox": [
+                    181,
+                    309,
+                    646,
+                    349
+                ],
+                "index": 6,
+                "latex": "h ( \\tau ) \\xrightarrow { \\frac { \\# \\# \\mathcal { H } } { \\# \\mathcal { H } } } h ( - \\tau ) \\xrightarrow { \\# \\# \\mathcal { H } } h ( - ( \\tau - \\iota ) ) = h ( \\iota - \\tau )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.942,
+                "bbox": [
+                    126,
+                    358,
+                    751,
+                    395
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9488,
+                "bbox": [
+                    127,
+                    403,
+                    751,
+                    448
+                ],
+                "index": 8
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    345,
+                    19,
+                    659,
+                    62
+                ],
+                "score": 1.0,
+                "text": "信号卷积积分的计算"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    121,
+                    103,
+                    257,
+                    143
+                ],
+                "score": 0.991,
+                "text": "图形方法:"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    128,
+                    176,
+                    487,
+                    204
+                ],
+                "score": 0.968,
+                "text": "图形法计算卷积积分的步骤："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    126,
+                    221,
+                    580,
+                    261
+                ],
+                "score": 0.998,
+                "text": "(1)将x(t)和h(t)中的自变量由t改为τ;"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    132,
+                    270,
+                    814,
+                    305
+                ],
+                "score": 0.956,
+                "text": "(2)将其中一个信号翻转得h(-τ)，再平移t得到h(t一τ);"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    126,
+                    358,
+                    750,
+                    394
+                ],
+                "score": 0.974,
+                "text": "(3) 将x(t)与h(t-τ)相乘，对乘积后信号进行积分。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    127,
+                    403,
+                    749,
+                    445
+                ],
+                "score": 0.973,
+                "text": "(4)不断改变平移量t，分别计算x(t) h(t=)的积分。"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

@@ -1,0 +1,11 @@
+{
+ "v": 1,
+ "txid": "20261013T133909Z-01",
+ "files": {
+  ".memoria/agent/review/cards.json": {
+   "existed": true,
+   "sha256": "7325880ce42effb922d6d8d8996e46819e6a7d3b6f4c50275f3a3a3051b870b4",
+   "bytes": 13576
+  }
+ }
+}

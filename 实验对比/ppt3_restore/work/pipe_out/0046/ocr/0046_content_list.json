@@ -1,0 +1,38 @@
+[
+    {
+        "type": "code",
+        "sub_type": "algorithm",
+        "code_caption": [],
+        "code_footnote": [],
+        "code_body": "解: $h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota )$   \n特征根 $s = \\widehat { - 3 }$ (h(t) = Ae−3 tu(t)   \n代入微分方程 $h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota )$   \n$\\begin{array} { r } { [ A \\textrm { e } ^ { - 3 \\iota } \\mathsf { u } \\left( t \\right) ] ^ { \\prime } + 3 A \\textrm { e } ^ { - 3 \\iota } \\mathsf { u } \\left( t \\right) = 2 \\delta \\left( t \\right) } \\end{array}$   \n$- 3 A \\mathrm { e } ^ { - 3 t } \\mathrm { u } \\left( t \\right) + 4 \\delta \\left( t \\right) + 3 A \\mathrm { e } ^ { - 3 t } \\mathrm { u } \\left( t \\right) = 2 \\delta \\left( t \\right)$   \nA δ(t) = 2 δ(t) A=2   \nh(t)=2e−3tu(t)",
+        "bbox": [
+            91,
+            254,
+            722,
+            1000
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【例】描述某连续LTI系统的微分方程为",
+        "bbox": [
+            168,
+            33,
+            681,
+            107
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$\\boxed { y ^ { * } ( t ) + 3 y ( t ) = 2 x ( t ) , t > 0 }$ 试求系统的冲激响应。",
+        "bbox": [
+            188,
+            124,
+            811,
+            214
+        ],
+        "page_idx": 0
+    }
+]

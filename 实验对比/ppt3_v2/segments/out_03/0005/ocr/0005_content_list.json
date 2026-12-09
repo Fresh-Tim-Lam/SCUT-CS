@@ -1,0 +1,78 @@
+[
+    {
+        "type": "text",
+        "text": "2. 基于零输入响应与零状态响应的方法",
+        "text_level": 2,
+        "bbox": [
+            204,
+            39,
+            792,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "零状态响应",
+        "text_level": 2,
+        "bbox": [
+            88,
+            203,
+            243,
+            271
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "初始状态为零，仅由系统的外部信号x(t)产生的响应称为系统的零状态响应，用 $y _ { \\mathrm { z s } } ( t )$ 表示。",
+        "bbox": [
+            91,
+            293,
+            864,
+            440
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "电容的初始储能为零，仅由外部输入作用而产生的输出。",
+        "bbox": [
+            96,
+            604,
+            346,
+            790
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/272806f29c73c747c96be25e9f17ca152c79f07f48d1e0e0101705a96e2020c1.jpg",
+        "image_caption": [
+            "屯容充电系统"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            357,
+            491,
+            565,
+            870
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/9307ecf94cb74eba760dbe1e8c5b61da79b15b362e83ab85220b31ecc195c9b0.jpg",
+        "image_caption": [
+            "电容电压示总图"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            609,
+            519,
+            839,
+            870
+        ],
+        "page_idx": 0
+    }
+]

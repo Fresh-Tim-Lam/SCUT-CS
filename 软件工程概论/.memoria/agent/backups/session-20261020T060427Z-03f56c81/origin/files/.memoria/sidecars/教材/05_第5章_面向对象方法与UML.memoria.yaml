@@ -1,0 +1,436 @@
+schema_version: 1
+file: 教材/05_第5章_面向对象方法与UML.md
+knowledge_points:
+- id: object-oriented-concepts-and-methods
+  name: 5.1 面向对象的概念与开发方法
+  range:
+    start:
+      snippet: '## 5.1 面向对象的概念与开发方法'
+      line_hint: 9
+    end:
+      snippet: 如果一个系统是使用上述 4 个概念设计和实现的，则可认为这个系统是面向对象的。面向对象程序的基本组成单位是类。程序在运行时由类生成对象，对象之间通过发送消息进行通信，互相协作完成相应的功能。对象是面向对象程序的核心。
+      line_hint: 21
+- id: object
+  name: 5.1.1 对象
+  range:
+    start:
+      snippet: '### 5.1.1 对象'
+      line_hint: 23
+    end:
+      snippet: \- 规格说明（specification）——规格说明对象表明组合某些实体时的要求。规格说明对象中的操作支持把一些简单的对象组合成较复杂的对象。例如，一个“烹饪”对象定义各种调料和它们的量，以及它们组合的次序和方式。
+      line_hint: 64
+- id: class-and-encapsulation
+  name: 5.1.2 类与封装
+  range:
+    start:
+      snippet: '### 5.1.2 类与封装'
+      line_hint: 66
+    end:
+      snippet: 在面向对象程序设计中，抽象数据类型是用“类”来实现的，类封装了数据及对数据的操作，是程序中的最小模块。由于封装特性禁止了外界直接操作类中的数据，模块与模块之间只能通过严格控制的接口进行交互，这使得模块之间的耦合度大大降低，从而保证了模块具有较好的独立性，使得程序维护和修改较为容易。
+      line_hint: 106
+- id: inheritance
+  name: 5.1.3 继承
+  range:
+    start:
+      snippet: '### 5.1.3 继承'
+      line_hint: 108
+    end:
+      snippet: 图5-3 类的继承关系
+      line_hint: 126
+- id: polymorphism
+  name: 5.1.4 多态
+  range:
+    start:
+      snippet: '### 5.1.4 多态'
+      line_hint: 128
+    end:
+      snippet: 多态是指一个程序中同名的不同方法共存的情况。主要通过子类对父类方法的覆盖来实现多态。这样一来，不同类的对象可以响应同名的消息（方法）来完成特定的功能，但其具体的实现方法却可以不同。比如同样是加法，把两个时间加在一起和把两个整数加在一起肯定完全不同。又比如，同样是选择编辑-粘贴操作，在字处理程序和绘图程序中有不同的效果。在支持多态性的语言中，可以使用相同的方法名称来实现上述功能。
+      line_hint: 134
+- id: message-communication
+  name: 5.1.5 消息通信
+  range:
+    start:
+      snippet: '### 5.1.5 消息通信'
+      line_hint: 136
+    end:
+      snippet: 消息的使用类似于函数调用，消息中指定了接收消息的对象、操作名和参数表（可能是空的），如 student1.changeTelephone（“010-87210536”）。接收消息的对象执行消息中指定的操作。系统功能的实现就是一组对象通过执行对象自身的操作和**消息通信**来完成的。
+      line_hint: 146
+- id: object-oriented-development-methods
+  name: 5.1.6 面向对象的软件开发方法
+  range:
+    start:
+      snippet: '### 5.1.6 面向对象的软件开发方法'
+      line_hint: 148
+    end:
+      snippet: 2）使用语法分析从规格说明中提取候选类；
+      line_hint: 206
+- id: uml-overview
+  name: 5.2 UML 简介
+  range:
+    start:
+      snippet: '## 5.2 UML 简介'
+      line_hint: 208
+    end:
+      snippet: 面向对象的建模语言很多，目前使用最广泛的是 **UML**（Unified Modeling Language，统一建模语言），它将
+        Booch、Rumbaugh 和 Jacobson 等各自独立的 OOA 和 OOD 方法中最优秀的特色组合成一个统一的方法。无论在计算机学术界、软件产业界还是在商业界，UML
+        已经逐渐成为人们为各种系统建模、描述系统体系结构、商业体系结构和商业过程时使用的统一工具，而且在实践过程中人们还在不断扩展它的应用领域。
+      line_hint: 210
+- id: uml-origin-and-development
+  name: 5.2.1 UML 的产生和发展
+  range:
+    start:
+      snippet: '### 5.2.1 UML 的产生和发展'
+      line_hint: 212
+    end:
+      snippet: 图5-4 UML吸收了许多面向对象方法的优点
+      line_hint: 254
+- id: uml-characteristics
+  name: 5.2.2 UML的特点
+  range:
+    start:
+      snippet: '### 5.2.2 UML的特点'
+      line_hint: 256
+    end:
+      snippet: '- 与编程语言的关系。用 Java、C++ 等编程语言可以实现一个系统。支持 UML 的一些 CASE 工具可以根据 UML 所建立的系统模型自动产生
+        Java、C++ 等代码框架，还支持这些程序的测试及配置管理等环节的工作。'
+      line_hint: 265
+- id: uml-basic-model
+  name: 5.2.3 UML的基本模型
+  range:
+    start:
+      snippet: '### 5.2.3 UML的基本模型'
+      line_hint: 267
+    end:
+      snippet: 图5-5 UML的基本模型
+      line_hint: 292
+- id: uml-things
+  name: 5.3 UML 的事物
+  range:
+    start:
+      snippet: '## 5.3 UML 的事物'
+      line_hint: 294
+    end:
+      snippet: 图 5-6 **UML** 基本事物的图形表示
+      line_hint: 317
+- id: structural-things
+  name: 5.3.1 结构事物
+  range:
+    start:
+      snippet: '### 5.3.1 结构事物'
+      line_hint: 319
+    end:
+      snippet: 9）节点（node）——是在运行时存在的物理元素。它代表一种可计算的资源，通常具有一定的记忆能力和处理能力。在图形上，节点用立方体来表示。
+      line_hint: 331
+- id: behavioral-things
+  name: 5.3.2 行为事物
+  range:
+    start:
+      snippet: '### 5.3.2 行为事物'
+      line_hint: 333
+    end:
+      snippet: 2）状态机（state machine）——描述了一个对象或一个交互在生存期内响应事件所经历的状态序列，单个类或者一组类之间协作的行为都可以用状态机来描述。状态机涉及状态、变迁和活动，其中状态用圆角矩形来表示，如图
+        5-6i 所示。
+      line_hint: 355
+- id: grouping-things
+  name: 5.3.3 分组事物
+  range:
+    start:
+      snippet: '### 5.3.3 分组事物'
+      line_hint: 357
+    end:
+      snippet: 分组事物是 UML 模型的组织部分，它的作用是为了降低模型复杂性。UML 中的分组事物是包（package）。包是把模型元素组织成组的机制，[[structural-things|结构事物]]、[[behavioral-things|行为事物]]甚至其他分组事物都可以放进包内。包不像构件（仅在运行时存在），它纯粹是概念上的（即它仅在开发时存在）。包的图形表示如图
+        5-6k 所示。
+      line_hint: 359
+- id: annotation-things
+  name: 5.3.4 注释事物
+  range:
+    start:
+      snippet: '### 5.3.4 注释事物'
+      line_hint: 361
+    end:
+      snippet: '**注释事物**是 UML 模型的解释部分，它们用来描述和标注模型的任何元素。通常可以用注释修饰带有约束或者解释的图。注释事物的图形表示如图
+        5-6j 所示。'
+      line_hint: 363
+- id: uml-relationship
+  name: 5.4 UML 的关系
+  range:
+    start:
+      snippet: '## 5.4 UML 的关系'
+      line_hint: 365
+    end:
+      snippet: 图5-8 UML中的关系
+      line_hint: 388
+- id: dependency-relationship
+  name: 5.4.1 依赖关系
+  range:
+    start:
+      snippet: '### 5.4.1 依赖关系'
+      line_hint: 390
+    end:
+      snippet: '| 追踪 | 它连接两个模型元素,表明目标是源的历史上的前驱。如交互和协作就是从用例导出的 | trace |'
+      line_hint: 434
+- id: association-relationship
+  name: 5.4.2 关联关系
+  range:
+    start:
+      snippet: '### 5.4.2 关联关系'
+      line_hint: 436
+    end:
+      snippet: 导航主要在设计阶段使用，当关联具有双向可导航性时，可以省略指示导航方向的箭头。此时隐指双向可导航。
+      line_hint: 625
+- id: generalization-relationship
+  name: 5.4.3 泛化关系
+  range:
+    start:
+      snippet: '### 5.4.3 泛化关系'
+      line_hint: 627
+    end:
+      snippet: 图 5-20 受限泛化
+      line_hint: 702
+- id: realization-relationship
+  name: 5.4.4 实现关系
+  range:
+    start:
+      snippet: '### 5.4.4 实现关系'
+      line_hint: 704
+    end:
+      snippet: 图 5-21 实现关系
+      line_hint: 727
+- id: uml-diagrams
+  name: 5.5 UML 的图
+  range:
+    start:
+      snippet: '## 5.5 UML 的图'
+      line_hint: 729
+    end:
+      snippet: 下面对常用的图进行介绍。
+      line_hint: 807
+- id: use-case-diagram
+  name: 5.5.1 用例图
+  range:
+    start:
+      snippet: '### 5.5.1 用例图'
+      line_hint: 809
+    end:
+      snippet: '[[\u|《include》]]关系表示一个用例所执行的功能中总是包括被包含用例的功能，例如，在图 5-24 中，取款功能总是包括输入取款信息、检查余额、验证密码及计算利息功能。《extend》关系是指一个用例的执行可能需要由其他用例的功能来扩展，例如，取款用例需要扩展到打印利息清单用例，打印利息清单称为扩展用例，取款称为基本用例。《extend》关系可用于对期望或可选的行为建模，但其主要用途是使基本用例的功能不依赖于扩展用例，因此，箭头的方向是从扩展用例指向基本用例的。'
+      line_hint: 855
+- id: class-diagram
+  name: 5.5.2 类图
+  range:
+    start:
+      snippet: '### 5.5.2 类图'
+      line_hint: 857
+    end:
+      snippet: 图 5-27 关联类
+      line_hint: 964
+- id: sequence-and-communication-diagram
+  name: 5.5.3 顺序图与通信图
+  range:
+    start:
+      snippet: '### 5.5.3 顺序图与通信图'
+      line_hint: 966
+    end:
+      snippet: 虽然顺序图和通信图都描述对象间的交互关系，但它们的侧重点不同：顺序图着重表现交互的时间顺序，通信图则着重表现交互对象的静态链接关系。
+      line_hint: 1065
+- id: state-diagram
+  name: 5.5.4 状态图
+  range:
+    start:
+      snippet: '### 5.5.4 状态图'
+      line_hint: 1067
+    end:
+      snippet: 图 5-33 电梯对象的状态图
+      line_hint: 1104
+- id: activity-diagram
+  name: 5.5.5 活动图
+  range:
+    start:
+      snippet: '### 5.5.5 活动图'
+      line_hint: 1106
+    end:
+      snippet: 图 5-35 取款用例的活动图
+      line_hint: 1192
+- id: component-and-deployment-diagram
+  name: 5.5.6 构件图与部署图
+  range:
+    start:
+      snippet: '### 5.5.6 构件图与部署图'
+      line_hint: 1194
+    end:
+      snippet: 5.5 考虑银行系统中的账户会有哪几种状态，画出账户对象的[[state-diagram|状态图]]。
+      line_hint: 1282
+links:
+- anchor_text: structured-programming
+  occurrence: 0
+  targets:
+  - structured-programming
+  edge_type: reference
+  instances:
+  - line: 13
+    wrapped: true
+  source_id: object-oriented-concepts-and-methods
+- anchor_text: message-communication
+  occurrence: 0
+  targets:
+  - message-communication
+  edge_type: reference
+  instances:
+  - line: 18
+    wrapped: true
+  source_id: object-oriented-concepts-and-methods
+- anchor_text: database-design
+  occurrence: 0
+  targets:
+  - database-design
+  edge_type: reference
+  instances:
+  - line: 62
+    wrapped: true
+  source_id: object
+- anchor_text: object-oriented-method
+  occurrence: 0
+  targets:
+  - object-oriented-method
+  edge_type: reference
+  instances:
+  - line: 150
+    wrapped: true
+  - line: 216
+    wrapped: true
+  - line: 258
+    wrapped: true
+  source_id: object-oriented-development-methods
+- anchor_text: state-diagram
+  occurrence: 0
+  targets:
+  - state-diagram
+  edge_type: reference
+  instances:
+  - line: 230
+    wrapped: true
+  - line: 755
+    wrapped: true
+  - line: 1112
+    wrapped: true
+  - line: 1282
+    wrapped: true
+  source_id: uml-origin-and-development
+- anchor_text: structural-things
+  occurrence: 0
+  targets:
+  - structural-things
+  edge_type: reference
+  instances:
+  - line: 281
+    wrapped: true
+  - line: 296
+    wrapped: true
+  - line: 359
+    wrapped: true
+  source_id: uml-basic-model
+- anchor_text: behavioral-things
+  occurrence: 0
+  targets:
+  - behavioral-things
+  edge_type: reference
+  instances:
+  - line: 282
+    wrapped: true
+  - line: 296
+    wrapped: true
+  - line: 359
+    wrapped: true
+  source_id: uml-basic-model
+- anchor_text: grouping-things
+  occurrence: 0
+  targets:
+  - grouping-things
+  edge_type: reference
+  instances:
+  - line: 283
+    wrapped: true
+  - line: 296
+    wrapped: true
+  source_id: uml-basic-model
+- anchor_text: annotation-things
+  occurrence: 0
+  targets:
+  - annotation-things
+  edge_type: reference
+  instances:
+  - line: 284
+    wrapped: true
+  - line: 296
+    wrapped: true
+  source_id: uml-basic-model
+- anchor_text: realization-relationship
+  occurrence: 0
+  targets:
+  - realization-relationship
+  edge_type: reference
+  instances:
+  - line: 329
+    wrapped: true
+  source_id: structural-things
+- anchor_text: generalization-relationship
+  occurrence: 0
+  targets:
+  - generalization-relationship
+  edge_type: reference
+  instances:
+  - line: 706
+    wrapped: true
+  - line: 823
+    wrapped: true
+  - line: 894
+    wrapped: true
+  source_id: realization-relationship
+- anchor_text: dependency-relationship
+  occurrence: 0
+  targets:
+  - dependency-relationship
+  edge_type: reference
+  instances:
+  - line: 706
+    wrapped: true
+  - line: 1202
+    wrapped: true
+  source_id: realization-relationship
+- anchor_text: activity-diagram
+  occurrence: 0
+  targets:
+  - activity-diagram
+  edge_type: reference
+  instances:
+  - line: 753
+    wrapped: true
+  source_id: uml-diagrams
+- anchor_text: use-case-diagram
+  occurrence: 0
+  targets:
+  - use-case-diagram
+  edge_type: reference
+  instances:
+  - line: 754
+    wrapped: true
+  - line: 886
+    wrapped: true
+  source_id: uml-diagrams
+- anchor_text: association-relationship
+  occurrence: 0
+  targets:
+  - association-relationship
+  edge_type: reference
+  instances:
+  - line: 918
+    wrapped: true
+  source_id: class-diagram
+- anchor_text: sequence-and-communication-diagram
+  occurrence: 0
+  targets:
+  - sequence-and-communication-diagram
+  edge_type: reference
+  instances:
+  - line: 1281
+    wrapped: true
+  source_id: component-and-deployment-diagram

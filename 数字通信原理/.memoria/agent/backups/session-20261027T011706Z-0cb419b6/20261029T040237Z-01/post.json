@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "txid": "20261029T040237Z-01",
+ "files": {
+  "教材/03_第3章_模拟信号的数字编码.md": {
+   "existed": true,
+   "sha256": "fa137d68f6553f0510260ef27df77ae29114c4f90437ce52dee5002452d06091",
+   "bytes": 194910
+  },
+  ".memoria/sidecars/教材/03_第3章_模拟信号的数字编码.memoria.yaml": {
+   "existed": true,
+   "sha256": "e9e9694dd284efb513e6d882d429c70a26ed7fa41a884f10e83a63c36d50bb8f",
+   "bytes": 14706
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "17b400a6d86c8e2fc289d152ea9e2731c725db9cdb7e4a7370de9bdcffcdb474",
+   "bytes": 7421
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "3bc837fd6d1c341642b2ecff8d6fecf003d317005347259e9ee60336f48b4f5e",
+   "bytes": 1013320
+  }
+ }
+}

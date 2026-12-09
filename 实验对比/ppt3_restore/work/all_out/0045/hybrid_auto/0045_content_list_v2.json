@@ -1,0 +1,102 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "连续LTI系统的冲激响应"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                315,
+                45,
+                681,
+                118
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】描述某连续LTI系统的微分方程为 \\( y'(t) + 3y(t) = 0\\] 试求系统的冲激响应。"
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                186,
+                916,
+                355
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "如何确定齐次解的待定系数？"
+                    }
+                ]
+            },
+            "bbox": [
+                290,
+                412,
+                659,
+                480
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "将齐次解代入微分方程  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h^{\\prime}(t) + 3h(t) = 3h(t) = 2\\delta(t)"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                542,
+                709,
+                627
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "使方程两边同类项平衡，求出待定系数，得到  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                683,
+                786,
+                785
+            ]
+        }
+    ]
+]

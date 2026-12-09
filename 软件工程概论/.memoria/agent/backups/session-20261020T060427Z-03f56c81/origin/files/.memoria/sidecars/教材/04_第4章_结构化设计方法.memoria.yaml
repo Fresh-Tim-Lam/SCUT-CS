@@ -1,0 +1,598 @@
+schema_version: 1
+file: 教材/04_第4章_结构化设计方法.md
+knowledge_points:
+- id: software-design-concepts-and-principles
+  name: 4.1 软件设计的概念及原则
+  range:
+    start:
+      snippet: '## 4.1 软件设计的概念及原则'
+      line_hint: 9
+    end:
+      snippet: '## 4.1 软件设计的概念及原则'
+      line_hint: 9
+- id: software-design-concepts
+  name: 4.1.1 软件设计的概念
+  range:
+    start:
+      snippet: '### 4.1.1 软件设计的概念'
+      line_hint: 11
+    end:
+      snippet: 罗马建筑批评家 Vitruvius 提出了这样一个观念：“设计良好的建筑应该展示出坚固、适用和令人赏心悦目。”对好的软件来说也是同样的。所谓坚固，是指程序应该不含任何对其功能有障碍的缺陷；适用是要程序符合开发的目标；赏心悦目则是要求使用程序的体验应是愉快的。
+      line_hint: 19
+- id: software-design-principles
+  name: 4.1.2 软件设计的原则
+  range:
+    start:
+      snippet: '### 4.1.2 软件设计的原则'
+      line_hint: 21
+    end:
+      snippet: '- 使用并创建可复用的代码。'
+      line_hint: 88
+- id: structured-design
+  name: 4.2 结构化设计
+  range:
+    start:
+      snippet: '## 4.2 结构化设计'
+      line_hint: 90
+    end:
+      snippet: '## 4.2 结构化设计'
+      line_hint: 90
+- id: structured-design-tasks
+  name: 4.2.1 结构化软件设计的任务
+  range:
+    start:
+      snippet: '### 4.2.1 结构化软件设计的任务'
+      line_hint: 92
+    end:
+      snippet: 4）过程设计：过程设计的工作是确定软件各个组成部分内的算法及内部数据结构，并选定某种表达形式来描述各种算法。
+      line_hint: 125
+- id: structured-design-analysis-relationship
+  name: 4.2.2 结构化设计与结构化分析的关系
+  range:
+    start:
+      snippet: '### 4.2.2 结构化设计与结构化分析的关系'
+      line_hint: 127
+    end:
+      snippet: 7）制定测试计划。
+      line_hint: 165
+- id: module-structure-and-representation
+  name: 4.2.3 模块结构及表示
+  range:
+    start:
+      snippet: '### 4.2.3 模块结构及表示'
+      line_hint: 167
+    end:
+      snippet: \- 模块的扇入和扇出：扇出表示一个模块直接调用（或控制）的下属模块的数目。扇入则定义为调用（或控制）一个给定模块的调用模块的数目。多扇出意味着需要控制和协调许多下属模块。而多扇入的模块通常是公用模块。图
+        4-10 中模块 M 的扇出为 3，模块 T 的扇入为 4。
+      line_hint: 337
+- id: data-structure-and-representation
+  name: 4.2.4 数据结构及表示
+  range:
+    start:
+      snippet: '### 4.2.4 数据结构及表示'
+      line_hint: 339
+    end:
+      snippet: 值得注意的是，数据结构和程序结构一样，可以在不同的抽象层次上表示。例如，栈是一种线性结构的逻辑模型，其特点是只允许在结构的一端进行插入或删除运算。它可以用向量实现，也可以用链表实现。根据设计的详细程度的要求，与栈相关的操作细节只在最低的抽象级别上定义，而在较高的抽象级别上则不需要定义，甚至不需要知道是用向量实现的，还是用链表实现的。
+      line_hint: 373
+- id: architecture-design
+  name: 4.3 体系结构设计
+  range:
+    start:
+      snippet: '## 4.3 体系结构设计'
+      line_hint: 375
+    end:
+      snippet: '## 4.3 体系结构设计'
+      line_hint: 375
+- id: data-flow-design-process
+  name: 4.3.1 基于数据流方法的设计过程
+  range:
+    start:
+      snippet: '### 4.3.1 基于数据流方法的设计过程'
+      line_hint: 377
+    end:
+      snippet: 图 4-12 **基于数据流方法**的设计过程
+      line_hint: 417
+- id: data-flow-types-and-structures
+  name: 4.3.2 典型的数据流类型和系统结构
+  range:
+    start:
+      snippet: '### 4.3.2 典型的数据流类型和系统结构'
+      line_hint: 419
+    end:
+      snippet: 事务型系统结构图在数据处理中经常遇到，但是更多的是变换型与事务型系统结构图的结合。例如，变换型系统结构中的某个变换模块本身又具有事务型的特点。
+      line_hint: 575
+- id: transform-mapping-method
+  name: 4.3.3 变换型映射方法
+  range:
+    start:
+      snippet: '### 4.3.3 变换型映射方法'
+      line_hint: 577
+    end:
+      snippet: 图 4-19 是进行设计的例子。其中的 “计算” 是系统的核心数据处理部分，即中心变换。中心变换左边的 “编辑” 和 “检验” 是为
+        “计算” 做准备的预变换。预变换以后，送入主模块的数据流就是系统的逻辑输入。中心变换送出的数据流就是系统的逻辑输出。中心变换右边的 “格式化 1”
+        和 “格式化 2” 都是对计算值做格式化处理的后变换。
+      line_hint: 667
+- id: transaction-mapping-method
+  name: 4.3.4 事务型映射方法
+  range:
+    start:
+      snippet: '### 4.3.4 事务型映射方法'
+      line_hint: 669
+    end:
+      snippet: 图 4-21 所示的例子就是一个典型的变换-事务混合型问题的结构图。系统的输入、中心变换、输出 3 个部分是利用变换分析方法确定的，由此得到主模块及其下属的第一层模块“得到
+        D”“变换”和“给出 K”。对图中的输入部分和变换部分又可以利用事务分析方法进行设计。例如，模块“调度 BC”及其下属模块，模块“变换”及其下属模块都属于事务型。
+      line_hint: 774
+- id: coupling-and-cohesion
+  name: 4.3.5 模块间的耦合与内聚
+  range:
+    start:
+      snippet: '### 4.3.5 模块间的耦合与内聚'
+      line_hint: 776
+    end:
+      snippet: 功能内聚模块的内聚程度最高。在把一个系统分解成模块的过程中，[[\h|应当尽可能使模块达到功能内聚这一级]]。
+      line_hint: 893
+- id: module-structure-improvement
+  name: 4.3.6 软件模块结构的改进方法
+  range:
+    start:
+      snippet: '### 4.3.6 软件模块结构的改进方法'
+      line_hint: 895
+    end:
+      snippet: 在图 4-37 中，也可以将“检查密码”功能合并到其上级模块中。
+      line_hint: 1362
+- id: interface-design
+  name: 4.4 接口设计
+  range:
+    start:
+      snippet: '## 4.4 接口设计'
+      line_hint: 1364
+    end:
+      snippet: '## 4.4 接口设计'
+      line_hint: 1364
+- id: interface-design-overview
+  name: 4.4.1 接口设计概述
+  range:
+    start:
+      snippet: '### 4.4.1 接口设计概述'
+      line_hint: 1366
+    end:
+      snippet: 人机交互（用户）界面是人机交互的主要方式，用户界面的质量直接影响到用户对软件的使用，对用户的情绪和工作效率也会产生重要影响，也直接影响用户对软件产品的评价，从而影响软件产品的竞争力和寿命。在设计阶段必须根据需求把交互细节加入到用户界面设计中，包括人机交互所必需的实际显示和输入。
+      line_hint: 1372
+- id: human-computer-interface
+  name: 4.4.2 人机交互界面
+  range:
+    start:
+      snippet: '### 4.4.2 人机交互界面'
+      line_hint: 1374
+    end:
+      snippet: 6）提高学习效率。不要期望用户去读很厚的文档资料。为高级特性提供联机帮助，以便用户在需要时容易找到。
+      line_hint: 1432
+- id: data-design
+  name: 4.5 数据设计
+  range:
+    start:
+      snippet: '## 4.5 数据设计'
+      line_hint: 1434
+    end:
+      snippet: 数据是软件系统中的重要组成部分，在设计阶段必须对要存储的数据及其结构进行设计。目前，大多数设计者都会采用成熟的关系数据库管理系统（DBMS）来存储和管理数据，由于关系数据库已经相当成熟，如果应用开发中选择关系数据库，在数据存储和管理方面可以省去很大的开发工作量。虽然如此，在某些情况下，选择文件保存方式仍有其优越性。
+      line_hint: 1436
+- id: file-design
+  name: 4.5.1 文件设计
+  range:
+    start:
+      snippet: '### 4.5.1 文件设计'
+      line_hint: 1438
+    end:
+      snippet: 此外，还有适合于候选属性查找的倒排文件等等。
+      line_hint: 1459
+- id: database-design
+  name: 4.5.2 数据库设计
+  range:
+    start:
+      snippet: '### 4.5.2 数据库设计'
+      line_hint: 1461
+    end:
+      snippet: '- 多对多关系的映射：由于记录的一个外键最多只能引用另一条记录的一个主键值，[[\h|因此关系数据库模型不能在表之间直接维护一个多对多关系]]。为了表示多对多关系，关系模型必须引入一个关联表，将两个数据实体之间的多对多关系转换成两个一对多关系。'
+      line_hint: 1475
+- id: procedural-design
+  name: 4.6 过程设计
+  range:
+    start:
+      snippet: '## 4.6 过程设计'
+      line_hint: 1477
+    end:
+      snippet: \- 语言工具——用某种类高级语言（称为[[pseudocode|伪代码]]）来描述过程的细节。如很多数据结构教材中使用类 Pascal、类
+        C 语言来描述算法。
+      line_hint: 1487
+- id: structured-programming
+  name: 4.6.1 结构化程序设计
+  range:
+    start:
+      snippet: '### 4.6.1 结构化程序设计'
+      line_hint: 1489
+    end:
+      snippet: 7）在程序设计过程中，尽量采用自顶向下（top-down）和逐步细化（stepwise refinement）的原则，由粗到细，一步步展开，具体过程见4.6.6节。
+      line_hint: 1511
+- id: program-flowchart
+  name: 4.6.2 程序流程图
+  range:
+    start:
+      snippet: '### 4.6.2 程序流程图'
+      line_hint: 1513
+    end:
+      snippet: 6）外接符及内接符表示流线在另外一个地方接续，或者表示转向外部环境或从外部环境转入。
+      line_hint: 1740
+- id: n-s-diagram
+  name: 4.6.3 N-S 图
+  range:
+    start:
+      snippet: '### 4.6.3 N-S 图'
+      line_hint: 1742
+    end:
+      snippet: 图 4-47 N-S 图的扩展表示
+      line_hint: 1845
+- id: pad-diagram
+  name: 4.6.4 PAD图
+  range:
+    start:
+      snippet: '### 4.6.4 PAD图'
+      line_hint: 1847
+    end:
+      snippet: 由于 PAD 的树形特点，使它比流程图更容易在计算机上处理。例如，在开发 PAD 向高级语言程序的转换程序之后，便可从终端输入 PAD
+        的图形，并自动转换成高级语言程序。[[\h|因此可以省去人工编码的步骤，从而大大提高了软件开发的生产率]]。
+      line_hint: 1960
+- id: pseudocode
+  name: 4.6.5 伪代码
+  range:
+    start:
+      snippet: '### 4.6.5 伪代码'
+      line_hint: 1962
+    end:
+      snippet: 使用伪代码语言，可以做到逐步求精：从比较概括和抽象的伪代码程序起，逐步写出更详细的更精确的描述。
+      line_hint: 2009
+- id: top-down-stepwise-refinement
+  name: 4.6.6 自顶向下、逐步细化的设计过程
+  range:
+    start:
+      snippet: '### 4.6.6 自顶向下、逐步细化的设计过程'
+      line_hint: 2011
+    end:
+      snippet: 7）有利于设计的分工和组织工作。
+      line_hint: 2093
+- id: software-design-specification
+  name: 4.7 软件设计规格说明
+  range:
+    start:
+      snippet: '## 4.7 软件设计规格说明'
+      line_hint: 2095
+    end:
+      snippet: 附录
+      line_hint: 2276
+- id: software-design-review
+  name: 4.8 软件设计评审
+  range:
+    start:
+      snippet: '## 4.8 软件设计评审'
+      line_hint: 2278
+    end:
+      snippet: 一旦所有模块的设计文档完成以后，就可以对软件设计进行评审。在评审中应着重评审软件需求是否得到满足，软件结构的质量、接口说明、数据结构说明、实现和测试的可行性和可维护性等。此外还应确认该设计是否覆盖了所有已确定的软件需求，软件设计成果的每一成分是否可追踪到某一项需求，即满足需求的可追踪性。
+      line_hint: 2280
+- id: preliminary-design-review
+  name: 4.8.1 概要设计评审的检查内容
+  range:
+    start:
+      snippet: '### 4.8.1 概要设计评审的检查内容'
+      line_hint: 2282
+    end:
+      snippet: 15）可维护性。是否模块化设计，模块是否为高内聚、低耦合，是否进行了性能分析，是否有存在论证过程的性能数据和规格，是否描述了所有的性能参数。
+      line_hint: 2313
+- id: detailed-design-review
+  name: 4.8.2 详细设计评审的检查内容
+  range:
+    start:
+      snippet: '### 4.8.2 详细设计评审的检查内容'
+      line_hint: 2315
+    end:
+      snippet: '## 面向对象分析与设计方法'
+      line_hint: 2442
+links:
+- anchor_text: \u
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 15
+    wrapped: true
+  - line: 2097
+    wrapped: true
+  source_id: software-design-concepts
+- anchor_text: architecture-design
+  occurrence: 0
+  targets:
+  - architecture-design
+  edge_type: reference
+  instances:
+  - line: 34
+    wrapped: true
+  - line: 98
+    wrapped: true
+  - line: 146
+    wrapped: true
+  - line: 2099
+    wrapped: true
+  source_id: software-design-principles
+- anchor_text: object-oriented-method
+  occurrence: 0
+  targets:
+  - object-oriented-method
+  edge_type: reference
+  instances:
+  - line: 36
+    wrapped: true
+  source_id: software-design-principles
+- anchor_text: \h:red
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 40
+    wrapped: true
+  - line: 1972
+    wrapped: true
+  source_id: software-design-principles
+- anchor_text: \h
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 60
+    wrapped: true
+  - line: 72
+    wrapped: true
+  - line: 98
+    wrapped: true
+  - line: 122
+    wrapped: true
+  - line: 272
+    wrapped: true
+  - line: 274
+    wrapped: true
+  - line: 485
+    wrapped: true
+  - line: 594
+    wrapped: true
+  - line: 661
+    wrapped: true
+  - line: 764
+    wrapped: true
+  - line: 766
+    wrapped: true
+  - line: 770
+    wrapped: true
+  - line: 826
+    wrapped: true
+  - line: 834
+    wrapped: true
+  - line: 861
+    wrapped: true
+  - line: 877
+    wrapped: true
+  - line: 885
+    wrapped: true
+  - line: 893
+    wrapped: true
+  - line: 904
+    wrapped: true
+  - line: 905
+    wrapped: true
+  - line: 911
+    wrapped: true
+  - line: 1038
+    wrapped: true
+  - line: 1111
+    wrapped: true
+  - line: 1143
+    wrapped: true
+  - line: 1267
+    wrapped: true
+  - line: 1381
+    wrapped: true
+  - line: 1389
+    wrapped: true
+  - line: 1392
+    wrapped: true
+  - line: 1412
+    wrapped: true
+  - line: 1452
+    wrapped: true
+  - line: 1469
+    wrapped: true
+  - line: 1475
+    wrapped: true
+  - line: 1515
+    wrapped: true
+  - line: 1796
+    wrapped: true
+  - line: 1956
+    wrapped: true
+  - line: 1960
+    wrapped: true
+  - line: 1976
+    wrapped: true
+  - line: 2017
+    wrapped: true
+  - line: 2088
+    wrapped: true
+  - line: 2089
+    wrapped: true
+  source_id: software-design-principles
+- anchor_text: programming-language
+  occurrence: 0
+  targets:
+  - programming-language
+  edge_type: reference
+  instances:
+  - line: 64
+    wrapped: true
+  - line: 365
+    wrapped: true
+  - line: 814
+    wrapped: true
+  - line: 1507
+    wrapped: true
+  - line: 1515
+    wrapped: true
+  - line: 1964
+    wrapped: true
+  - line: 2025
+    wrapped: true
+  source_id: software-design-principles
+- anchor_text: top-down-stepwise-refinement
+  occurrence: 0
+  targets:
+  - top-down-stepwise-refinement
+  edge_type: reference
+  instances:
+  - line: 64
+    wrapped: true
+  source_id: software-design-principles
+- anchor_text: structured-design
+  occurrence: 0
+  targets:
+  - structured-design
+  edge_type: reference
+  instances:
+  - line: 98
+    wrapped: true
+  - line: 1465
+    wrapped: true
+  source_id: structured-design-tasks
+- anchor_text: data-design
+  occurrence: 0
+  targets:
+  - data-design
+  edge_type: reference
+  instances:
+  - line: 98
+    wrapped: true
+  - line: 144
+    wrapped: true
+  source_id: structured-design-tasks
+- anchor_text: interface-design
+  occurrence: 0
+  targets:
+  - interface-design
+  edge_type: reference
+  instances:
+  - line: 98
+    wrapped: true
+  - line: 145
+    wrapped: true
+  - line: 2097
+    wrapped: true
+  - line: 2293
+    wrapped: true
+  - line: 2325
+    wrapped: true
+  source_id: structured-design-tasks
+- anchor_text: procedural-design
+  occurrence: 0
+  targets:
+  - procedural-design
+  edge_type: reference
+  instances:
+  - line: 98
+    wrapped: true
+  - line: 143
+    wrapped: true
+  source_id: structured-design-tasks
+- anchor_text: process-specification
+  occurrence: 0
+  targets:
+  - process-specification
+  edge_type: reference
+  instances:
+  - line: 142
+    wrapped: true
+  source_id: structured-design-analysis-relationship
+- anchor_text: database-design
+  occurrence: 0
+  targets:
+  - database-design
+  edge_type: reference
+  instances:
+  - line: 161
+    wrapped: true
+  - line: 2097
+    wrapped: true
+  source_id: structured-design-analysis-relationship
+- anchor_text: structured-programming
+  occurrence: 0
+  targets:
+  - structured-programming
+  edge_type: reference
+  instances:
+  - line: 186
+    wrapped: true
+  - line: 1517
+    wrapped: true
+  - line: 1744
+    wrapped: true
+  - line: 1849
+    wrapped: true
+  - line: 2369
+    wrapped: true
+  source_id: module-structure-and-representation
+- anchor_text: transform-mapping-method
+  occurrence: 0
+  targets:
+  - transform-mapping-method
+  edge_type: reference
+  instances:
+  - line: 385
+    wrapped: true
+  source_id: data-flow-design-process
+- anchor_text: transaction-mapping-method
+  occurrence: 0
+  targets:
+  - transaction-mapping-method
+  edge_type: reference
+  instances:
+  - line: 385
+    wrapped: true
+  - line: 421
+    wrapped: true
+  - line: 581
+    wrapped: true
+  source_id: data-flow-design-process
+- anchor_text: program-flowchart
+  occurrence: 0
+  targets:
+  - program-flowchart
+  edge_type: reference
+  instances:
+  - line: 1483
+    wrapped: true
+  - line: 1849
+    wrapped: true
+  source_id: procedural-design
+- anchor_text: n-s-diagram
+  occurrence: 0
+  targets:
+  - n-s-diagram
+  edge_type: reference
+  instances:
+  - line: 1483
+    wrapped: true
+  - line: 2373
+    wrapped: true
+  source_id: procedural-design
+- anchor_text: pseudocode
+  occurrence: 0
+  targets:
+  - pseudocode
+  edge_type: reference
+  instances:
+  - line: 1487
+    wrapped: true
+  source_id: procedural-design

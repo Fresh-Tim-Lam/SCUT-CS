@@ -1,0 +1,402 @@
+schema_version: 1
+file: 教材/07_第7章_软件体系结构与设计模式.md
+knowledge_points:
+- id: software-architecture-concepts
+  name: 7.1 软件体系结构的基本概念
+  range:
+    start:
+      snippet: '## 7.1 软件体系结构的基本概念'
+      line_hint: 9
+    end:
+      snippet: '## 7.1 软件体系结构的基本概念'
+      line_hint: 9
+- id: what-is-architecture
+  name: 7.1.1 什么是体系结构
+  range:
+    start:
+      snippet: '### 7.1.1 什么是体系结构'
+      line_hint: 11
+    end:
+      snippet: 虽然软件体系结构的定义在变化，但其意图是清晰的。体系结构设计是一系列决策和基本原理的集合，这些决策的目标在于开发高效的软件体系结构。在体系结构设计中所强调的基本原理是系统的可理解性、可维护性和可扩展性。
+      line_hint: 29
+- id: architecture-pattern-style-framework
+  name: 7.1.2 体系结构模式、风格和框架的概念
+  range:
+    start:
+      snippet: '### 7.1.2 体系结构模式、风格和框架的概念'
+      line_hint: 31
+    end:
+      snippet: 在组织形式上，框架是一个待实例化的完整系统，定义了软件系统的元素和关系，创建了基本的模块，定义了涉及功能更改和扩充的插件位置。典型的框架例子有
+        MFC 框架和 Struts 框架。
+      line_hint: 68
+- id: architecture-importance
+  name: 7.1.3 体系结构的重要作用
+  range:
+    start:
+      snippet: '### 7.1.3 体系结构的重要作用'
+      line_hint: 70
+    end:
+      snippet: 3）软件体系结构是可传递和可复用的模型。体系结构构建了一个小的、易于理解的模型，该模型描述了系统如何构成以及其构件如何一起工作。软件[[architecture-design|体系结构设计]]模型及包含在其中的体系结构[[design-patterns|设计模式]]都是可以传递的，也就是说，体系结构的风格和模式可以在需求相似的其他系统中进行复用。体系结构级的复用粒度比代码级的复用粒度更大，由此带来的益处也就更大。
+      line_hint: 80
+- id: typical-architecture-styles
+  name: 7.2 典型的体系结构风格
+  range:
+    start:
+      snippet: '## 7.2 典型的体系结构风格'
+      line_hint: 82
+    end:
+      snippet: '## 7.2 典型的体系结构风格'
+      line_hint: 82
+- id: data-flow-style
+  name: 7.2.1 数据流风格
+  range:
+    start:
+      snippet: '### 7.2.1 数据流风格'
+      line_hint: 84
+    end:
+      snippet: 图 7-1 数据流风格
+      line_hint: 112
+- id: call-return-style
+  name: 7.2.2 调用/返回风格
+  range:
+    start:
+      snippet: '### 7.2.2 调用/返回风格'
+      line_hint: 114
+    end:
+      snippet: \- 很难找到一个合适的、正确的层次抽象方法。
+      line_hint: 206
+- id: repository-style
+  name: 7.2.3 仓库风格
+  range:
+    start:
+      snippet: '### 7.2.3 仓库风格'
+      line_hint: 208
+    end:
+      snippet: '- 缺少对并行机制的支持。黑板体系结构不能避免采用了知识源潜在并行机制的控制策略。但是它不提供它们的并行执行。对黑板上中心数据的并发访问也必须是同步的。'
+      line_hint: 268
+- id: domain-specific-architecture
+  name: 7.3 特定领域的软件体系结构
+  range:
+    start:
+      snippet: '## 7.3 特定领域的软件体系结构'
+      line_hint: 270
+    end:
+      snippet: 有两种领域相关的体系结构模型：[[generic-model|类属模型]]（generic model）和[[reference-model|参考模型]]（reference
+        model）。
+      line_hint: 274
+- id: generic-model
+  name: 7.3.1 类属模型
+  range:
+    start:
+      snippet: '### 7.3.1 类属模型'
+      line_hint: 276
+    end:
+      snippet: 在这种模型中，符号表和语法树构成了一个中央信息容器。工具或工具的一部分通过它进行通信。其他信息如程序文法定义和输出格式定义等已经从工具中抽取出来放在容器中了。
+      line_hint: 340
+- id: reference-model
+  name: 7.3.2 参考模型
+  range:
+    start:
+      snippet: '### 7.3.2 参考模型'
+      line_hint: 342
+    end:
+      snippet: 产生的，而参考模型是由上到下地产生的。它们都是抽象系统表示法。
+      line_hint: 384
+- id: distributed-system-architecture
+  name: 7.4 分布式系统结构
+  range:
+    start:
+      snippet: '## 7.4 分布式系统结构'
+      line_hint: 386
+    end:
+      snippet: \- 健壮性。在大多数情况下，网络上的一台机器或多处理器系统中的一个CPU的崩溃不会影响到系统的其余部分。中心节点（文件服务器）是明显的例外，但可以采用备份系统来保护。
+      line_hint: 404
+- id: multiprocessor-architecture
+  name: 7.4.1 多处理器体系结构
+  range:
+    start:
+      snippet: '### 7.4.1 多处理器体系结构'
+      line_hint: 406
+    end:
+      snippet: 由于大型实时系统对响应时间要求较高，这种模型在大型实时系统中比较常见。大型实时系统需要实时采集信息，并利用采集到的信息进行决策，然后发送信号给执行机构。虽然，信息采集、决策制定和执行控制这些进程可以在同一台处理器上统一调度执行，但使用多处理器能够提高系统性能。
+      line_hint: 410
+- id: client-server-architecture
+  name: 7.4.2 客户机/服务器体系结构
+  range:
+    start:
+      snippet: '### 7.4.2 客户机/服务器体系结构'
+      line_hint: 412
+    end:
+      snippet: '- B/S 体系结构的数据提交一般以页面为单位，数据的动态交互性不强，不利于在线事务处理（OLTP）应用。'
+      line_hint: 599
+- id: distributed-object-architecture
+  name: 7.4.3 分布式对象体系结构
+  range:
+    start:
+      snippet: '### 7.4.3 分布式对象体系结构'
+      line_hint: 601
+    end:
+      snippet: 3）J2EE：J2EE 则利用 Java 2 平台简化企业级解决方案的规划和开发，是管理相关复杂问题的体系结构。它集成了 COBRA
+        技术，具有方便存取数据库的功能，对 EJB、Java Servlets API、JSP 及 XML 提供全面支持。
+      line_hint: 636
+- id: broker-pattern
+  name: 7.4.4 代理
+  range:
+    start:
+      snippet: '### 7.4.4 代理'
+      line_hint: 638
+    end:
+      snippet: 4）应用接口：面向指定的现实世界应用。是指供应商或用户借助于 ORB、公共对象服务及公共设施而开发的特定产品，它不在 CORBA 体系结构中标准化。
+      line_hint: 672
+- id: architecture-frameworks
+  name: 7.5 体系结构框架
+  range:
+    start:
+      snippet: '## 7.5 体系结构框架'
+      line_hint: 674
+    end:
+      snippet: '## 7.5 体系结构框架'
+      line_hint: 674
+- id: mvc-pattern
+  name: 7.5.1 模型-视图-控制器
+  range:
+    start:
+      snippet: '### 7.5.1 模型-视图-控制器'
+      line_hint: 676
+    end:
+      snippet: MVC 的处理过程为，首先控制器接收用户的请求，并决定应该调用哪个模型来进行处理；然后模型用业务逻辑来处理用户的请求并返回数据；最后控制器用相应的视图格式化模型返回的数据，并通过表示层呈现给用户。其中，模型是核心数据和功能，视图只关心显示数据，控制只关心用户输入，这种结构由于将数据和业务规则从表示层分开，[[\h|因此可以最大化地重用代码]]。
+      line_hint: 703
+- id: j2ee-architecture-framework
+  name: 7.5.2 J2EE体系结构框架
+  range:
+    start:
+      snippet: '### 7.5.2 J2EE体系结构框架'
+      line_hint: 705
+    end:
+      snippet: 在企业和电子商务系统的开发和集成中，产生了多种经过较大调整、关注不同复杂度的J2EE技术。这些技术支持MVC模式的实现，如Jakarta
+        Struts。有些技术还扩展到了企业服务，如Spring框架技术和应用服务器（如JBoss，Websphere应用服务器）。在应用服务器中，与JMS实现集成则将应用领域扩展到电子商务。
+      line_hint: 736
+- id: pcmef-pcbmer-frameworks
+  name: 7.5.3 PCMEF 与 PCBMER 框架
+  range:
+    start:
+      snippet: '### 7.5.3 PCMEF 与 PCBMER 框架'
+      line_hint: 738
+    end:
+      snippet: 资源层：负责所有与外部持久数据资源（数据库、Web服务等）的通信。这里是建立数据库连接和SOA服务、创建持久数据查询以及启动数据库事务的地方。
+      line_hint: 808
+- id: design-patterns
+  name: 7.6 设计模式
+  range:
+    start:
+      snippet: '## 7.6 设计模式'
+      line_hint: 810
+    end:
+      snippet: 本节介绍几个常用的设计模式。
+      line_hint: 832
+- id: abstract-factory
+  name: 7.6.1 抽象工厂
+  range:
+    start:
+      snippet: '### 7.6.1 抽象工厂'
+      line_hint: 834
+    end:
+      snippet: 图 7-21 抽象工厂模式的结构图
+      line_hint: 935
+- id: singleton-pattern
+  name: 7.6.2 单件
+  range:
+    start:
+      snippet: '### 7.6.2 单件'
+      line_hint: 937
+    end:
+      snippet: 图 7-23 单件模式的结构图
+      line_hint: 991
+- id: facade-pattern
+  name: 7.6.3 外观
+  range:
+    start:
+      snippet: '### 7.6.3 外观'
+      line_hint: 993
+    end:
+      snippet: 使用 Facade 的客户不用直接访问子系统对象。外界想与子系统交互时，把信息传送给 Facade，Facade 再把这些信息转交给适当的子系统对象。虽然实际处理工作是子系统对象在做，但
+        Facade 会在中间做接口转换工作。
+      line_hint: 1140
+- id: adapter-pattern
+  name: 7.6.4 适配器
+  range:
+    start:
+      snippet: '### 7.6.4 适配器'
+      line_hint: 1142
+    end:
+      snippet: 客户调用 Adapter 对象的操作，然后 Adapter 的操作又调用 Adaptee 对象中负责处理相应请求的操作。
+      line_hint: 1237
+- id: chain-of-responsibility
+  name: 7.6.5 职责链
+  range:
+    start:
+      snippet: '### 7.6.5 职责链'
+      line_hint: 1239
+    end:
+      snippet: 当 Client 发出请求之后，请求会在责任链中传递，直到有一个 ConcreteHandler 对象能处理为止。
+      line_hint: 1332
+- id: mediator-pattern
+  name: 7.6.6 中介者
+  range:
+    start:
+      snippet: '### 7.6.6 中介者'
+      line_hint: 1334
+    end:
+      snippet: 同事向中介者对象发送或接收请求，中介者则将请求传送给适当的同事对象（一个或多个），协调整体行为。
+      line_hint: 1468
+- id: observer-pattern
+  name: 7.6.7 观察者
+  range:
+    start:
+      snippet: '### 7.6.7 观察者'
+      line_hint: 1470
+    end:
+      snippet: 7.10 在第 6 章例 6.1 选课系统分析模型的基础上，给出选课系统的[[architecture-design|体系结构设计]]。
+      line_hint: 1558
+links:
+- anchor_text: architecture-design
+  occurrence: 0
+  targets:
+  - architecture-design
+  edge_type: reference
+  instances:
+  - line: 27
+    wrapped: true
+  - line: 80
+    wrapped: true
+  - line: 776
+    wrapped: true
+  - line: 1558
+    wrapped: true
+  source_id: what-is-architecture
+- anchor_text: design-patterns
+  occurrence: 0
+  targets:
+  - design-patterns
+  edge_type: reference
+  instances:
+  - line: 35
+    wrapped: true
+  - line: 80
+    wrapped: true
+  - line: 1557
+    wrapped: true
+  source_id: architecture-pattern-style-framework
+- anchor_text: reference-model
+  occurrence: 0
+  targets:
+  - reference-model
+  edge_type: reference
+  instances:
+  - line: 39
+    wrapped: true
+  - line: 161
+    wrapped: true
+  - line: 274
+    wrapped: true
+  source_id: architecture-pattern-style-framework
+- anchor_text: typical-architecture-styles
+  occurrence: 0
+  targets:
+  - typical-architecture-styles
+  edge_type: reference
+  instances:
+  - line: 60
+    wrapped: true
+  - line: 1551
+    wrapped: true
+  source_id: architecture-pattern-style-framework
+- anchor_text: data-flow-style
+  occurrence: 0
+  targets:
+  - data-flow-style
+  edge_type: reference
+  instances:
+  - line: 60
+    wrapped: true
+  - line: 291
+    wrapped: true
+  source_id: architecture-pattern-style-framework
+- anchor_text: repository-style
+  occurrence: 0
+  targets:
+  - repository-style
+  edge_type: reference
+  instances:
+  - line: 60
+    wrapped: true
+  source_id: architecture-pattern-style-framework
+- anchor_text: programming-language
+  occurrence: 0
+  targets:
+  - programming-language
+  edge_type: reference
+  instances:
+  - line: 148
+    wrapped: true
+  source_id: call-return-style
+- anchor_text: generic-model
+  occurrence: 0
+  targets:
+  - generic-model
+  edge_type: reference
+  instances:
+  - line: 274
+    wrapped: true
+  - line: 350
+    wrapped: true
+  source_id: domain-specific-architecture
+- anchor_text: architecture-frameworks
+  occurrence: 0
+  targets:
+  - architecture-frameworks
+  edge_type: reference
+  instances:
+  - line: 678
+    wrapped: true
+  - line: 742
+    wrapped: true
+  - line: 1556
+    wrapped: true
+  source_id: mvc-pattern
+- anchor_text: mediator-pattern
+  occurrence: 0
+  targets:
+  - mediator-pattern
+  edge_type: reference
+  instances:
+  - line: 742
+    wrapped: true
+  source_id: pcmef-pcbmer-frameworks
+- anchor_text: object-oriented-method
+  occurrence: 0
+  targets:
+  - object-oriented-method
+  edge_type: reference
+  instances:
+  - line: 816
+    wrapped: true
+  source_id: design-patterns
+- anchor_text: architecture-importance
+  occurrence: 0
+  targets:
+  - architecture-importance
+  edge_type: reference
+  instances:
+  - line: 1550
+    wrapped: true
+  source_id: observer-pattern
+- anchor_text: client-server-architecture
+  occurrence: 0
+  targets:
+  - client-server-architecture
+  edge_type: reference
+  instances:
+  - line: 1552
+    wrapped: true
+  source_id: observer-pattern

@@ -1,0 +1,151 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9663,
+                "bbox": [
+                    300,
+                    22,
+                    703,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9588,
+                "bbox": [
+                    104,
+                    120,
+                    442,
+                    335
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.539,
+                "bbox": [
+                    490,
+                    115,
+                    808,
+                    154
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8625,
+                "bbox": [
+                    491,
+                    176,
+                    834,
+                    214
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9492,
+                "bbox": [
+                    486,
+                    261,
+                    824,
+                    338
+                ],
+                "index": 5,
+                "latex": "3 { \\frac { \\mathrm { d } ^ { 2 } y ( t ) } { \\mathrm { d } t ^ { 2 } } } + 3 { \\frac { \\mathrm { d } y ( t ) } { \\mathrm { d } t } } + y ( t ) = 2 { \\frac { \\mathrm { d } x ( t ) } { \\mathrm { d } t } }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9347,
+                "bbox": [
+                    116,
+                    388,
+                    894,
+                    424
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.6026,
+                "bbox": [
+                    65,
+                    465,
+                    220,
+                    493
+                ],
+                "index": 7
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    301,
+                    21,
+                    702,
+                    62
+                ],
+                "score": 0.994,
+                "text": "1. 连续LTI系统的时域描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    490,
+                    114,
+                    808,
+                    154
+                ],
+                "score": 0.997,
+                "text": "输入：x(t)；输出：y(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    490,
+                    175,
+                    833,
+                    214
+                ],
+                "score": 0.968,
+                "text": "根据电路基本理论，可得:"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    116,
+                    387,
+                    893,
+                    423
+                ],
+                "score": 1.0,
+                "text": "LRC二阶电路系统的输入-输出关系，用由二阶微分方程描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    64,
+                    465,
+                    220,
+                    493
+                ],
+                "score": 0.505,
+                "text": "②②②⑥②一"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

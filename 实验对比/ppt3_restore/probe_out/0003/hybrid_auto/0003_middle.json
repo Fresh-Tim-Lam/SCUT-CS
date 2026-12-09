@@ -1,0 +1,286 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        105,
+                        8,
+                        255,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                105,
+                                8,
+                                255,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        105,
+                                        8,
+                                        255,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "线性非时变系统的时域描述"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        101,
+                        44,
+                        253,
+                        114
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                101,
+                                44,
+                                253,
+                                114
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        101,
+                                        44,
+                                        253,
+                                        114
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                101,
+                                                44,
+                                                253,
+                                                114
+                                            ],
+                                            "type": "image",
+                                            "image_path": "4917f2d0731420c76454d7b4689f9d83fa2cd33e6b3098819bc54bde318c7255.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1
+                        }
+                    ],
+                    "index": 1,
+                    "sub_images": [
+                        {
+                            "type": "image",
+                            "bbox": [
+                                0.007,
+                                0.0,
+                                0.941,
+                                0.371
+                            ]
+                        },
+                        {
+                            "type": "image",
+                            "bbox": [
+                                0.007,
+                                0.614,
+                                1.0,
+                                1.0
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        68,
+                        139,
+                        290,
+                        151
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                68,
+                                139,
+                                290,
+                                151
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        68,
+                                        139,
+                                        290,
+                                        151
+                                    ],
+                                    "type": "text",
+                                    "content": "时域描述：建立系统输出与输入之间的约束关系"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        105,
+                        8,
+                        255,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                105,
+                                8,
+                                255,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        105,
+                                        8,
+                                        255,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "线性非时变系统的时域描述"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        101,
+                        44,
+                        253,
+                        114
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                101,
+                                44,
+                                253,
+                                114
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        101,
+                                        44,
+                                        253,
+                                        114
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                101,
+                                                44,
+                                                253,
+                                                114
+                                            ],
+                                            "type": "image",
+                                            "image_path": "4917f2d0731420c76454d7b4689f9d83fa2cd33e6b3098819bc54bde318c7255.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1
+                        }
+                    ],
+                    "index": 1,
+                    "sub_images": [
+                        {
+                            "type": "image",
+                            "bbox": [
+                                0.007,
+                                0.0,
+                                0.941,
+                                0.371
+                            ]
+                        },
+                        {
+                            "type": "image",
+                            "bbox": [
+                                0.007,
+                                0.614,
+                                1.0,
+                                1.0
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        68,
+                        139,
+                        290,
+                        151
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                68,
+                                139,
+                                290,
+                                151
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        68,
+                                        139,
+                                        290,
+                                        151
+                                    ],
+                                    "type": "text",
+                                    "content": "时域描述：建立系统输出与输入之间的约束关系"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

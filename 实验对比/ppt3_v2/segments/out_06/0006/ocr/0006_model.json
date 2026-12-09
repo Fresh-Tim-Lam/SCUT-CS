@@ -1,0 +1,179 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8658,
+                "bbox": [
+                    193,
+                    11,
+                    853,
+                    75
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.87,
+                "bbox": [
+                    327,
+                    12,
+                    826,
+                    74
+                ],
+                "index": 2,
+                "latex": "x ( t ) ^ { \\ast } h ( t ) , x \\Big ( t ) = { \\mathrm e } ^ { - t } { \\mathrm u } ( t ) , \\Big ( \\underbrace { h ( t ) = \\mathrm u ( t ) } _ { \\displaystyle \\sqrt { \\mathrm { ~ e ~ n ~ e ~ } } }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9166,
+                "bbox": [
+                    146,
+                    99,
+                    359,
+                    135
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.721,
+                "bbox": [
+                    208,
+                    140,
+                    645,
+                    254
+                ],
+                "index": 4,
+                "latex": "\\begin{array} { r l } { x ( t ) * h ( \\underline { { t } } ) = \\displaystyle \\int _ { - \\infty } ^ { \\infty } } & { { } x ( \\tau ) \\cdot \\underbrace { h ( t - \\tau ) } _ { = \\underline { { \\tau } } } \\mathrm { d } \\tau } \\\\ { = \\displaystyle \\int _ { - \\infty } ^ { \\infty } } & { { } \\mathrm { e } ^ { - \\tau } \\mathbf { u } ( \\tau ) \\cdot \\mathbf { u } ( t - \\tau ) \\mathrm { d } \\tau } \\end{array} \\qquad \\Longrightarrow { }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7099,
+                "bbox": [
+                    251,
+                    257,
+                    399,
+                    289
+                ],
+                "index": 5,
+                "latex": "\\mathrm { u } ( \\tau ) \\mathrm { u } ( t - \\tau )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8871,
+                "bbox": [
+                    218,
+                    256,
+                    468,
+                    291
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.6761,
+                "bbox": [
+                    348,
+                    297,
+                    699,
+                    392
+                ],
+                "index": 7,
+                "latex": "= \\left\\{ \\begin{array} { l l } { \\displaystyle \\int _ { 0 } ^ { t } \\ e ^ { - \\tau } \\mathrm { d } \\tau = \\underbrace { 1 - \\mathrm { e } ^ { - \\tau } , } _ { \\displaystyle t < 0 } , } \\end{array} \\right."
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9142,
+                "bbox": [
+                    216,
+                    407,
+                    666,
+                    443
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9202,
+                "bbox": [
+                    363,
+                    407,
+                    663,
+                    441
+                ],
+                "index": 9,
+                "latex": "x ( t ) ^ { * } h ( t ) = ( 1 - \\mathrm { e } ^ { - t } ) \\mathsf { u } ( t )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    191,
+                    12,
+                    326,
+                    69
+                ],
+                "score": 1.0,
+                "text": "【例】计算"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    144,
+                    96,
+                    359,
+                    136
+                ],
+                "score": 0.998,
+                "text": "解：由卷积定义"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    215,
+                    252,
+                    250,
+                    294
+                ],
+                "score": 1.0,
+                "text": "由"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    400,
+                    252,
+                    469,
+                    294
+                ],
+                "score": 1.0,
+                "text": "得到"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    212,
+                    405,
+                    362,
+                    444
+                ],
+                "score": 1.0,
+                "text": "由此可得"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

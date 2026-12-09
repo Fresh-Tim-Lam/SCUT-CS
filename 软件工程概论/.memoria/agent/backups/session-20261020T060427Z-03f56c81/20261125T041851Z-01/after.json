@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "txid": "20261125T041851Z-01",
+ "session_id": "session-20261020T060427Z-03f56c81",
+ "plain": false,
+ "files": {
+  "assignments/answers/8.5-8.6-online-bookstore.md": {
+   "existed": true,
+   "sha256": "f9e804ab28991d108b46ce58e9d5aacce54230a7c73ee6af4c7c9a6794b8f226",
+   "bytes": 17077
+  },
+  ".memoria/sidecars/assignments/answers/8.5-8.6-online-bookstore.memoria.yaml": {
+   "existed": true,
+   "sha256": "e0d4899d174ed6bb7ca54d5654d3b5cb10f77fa081e66b92579160bab0d97a84",
+   "bytes": 4792
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "c9d35613c8142d9c16adf90c6bb7a950ebd1b67a44ffb876650ede89fd082116",
+   "bytes": 9953
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "ab94c21274f9ba29608804dd3c53d258351df8d3b31bdb099481c1e7d101cf3a",
+   "bytes": 2401662
+  }
+ }
+}

@@ -1,0 +1,445 @@
+schema_version: 1
+file: 教材/01_第1章_软件与软件工程的概念.md
+knowledge_points:
+- id: software-concept-and-classification
+  name: 1.1 软件的概念、特性和分类
+  range:
+    start:
+      snippet: '## 1.1 软件的概念、特性和分类'
+      line_hint: 11
+    end:
+      snippet: '## 1.1 软件的概念、特性和分类'
+      line_hint: 11
+- id: software-concepts-and-characteristics
+  name: 1.1.1 软件的概念及特性
+  range:
+    start:
+      snippet: '### 1.1.1 软件的概念及特性'
+      line_hint: 13
+    end:
+      snippet: 软件的应用极为广泛，如今它已渗入国民经济和国防的各个领域，现已成为信息产业、先进制造业和现代服务业的核心，占据了无可取代的地位。
+      line_hint: 79
+- id: software-classification
+  name: 1.1.2 软件的分类
+  range:
+    start:
+      snippet: '### 1.1.2 软件的分类'
+      line_hint: 81
+    end:
+      snippet: 其中的可复用成分称为可复用构件。在开发新的软件时，可以对已有的可复用构件稍加修改或不加修改，复用所需的属性或服务。
+      line_hint: 103
+- id: software-crisis-and-engineering
+  name: 1.2 软件危机与软件工程
+  range:
+    start:
+      snippet: '## 1.2 软件危机与软件工程'
+      line_hint: 105
+    end:
+      snippet: '## 1.2 软件危机与软件工程'
+      line_hint: 105
+- id: software-crisis
+  name: 1.2.1 软件危机
+  range:
+    start:
+      snippet: '### 1.2.1 软件危机'
+      line_hint: 107
+    end:
+      snippet: 与 50 年前相比，当前的软件开发技术已经有了长足的进步，但由于目前软件要解决的问题越来越复杂和庞大，同时，用户对软件的质量和开发周期提出了更高的要求，[[\h|因此软件开发人员依然面临开发周期长、成本居高不下、无法达到质量要求等问题]]。
+      line_hint: 121
+- id: software-engineering
+  name: 1.2.2 软件工程
+  range:
+    start:
+      snippet: '### 1.2.2 软件工程'
+      line_hint: 123
+    end:
+      snippet: 概括地说，软件工程是指导软件开发和维护的工程性学科，它以计算机科学理论和其他相关学科的理论为指导，采用工程化的概念、原理、技术和方法进行软件的开发和维护，把经过时间考验且证明是正确的管理技术和当前能够得到的最好的技术方法结合起来，以较少的代价获得高质量的软件并维护它。
+      line_hint: 141
+- id: software-engineering-goals
+  name: 1.3 软件工程的目标
+  range:
+    start:
+      snippet: '## 1.3 软件工程的目标'
+      line_hint: 143
+    end:
+      snippet: '| 可移植性 | 软件从某一环境转移到另一环境时所做努力的程度 | 适应性、易替换性 |'
+      line_hint: 162
+- id: software-life-cycle
+  name: 1.4 软件生存期
+  range:
+    start:
+      snippet: '## 1.4 软件生存期'
+      line_hint: 164
+    end:
+      snippet: 已交付的软件一旦投入正式使用便进入运行阶段，这一阶段可能持续若干年。软件在运行中可能由于多方面的原因需要对它进行修改。其原因可能有：运行中发现了软件中的错误需要修正；为了适应变化了的软件工作环境需做适当变更；为了增强软件的功能需做变更。通常有四种类型的维护：改正性维护、适应性维护、完善性维护和预防性维护。维护贯穿于软件的运行和维护阶段，所需工作量极大，[[\h|因此在开发时必须考虑将来的维护，使软件具有一定的可维护性]]。
+      line_hint: 210
+- id: software-engineering-methods-overview
+  name: 1.5 软件工程方法概述
+  range:
+    start:
+      snippet: '## 1.5 软件工程方法概述'
+      line_hint: 212
+    end:
+      snippet: 过程是获得高质量的软件所需要完成的一系列任务的框架，它规定了完成各项任务的工作步骤。
+      line_hint: 222
+- id: traditional-methods
+  name: 1.5.1 传统方法
+  range:
+    start:
+      snippet: '### 1.5.1 传统方法'
+      line_hint: 224
+    end:
+      snippet: 在[[object-oriented-method|面向对象方法]]之前，传统方法一直是使用最广泛也是历史最悠久的[[software-engineering|软件工程]]方法，在使软件开发摆脱混乱和无序方面起到了重要作用。其主要缺点是在适应需求变化方面不够灵活，另外，结构化方法要么面向行为，要么面向数据，缺乏使两者有机结合的机制。众所周知，软件系统在本质上是信息处理系统，数据和对它的操作是密不可分的，将数据和操作人为地分离成两个独立的部分，不符合自然界事物的组成规律。
+      line_hint: 230
+- id: object-oriented-method
+  name: 1.5.2 面向对象方法
+  range:
+    start:
+      snippet: '### 1.5.2 面向对象方法'
+      line_hint: 232
+    end:
+      snippet: 用面向对象方法开发软件的过程是多次反复迭代的演化过程。面向对象方法在概念和表示方法上的一致性，保证了各项开发活动之间的平滑过渡。对于大型、复杂及交互性比较强的系统，使用面向对象方法更有优势。
+      line_hint: 246
+- id: service-oriented-method
+  name: 1.5.3 面向服务方法
+  range:
+    start:
+      snippet: '### 1.5.3 面向服务方法'
+      line_hint: 248
+    end:
+      snippet: ''
+      line_hint: 321
+- id: data-oriented-method
+  name: 1.5.4 面向数据方法
+  range:
+    start:
+      snippet: '### 1.5.4 面向数据方法'
+      line_hint: 322
+    end:
+      snippet: 传统的应用信息系统构建逻辑大都是面向业务的逻辑，按照业务流程进行需求分析、系统设计和开发。这就要求信息处理流程、数据结构等都按照业务流程的要求进行设计，因此，信息流程与业务流程一致性较强，而一旦业务流程发生变化，信息处理流程、数据结构等都要做相应的变化，给系统开发和维护带来不可预测的困难。DOSE要求面向数据，将业务逻辑转换为数据逻辑，建立面向数据的流程，再将这些流程整合成面向业务的流程，完成应用系统的开发。因此，基于数据注册机制和权限管理机制形成的数据资源，使得面向数据的业务流程构建更加便捷，而且业务流程发生变化的时候不会影响整个数据逻辑和数据流程，只需增加变化的部分或调整一些数据流程就可以适应新的变化。
+      line_hint: 336
+- id: formal-methods
+  name: 1.5.5 形式化方法
+  range:
+    start:
+      snippet: '### 1.5.5 形式化方法'
+      line_hint: 338
+    end:
+      snippet: 多步变换过程的一个重要性质是：每一步变换对相关的模型描述是“封闭的”。即每一步变换的正确性仅与该步变换所依据的规格说明（如 $\mathbf{M}_i$
+        ）以及变换后的规格说明（如 $\mathbf{M}_{i + 1}$ ）有关，在此意义上，变换步骤独立于其他变换步骤。这称为变换的独立性。若没有这种独立性，就不能控制错误的蔓延。
+      line_hint: 386
+- id: software-tools-overview
+  name: 1.6 软件工具概述
+  range:
+    start:
+      snippet: '## 1.6 软件工具概述'
+      line_hint: 388
+    end:
+      snippet: 自 1968 年[[software-engineering|软件工程]]诞生已经过去了 50 多年，人们在软件工程领域做了大量的工作，也取得了一些成果。为了在一定的时间和预算内构造高质量的软件产品，人们一直在研究和寻找某种有效的方法及工具来让软件开发变得容易。本节介绍[[software-tool-concepts|软件工具的概念]]、发展、分类及常用的软件工具。
+      line_hint: 390
+- id: software-tool-concepts
+  name: 1.6.1 软件工具的概念
+  range:
+    start:
+      snippet: '### 1.6.1 软件工具的概念'
+      line_hint: 392
+    end:
+      snippet: ''
+      line_hint: 395
+- id: software-tool-development
+  name: 1.6.2 软件工具的发展
+  range:
+    start:
+      snippet: '### 1.6.2 软件工具的发展'
+      line_hint: 396
+    end:
+      snippet: 如今，**软件工具**重视用户界面的设计，不断地采用新理论和新技术，正由单个工具向多个工具集成的方向发展，且注重工具间的平滑过渡和互操作性。
+      line_hint: 404
+- id: software-tool-classification
+  name: 1.6.3 软件工具的分类
+  range:
+    start:
+      snippet: '### 1.6.3 软件工具的分类'
+      line_hint: 406
+    end:
+      snippet: ''
+      line_hint: 419
+- id: common-software-tools
+  name: 1.6.4 常用软件工具介绍
+  range:
+    start:
+      snippet: '### 1.6.4 常用软件工具介绍'
+      line_hint: 420
+    end:
+      snippet: '- LoadRunner。是一种预测系统行为和性能的负载测试工具，通过模拟上千万用户实施并发负载及实时性能监测来确认和查找问题，能够对整个企业架构进行测试。'
+      line_hint: 500
+- id: software-engineering-knowledge-areas
+  name: 1.7 软件工程知识体系及知识域
+  range:
+    start:
+      snippet: '## 1.7 软件工程知识体系及知识域'
+      line_hint: 502
+    end:
+      snippet: 1.14 在软件工程知识体系中，将软件工程划分为哪些知识域？
+      line_hint: 721
+links:
+- anchor_text: \h
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 19
+    wrapped: true
+  - line: 75
+    wrapped: true
+  - line: 121
+    wrapped: true
+  - line: 176
+    wrapped: true
+  - line: 210
+    wrapped: true
+  - line: 218
+    wrapped: true
+  - line: 255
+    wrapped: true
+  - line: 256
+    wrapped: true
+  - line: 258
+    wrapped: true
+  - line: 308
+    wrapped: true
+  - line: 309
+    wrapped: true
+  - line: 310
+    wrapped: true
+  - line: 311
+    wrapped: true
+  - line: 312
+    wrapped: true
+  - line: 314
+    wrapped: true
+  - line: 318
+    wrapped: true
+  - line: 319
+    wrapped: true
+  - line: 320
+    wrapped: true
+  - line: 334
+    wrapped: true
+  - line: 394
+    wrapped: true
+  - line: 400
+    wrapped: true
+  - line: 408
+    wrapped: true
+  - line: 410
+    wrapped: true
+  - line: 414
+    wrapped: true
+  - line: 416
+    wrapped: true
+  - line: 418
+    wrapped: true
+  - line: 434
+    wrapped: true
+  - line: 436
+    wrapped: true
+  - line: 438
+    wrapped: true
+  - line: 440
+    wrapped: true
+  - line: 448
+    wrapped: true
+  - line: 450
+    wrapped: true
+  - line: 494
+    wrapped: true
+  source_id: software-concepts-and-characteristics
+- anchor_text: structured-programming
+  occurrence: 0
+  targets:
+  - structured-programming
+  edge_type: reference
+  instances:
+  - line: 23
+    wrapped: true
+  source_id: software-concepts-and-characteristics
+- anchor_text: \h:red
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 48
+    wrapped: true
+  source_id: software-concepts-and-characteristics
+- anchor_text: software-life-cycle
+  occurrence: 0
+  targets:
+  - software-life-cycle
+  edge_type: reference
+  instances:
+  - line: 91
+    wrapped: true
+  - line: 394
+    wrapped: true
+  - line: 408
+    wrapped: true
+  - line: 528
+    wrapped: true
+  source_id: software-classification
+- anchor_text: software-engineering
+  occurrence: 0
+  targets:
+  - software-engineering
+  edge_type: reference
+  instances:
+  - line: 91
+    wrapped: true
+  - line: 198
+    wrapped: true
+  - line: 230
+    wrapped: true
+  - line: 250
+    wrapped: true
+  - line: 324
+    wrapped: true
+  - line: 390
+    wrapped: true
+  - line: 394
+    wrapped: true
+  - line: 400
+    wrapped: true
+  source_id: software-classification
+- anchor_text: software-crisis
+  occurrence: 0
+  targets:
+  - software-crisis
+  edge_type: reference
+  instances:
+  - line: 125
+    wrapped: true
+  - line: 712
+    wrapped: true
+  source_id: software-engineering
+- anchor_text: \u
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 139
+    wrapped: true
+  - line: 149
+    wrapped: true
+  - line: 474
+    wrapped: true
+  - line: 703
+    wrapped: true
+  source_id: software-engineering
+- anchor_text: traditional-methods
+  occurrence: 0
+  targets:
+  - traditional-methods
+  edge_type: reference
+  instances:
+  - line: 218
+    wrapped: true
+  - line: 242
+    wrapped: true
+  - line: 430
+    wrapped: true
+  - line: 718
+    wrapped: true
+  source_id: software-engineering-methods-overview
+- anchor_text: object-oriented-method
+  occurrence: 0
+  targets:
+  - object-oriented-method
+  edge_type: reference
+  instances:
+  - line: 218
+    wrapped: true
+  - line: 230
+    wrapped: true
+  - line: 400
+    wrapped: true
+  - line: 430
+    wrapped: true
+  - line: 718
+    wrapped: true
+  source_id: software-engineering-methods-overview
+- anchor_text: programming-language
+  occurrence: 0
+  targets:
+  - programming-language
+  edge_type: reference
+  instances:
+  - line: 236
+    wrapped: true
+  - line: 398
+    wrapped: true
+  - line: 448
+    wrapped: true
+  source_id: object-oriented-method
+- anchor_text: software-tool-concepts
+  occurrence: 0
+  targets:
+  - software-tool-concepts
+  edge_type: reference
+  instances:
+  - line: 390
+    wrapped: true
+  source_id: software-tools-overview
+- anchor_text: automated-testing
+  occurrence: 0
+  targets:
+  - automated-testing
+  edge_type: reference
+  instances:
+  - line: 489
+    wrapped: true
+  source_id: common-software-tools
+- anchor_text: data-structure-and-representation
+  occurrence: 0
+  targets:
+  - data-structure-and-representation
+  edge_type: reference
+  instances:
+  - line: 587
+    wrapped: true
+  source_id: software-engineering-knowledge-areas
+- anchor_text: system-and-software-requirements
+  occurrence: 0
+  targets:
+  - system-and-software-requirements
+  edge_type: reference
+  instances:
+  - line: 628
+    wrapped: true
+  source_id: software-engineering-knowledge-areas
+- anchor_text: system-requirement-specification
+  occurrence: 0
+  targets:
+  - system-requirement-specification
+  edge_type: reference
+  instances:
+  - line: 632
+    wrapped: true
+  source_id: software-engineering-knowledge-areas
+- anchor_text: software-classification
+  occurrence: 0
+  targets:
+  - software-classification
+  edge_type: reference
+  instances:
+  - line: 710
+    wrapped: true
+  source_id: software-engineering-knowledge-areas
+- anchor_text: formal-methods
+  occurrence: 0
+  targets:
+  - formal-methods
+  edge_type: reference
+  instances:
+  - line: 719
+    wrapped: true
+  source_id: software-engineering-knowledge-areas

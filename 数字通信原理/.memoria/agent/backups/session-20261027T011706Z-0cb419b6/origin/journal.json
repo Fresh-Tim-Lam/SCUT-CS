@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "session_id": "session-20261027T011706Z-0cb419b6",
+ "txid": "origin",
+ "files": {
+  "教材/03_第3章_模拟信号的数字编码.md": {
+   "existed": true,
+   "sha256": "900ea0afb815f907a82108345f2ca04fd3bab854be6117b5208cc1e9fa3f2d4a",
+   "bytes": 186620
+  },
+  ".memoria/sidecars/教材/03_第3章_模拟信号的数字编码.memoria.yaml": {
+   "existed": true,
+   "sha256": "5593fa35155f3fce29c151033c8a9185ff280ab62c4ed1a5b61643bc98e3ec71",
+   "bytes": 403
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "6f691694fa3be9afed3dabb7800aa09800632ea07fa418ab4fbb8ab68b4addd2",
+   "bytes": 7755
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "76918496e26c4f8c96d43643e6f609667158f16cd13d08986767d1bfd7589aae",
+   "bytes": 965674
+  },
+  "notes/非均匀量化噪声推导-附录.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/非均匀量化噪声推导-附录.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "img/ch04-信息论基础.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/img/ch04-信息论基础.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  }
+ }
+}

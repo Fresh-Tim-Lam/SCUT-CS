@@ -1,0 +1,115 @@
+[
+    {
+        "type": "text",
+        "text": "1. 连续LTI系统的时域描述",
+        "text_level": 2,
+        "bbox": [
+            299,
+            39,
+            698,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "连续LTI系统具有线性特性和非时变特性，因此有：",
+        "bbox": [
+            168,
+            214,
+            814,
+            288
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "微分特性",
+        "bbox": [
+            166,
+            367,
+            337,
+            440
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "若 $x ( t ) \\longrightarrow y ( t )$",
+        "bbox": [
+            163,
+            485,
+            393,
+            576
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "积分特性",
+        "bbox": [
+            166,
+            666,
+            337,
+            740
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "若 $x ( t ) \\longrightarrow y ( t )$",
+        "bbox": [
+            163,
+            796,
+            393,
+            881
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "则有",
+        "bbox": [
+            457,
+            497,
+            523,
+            570
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a20937de3c2aad132ba87fd56cc78951801b6ef9f1de569b53a04007068b9593.jpg",
+        "text": "$$\n\\frac { \\mathrm { d } x ( t ) } { \\mathrm { d } t } \\longrightarrow \\frac { \\mathrm { d } y ( t ) } { \\mathrm { d } t }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            548,
+            451,
+            786,
+            627
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "则有 $\\int _ { - \\infty } ^ { t } x ( \\tau ) \\mathrm { d } \\tau \\longrightarrow \\int _ { - \\infty } ^ { t } y ( \\tau ) \\mathrm { d } \\tau$",
+        "bbox": [
+            459,
+            762,
+            869,
+            887
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "④②②⑥②",
+        "bbox": [
+            63,
+            943,
+            218,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

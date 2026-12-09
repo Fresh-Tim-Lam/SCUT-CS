@@ -1,0 +1,748 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9274,
+                    "bbox": [
+                        123,
+                        7,
+                        237,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                123,
+                                7,
+                                236,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        123,
+                                        7,
+                                        236,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的性质",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.8778,
+                    "bbox": [
+                        33,
+                        30,
+                        312,
+                        56
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                31,
+                                312,
+                                55
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        35,
+                                        94,
+                                        50
+                                    ],
+                                    "type": "text",
+                                    "content": "等效特性：",
+                                    "score": 0.988
+                                },
+                                {
+                                    "bbox": [
+                                        102,
+                                        31,
+                                        312,
+                                        55
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\underbrace { x _ { 1 } ( t ) * x _ { 2 } ( t ) } _ { \\substack { \\longrightarrow } } = \\underbrace { x _ { 1 } ^ { ( \\star \\bigtriangledown ) } ( t ) } _ { \\substack { \\longrightarrow } } * \\underbrace { x _ { 2 } ^ { ( \\star ) } ( t ) } _ { \\substack { \\longrightarrow } } = \\widehat { x _ { 1 } ^ { ( \\star ) } ( t ) } * \\widehat { x _ { 2 } ^ { ( \\star ) } ( t ) }",
+                                    "score": 0.9
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8094,
+                    "bbox": [
+                        34,
+                        59,
+                        95,
+                        72
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                58,
+                                96,
+                                73
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        58,
+                                        96,
+                                        73
+                                    ],
+                                    "type": "text",
+                                    "content": "微分特性：",
+                                    "score": 0.956
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8835,
+                    "bbox": [
+                        74,
+                        77,
+                        315,
+                        92
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                75,
+                                314,
+                                94
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        76,
+                                        102,
+                                        93
+                                    ],
+                                    "type": "text",
+                                    "content": "若x(t)",
+                                    "score": 0.969
+                                },
+                                {
+                                    "bbox": [
+                                        103,
+                                        77,
+                                        149,
+                                        90
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "* h ( t ) = y ( t )",
+                                    "score": 0.8961
+                                },
+                                {
+                                    "bbox": [
+                                        149,
+                                        75,
+                                        172,
+                                        94
+                                    ],
+                                    "type": "text",
+                                    "content": "，则",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        172,
+                                        77,
+                                        314,
+                                        92
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x ^ { \\prime } ( t ) \\ast h ( t ) = x ( t ) \\ast \\underline { { h ^ { \\prime } ( t ) } } = y ^ { \\prime } ( t )",
+                                    "score": 0.9138
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.5204,
+                    "bbox": [
+                        106,
+                        93,
+                        289,
+                        116
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                106,
+                                93,
+                                289,
+                                116
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        106,
+                                        93,
+                                        289,
+                                        116
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x ( t ) \\xrightarrow { * } \\delta ( t ) = x ( t ) \\implies \\underbracket { x ( t ) ^ { * } \\delta ^ { * } ( t ) = x ^ { * } ( t ) }",
+                                    "image_path": "0eb28a14bb756ac8a14a87691e0f397af579484cda491188256f98594d171233.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8176,
+                    "bbox": [
+                        37,
+                        113,
+                        98,
+                        126
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                112,
+                                98,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        112,
+                                        98,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "积分特性：",
+                                    "score": 0.976
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9127,
+                    "bbox": [
+                        54,
+                        127,
+                        322,
+                        147
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                127,
+                                322,
+                                148
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        127,
+                                        70,
+                                        148
+                                    ],
+                                    "type": "text",
+                                    "content": "若x",
+                                    "score": 0.988
+                                },
+                                {
+                                    "bbox": [
+                                        71,
+                                        130,
+                                        128,
+                                        142
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "( t ) ^ { * } h ( t ) = y ( t )",
+                                    "score": 0.8308
+                                },
+                                {
+                                    "bbox": [
+                                        129,
+                                        127,
+                                        148,
+                                        147
+                                    ],
+                                    "type": "text",
+                                    "content": "，则",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        148,
+                                        127,
+                                        322,
+                                        147
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\underline { { { x } } } ^ { ( - 1 ) } ( t ) * h ( t ) = x ( t ) * \\widetilde { h ^ { ( - 1 ) } } ( t ) = \\widehat { { y } } ^ { ( - 1 ) } ( t )",
+                                    "score": 0.9398
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7203,
+                    "bbox": [
+                        71,
+                        148,
+                        315,
+                        168
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                71,
+                                148,
+                                315,
+                                168
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        148,
+                                        315,
+                                        168
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x ( t ) ^ { * } \\textrm { \\& } ( t ) = x ( t ) \\implies x ( t ) ^ { * } \\textrm { u } ( t ) = \\int _ { \\infty } ^ { t } x ( \\tau ) \\textrm { d } \\tau = x ^ { ( - 1 ) } ( t )",
+                                    "image_path": "e215e87a301b0425588c35cae250f0c1e6a6aa773151079d98834b5b85a53af6.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.9274,
+                    "bbox": [
+                        123,
+                        7,
+                        237,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                123,
+                                7,
+                                236,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        123,
+                                        7,
+                                        236,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的性质",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.8778,
+                    "bbox": [
+                        33,
+                        30,
+                        312,
+                        56
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                31,
+                                312,
+                                55
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        35,
+                                        94,
+                                        50
+                                    ],
+                                    "type": "text",
+                                    "content": "等效特性：",
+                                    "score": 0.988
+                                },
+                                {
+                                    "bbox": [
+                                        102,
+                                        31,
+                                        312,
+                                        55
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\underbrace { x _ { 1 } ( t ) * x _ { 2 } ( t ) } _ { \\substack { \\longrightarrow } } = \\underbrace { x _ { 1 } ^ { ( \\star \\bigtriangledown ) } ( t ) } _ { \\substack { \\longrightarrow } } * \\underbrace { x _ { 2 } ^ { ( \\star ) } ( t ) } _ { \\substack { \\longrightarrow } } = \\widehat { x _ { 1 } ^ { ( \\star ) } ( t ) } * \\widehat { x _ { 2 } ^ { ( \\star ) } ( t ) }",
+                                    "score": 0.9
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        33,
+                        31,
+                        312,
+                        55
+                    ]
+                },
+                {
+                    "score": 0.8094,
+                    "bbox": [
+                        34,
+                        59,
+                        95,
+                        72
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                33,
+                                58,
+                                96,
+                                73
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        58,
+                                        96,
+                                        73
+                                    ],
+                                    "type": "text",
+                                    "content": "微分特性：",
+                                    "score": 0.956
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        33,
+                        58,
+                        96,
+                        73
+                    ]
+                },
+                {
+                    "score": 0.8835,
+                    "bbox": [
+                        74,
+                        77,
+                        315,
+                        92
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                75,
+                                314,
+                                94
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        76,
+                                        102,
+                                        93
+                                    ],
+                                    "type": "text",
+                                    "content": "若x(t)",
+                                    "score": 0.969
+                                },
+                                {
+                                    "bbox": [
+                                        103,
+                                        77,
+                                        149,
+                                        90
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "* h ( t ) = y ( t )",
+                                    "score": 0.8961
+                                },
+                                {
+                                    "bbox": [
+                                        149,
+                                        75,
+                                        172,
+                                        94
+                                    ],
+                                    "type": "text",
+                                    "content": "，则",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        172,
+                                        77,
+                                        314,
+                                        92
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x ^ { \\prime } ( t ) \\ast h ( t ) = x ( t ) \\ast \\underline { { h ^ { \\prime } ( t ) } } = y ^ { \\prime } ( t )",
+                                    "score": 0.9138
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        73,
+                        75,
+                        314,
+                        94
+                    ]
+                },
+                {
+                    "score": 0.5204,
+                    "bbox": [
+                        106,
+                        93,
+                        289,
+                        116
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                106,
+                                93,
+                                289,
+                                116
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        106,
+                                        93,
+                                        289,
+                                        116
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x ( t ) \\xrightarrow { * } \\delta ( t ) = x ( t ) \\implies \\underbracket { x ( t ) ^ { * } \\delta ^ { * } ( t ) = x ^ { * } ( t ) }",
+                                    "image_path": "0eb28a14bb756ac8a14a87691e0f397af579484cda491188256f98594d171233.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8176,
+                    "bbox": [
+                        37,
+                        113,
+                        98,
+                        126
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                112,
+                                98,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        112,
+                                        98,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "积分特性：",
+                                    "score": 0.976
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        36,
+                        112,
+                        98,
+                        127
+                    ]
+                },
+                {
+                    "score": 0.9127,
+                    "bbox": [
+                        54,
+                        127,
+                        322,
+                        147
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                127,
+                                322,
+                                148
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        127,
+                                        70,
+                                        148
+                                    ],
+                                    "type": "text",
+                                    "content": "若x",
+                                    "score": 0.988
+                                },
+                                {
+                                    "bbox": [
+                                        71,
+                                        130,
+                                        128,
+                                        142
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "( t ) ^ { * } h ( t ) = y ( t )",
+                                    "score": 0.8308
+                                },
+                                {
+                                    "bbox": [
+                                        129,
+                                        127,
+                                        148,
+                                        147
+                                    ],
+                                    "type": "text",
+                                    "content": "，则",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        148,
+                                        127,
+                                        322,
+                                        147
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\underline { { { x } } } ^ { ( - 1 ) } ( t ) * h ( t ) = x ( t ) * \\widetilde { h ^ { ( - 1 ) } } ( t ) = \\widehat { { y } } ^ { ( - 1 ) } ( t )",
+                                    "score": 0.9398
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        53,
+                        127,
+                        322,
+                        148
+                    ]
+                },
+                {
+                    "score": 0.7203,
+                    "bbox": [
+                        71,
+                        148,
+                        315,
+                        168
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                71,
+                                148,
+                                315,
+                                168
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        148,
+                                        315,
+                                        168
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x ( t ) ^ { * } \\textrm { \\& } ( t ) = x ( t ) \\implies x ( t ) ^ { * } \\textrm { u } ( t ) = \\int _ { \\infty } ^ { t } x ( \\tau ) \\textrm { d } \\tau = x ^ { ( - 1 ) } ( t )",
+                                    "image_path": "e215e87a301b0425588c35cae250f0c1e6a6aa773151079d98834b5b85a53af6.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

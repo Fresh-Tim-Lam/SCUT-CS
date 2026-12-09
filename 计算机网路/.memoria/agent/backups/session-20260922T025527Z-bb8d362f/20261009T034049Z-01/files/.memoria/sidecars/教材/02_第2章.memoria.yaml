@@ -1,0 +1,25 @@
+schema_version: 1
+file: 教材/02_第2章.md
+knowledge_points:
+- id: switching-office
+  name: 3）交换局
+  range:
+    start:
+      snippet: '#### 3）交换局'
+      line_hint: 1219
+    end:
+      snippet: 有些资料还提到报文交换(message switching)技术这个概念,报文交换技术也是一种类似于分组交换技术的存储转发技术,只不过传输的单位不是分组而是完整
+      line_hint: 1256
+  tags:
+  - PSTN
+  - 交换技术
+  - 电路交换
+  - 分组交换
+  - 报文交换
+  - 第2章
+edges:
+- type: reference
+  source_id: switching-office
+  targets:
+  - datagram-network
+  relevance: 0.7

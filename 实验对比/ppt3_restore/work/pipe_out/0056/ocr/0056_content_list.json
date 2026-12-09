@@ -1,0 +1,69 @@
+[
+    {
+        "type": "text",
+        "text": "信号卷积积分的计算",
+        "text_level": 2,
+        "bbox": [
+            340,
+            39,
+            656,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "图形方法: $y ( t ) = x ( t ) * h ( t ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\tau ) \\mathrm { d } \\tau$ 图形法计算卷积积分的步骤：",
+        "bbox": [
+            119,
+            203,
+            722,
+            423
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(1)将x(t)和h(t)中的自变量由t改为τ;",
+        "bbox": [
+            124,
+            451,
+            578,
+            525
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(2)将其中一个信号翻转得h(-τ)，再平移t得到h(t一τ);$h ( \\tau ) \\xrightarrow { \\frac { \\# \\# \\mathcal { H } } { \\# \\mathcal { H } } } h ( - \\tau ) \\xrightarrow { \\# \\# \\mathcal { H } } h ( - ( \\tau - \\iota ) ) = h ( \\iota - \\tau )$",
+        "bbox": [
+            127,
+            542,
+            814,
+            711
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(3) 将x(t)与h(t-τ)相乘，对乘积后信号进行积分。",
+        "bbox": [
+            124,
+            723,
+            747,
+            802
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(4)不断改变平移量t，分别计算x(t) h(t=)的积分。",
+        "bbox": [
+            124,
+            819,
+            747,
+            909
+        ],
+        "page_idx": 0
+    }
+]

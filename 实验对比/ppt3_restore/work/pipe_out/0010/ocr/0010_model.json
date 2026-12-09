@@ -1,0 +1,117 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 3,
+                "label": "chart",
+                "score": 0.4872,
+                "bbox": [
+                    565,
+                    101,
+                    890,
+                    461
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9606,
+                "bbox": [
+                    300,
+                    22,
+                    701,
+                    62
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.5338,
+                "bbox": [
+                    146,
+                    102,
+                    499,
+                    283
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.6916,
+                "bbox": [
+                    245,
+                    296,
+                    432,
+                    327
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9097,
+                "bbox": [
+                    135,
+                    356,
+                    483,
+                    453
+                ],
+                "index": 6,
+                "latex": "\\begin{array} { r } { y [ k ] = \\displaystyle \\frac { 1 } { 3 } \\{ x [ k ] + x [ k - 1 ] + x [ k - 2 ] \\} } \\\\ { ( \\sharp \\sharp x [ - 2 ] = 0 ~ , ~ x [ - 1 ] = 0 ) } \\end{array}"
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.7588,
+                "bbox": [
+                    66,
+                    465,
+                    219,
+                    493
+                ],
+                "index": 7
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    300,
+                    21,
+                    700,
+                    62
+                ],
+                "score": 0.99,
+                "text": "2. 离散LTI系统的时域描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    295,
+                    431,
+                    327
+                ],
+                "score": 1.0,
+                "text": "3点滑动平均系统"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    64,
+                    465,
+                    219,
+                    493
+                ],
+                "score": 0.574,
+                "text": "②②②⑥②…"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

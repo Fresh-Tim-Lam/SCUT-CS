@@ -1,0 +1,113 @@
+schema_version: 1
+file: notes/ospf-basics.md
+knowledge_points:
+- id: ospf-seven-characteristics
+  name: 一、七个技术特点
+  range:
+    start:
+      snippet: '## 一、七个技术特点'
+      line_hint: 5
+    end:
+      snippet: <!-- ⚠ 来源待核实：「为什么取倒数」一段的因果解释为本文件所加，教材只陈述了「量度值越小越好，故用带宽的倒数」这一事实。 -->
+      line_hint: 27
+  tags:
+  - OSPF
+  - 技术特点
+  - 量度
+  - 带宽倒数
+  - ABR
+- id: ospf-five-packets
+  name: 三、五种报文
+  range:
+    start:
+      snippet: '## 三、五种报文'
+      line_hint: 29
+    end:
+      snippet: '**链路：Hello → 交换 DD 摘要 → 发现缺的才发 LSR → 对方用 LSU 送详情 → 我回 LSAck 确认。**
+        这条链在 @教材/05_第5'
+      line_hint: 53
+  tags:
+  - OSPF
+  - 报文
+  - Hello
+  - DD
+  - LSR
+  - LSU
+  - LSAck
+- id: ospf-hello-lsu-timing
+  name: 四、Hello 与 LSU 分别在什么时候用
+  range:
+    start:
+      snippet: '## 四、Hello 与 LSU 分别在什么时候用'
+      line_hint: 55
+    end:
+      snippet: '| 封装的不是 | —— | **LSA**（各种类型的 LSA 装在 LSU 里） |'
+      line_hint: 95
+  tags:
+  - OSPF
+  - Hello
+  - LSU
+  - 邻居关系
+  - 触发更新
+  - 周期刷新
+- id: ospf-packet-pitfalls
+  name: 五、四个最容易混的点
+  range:
+    start:
+      snippet: '## 五、四个最容易混的点'
+      line_hint: 97
+    end:
+      snippet: 4. **TTL = 1** 意味着报文只发给邻居（虚连接除外），所以 OSPF 的「泛洪」是一跳一跳滚出去的（@教材/05_第5章.md#L3760-L376
+      line_hint: 102
+  tags:
+  - OSPF
+  - 易错点
+  - LSA
+  - LSU
+  - DD
+- id: ospf-flooding-cost
+  name: 六、LSU 的另一面：代价与分区域
+  range:
+    start:
+      snippet: '## 六、LSU 的另一面：代价与分区域'
+      line_hint: 104
+    end:
+      snippet: 教材给的解法是分区域：划分为若干较小的区域，每次网络变化只影响本区域的路由器，「泛起的涟漪都被限定在了本区域」（@教材/05_第5章.md#L3995-L399
+      line_hint: 110
+  tags:
+  - OSPF
+  - 泛洪
+  - 分区域
+  - 骨干区域
+  - ABR
+edges:
+- type: reference
+  source_id: ospf-seven-characteristics
+  targets:
+  - link-state-routing
+  relevance: 0.7
+- type: reference
+  source_id: ospf-seven-characteristics
+  targets:
+  - ospf-five-packets
+  relevance: 0.7
+- type: reference
+  source_id: ospf-five-packets
+  targets:
+  - ospf-hello-lsu-timing
+  relevance: 0.7
+- type: reference
+  source_id: ospf-hello-lsu-timing
+  targets:
+  - ospf-dr-election
+  relevance: 0.7
+- type: reference
+  source_id: ospf-packet-pitfalls
+  targets:
+  - ospf-five-packets
+  relevance: 0.7
+- type: extend
+  source_id: ospf-flooding-cost
+  targets:
+  - link-state-routing
+  relevance: 0.6

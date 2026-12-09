@@ -1,0 +1,307 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9533,
+                "bbox": [
+                    205,
+                    21,
+                    800,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.809,
+                "bbox": [
+                    94,
+                    96,
+                    638,
+                    132
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.7186,
+                "bbox": [
+                    197,
+                    138,
+                    617,
+                    172
+                ],
+                "index": 3,
+                "latex": "y \" ( t ) + 6 y \" ( t ) + 8 y ( t ) = x ( t ) , t > 0"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8473,
+                "bbox": [
+                    264,
+                    182,
+                    475,
+                    215
+                ],
+                "index": 4,
+                "latex": "{ } \\cdot y ( 0 ^ { + } ) { = } 1 , y ^ { \\prime } ( 0 ^ { + } ) { = } 2 ."
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7942,
+                "bbox": [
+                    145,
+                    180,
+                    916,
+                    217
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9414,
+                "bbox": [
+                    603,
+                    182,
+                    742,
+                    214
+                ],
+                "index": 6,
+                "latex": "\\mathtt { \\Delta } x ( t ) { \\mathrm { = } } \\mathrm e ^ { - 1 } \\mathrm { \\ u { u } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7718,
+                "bbox": [
+                    97,
+                    236,
+                    771,
+                    275
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8894,
+                "bbox": [
+                    361,
+                    238,
+                    628,
+                    272
+                ],
+                "index": 8,
+                "latex": "y \" ( t ) + 6 y \" ( t ) + 8 y ( t ) = x ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8828,
+                "bbox": [
+                    718,
+                    239,
+                    767,
+                    276
+                ],
+                "index": 9,
+                "latex": "y _ { \\mathsf { p } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7448,
+                "bbox": [
+                    206,
+                    290,
+                    660,
+                    326
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8588,
+                "bbox": [
+                    393,
+                    341,
+                    657,
+                    389
+                ],
+                "index": 11,
+                "latex": "y _ { \\mathrm { p } } ( t ) = C \\mathrm { e } ^ { - t } \\qquad t > 0"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8119,
+                "bbox": [
+                    153,
+                    396,
+                    788,
+                    432
+                ],
+                "index": 12
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5949,
+                "bbox": [
+                    696,
+                    397,
+                    774,
+                    428
+                ],
+                "index": 13,
+                "latex": "C { = } 1 / 3"
+            },
+            {
+                "cls_id": 9,
+                "label": "footer_image",
+                "score": 0.4505,
+                "bbox": [
+                    66,
+                    464,
+                    220,
+                    492
+                ],
+                "index": 14
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    206,
+                    21,
+                    800,
+                    62
+                ],
+                "score": 0.989,
+                "text": "1. 基于求解线性常系数微分方程的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    95,
+                    95,
+                    637,
+                    131
+                ],
+                "score": 0.989,
+                "text": "[例]已知描述某连续LTI系统的微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    143,
+                    177,
+                    263,
+                    219
+                ],
+                "score": 1.0,
+                "text": "初始条件"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    476,
+                    177,
+                    602,
+                    219
+                ],
+                "score": 1.0,
+                "text": "输入信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    743,
+                    179,
+                    917,
+                    217
+                ],
+                "score": 0.998,
+                "text": "，求全解y(t)。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    96,
+                    235,
+                    360,
+                    275
+                ],
+                "score": 0.901,
+                "text": "解：(2) 求微分方程"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    629,
+                    234,
+                    717,
+                    277
+                ],
+                "score": 1.0,
+                "text": "的特解"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    206,
+                    289,
+                    659,
+                    325
+                ],
+                "score": 1.0,
+                "text": "由输入x(t)的形式，设方程的特解为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    154,
+                    396,
+                    694,
+                    431
+                ],
+                "score": 1.0,
+                "text": "将特解带入原微分方程即可求得待定系数"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    775,
+                    393,
+                    789,
+                    433
+                ],
+                "score": 0.631,
+                "text": "o"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    65,
+                    464,
+                    220,
+                    492
+                ],
+                "score": 0.605,
+                "text": "②②②⑥②"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

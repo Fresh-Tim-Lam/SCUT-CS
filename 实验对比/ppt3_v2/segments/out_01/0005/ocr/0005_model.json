@@ -1,0 +1,188 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7907,
+                "bbox": [
+                    299,
+                    21,
+                    702,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9292,
+                "bbox": [
+                    144,
+                    107,
+                    789,
+                    143
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9061,
+                "bbox": [
+                    148,
+                    181,
+                    320,
+                    216
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.4692,
+                "bbox": [
+                    150,
+                    241,
+                    815,
+                    290
+                ],
+                "index": 4,
+                "latex": "\\begin{array} { r } { \\frac { \\# \\mathbb { R } } { \\# } ~ x [ k ] \\longrightarrow y [ k ] ~ \\# \\mathbb { I } \\mathbb { I } \\mathbb { I } \\mathbb { I } \\longrightarrow \\nabla x [ k ] \\longrightarrow \\nabla y [ k ] } \\end{array}"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.912,
+                "bbox": [
+                    148,
+                    328,
+                    321,
+                    363
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5046,
+                "bbox": [
+                    153,
+                    385,
+                    407,
+                    429
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4952,
+                "bbox": [
+                    205,
+                    386,
+                    406,
+                    428
+                ],
+                "index": 7,
+                "latex": "x [ k ] { \\longrightarrow } y [ k ]"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6072,
+                "bbox": [
+                    445,
+                    389,
+                    509,
+                    427
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.538,
+                "bbox": [
+                    551,
+                    362,
+                    818,
+                    448
+                ],
+                "index": 9,
+                "latex": "\\sum _ { n = - \\infty } ^ { k } x [ n ] \\longrightarrow \\sum _ { n = - \\infty } ^ { k } y [ n ]"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    300,
+                    21,
+                    701,
+                    61
+                ],
+                "score": 0.99,
+                "text": "2. 离散LTI系统的时域描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    144,
+                    107,
+                    787,
+                    142
+                ],
+                "score": 0.98,
+                "text": "离散LTI系统具有线性特性和非时变特性，因此有："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    146,
+                    177,
+                    320,
+                    217
+                ],
+                "score": 1.0,
+                "text": "差分特性"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    144,
+                    326,
+                    321,
+                    363
+                ],
+                "score": 1.0,
+                "text": "求和特性"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    149,
+                    382,
+                    203,
+                    432
+                ],
+                "score": 1.0,
+                "text": "若"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    440,
+                    384,
+                    512,
+                    430
+                ],
+                "score": 1.0,
+                "text": "则有"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

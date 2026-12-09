@@ -1,0 +1,93 @@
+[
+    [
+        {
+            "type": "algorithm",
+            "content": {
+                "algorithm_caption": [],
+                "algorithm_content": [
+                    {
+                        "type": "text",
+                        "content": "解: "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "特征根 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "s = \\widehat { - 3 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "(h(t) = Ae−3 tu(t) 代入微分方程 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota )"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\begin{array} { r } { [ A \\textrm { e } ^ { - 3 \\iota } \\mathsf { u } \\left( t \\right) ] ^ { \\prime } + 3 A \\textrm { e } ^ { - 3 \\iota } \\mathsf { u } \\left( t \\right) = 2 \\delta \\left( t \\right) } \\end{array}"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "- 3 A \\mathrm { e } ^ { - 3 t } \\mathrm { u } \\left( t \\right) + 4 \\delta \\left( t \\right) + 3 A \\mathrm { e } ^ { - 3 t } \\mathrm { u } \\left( t \\right) = 2 \\delta \\left( t \\right)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "A δ(t) = 2 δ(t) A=2 h(t)=2e−3tu(t)"
+                    }
+                ],
+                "algorithm_footnote": []
+            },
+            "bbox": [
+                91,
+                254,
+                722,
+                1000
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】描述某连续LTI系统的微分方程为"
+                    }
+                ]
+            },
+            "bbox": [
+                168,
+                33,
+                681,
+                107
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "\\boxed { y ^ { * } ( t ) + 3 y ( t ) = 2 x ( t ) , t > 0 }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "试求系统的冲激响应。"
+                    }
+                ]
+            },
+            "bbox": [
+                188,
+                124,
+                811,
+                214
+            ]
+        }
+    ]
+]

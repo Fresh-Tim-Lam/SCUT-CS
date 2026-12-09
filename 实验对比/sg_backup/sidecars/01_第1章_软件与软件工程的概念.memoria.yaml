@@ -1,0 +1,30 @@
+schema_version: 1
+file: 教材/01_第1章_软件与软件工程的概念.md
+knowledge_points:
+- id: 软件质量特性及其子特性
+  name: 软件质量特性及其子特性
+  range:
+    start:
+      snippet: 表 1-1 软件质量特性及其子特性
+      line_hint: 153
+    end:
+      snippet: '| 可移植性 | 软件从某一环境转移到另一环境时所做努力的程度 | 适应性、易替换性 |'
+      line_hint: 162
+- id: 软件生存期
+  name: 软件生存期
+  range:
+    start:
+      snippet: '## 1.4 软件生存期'
+      line_hint: 164
+    end:
+      snippet: 已交付的软件一旦投入正式使用便进入运行阶段，这一阶段可能持续若干年。软件在运行中可能由于多方面的原因需要对它进行修改。其原因可能有：运行中发现了软件中的错误需要
+      line_hint: 210
+- id: soa
+  name: SOA
+  range:
+    start:
+      snippet: 很多组织和个人都对 SOA 给出过定义，万维网联盟（W3C）将 SOA 定义为：
+      line_hint: 262
+    end:
+      snippet: ''
+      line_hint: 321

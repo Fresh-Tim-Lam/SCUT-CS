@@ -1,0 +1,146 @@
+[
+    {
+        "type": "text",
+        "text": "【例】已知描述某连续LTI系统的微分方程为",
+        "bbox": [
+            182,
+            45,
+            742,
+            118
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/07db318d5aa60291d4fa6d84695731594309ace1e8d67f5ced8999b86c37856a.jpg",
+        "text": "$$\ny \" ( t ) + 6 y \" ( t ) + 8 y ( t ) = x ( t ) , t > 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            260,
+            124,
+            673,
+            186
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "初始状态 $\\scriptstyle \\gamma ( 0 ^ { - } ) = 1 , \\gamma ^ { \\prime } ( 0 ^ { - } ) = 2$ ，求零输入响应 $y _ { \\mathrm { \\Omega / i } } \\left( t \\right)$ U",
+        "bbox": [
+            216,
+            203,
+            825,
+            276
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "解：特征方程为",
+        "bbox": [
+            88,
+            338,
+            299,
+            412
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2f93e09359391503265f517acc6e06a0fa0e6015dfc82131f687fc5729385d46.jpg",
+        "text": "$$\ns ^ { 2 } + 6 s + 8 = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            343,
+            338,
+            493,
+            406
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "特征根为",
+        "bbox": [
+            144,
+            423,
+            265,
+            497
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5498303efaf859cfce322e2d17b94b0b840b0b25bd3d0448e6f59aa47317d335.jpg",
+        "text": "$$\ns _ { 1 } = - 2 , s _ { 2 } = - 4\n$$",
+        "text_format": "latex",
+        "bbox": [
+            337,
+            429,
+            540,
+            502
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(两不等实根)",
+        "bbox": [
+            653,
+            418,
+            786,
+            485
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4d21cd8be8fd1f1ea347eaa28de8e7216be1e624cb202f2ce7984fda0367b505.jpg",
+        "text": "$$\ny _ { \\gamma _ { \\mathrm { i } } } ( t ) = K _ { 1 } \\mathrm { e } ^ { - 2 t } + K _ { 2 } \\mathrm { e } ^ { - 4 t }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            332,
+            525,
+            578,
+            610
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/55445ecfd11d9b113d18feb4b8d010ba024e789d9bae90b974b276848699aa44.jpg",
+        "text": "$$\ny ( 0 ^ { - } ) { = } y _ { \\mathrm { z i } } ( 0 ^ { - } ) { = } K _ { 1 } { + } K _ { 2 } { = } 1 ;\n$$",
+        "text_format": "latex",
+        "bbox": [
+            149,
+            649,
+            451,
+            740
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6beb2dd4d749235010c9527485b58d9942e86502a8acecfafff9db6ee1706f34.jpg",
+        "text": "$$\ny ^ { \\prime } ( 0 ^ { - } ) { = } y ^ { \\prime } { _ { z \\mathrm { i } } ( 0 ^ { - } ) } = - 2 K _ { 1 } { - } 4 K _ { 2 } { = } 2\n$$",
+        "text_format": "latex",
+        "bbox": [
+            149,
+            757,
+            526,
+            830
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "②②②⑥②",
+        "bbox": [
+            63,
+            943,
+            218,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

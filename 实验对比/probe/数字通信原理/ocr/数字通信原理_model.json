@@ -1,0 +1,1250 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.8775,
+                "bbox": [
+                    160,
+                    139,
+                    202,
+                    183
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.884,
+                "bbox": [
+                    227,
+                    136,
+                    655,
+                    189
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.69,
+                "bbox": [
+                    2103,
+                    264,
+                    2247,
+                    315
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9885,
+                "bbox": [
+                    155,
+                    313,
+                    2319,
+                    3297
+                ],
+                "index": 35,
+                "html": "<table><tr><td rowspan=1 colspan=1>符号</td><td rowspan=1 colspan=1>说明</td><td rowspan=1 colspan=1>出现节号</td></tr><tr><td rowspan=1 colspan=1><eq>\\xi</eq></td><td rowspan=1 colspan=1>锁相环的环路阻尼系数</td><td rowspan=1 colspan=1>9.2.2</td></tr><tr><td rowspan=1 colspan=1><eq>\\phi _ { \\mathrm { M L } }</eq></td><td rowspan=1 colspan=1>载波相位的最大似然值</td><td rowspan=1 colspan=1>9.3.3</td></tr><tr><td rowspan=1 colspan=1><eq>A ( \\phi _ { \\mathrm { c } } )</eq></td><td rowspan=1 colspan=1>载波相位的等效似然函数</td><td rowspan=1 colspan=1>9.3.3</td></tr><tr><td rowspan=1 colspan=1><eq>A _ { \\mathrm { L } } ( \\phi , \\tau )</eq></td><td rowspan=1 colspan=1>参数φ和τ的联合等效似然函数</td><td rowspan=1 colspan=1>9.4.4</td></tr><tr><td rowspan=1 colspan=1><eq>\\mu _ { x }</eq></td><td rowspan=1 colspan=1>x(t) 幅度取值的均值</td><td rowspan=1 colspan=1>5.4.1</td></tr><tr><td rowspan=1 colspan=1><eq>\\mu _ { T _ { \\mathrm { m } } }</eq></td><td rowspan=1 colspan=1>平均时延扩展</td><td rowspan=1 colspan=1>7.4.3</td></tr><tr><td rowspan=1 colspan=1><eq>\\sigma ^ { 2 }</eq></td><td rowspan=1 colspan=1>接收信号噪声功率</td><td rowspan=1 colspan=1>12.2</td></tr><tr><td rowspan=1 colspan=1><eq>\\sigma _ { i }</eq></td><td rowspan=1 colspan=1>MIMO信道矩阵H奇异值分解的第i个奇异值</td><td rowspan=1 colspan=1>12.3.2</td></tr><tr><td rowspan=1 colspan=1><eq>\\sigma _ { x } ^ { 2 }</eq></td><td rowspan=1 colspan=1>信号 x(t) 幅度取值的方差</td><td rowspan=1 colspan=1>3.4.3</td></tr><tr><td rowspan=1 colspan=1><eq>\\sigma _ { \\circ } ^ { 2 }</eq></td><td rowspan=1 colspan=1>过载量化误差均方值</td><td rowspan=1 colspan=1>3.3.1</td></tr><tr><td rowspan=1 colspan=1><eq>\\sigma _ { \\mathrm { q } } ^ { 2 }</eq></td><td rowspan=1 colspan=1>量化误差均方值</td><td rowspan=1 colspan=1>3.3.1</td></tr><tr><td rowspan=1 colspan=1><eq>\\sigma _ { 0 } ^ { 2 }</eq></td><td rowspan=1 colspan=1>总量化噪声</td><td rowspan=1 colspan=1>3.3.1</td></tr><tr><td rowspan=1 colspan=1><eq>\\sigma _ { T _ { \\mathrm { m } } }</eq></td><td rowspan=1 colspan=1>均方根时延扩展</td><td rowspan=1 colspan=1>7.4.3</td></tr><tr><td rowspan=1 colspan=1>∑</td><td rowspan=1 colspan=1>MIMO信道矩阵H的奇异值分解对角矩阵</td><td rowspan=1 colspan=1>12.3.2</td></tr><tr><td rowspan=1 colspan=1><eq>\\mathcal { A }</eq></td><td rowspan=1 colspan=1>MIMO信道矩阵共轭积<eq>H H ^ { \\mathrm { H } }</eq>的特征值分解对角矩阵</td><td rowspan=1 colspan=1>12.3.2</td></tr><tr><td rowspan=1 colspan=1><eq>\\gamma _ { 0 }</eq></td><td rowspan=1 colspan=1>判决门限</td><td rowspan=1 colspan=1>5.8.1</td></tr><tr><td rowspan=1 colspan=1><eq>\\gamma _ { i } ^ { \\circ p t }</eq></td><td rowspan=1 colspan=1>MIMO系统第i个信道的最佳功率分配系数</td><td rowspan=1 colspan=1>12.3.2</td></tr><tr><td rowspan=1 colspan=1><eq>\\rho</eq></td><td rowspan=1 colspan=1>信噪比</td><td rowspan=1 colspan=1>12.3.3</td></tr><tr><td rowspan=1 colspan=1><eq>\\rho _ { m k }</eq></td><td rowspan=1 colspan=1>信号<eq>s _ { m } ( t )</eq>与<eq>s _ { k } ( t )</eq>的互相关系数</td><td rowspan=1 colspan=1>5.5.2</td></tr><tr><td rowspan=1 colspan=1><eq>\\Delta _ { k }</eq></td><td rowspan=1 colspan=1>量化阶距</td><td rowspan=1 colspan=1>3.3.1</td></tr><tr><td rowspan=1 colspan=1><eq>\\psi _ { _ { k } } ( t ) , k = 1 , 2 , \\cdots , K</eq></td><td rowspan=1 colspan=1>正交基函数</td><td rowspan=1 colspan=1>2.3</td></tr><tr><td rowspan=1 colspan=1>ΔM</td><td rowspan=1 colspan=1>△调制（增量调制）</td><td rowspan=1 colspan=1>3.6</td></tr><tr><td rowspan=1 colspan=1><eq>T _ { \\chi } ( t _ { 1 } , t _ { 2 } )</eq></td><td rowspan=1 colspan=1>X(t) 的自协方差函数</td><td rowspan=1 colspan=1>2.6</td></tr><tr><td rowspan=1 colspan=1><eq>T _ { X Y } ( t _ { 1 } , t _ { 2 } )</eq></td><td rowspan=1 colspan=1>X(t) 与 Y(t) 的互协方差函数</td><td rowspan=1 colspan=1>2.6</td></tr><tr><td rowspan=1 colspan=1><eq>[ \\boldsymbol { T } _ { \\boldsymbol { X } } ]</eq></td><td rowspan=1 colspan=1>X(t) 的协方差矩阵</td><td rowspan=1 colspan=1>2.10</td></tr><tr><td rowspan=1 colspan=1>〈x(t)}</td><td rowspan=1 colspan=1>X(t) 的时间平均值</td><td rowspan=1 colspan=1>2.8</td></tr><tr><td rowspan=1 colspan=1><eq>\\left. s _ { i } ( t ) , s _ { j } ( t ) \\right.</eq></td><td rowspan=1 colspan=1>信号<eq>s _ { i } ( t )</eq>141与sj(t) 的内积</td><td rowspan=1 colspan=1>2.3</td></tr><tr><td rowspan=1 colspan=1>[p(X/Y)]([p(xi/yj)])</td><td rowspan=1 colspan=1>信道后验概率矩阵</td><td rowspan=1 colspan=1>4.3.1</td></tr><tr><td rowspan=1 colspan=1><eq>[ p ( Y / X ) ] ( [ p ( y _ { j } / x _ { i } ) ] )</eq></td><td rowspan=1 colspan=1>信道转移概率矩阵</td><td rowspan=1 colspan=1>4.3.1</td></tr><tr><td rowspan=1 colspan=1>3[x(t)]</td><td rowspan=1 colspan=1>对信号 x(t)取傅里叶变换</td><td rowspan=1 colspan=1>2.4</td></tr><tr><td rowspan=1 colspan=1>51[]</td><td rowspan=1 colspan=1>傅里叶反变换</td><td rowspan=1 colspan=1>2.4</td></tr><tr><td rowspan=1 colspan=1>{S}({S:S,,i =1,2,…,L})</td><td rowspan=1 colspan=1>有限元素的符号集（包含L个元素的有限元素符号集）</td><td rowspan=1 colspan=1>8.4</td></tr><tr><td rowspan=1 colspan=1><eq>\\begin{array} { r l } { \\left\\{ \\psi _ { k } ( t ) \\right\\} } &amp; { { } ( \\left\\{ \\psi _ { k } ( t ) , k = 1 , 2 , \\cdots , N \\right\\} ) } \\end{array}</eq></td><td rowspan=1 colspan=1>有限函数集（包含N个函数的有限函数集）</td><td rowspan=1 colspan=1>2.3</td></tr><tr><td rowspan=1 colspan=1><eq>\\tau _ { \\mathrm { G } } ( f )</eq></td><td rowspan=1 colspan=1>群时延</td><td rowspan=1 colspan=1>2.11</td></tr><tr><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>SIMO信道向量 h 的 F-范数</td><td rowspan=1 colspan=1>12.5.2</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>MIMO信道矩阵H的F-范数</td><td rowspan=1 colspan=1>12.3.2</td></tr><tr><td rowspan=1 colspan=1>*</td><td rowspan=1 colspan=1>卷积运算符</td><td rowspan=1 colspan=1>2.2</td></tr><tr><td rowspan=1 colspan=1>□</td><td rowspan=1 colspan=1>定理证明的结束或例题的结束</td><td rowspan=1 colspan=1>1.6</td></tr><tr><td rowspan=1 colspan=1>⇔</td><td rowspan=1 colspan=1>该符号两侧的函数构成一个傅里叶变换对</td><td rowspan=1 colspan=1>2.2</td></tr><tr><td rowspan=1 colspan=1>⇔</td><td rowspan=1 colspan=1>该符号两侧的函数构成一个Z变换对</td><td rowspan=1 colspan=1>3.4.2</td></tr><tr><td rowspan=1 colspan=1>⇔</td><td rowspan=1 colspan=1>该符号两侧的函数构成一个拉普拉斯变换对</td><td rowspan=1 colspan=1>9.2.2</td></tr><tr><td rowspan=1 colspan=1>↔</td><td rowspan=1 colspan=1>表示等价关系</td><td rowspan=1 colspan=1>4.6</td></tr><tr><td rowspan=1 colspan=1>U</td><td rowspan=1 colspan=1>两个集合的并</td><td rowspan=1 colspan=1>4.5.2</td></tr><tr><td rowspan=1 colspan=1>∩</td><td rowspan=1 colspan=1>两个集合的交</td><td rowspan=1 colspan=1>4.5.2</td></tr></table>"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    162,
+                    145,
+                    199,
+                    197
+                ],
+                "score": 1.0,
+                "text": "X"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    236,
+                    144,
+                    646,
+                    184
+                ],
+                "score": 0.921,
+                "text": "数字通信原理（第3版）"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2104,
+                    262,
+                    2246,
+                    324
+                ],
+                "score": 0.962,
+                "text": "(续表)"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 2475,
+            "height": 3500
+        }
+    },
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9386,
+                "bbox": [
+                    1068,
+                    281,
+                    1384,
+                    386
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 4,
+                "label": "content",
+                "score": 0.9895,
+                "bbox": [
+                    141,
+                    456,
+                    2303,
+                    3368
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.8627,
+                "bbox": [
+                    2185,
+                    3382,
+                    2260,
+                    3432
+                ],
+                "index": 3
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1269,
+                    283,
+                    1386,
+                    391
+                ],
+                "score": 1.0,
+                "text": "录"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1063,
+                    285,
+                    1160,
+                    389
+                ],
+                "score": 1.0,
+                "text": "目"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    142,
+                    466,
+                    2289,
+                    528
+                ],
+                "score": 0.794,
+                "text": "第1章绪论……………………………………1"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    554,
+                    2292,
+                    610
+                ],
+                "score": 0.967,
+                "text": "1.1 近代与现代通信技术的发展历史和现状………1"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    623,
+                    2292,
+                    682
+                ],
+                "score": 0.948,
+                "text": "1.2 数字通信系统的基本组成………………………3"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    248,
+                    698,
+                    910,
+                    751
+                ],
+                "score": 0.963,
+                "text": "1.3数字通信的特点………"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1203,
+                    685,
+                    2298,
+                    757
+                ],
+                "score": 0.764,
+                "text": "…4"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    754,
+                    2298,
+                    823
+                ],
+                "score": 0.972,
+                "text": "1.4 数字通信系统的基本性能指标及其度量参数………………6"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    820,
+                    2298,
+                    892
+                ],
+                "score": 0.707,
+                "text": "15 本书的内容安排…………………………………………………………………………………7"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    889,
+                    2298,
+                    961
+                ],
+                "score": 0.854,
+                "text": "习题8"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    958,
+                    2298,
+                    1030
+                ],
+                "score": 0.717,
+                "text": "主要参考文献………………………………………………9"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    139,
+                    1040,
+                    2298,
+                    1112
+                ],
+                "score": 0.742,
+                "text": "第2章 信号分析基础……………………………………………………10"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    239,
+                    1134,
+                    2298,
+                    1197
+                ],
+                "score": 0.724,
+                "text": "2.1 引言………………………………………………………………………………………………10"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    1197,
+                    2298,
+                    1269
+                ],
+                "score": 0.81,
+                "text": "2.2 确定信号分析方法回顾……………………………………………………………………………10"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    1266,
+                    2298,
+                    1338
+                ],
+                "score": 0.733,
+                "text": "2.3 信号的向量表示…………………………………………………………………14"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    1335,
+                    2298,
+                    1407
+                ],
+                "score": 0.774,
+                "text": "2.4 希尔伯特变换及应用………………………………………………………………………………………16"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    1404,
+                    2298,
+                    1476
+                ],
+                "score": 0.943,
+                "text": "2.5 随机信号的基本概念和特点…………………………21"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    1470,
+                    2298,
+                    1545
+                ],
+                "score": 0.825,
+                "text": "2.6 随机过程的主要统计特性………………………………………………………………………24"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    1542,
+                    2298,
+                    1614
+                ],
+                "score": 0.912,
+                "text": "2.7 随机变量函数的分布及数字特征…………………………………25"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    1608,
+                    2302,
+                    1683
+                ],
+                "score": 0.736,
+                "text": "2.8 平稳随机信号…………………………………………………………………………26"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    239,
+                    1670,
+                    2305,
+                    1752
+                ],
+                "score": 0.929,
+                "text": "2.9 信号功率谱密度……28"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    1746,
+                    2302,
+                    1818
+                ],
+                "score": 0.957,
+                "text": "2.10 通信系统中几种常用的随机过程…………30"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    1812,
+                    2302,
+                    1887
+                ],
+                "score": 0.832,
+                "text": "2.11 平稳随机过程与时不变线性系统……………………………………………………35"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    1881,
+                    2298,
+                    1953
+                ],
+                "score": 0.784,
+                "text": "2.12 循环平稳随机过程…………………………………………………………………………………38"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    1950,
+                    2298,
+                    2022
+                ],
+                "score": 0.807,
+                "text": "2.13 匹配滤波器…………………41"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    2019,
+                    2302,
+                    2091
+                ],
+                "score": 0.714,
+                "text": "2.14 信号的带宽………………………………………………………………………45"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    248,
+                    2088,
+                    2302,
+                    2160
+                ],
+                "score": 0.836,
+                "text": "2.15 常用的几种特殊函数…………………………………………………………………………49"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    242,
+                    2147,
+                    2305,
+                    2229
+                ],
+                "score": 0.958,
+                "text": "2.16 本章小结49"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    2223,
+                    2302,
+                    2295
+                ],
+                "score": 0.814,
+                "text": "习题…50"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    252,
+                    2298,
+                    2298,
+                    2361
+                ],
+                "score": 0.828,
+                "text": "主要参考文献…………………………………………………………………51"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    139,
+                    2370,
+                    2305,
+                    2452
+                ],
+                "score": 0.833,
+                "text": "第3章 模拟信号的数字编码……………………………52"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    255,
+                    2477,
+                    544,
+                    2533
+                ],
+                "score": 0.923,
+                "text": "3.1 引言…"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    885,
+                    2458,
+                    2305,
+                    2540
+                ],
+                "score": 0.977,
+                "text": "52"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    248,
+                    2533,
+                    2305,
+                    2605
+                ],
+                "score": 0.889,
+                "text": "3.2 低通和带通信号抽样定理………………………………………………………52"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    358,
+                    2602,
+                    2305,
+                    2674
+                ],
+                "score": 0.809,
+                "text": "3.2.1 低通信号理想抽样…………………………………………………………………………52"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    354,
+                    2671,
+                    2302,
+                    2743
+                ],
+                "score": 0.793,
+                "text": "3.2.2 低通信号自然抽样……………………………………………………………………………53"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    351,
+                    2737,
+                    2305,
+                    2809
+                ],
+                "score": 0.895,
+                "text": "3.2.3 混叠现象与低通抽样定理………………………54"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    351,
+                    2800,
+                    2308,
+                    2881
+                ],
+                "score": 0.964,
+                "text": "3.2.4 带通抽样定理…56"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    2875,
+                    2305,
+                    2947
+                ],
+                "score": 0.757,
+                "text": "3.3 模拟信号的量化………………………………………………………………………………58"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    354,
+                    2951,
+                    2302,
+                    3013
+                ],
+                "score": 0.769,
+                "text": "3.3.1 标量量化………………………………………………………………………………………………59"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    351,
+                    3013,
+                    2301,
+                    3082
+                ],
+                "score": 0.757,
+                "text": "3.3.2 向量量化……………………………………61"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    358,
+                    3089,
+                    2298,
+                    3148
+                ],
+                "score": 0.755,
+                "text": "3.3.3 均匀量化………………………………………………………………………………61"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    354,
+                    3151,
+                    2308,
+                    3220
+                ],
+                "score": 0.765,
+                "text": "3.3.4 非均匀量化……………………64"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    358,
+                    3227,
+                    2305,
+                    3283
+                ],
+                "score": 0.77,
+                "text": "3.3.5 对数量化…………………………………………………………………………………69"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    248,
+                    3296,
+                    2305,
+                    3352
+                ],
+                "score": 0.737,
+                "text": "3.4 脉冲编码调制…………………………………………………………………………………………74"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    2180,
+                    3383,
+                    2257,
+                    3447
+                ],
+                "score": 1.0,
+                "text": "XI"
+            }
+        ],
+        "page_info": {
+            "page_no": 1,
+            "width": 2475,
+            "height": 3500
+        }
+    },
+    {
+        "layout_dets": [
+            {
+                "cls_id": 16,
+                "label": "number",
+                "score": 0.8839,
+                "bbox": [
+                    135,
+                    148,
+                    196,
+                    193
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.9139,
+                "bbox": [
+                    222,
+                    144,
+                    649,
+                    199
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 4,
+                "label": "content",
+                "score": 0.9863,
+                "bbox": [
+                    207,
+                    248,
+                    2295,
+                    3373
+                ],
+                "index": 3
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    132,
+                    150,
+                    193,
+                    202
+                ],
+                "score": 0.979,
+                "text": "XII"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    230,
+                    152,
+                    643,
+                    192
+                ],
+                "score": 0.919,
+                "text": "数字通信原理（第3版）"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    248,
+                    2287,
+                    316
+                ],
+                "score": 0.794,
+                "text": "3.4.1 常用的PCM 编码方式…………………………………………………………………………………75"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    312,
+                    2283,
+                    379
+                ],
+                "score": 0.78,
+                "text": "3.4.2 A律与μ律PCM编码………………………………………………75"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    383,
+                    2283,
+                    450
+                ],
+                "score": 0.82,
+                "text": "3.4.3 对数 PCM 与线性PCM间的变换…………………………………………79"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    232,
+                    447,
+                    2280,
+                    514
+                ],
+                "score": 0.838,
+                "text": "3.5 差分脉冲编码调制（DPCM)…………………………………………………………………81"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    335,
+                    510,
+                    2287,
+                    591
+                ],
+                "score": 0.77,
+                "text": "3.5.1 预测编码的基本概念…………………………………………………81"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    338,
+                    588,
+                    2283,
+                    655
+                ],
+                "score": 0.816,
+                "text": "3.5.2 信号预测的基本方法…………………………………………………………………82"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    335,
+                    651,
+                    2287,
+                    725
+                ],
+                "score": 0.804,
+                "text": "3.5.3 自适应差分脉冲编码调制………………………………………………………………………86"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    232,
+                    722,
+                    2287,
+                    789
+                ],
+                "score": 0.743,
+                "text": "3.6 增量调制（AM 调制)………………………………………………………………………………89"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    793,
+                    2283,
+                    860
+                ],
+                "score": 0.815,
+                "text": "3.6.1 简单增量调制…………………………89"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    860,
+                    2287,
+                    927
+                ],
+                "score": 0.801,
+                "text": "3.6.2 增量总和调制Δ-Σ 调制……………………………………………………………92"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    335,
+                    924,
+                    2287,
+                    998
+                ],
+                "score": 0.819,
+                "text": "3.6.3 数字压扩自适应增量调制………………………………………………………………94"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    229,
+                    987,
+                    2287,
+                    1068
+                ],
+                "score": 0.826,
+                "text": "3.7 不同编码方式的误码性能分析………………………………………………………96"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    338,
+                    1065,
+                    2287,
+                    1135
+                ],
+                "score": 0.928,
+                "text": "3.7.1 增量调制编码的误码性能分析………………………96"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    338,
+                    1132,
+                    2287,
+                    1202
+                ],
+                "score": 0.865,
+                "text": "3.7.2 线性 PCM 编码的误码性能分析……………………………………………………………98"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    338,
+                    1202,
+                    2287,
+                    1270
+                ],
+                "score": 0.909,
+                "text": "3.73 两种编码的抗误码性能比较……………………………99"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    232,
+                    1276,
+                    865,
+                    1333
+                ],
+                "score": 0.93,
+                "text": "3.8 本章小结……"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    875,
+                    1270,
+                    2287,
+                    1337
+                ],
+                "score": 0.636,
+                "text": "………………………………… 100"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    236,
+                    1340,
+                    519,
+                    1401
+                ],
+                "score": 0.917,
+                "text": "习题……"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    530,
+                    1337,
+                    2283,
+                    1404
+                ],
+                "score": 0.674,
+                "text": "………………… 100"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    232,
+                    1404,
+                    2287,
+                    1475
+                ],
+                "score": 0.778,
+                "text": "主要参考文献………………………………………101"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    201,
+                    1495,
+                    2283,
+                    1552
+                ],
+                "score": 0.911,
+                "text": "4章信息论基础………………………………102"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    232,
+                    1579,
+                    2290,
+                    1646
+                ],
+                "score": 0.669,
+                "text": "4.1 引言…………………………………………………………………………………………… 102"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    229,
+                    1642,
+                    2290,
+                    1713
+                ],
+                "score": 0.746,
+                "text": "4.2 信息的度量…………………………………………………………………102"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    338,
+                    1716,
+                    2287,
+                    1784
+                ],
+                "score": 0.778,
+                "text": "4.2.1 离散信源信息的度量………………………………………………………………………………103"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    338,
+                    1784,
+                    2287,
+                    1851
+                ],
+                "score": 0.985,
+                "text": "4.2.2 离散信源的平均信息量信源的熵……104"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    1851,
+                    2290,
+                    1918
+                ],
+                "score": 0.742,
+                "text": "4.2.3 熵的最大化………………………………………104"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    338,
+                    1918,
+                    2287,
+                    1989
+                ],
+                "score": 0.853,
+                "text": "4.2.4 离散信源的联合熵与条件熵…………………………………………………………108"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    232,
+                    1989,
+                    2287,
+                    2056
+                ],
+                "score": 0.758,
+                "text": "43 离散信道及容量…………………………………………109"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    338,
+                    2056,
+                    2287,
+                    2123
+                ],
+                "score": 0.916,
+                "text": "4.3.1 信道的模型………109"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    2126,
+                    2290,
+                    2193
+                ],
+                "score": 0.823,
+                "text": "4.3.2 互信息量………………………109"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    2197,
+                    2287,
+                    2264
+                ],
+                "score": 0.91,
+                "text": "4.3.3 熵函数与平均互信息量之间的关系…………………………………11"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    348,
+                    2271,
+                    1005,
+                    2318
+                ],
+                "score": 0.886,
+                "text": "4.3.4离散信道的容量……………"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1115,
+                    2257,
+                    2290,
+                    2331
+                ],
+                "score": 0.756,
+                "text": "…112"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    2331,
+                    2290,
+                    2398
+                ],
+                "score": 0.865,
+                "text": "4.3.5 离散无记忆对称信道及特性……………………………………………………116"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    232,
+                    2398,
+                    2290,
+                    2466
+                ],
+                "score": 0.915,
+                "text": "44 连续信源、信道及容量…………………………117"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    2469,
+                    2290,
+                    2536
+                ],
+                "score": 0.819,
+                "text": "4.4.1 连续信源的相对熵……………………………………………………………………………117"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    2536,
+                    2290,
+                    2603
+                ],
+                "score": 0.916,
+                "text": "4.4.2 连续信源的相对条件熵和互信息量……………………119"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    345,
+                    2610,
+                    2283,
+                    2667
+                ],
+                "score": 0.889,
+                "text": "4.4.3 连续信源的相对熵的最大化…………………………121"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    2674,
+                    2287,
+                    2741
+                ],
+                "score": 0.927,
+                "text": "4.4.4 加性高斯噪声干扰信道的容量……………123"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    345,
+                    2741,
+                    2290,
+                    2808
+                ],
+                "score": 0.911,
+                "text": "4.4.5 信道容量和信道带宽的归一化分析………………………………………126"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    239,
+                    2815,
+                    2287,
+                    2872
+                ],
+                "score": 0.958,
+                "text": "4.5 信源编码的基本概念与方法………………128"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    348,
+                    2885,
+                    2287,
+                    2943
+                ],
+                "score": 0.807,
+                "text": "45.1 离散无记忆信源………………………………………………………………………………………………129"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    2949,
+                    2290,
+                    3017
+                ],
+                "score": 0.845,
+                "text": "4.5.2 离散无记忆信源的等长编码………………………………………………………130"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    348,
+                    3023,
+                    2287,
+                    3080
+                ],
+                "score": 0.98,
+                "text": "4.5.3 离散无记忆信源的不等长编码…………138"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    348,
+                    3090,
+                    851,
+                    3148
+                ],
+                "score": 0.922,
+                "text": "4.5.4 霍夫曼编码………"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1001,
+                    3090,
+                    2287,
+                    3148
+                ],
+                "score": 0.561,
+                "text": "4"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    232,
+                    3154,
+                    2294,
+                    3218
+                ],
+                "score": 0.972,
+                "text": "4.6 信道编码的基本概念与方法………………148"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    348,
+                    3228,
+                    2287,
+                    3285
+                ],
+                "score": 0.975,
+                "text": "4.6.1 离散无记忆信道的转移矩阵与后验概率矩阵……………148"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    342,
+                    3299,
+                    2287,
+                    3352
+                ],
+                "score": 0.789,
+                "text": "4.6.2 最大后验概率译码准则………………………………………………………………………………150"
+            }
+        ],
+        "page_info": {
+            "page_no": 2,
+            "width": 2475,
+            "height": 3500
+        }
+    }
+]

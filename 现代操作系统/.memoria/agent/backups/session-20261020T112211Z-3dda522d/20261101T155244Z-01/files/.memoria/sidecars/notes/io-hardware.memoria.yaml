@@ -1,0 +1,49 @@
+schema_version: 1
+file: notes/io-hardware.md
+knowledge_points:
+- id: io-device-class
+  name: 块设备与字符设备
+  range:
+    start:
+      snippet: '## 块设备与字符设备'
+      line_hint: 7
+    end:
+      snippet: 另外，设备数据率的跨度极大：键盘 10 B/秒，到 SONET OC-768 网络的 5 GB/秒（图 5-1，表见 `教材/05_第5章.md:15`，说明见
+      line_hint: 22
+  tags:
+  - I/O
+  - 硬件
+  - 设备分类
+- id: io-device-controller
+  name: 设备控制器
+  range:
+    start:
+      snippet: '## 设备控制器'
+      line_hint: 24
+    end:
+      snippet: '**这就是抽象的标准套路。** 没有显示器控制器，OS 程序员得自己对着像素的电场编程；有了控制器，OS 只用几个参数（每行字符数或像素数、每屏行数）初始化它，'
+      line_hint: 37
+  tags:
+  - I/O
+  - 硬件
+  - 控制器
+- id: io-memory-mapped-io
+  name: 内存映射 I/O
+  range:
+    start:
+      snippet: '## 内存映射 I/O'
+      line_hint: 39
+    end:
+      snippet: 教材在这一段收尾的句子里给了 I/O 硬件章的总纲，值得直接抄下来：[[\h:#FDE8CF:#8A4B00|每一设计都有支持它和反对它的论据，所以折中和权衡是
+      line_hint: 77
+  tags:
+  - I/O
+  - 硬件
+  - 地址空间
+  - 权衡
+edges:
+- type: reference
+  source_id: io-memory-mapped-io
+  targets:
+  - io-device-controller
+  relevance: 0.7

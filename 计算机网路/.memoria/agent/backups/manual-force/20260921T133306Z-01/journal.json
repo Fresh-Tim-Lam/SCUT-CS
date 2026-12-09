@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "txid": "20260921T133306Z-01",
+ "session_id": "manual-force",
+ "ts": 1789997586190,
+ "plugin": null,
+ "tool_id": "force-undo",
+ "files": [
+  {
+   "rel_path": "trial.md",
+   "existed": true,
+   "sha256": "1862caf4262223746e6170c85e41494c72481eead7bcdf2cc3d3fb2e76d49e25",
+   "bytes": 13
+  },
+  {
+   "rel_path": ".memoria/manifest.yaml",
+   "existed": true,
+   "sha256": "7f9b72b3a0378e786de48dc9c291a086c7d757058b0e5ee62d51fdcaea2f15ab",
+   "bytes": 2629
+  },
+  {
+   "rel_path": ".memoria/pending.json",
+   "existed": true,
+   "sha256": "819cd54ac3226ea2f268808778625d1dbfa93ab147883ca62540c7ce198d9d40",
+   "bytes": 1209242
+  }
+ ]
+}

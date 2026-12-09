@@ -1,0 +1,154 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.4586,
+                "bbox": [
+                    251,
+                    285,
+                    875,
+                    435
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9137,
+                "bbox": [
+                    185,
+                    18,
+                    540,
+                    60
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6257,
+                "bbox": [
+                    335,
+                    22,
+                    523,
+                    57
+                ],
+                "index": 3,
+                "latex": "y ( t ) = x ( t ) ^ { * } h ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8081,
+                "bbox": [
+                    627,
+                    13,
+                    912,
+                    66
+                ],
+                "index": 4,
+                "latex": "y ( t ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\tau ) \\mathrm { d } \\tau"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.751,
+                "bbox": [
+                    111,
+                    105,
+                    161,
+                    143
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9392,
+                "bbox": [
+                    177,
+                    102,
+                    348,
+                    230
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9258,
+                "bbox": [
+                    371,
+                    104,
+                    534,
+                    231
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9249,
+                "bbox": [
+                    555,
+                    110,
+                    719,
+                    235
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9335,
+                "bbox": [
+                    741,
+                    113,
+                    903,
+                    236
+                ],
+                "index": 9
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    183,
+                    17,
+                    334,
+                    60
+                ],
+                "score": 1.0,
+                "text": "【例】计算"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    524,
+                    15,
+                    542,
+                    61
+                ],
+                "score": 1.0,
+                "text": "。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    106,
+                    99,
+                    164,
+                    147
+                ],
+                "score": 0.838,
+                "text": "解："
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

@@ -1,0 +1,383 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9052,
+                "bbox": [
+                    499,
+                    11,
+                    545,
+                    39
+                ],
+                "index": 1,
+                "latex": "x _ { 1 } [ k ]"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8956,
+                "bbox": [
+                    762,
+                    10,
+                    810,
+                    39
+                ],
+                "index": 2,
+                "latex": "y _ { \\mathrm { 1 } } [ k ]"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9676,
+                "bbox": [
+                    178,
+                    8,
+                    828,
+                    77
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9103,
+                "bbox": [
+                    387,
+                    48,
+                    433,
+                    76
+                ],
+                "index": 4,
+                "latex": "x _ { 2 } [ k ]"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.914,
+                "bbox": [
+                    628,
+                    47,
+                    674,
+                    75
+                ],
+                "index": 5,
+                "latex": "y _ { 2 } [ k ]"
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9127,
+                "bbox": [
+                    113,
+                    85,
+                    340,
+                    246
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8734,
+                "bbox": [
+                    359,
+                    90,
+                    638,
+                    247
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8913,
+                "bbox": [
+                    667,
+                    85,
+                    887,
+                    247
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8976,
+                "bbox": [
+                    199,
+                    262,
+                    247,
+                    290
+                ],
+                "index": 9,
+                "latex": "x _ { 1 } [ k ]"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9002,
+                "bbox": [
+                    270,
+                    263,
+                    317,
+                    291
+                ],
+                "index": 10,
+                "latex": "| x _ { 2 } [ k ]"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9648,
+                "bbox": [
+                    103,
+                    258,
+                    778,
+                    293
+                ],
+                "index": 11
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9373,
+                "bbox": [
+                    510,
+                    263,
+                    559,
+                    291
+                ],
+                "index": 12,
+                "latex": "x _ { 2 } [ k ]"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9081,
+                "bbox": [
+                    582,
+                    263,
+                    629,
+                    290
+                ],
+                "index": 13,
+                "latex": "x _ { 1 } [ k ]"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9575,
+                "bbox": [
+                    251,
+                    305,
+                    663,
+                    344
+                ],
+                "index": 14,
+                "latex": "x _ { 2 } [ k ] = \\nabla x _ { 1 } [ k ] = x _ { 1 } [ k ] - x _ { 1 } [ k - 1 ]"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9373,
+                "bbox": [
+                    254,
+                    365,
+                    313,
+                    398
+                ],
+                "index": 15,
+                "latex": "y _ { 2 } [ k ]"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9404,
+                "bbox": [
+                    168,
+                    362,
+                    692,
+                    399
+                ],
+                "index": 16
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9008,
+                "bbox": [
+                    342,
+                    365,
+                    398,
+                    398
+                ],
+                "index": 17,
+                "latex": "y _ { 1 } [ k ]"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8217,
+                "bbox": [
+                    119,
+                    412,
+                    838,
+                    463
+                ],
+                "index": 18,
+                "latex": "y _ { 2 } [ k ] = \\nabla y _ { 1 } [ k ] = y _ { 1 } [ k ] - y _ { 1 } [ k - 1 ] = \\{ 1 , 1 , 1 , - 1 , - 1 , - 1 ; k = 1 , 2 , 3 , 4 , 5 , 6 \\}"
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.8644,
+                "bbox": [
+                    66,
+                    465,
+                    219,
+                    492
+                ],
+                "index": 19
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    180,
+                    9,
+                    498,
+                    37
+                ],
+                "score": 1.0,
+                "text": "【例】已知离散时间LTI系统在"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    546,
+                    9,
+                    761,
+                    37
+                ],
+                "score": 1.0,
+                "text": "激励下产生的响应为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    239,
+                    45,
+                    386,
+                    74
+                ],
+                "score": 1.0,
+                "text": "试求该系统在"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    434,
+                    46,
+                    627,
+                    74
+                ],
+                "score": 1.0,
+                "text": "激励下产生的响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    102,
+                    254,
+                    198,
+                    295
+                ],
+                "score": 0.995,
+                "text": "解：从"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    248,
+                    259,
+                    269,
+                    293
+                ],
+                "score": 1.0,
+                "text": "和"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    318,
+                    258,
+                    509,
+                    293
+                ],
+                "score": 1.0,
+                "text": "图形可以看得出，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    560,
+                    260,
+                    581,
+                    293
+                ],
+                "score": 1.0,
+                "text": "与"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    630,
+                    257,
+                    778,
+                    293
+                ],
+                "score": 1.0,
+                "text": "存在以下关系"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    165,
+                    359,
+                    253,
+                    402
+                ],
+                "score": 1.0,
+                "text": "因此，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    314,
+                    360,
+                    341,
+                    401
+                ],
+                "score": 1.0,
+                "text": "与"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    399,
+                    361,
+                    691,
+                    398
+                ],
+                "score": 1.0,
+                "text": "之间也存在同样的关系"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

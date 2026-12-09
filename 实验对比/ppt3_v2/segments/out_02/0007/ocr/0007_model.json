@@ -1,0 +1,177 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.96,
+                "bbox": [
+                    205,
+                    21,
+                    800,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9512,
+                "bbox": [
+                    94,
+                    96,
+                    638,
+                    132
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.86,
+                "bbox": [
+                    196,
+                    139,
+                    618,
+                    174
+                ],
+                "index": 3,
+                "latex": "y \" ( t ) + 6 y \" ( t ) + 8 y ( t ) = x ( t ) , t > 0"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8972,
+                "bbox": [
+                    263,
+                    182,
+                    475,
+                    215
+                ],
+                "index": 4,
+                "latex": "{ \\bf \\nabla } \\cdot { \\bf \\boldsymbol { y } } ( 0 ^ { + } ) { = } 1 , { \\bf \\nabla } { \\bf { \\boldsymbol { y } } } ^ { \\prime } ( 0 ^ { + } ) { = } 2 ."
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.945,
+                "bbox": [
+                    145,
+                    181,
+                    916,
+                    217
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9548,
+                "bbox": [
+                    603,
+                    183,
+                    743,
+                    214
+                ],
+                "index": 6,
+                "latex": "\\mathtt { \\Delta } x ( t ) { \\mathrm { = } } \\mathrm e ^ { - 1 } \\mathrm { \\ u { u } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.949,
+                "bbox": [
+                    100,
+                    230,
+                    454,
+                    265
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.7635,
+                "bbox": [
+                    192,
+                    264,
+                    792,
+                    493
+                ],
+                "index": 8,
+                "latex": "\\begin{array} { c } { { y ( t ) = y _ { \\mathrm { h } } ( t ) + y _ { \\mathrm { p } } ( t ) = A \\mathrm { e } ^ { - 2 t } + B \\mathrm { e } ^ { - 4 t } + \\mathrm { e } ^ { - t } / 3 } } \\\\ { { y ( 0 ^ { + } ) = A + B + 1 / 3 = 1 } } \\\\ { { y ^ { \\prime } ( 0 ^ { + } ) = - 2 A - 4 B - 1 / 3 = 2 } } \\\\ { { y ( t ) = \\displaystyle \\frac { 5 } { 2 } \\mathrm { e } ^ { - 2 t } - \\displaystyle \\frac { 1 1 } { 6 } \\mathrm { e } ^ { - 4 t } + \\displaystyle \\frac { 1 } { 3 } \\mathrm { e } ^ { - t } , t > 0 } } \\end{array}"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    207,
+                    22,
+                    798,
+                    59
+                ],
+                "score": 0.97,
+                "text": "1. 基于求解线性常系数微分方程的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    95,
+                    95,
+                    637,
+                    131
+                ],
+                "score": 0.989,
+                "text": "[例]已知描述某连续LTI系统的微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    142,
+                    178,
+                    262,
+                    219
+                ],
+                "score": 1.0,
+                "text": "初始条件"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    476,
+                    179,
+                    602,
+                    218
+                ],
+                "score": 1.0,
+                "text": "输入信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    744,
+                    180,
+                    917,
+                    217
+                ],
+                "score": 0.997,
+                "text": "，求全解y(t)。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    101,
+                    229,
+                    453,
+                    264
+                ],
+                "score": 0.91,
+                "text": "解:(3) 求微分方程的全解"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

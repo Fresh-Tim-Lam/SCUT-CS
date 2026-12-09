@@ -1,0 +1,164 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7174,
+                "bbox": [
+                    205,
+                    21,
+                    795,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7459,
+                "bbox": [
+                    153,
+                    144,
+                    790,
+                    182
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5741,
+                "bbox": [
+                    504,
+                    147,
+                    578,
+                    178
+                ],
+                "index": 3,
+                "latex": "y _ { \\mathrm { { _ \\mathrm { i } } } } ( t ) +"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7409,
+                "bbox": [
+                    731,
+                    147,
+                    787,
+                    180
+                ],
+                "index": 4,
+                "latex": "y _ { 7 s } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6969,
+                "bbox": [
+                    289,
+                    244,
+                    531,
+                    283
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.549,
+                "bbox": [
+                    560,
+                    242,
+                    804,
+                    281
+                ],
+                "index": 6,
+                "latex": "y _ { \\tau s } ( t ) = x ( t ) * h ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7645,
+                "bbox": [
+                    592,
+                    373,
+                    721,
+                    437
+                ],
+                "index": 7
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    205,
+                    21,
+                    793,
+                    62
+                ],
+                "score": 0.978,
+                "text": "2. 基于零输入响应与零状态响应的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    153,
+                    143,
+                    503,
+                    182
+                ],
+                "score": 0.961,
+                "text": "系统响应y(t) = 零输入响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    579,
+                    141,
+                    730,
+                    183
+                ],
+                "score": 1.0,
+                "text": "零状态响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    288,
+                    242,
+                    531,
+                    283
+                ],
+                "score": 1.0,
+                "text": "求解齐次微分方程"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    589,
+                    371,
+                    722,
+                    407
+                ],
+                "score": 1.0,
+                "text": "信号与系统"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    592,
+                    401,
+                    719,
+                    437
+                ],
+                "score": 1.0,
+                "text": "作用机理"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "txid": "20261022T132955Z-01",
+ "session_id": "manual-force",
+ "ts": 1792675795558,
+ "plugin": null,
+ "tool_id": "force_save",
+ "files": [
+  {
+   "rel_path": "教材/03_第3章_软件需求获取与结构化分析方法.md",
+   "existed": true,
+   "sha256": "5c2a288f3c16e5c03a7a008dd7e550b4ca2c624b2ff23409724837703c8b3062",
+   "bytes": 91364
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+[
+    {
+        "type": "text",
+        "text": "【例】计算信号 ${ \\bf \\ddot { \\boldsymbol { x } } } _ { 1 } ( t )$ 与 $\\widetilde { x } _ { 2 } ( t )$ 当 $T { = } 2$ 和 $T { = } 1$ 时的卷积。",
+        "bbox": [
+            171,
+            39,
+            803,
+            112
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/56fc182eff55a08b009363a4f682dc75e3c18d8597ea637f07092d86c665c03b.jpg",
+        "image_caption": [
+            "三角波"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            191,
+            186,
+            349,
+            372
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/864375f5e5c92104899d599f880bf7490c7a865726ab0342a7e5dea35199cf19.jpg",
+        "image_caption": [
+            "周期冲激串信号"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            443,
+            186,
+            728,
+            372
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "解：周期冲激串 $\\tilde { x } _ { 2 } ( \\iota ) = \\cdots + \\delta ( \\iota + 2 ) + \\delta ( \\iota ) + \\delta ( \\iota - 2 ) + \\cdots$",
+        "bbox": [
+            105,
+            463,
+            722,
+            531
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/a5eb73607d2aeb05d3600a7bbb291c812e09f315387499677ce6f4b374aea055.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            204,
+            548,
+            401,
+            734
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/92ad7ab129ec562c1283697a079ebc8e41506f19614b722c49316e130ada5604.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            423,
+            542,
+            587,
+            757
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/e590523db0d44ef19f41a4ed7c0e3b0ab2135708ac102ea6cbba3a10c679bdf6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            614,
+            559,
+            778,
+            751
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ee18b75044e0f44cff5f61541b65b097a79b9bd1ee0a64c43951ed48d426c4f1.jpg",
+        "text": "$$\nx ( t ) ^ { * } \\ \\& ( t - 2 ) = x ( t - 2 )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            623,
+            779,
+            847,
+            836
+        ],
+        "page_idx": 0
+    }
+]

@@ -1,0 +1,1233 @@
+[
+    [
+        {
+            "type": "header",
+            "bbox": [
+                0.065,
+                0.039,
+                0.263,
+                0.053
+            ],
+            "angle": 0,
+            "content": "X 数字通信原理（第3版）"
+        },
+        {
+            "type": "table_caption",
+            "bbox": [
+                0.851,
+                0.076,
+                0.907,
+                0.09
+            ],
+            "angle": 0,
+            "content": "(续表)"
+        },
+        {
+            "type": "table",
+            "bbox": [
+                0.062,
+                0.091,
+                0.937,
+                0.944
+            ],
+            "angle": 0,
+            "content": "<table><tr><td>符号</td><td>说明</td><td>出现节号</td></tr><tr><td><eq>\\xi</eq></td><td>锁相环的环路阻尼系数</td><td>9.2.2</td></tr><tr><td><eq>\\phi_{\\text{ML}}</eq></td><td>载波相位的最大似然值</td><td>9.3.3</td></tr><tr><td><eq>\\Lambda(\\phi_{\\text{c}})</eq></td><td>载波相位的等效似然函数</td><td>9.3.3</td></tr><tr><td><eq>\\Lambda_{\\text{L}}(\\phi,\\tau)</eq></td><td>参数<eq>\\phi_{\\text{c}}</eq>和<eq>\\tau</eq>的联合等效似然函数</td><td>9.4.4</td></tr><tr><td><eq>\\mu_{x}</eq></td><td><eq>x(t)</eq>幅度取值的均值</td><td>5.4.1</td></tr><tr><td><eq>\\mu_{T_{\\text{m}}}</eq></td><td>平均时延扩展</td><td>7.4.3</td></tr><tr><td><eq>\\sigma^{2}</eq></td><td>接收信号噪声功率</td><td>12.2</td></tr><tr><td><eq>\\sigma_{i}</eq></td><td>MIMO信道矩阵<eq>H</eq>奇异值分解的第<eq>i</eq>个奇异值</td><td>12.3.2</td></tr><tr><td><eq>\\sigma_{x}^{2}</eq></td><td>信号<eq>x(t)</eq>幅度取值的方差</td><td>3.4.3</td></tr><tr><td><eq>\\sigma_{\\text{o}}^{2}</eq></td><td>过载量化误差均方值</td><td>3.3.1</td></tr><tr><td><eq>\\sigma_{\\text{q}}^{2}</eq></td><td>量化误差均方值</td><td>3.3.1</td></tr><tr><td><eq>\\sigma_{\\text{Q}}^{2}</eq></td><td>总量化噪声</td><td>3.3.1</td></tr><tr><td><eq>\\sigma_{T_{\\text{m}}}</eq></td><td>均方根时延扩展</td><td>7.4.3</td></tr><tr><td><eq>\\Sigma</eq></td><td>MIMO信道矩阵<eq>H</eq>的奇异值分解对角矩阵</td><td>12.3.2</td></tr><tr><td><eq>\\Lambda</eq></td><td>MIMO信道矩阵共轭积<eq>HH^{\\text{H}}</eq>的特征值分解对角矩阵</td><td>12.3.2</td></tr><tr><td><eq>\\gamma_{0}</eq></td><td>判决门限</td><td>5.8.1</td></tr><tr><td><eq>\\gamma_{i}^{\\text{opt}}</eq></td><td>MIMO系统第<eq>i</eq>个信道的最佳功率分配系数</td><td>12.3.2</td></tr><tr><td><eq>\\rho</eq></td><td>信噪比</td><td>12.3.3</td></tr><tr><td><eq>\\rho_{mk}</eq></td><td>信号<eq>s_{m}(t)</eq>与<eq>s_{k}(t)</eq>的互相关系数</td><td>5.5.2</td></tr><tr><td><eq>\\Delta_{k}</eq></td><td>量化阶距</td><td>3.3.1</td></tr><tr><td><eq>\\Psi_{k}(t),k=1,2,\\cdots,K</eq></td><td>正交基函数</td><td>2.3</td></tr><tr><td><eq>\\Delta M</eq></td><td><eq>\\Delta</eq>调制(增量调制)</td><td>3.6</td></tr><tr><td><eq>\\Gamma_{X}(t_{1},t_{2})</eq></td><td><eq>X(t)</eq>的自协方差函数</td><td>2.6</td></tr><tr><td><eq>\\Gamma_{XY}(t_{1},t_{2})</eq></td><td><eq>X(t)</eq>与<eq>Y(t)</eq>的互协方差函数</td><td>2.6</td></tr><tr><td><eq>[\\Gamma_{X}]</eq></td><td><eq>X(t)</eq>的协方差矩阵</td><td>2.10</td></tr><tr><td><eq>\\langle X(t) \\rangle</eq></td><td><eq>X(t)</eq>的时间平均值</td><td>2.8</td></tr><tr><td><eq>\\langle s_{i}(t),s_{j}(t) \\rangle</eq></td><td>信号<eq>s_{i}(t)</eq>与<eq>s_{j}(t)</eq>的内积</td><td>2.3</td></tr><tr><td><eq>[p(X/Y)]</eq>(<eq>[p(x_{i}/y_{j})]</eq>)</td><td>信道后验概率矩阵</td><td>4.3.1</td></tr><tr><td><eq>[p(Y/X)]</eq>(<eq>[p(y_{j}/x_{i})]</eq>)</td><td>信道转移概率矩阵</td><td>4.3.1</td></tr><tr><td><eq>\\Im[x(t)]</eq></td><td>对信号<eq>x(t)</eq>取傅里叶变换</td><td>2.4</td></tr><tr><td><eq>\\Im^{-1}[ ]</eq></td><td>傅里叶反变换</td><td>2.4</td></tr><tr><td><eq>\\{S\\}</eq>(<eq>\\{S:S_{i},i=1,2,\\cdots,L\\}</eq>)</td><td>有限元素的符号集(包含<eq>L</eq>个元素的有限元素符号集)</td><td>8.4</td></tr><tr><td><eq>\\{\\Psi_{k}(t)\\}</eq>(<eq>\\{\\Psi_{k}(t),k=1,2,\\cdots,N\\}</eq>)</td><td>有限函数集(包含<eq>N</eq>个函数的有限函数集)</td><td>2.3</td></tr><tr><td><eq>\\tau_{\\text{G}}(f)</eq></td><td>群时延</td><td>2.11</td></tr><tr><td><eq>\\|h\\|_{\\text{F}}^{2}</eq></td><td>SIMO信道向量<eq>h</eq>的F-范数</td><td>12.5.2</td></tr><tr><td><eq>\\|H\\|_{\\text{F}}^{2}</eq></td><td>MIMO信道矩阵<eq>H</eq>的F-范数</td><td>12.3.2</td></tr><tr><td>*</td><td>卷积运算符</td><td>2.2</td></tr><tr><td><eq>\\square</eq></td><td>定理证明的结束或例题的结束</td><td>1.6</td></tr><tr><td><eq>\\Leftrightarrow</eq></td><td>该符号两侧的函数构成一个傅里叶变换对</td><td>2.2</td></tr><tr><td><eq>\\Leftrightarrow</eq></td><td>该符号两侧的函数构成一个<eq>Z</eq>变换对</td><td>3.4.2</td></tr><tr><td><eq>\\Leftrightarrow</eq></td><td>该符号两侧的函数构成一个拉普拉斯变换对</td><td>9.2.2</td></tr><tr><td><eq>\\leftrightarrow</eq></td><td>表示等价关系</td><td>4.6</td></tr><tr><td><eq>\\cup</eq></td><td>两个集合的并</td><td>4.5.2</td></tr><tr><td><eq>\\cap</eq></td><td>两个集合的交</td><td>4.5.2</td></tr></table>"
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "bbox": [
+                0.431,
+                0.081,
+                0.558,
+                0.11
+            ],
+            "angle": 0,
+            "content": "目录"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.058,
+                0.133,
+                0.926,
+                0.152
+            ],
+            "angle": 0,
+            "content": "第1章 绪论 …… 1"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.159,
+                0.926,
+                0.177
+            ],
+            "angle": 0,
+            "content": "1.1 近代与现代通信技术的发展历史和现状 …… 1",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.101,
+                0.179,
+                0.926,
+                0.196
+            ],
+            "angle": 0,
+            "content": "1.2 数字通信系统的基本组成 3",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.101,
+                0.199,
+                0.926,
+                0.216
+            ],
+            "angle": 0,
+            "content": "1.3 数字通信的特点 4",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.101,
+                0.218,
+                0.926,
+                0.235
+            ],
+            "angle": 0,
+            "content": "1.4 数字通信系统的基本性能指标及其度量参数……6",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.101,
+                0.238,
+                0.926,
+                0.255
+            ],
+            "angle": 0,
+            "content": "1.5 本书的内容安排 7",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.101,
+                0.257,
+                0.926,
+                0.275
+            ],
+            "angle": 0,
+            "content": "习题 8",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.101,
+                0.277,
+                0.926,
+                0.295
+            ],
+            "angle": 0,
+            "content": "主要参考文献 9",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.058,
+                0.3,
+                0.926,
+                0.318
+            ],
+            "angle": 0,
+            "content": "第2章 信号分析基础....10"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.326,
+                0.926,
+                0.343
+            ],
+            "angle": 0,
+            "content": "2.1 引言 10",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.346,
+                0.926,
+                0.363
+            ],
+            "angle": 0,
+            "content": "2.2 确定信号分析方法回顾 10",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.365,
+                0.926,
+                0.382
+            ],
+            "angle": 0,
+            "content": "2.3 信号的向量表示....14",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.385,
+                0.926,
+                0.402
+            ],
+            "angle": 0,
+            "content": "2.4 希尔伯特变换及应用 16",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.404,
+                0.926,
+                0.422
+            ],
+            "angle": 0,
+            "content": "2.5 随机信号的基本概念和特点……21",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.424,
+                0.926,
+                0.441
+            ],
+            "angle": 0,
+            "content": "2.6 随机过程的主要统计特性 …… 24",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.443,
+                0.926,
+                0.46
+            ],
+            "angle": 0,
+            "content": "2.7 随机变量函数的分布及数字特征 …… 25",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.462,
+                0.926,
+                0.48
+            ],
+            "angle": 0,
+            "content": "2.8 平稳随机信号....26",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.482,
+                0.926,
+                0.5
+            ],
+            "angle": 0,
+            "content": "2.9 信号功率谱密度 28",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.502,
+                0.926,
+                0.519
+            ],
+            "angle": 0,
+            "content": "2.10 通信系统中几种常用的随机过程 30",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.521,
+                0.926,
+                0.538
+            ],
+            "angle": 0,
+            "content": "2.11 平稳随机过程与时不变线性系统 35",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.541,
+                0.926,
+                0.558
+            ],
+            "angle": 0,
+            "content": "2.12 循环平稳随机过程 38",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.561,
+                0.926,
+                0.578
+            ],
+            "angle": 0,
+            "content": "2.13 匹配滤波器 41",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.58,
+                0.926,
+                0.597
+            ],
+            "angle": 0,
+            "content": "2.14 信号的带宽 45",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.6,
+                0.926,
+                0.617
+            ],
+            "angle": 0,
+            "content": "2.15 常用的几种特殊函数 49",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.619,
+                0.926,
+                0.636
+            ],
+            "angle": 0,
+            "content": "2.16 本章小结 49",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.101,
+                0.639,
+                0.926,
+                0.656
+            ],
+            "angle": 0,
+            "content": "习题 50",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.101,
+                0.658,
+                0.926,
+                0.676
+            ],
+            "angle": 0,
+            "content": "主要参考文献 51",
+            "merge_prev": false
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.058,
+                0.682,
+                0.929,
+                0.7
+            ],
+            "angle": 0,
+            "content": "第 3 章 模拟信号的数字编码 …… 52"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.707,
+                0.929,
+                0.724
+            ],
+            "angle": 0,
+            "content": "3.1 引言 52",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.727,
+                0.929,
+                0.744
+            ],
+            "angle": 0,
+            "content": "3.2 低通和带通信号抽样定理 52",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.144,
+                0.747,
+                0.929,
+                0.763
+            ],
+            "angle": 0,
+            "content": "3.2.1 低通信号理想抽样 52",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.144,
+                0.766,
+                0.929,
+                0.783
+            ],
+            "angle": 0,
+            "content": "3.2.2 低通信号自然抽样 53",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.144,
+                0.786,
+                0.929,
+                0.803
+            ],
+            "angle": 0,
+            "content": "3.2.3 混叠现象与低通抽样定理 54",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.144,
+                0.806,
+                0.929,
+                0.822
+            ],
+            "angle": 0,
+            "content": "3.2.4 带通抽样定理 56",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.144,
+                0.747,
+                0.929,
+                0.822
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.101,
+                0.825,
+                0.929,
+                0.842
+            ],
+            "angle": 0,
+            "content": "3.3 模拟信号的量化 58",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.144,
+                0.845,
+                0.929,
+                0.862
+            ],
+            "angle": 0,
+            "content": "3.3.1 标量量化 59",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.144,
+                0.865,
+                0.929,
+                0.881
+            ],
+            "angle": 0,
+            "content": "3.3.2 向量量化 61",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.144,
+                0.884,
+                0.929,
+                0.901
+            ],
+            "angle": 0,
+            "content": "3.3.3 均匀量化 61",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.144,
+                0.904,
+                0.929,
+                0.92
+            ],
+            "angle": 0,
+            "content": "3.3.4 非均匀量化 64",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.144,
+                0.923,
+                0.929,
+                0.939
+            ],
+            "angle": 0,
+            "content": "3.3.5 对数量化 69",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.144,
+                0.845,
+                0.929,
+                0.939
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.101,
+                0.943,
+                0.93,
+                0.959
+            ],
+            "angle": 0,
+            "content": "3.4 脉冲编码调制 74",
+            "merge_prev": false
+        },
+        {
+            "type": "page_number",
+            "bbox": [
+                0.872,
+                0.965,
+                0.924,
+                0.98
+            ],
+            "angle": 0,
+            "content": "·XI·"
+        }
+    ],
+    [
+        {
+            "type": "page_number",
+            "bbox": [
+                0.055,
+                0.042,
+                0.079,
+                0.054
+            ],
+            "angle": 0,
+            "content": "XII"
+        },
+        {
+            "type": "header",
+            "bbox": [
+                0.09,
+                0.042,
+                0.261,
+                0.056
+            ],
+            "angle": 0,
+            "content": "数字通信原理（第3版）"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.139,
+                0.074,
+                0.922,
+                0.089
+            ],
+            "angle": 0,
+            "content": "3.4.1 常用的 PCM 编码方式 75",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.093,
+                0.921,
+                0.108
+            ],
+            "angle": 0,
+            "content": "3.4.2 A 律与  \\( \\mu \\)  律 PCM 编码 75",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.113,
+                0.921,
+                0.127
+            ],
+            "angle": 0,
+            "content": "3.4.3 对数 PCM 与线性 PCM 间的变换....79",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.139,
+                0.074,
+                0.922,
+                0.127
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.131,
+                0.92,
+                0.147
+            ],
+            "angle": 0,
+            "content": "3.5 差分脉冲编码调制（DPCM） 81"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.152,
+                0.921,
+                0.167
+            ],
+            "angle": 0,
+            "content": "3.5.1 预测编码的基本概念 81",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.172,
+                0.921,
+                0.186
+            ],
+            "angle": 0,
+            "content": "3.5.2 信号预测的基本方法 82",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.191,
+                0.921,
+                0.206
+            ],
+            "angle": 0,
+            "content": "3.5.3 自适应差分脉冲编码调制 86",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.14,
+                0.152,
+                0.921,
+                0.206
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.209,
+                0.921,
+                0.225
+            ],
+            "angle": 0,
+            "content": "3.6 增量调制（\\(\\Delta M\\) 调制） 89"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.23,
+                0.921,
+                0.245
+            ],
+            "angle": 0,
+            "content": "3.6.1 简单增量调制 89",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.249,
+                0.921,
+                0.264
+            ],
+            "angle": 0,
+            "content": "3.6.2 增量总和调制——\\(\\Delta-\\Sigma\\) 调制 92",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.269,
+                0.921,
+                0.284
+            ],
+            "angle": 0,
+            "content": "3.6.3 数字压扩自适应增量调制 94",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.14,
+                0.23,
+                0.921,
+                0.284
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.287,
+                0.921,
+                0.303
+            ],
+            "angle": 0,
+            "content": "3.7 不同编码方式的误码性能分析....96"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.308,
+                0.921,
+                0.323
+            ],
+            "angle": 0,
+            "content": "3.7.1 增量调制编码的误码性能分析 96",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.327,
+                0.921,
+                0.342
+            ],
+            "angle": 0,
+            "content": "3.7.2 线性 PCM 编码的误码性能分析 98",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.347,
+                0.921,
+                0.362
+            ],
+            "angle": 0,
+            "content": "3.7.3 两种编码的抗误码性能比较 99",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.14,
+                0.308,
+                0.921,
+                0.362
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.365,
+                0.921,
+                0.381
+            ],
+            "angle": 0,
+            "content": "3.8 本章小结 100"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.099,
+                0.385,
+                0.921,
+                0.401
+            ],
+            "angle": 0,
+            "content": "习题 100"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.404,
+                0.921,
+                0.42
+            ],
+            "angle": 0,
+            "content": "主要参考文献 101"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.055,
+                0.427,
+                0.922,
+                0.444
+            ],
+            "angle": 0,
+            "content": "第 4 章 信息论基础 …… 102"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.453,
+                0.921,
+                0.469
+            ],
+            "angle": 0,
+            "content": "4.1 引言 102"
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.472,
+                0.921,
+                0.488
+            ],
+            "angle": 0,
+            "content": "4.2 信息的度量.... 102"
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.097,
+                0.453,
+                0.921,
+                0.488
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.493,
+                0.921,
+                0.508
+            ],
+            "angle": 0,
+            "content": "4.2.1 离散信源信息的度量 103",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.513,
+                0.921,
+                0.528
+            ],
+            "angle": 0,
+            "content": "4.2.2 离散信源的平均信息量——信源的熵 104",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.532,
+                0.921,
+                0.547
+            ],
+            "angle": 0,
+            "content": "4.2.3 熵的最大化 104",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.552,
+                0.921,
+                0.567
+            ],
+            "angle": 0,
+            "content": "4.2.4 离散信源的联合熵与条件熵 108",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.14,
+                0.493,
+                0.921,
+                0.567
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.57,
+                0.921,
+                0.586
+            ],
+            "angle": 0,
+            "content": "4.3 离散信道及容量 109"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.591,
+                0.921,
+                0.606
+            ],
+            "angle": 0,
+            "content": "4.3.1 信道的模型 109",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.611,
+                0.921,
+                0.626
+            ],
+            "angle": 0,
+            "content": "4.3.2 互信息量 109",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.63,
+                0.921,
+                0.645
+            ],
+            "angle": 0,
+            "content": "4.3.3 熵函数与平均互信息量之间的关系....111",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.649,
+                0.921,
+                0.665
+            ],
+            "angle": 0,
+            "content": "4.3.4 离散信道的容量 112",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.669,
+                0.921,
+                0.684
+            ],
+            "angle": 0,
+            "content": "4.3.5 离散无记忆对称信道及特性 116",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.14,
+                0.591,
+                0.921,
+                0.684
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.688,
+                0.921,
+                0.704
+            ],
+            "angle": 0,
+            "content": "4.4 连续信源、信道及容量 117"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.709,
+                0.921,
+                0.724
+            ],
+            "angle": 0,
+            "content": "4.4.1 连续信源的相对熵 117",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.728,
+                0.921,
+                0.743
+            ],
+            "angle": 0,
+            "content": "4.4.2 连续信源的相对条件熵和互信息量 119",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.748,
+                0.921,
+                0.763
+            ],
+            "angle": 0,
+            "content": "4.4.3 连续信源的相对熵的最大化 …… 121",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.767,
+                0.921,
+                0.782
+            ],
+            "angle": 0,
+            "content": "4.4.4 加性高斯噪声干扰信道的容量 123",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.786,
+                0.921,
+                0.801
+            ],
+            "angle": 0,
+            "content": "4.4.5 信道容量和信道带宽的归一化分析 126",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.14,
+                0.709,
+                0.921,
+                0.801
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.805,
+                0.921,
+                0.821
+            ],
+            "angle": 0,
+            "content": "4.5 信源编码的基本概念与方法 128"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.826,
+                0.921,
+                0.841
+            ],
+            "angle": 0,
+            "content": "4.5.1 离散无记忆信源 129",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.846,
+                0.921,
+                0.86
+            ],
+            "angle": 0,
+            "content": "4.5.2 离散无记忆信源的等长编码 130",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.865,
+                0.921,
+                0.88
+            ],
+            "angle": 0,
+            "content": "4.5.3 离散无记忆信源的不等长编码 138",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.884,
+                0.921,
+                0.899
+            ],
+            "angle": 0,
+            "content": "4.5.4 霍夫曼编码 144",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.14,
+                0.826,
+                0.921,
+                0.899
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "title",
+            "bbox": [
+                0.097,
+                0.903,
+                0.921,
+                0.919
+            ],
+            "angle": 0,
+            "content": "4.6 信道编码的基本概念与方法……148"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.924,
+                0.921,
+                0.939
+            ],
+            "angle": 0,
+            "content": "4.6.1 离散无记忆信道的转移矩阵与后验概率矩阵 148",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.14,
+                0.943,
+                0.921,
+                0.958
+            ],
+            "angle": 0,
+            "content": "4.6.2 最大后验概率译码准则 150",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.14,
+                0.924,
+                0.921,
+                0.958
+            ],
+            "angle": 0,
+            "content": null
+        }
+    ]
+]

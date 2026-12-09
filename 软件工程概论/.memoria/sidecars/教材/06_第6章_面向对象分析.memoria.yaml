@@ -1,0 +1,341 @@
+schema_version: 1
+file: 教材/06_第6章_面向对象分析.md
+knowledge_points:
+- id: object-oriented-analysis-overview
+  name: 6.1 面向对象分析概述
+  range:
+    start:
+      snippet: '## 6.1 面向对象分析概述'
+      line_hint: 9
+    end:
+      snippet: 如何获取需求及获取需求阶段的任务已经在3.1节进行了介绍。在[[structured-analysis-method|结构化分析方法]]中，主要采用数据流图对功能进行建模，在建模时首先要建立顶层数据流图（也称环境图）来确定系统在环境中的位置及系统的边界。在进行面向对象系统分析时，也同样需要建立环境图（也可看成是顶层用例图）来确定系统的边界。
+      line_hint: 11
+- id: system-boundary-determination
+  name: 6.1.1 确定系统边界
+  range:
+    start:
+      snippet: '### 6.1.1 确定系统边界'
+      line_hint: 14
+    end:
+      snippet: 3）某些事物属于问题域，但与系统责任没有关系，如超市中的保安员，在现实中与超市有关系，但与超市商品销售系统没有关系。这样的事物与系统无关，不需要考虑。
+      line_hint: 27
+- id: object-oriented-analysis-models
+  name: 6.1.2 面向对象分析的3种模型
+  range:
+    start:
+      snippet: '### 6.1.2 面向对象分析的3种模型'
+      line_hint: 47
+    end:
+      snippet: 分析不是一个机械的过程。大多数需求陈述都缺乏必要的信息，所缺少的信息主要从用户和领域专家那里获取，同时也需要从分析员对问题域的背景知识中提取。在分析过程中，系统分析员必须与领域专家及用户反复交流，以便消除多义性，改正错误的概念，补足缺少的信息。最终得到完整、准确、清晰的模型。
+      line_hint: 59
+- id: use-case-model-construction
+  name: 6.2 建立用例模型
+  range:
+    start:
+      snippet: '## 6.2 建立用例模型'
+      line_hint: 61
+    end:
+      snippet: 在每个学期选课开始之前，系统管理员需要对系统中的教师信息、课程信息和学生信息进行维护，学期结束后，将本学期成绩归档到学籍档案系统。学生登录选课系统后会得到一份包含本学期将要开设的课程的目录。每门课程包含的信息有开课系别、教师、上课时间、教室、容纳的学生数量和学生选择课程的先决条件，这些信息可以帮助学生选择课程。当学生选择了一门课程后，选课系统需访问学籍档案系统，查询是否符合选课的先决条件（如是否已通过先修课程的学习），如果不符合，系统给出提示信息。每个学期有一段时间让学生可以改变计划，学生可以在这段时间内访问系统以增选课程或退选课程。教师可以访问系统，查看将要教授哪些课程和每门课程有哪些学生报名，课程考试结束后可以提交成绩，系统可以生成带有成绩分布统计结果的成绩单。
+      line_hint: 74
+- id: business-actor-identification
+  name: 6.2.1 确定业务参与者
+  range:
+    start:
+      snippet: '### 6.2.1 确定业务参与者'
+      line_hint: 76
+    end:
+      snippet: 图 6-2 选课系统的环境图
+      line_hint: 107
+- id: business-use-case-identification
+  name: 6.2.2 确定业务需求用例
+  range:
+    start:
+      snippet: '### 6.2.2 确定业务需求用例'
+      line_hint: 110
+    end:
+      snippet: E-3：若系统不能成功更新数据库，则提示“更新选课信息失败，请稍候再试！”，此用例结束。
+      line_hint: 203
+- id: use-case-diagram-creation
+  name: 6.2.3 创建用例图
+  range:
+    start:
+      snippet: '### 6.2.3 创建用例图'
+      line_hint: 205
+    end:
+      snippet: 用例图建好后，下一步应该建立初步的类图，之后对于关键的用例需要建立[[sequence-diagram|顺序图]]、[[communication-diagram|通信图]]或活动图等。
+      line_hint: 214
+- id: object-model-construction
+  name: 6.3 建立对象模型
+  range:
+    start:
+      snippet: '## 6.3 建立对象模型'
+      line_hint: 214
+    end:
+      snippet: ''
+      line_hint: 220
+- id: object-model-layers
+  name: 6.3.1 对象模型的5个层次
+  range:
+    start:
+      snippet: '### 6.3.1 对象模型的5个层次'
+      line_hint: 218
+    end:
+      snippet: ''
+      line_hint: 234
+- id: subject-partitioning
+  name: 6.3.2 划分主题
+  range:
+    start:
+      snippet: '### 6.3.2 划分主题'
+      line_hint: 235
+    end:
+      snippet: 对于选课系统，可以划分以下主题：基础信息维护、学生选课、成绩管理。
+      line_hint: 243
+- id: class-object-identification
+  name: 6.3.3 确定类与对象
+  range:
+    start:
+      snippet: '### 6.3.3 确定类与对象'
+      line_hint: 245
+    end:
+      snippet: 控制类对象负责协调实体类对象和边界类对象。控制类对象在现实世界中没有具体的对应物，它通常从边界类对象处收集信息，并将这些信息分配给实体类对象。
+      line_hint: 303
+- id: structure-identification
+  name: 6.3.4 确定结构
+  range:
+    start:
+      snippet: '### 6.3.4 确定结构'
+      line_hint: 309
+    end:
+      snippet: ''
+      line_hint: 308
+- id: attribute-identification
+  name: 6.3.5 确定属性
+  range:
+    start:
+      snippet: '### 6.3.5 确定属性'
+      line_hint: 366
+    end:
+      snippet: '| ScoreReport(成绩单) | 课程任务编号,成绩列表,统计信息 |'
+      line_hint: 395
+- id: service-identification
+  name: 6.3.6 确定服务
+  range:
+    start:
+      snippet: '### 6.3.6 确定服务'
+      line_hint: 393
+    end:
+      snippet: ''
+      line_hint: 420
+- id: class-diagram-construction
+  name: 6.3.7 建立类图
+  range:
+    start:
+      snippet: '### 6.3.7 建立类图'
+      line_hint: 421
+    end:
+      snippet: 图 6-15 增加了泛化关系的类图
+      line_hint: 566
+- id: dynamic-model-construction
+  name: 6.4 建立动态模型
+  range:
+    start:
+      snippet: '## 6.4 建立动态模型'
+      line_hint: 583
+    end:
+      snippet: ''
+      line_hint: 589
+- id: sequence-diagram
+  name: 6.4.1 顺序图
+  range:
+    start:
+      snippet: '### 6.4.1 顺序图'
+      line_hint: 590
+    end:
+      snippet: 图6-16 Register for a course用例的顺序图
+      line_hint: 600
+- id: communication-diagram
+  name: 6.4.2 通信图
+  range:
+    start:
+      snippet: '### 6.4.2 通信图'
+      line_hint: 623
+    end:
+      snippet: ''
+      line_hint: 647
+- id: dynamic-state-diagram
+  name: 6.4.3 状态图
+  range:
+    start:
+      snippet: '### 6.4.3 状态图'
+      line_hint: 648
+    end:
+      snippet: 6.11 选择自己比较熟悉的应用，建立需求模型。
+      line_hint: 688
+links:
+- anchor_text: structured-analysis-method
+  occurrence: 0
+  targets:
+  - structured-analysis-method
+  edge_type: reference
+  instances:
+  - line: 11
+    wrapped: true
+  source_id: object-oriented-analysis-overview
+- anchor_text: dynamic-state-diagram
+  occurrence: 0
+  targets:
+  - dynamic-state-diagram
+  edge_type: reference
+  instances:
+  - line: 51
+    wrapped: true
+  - line: 586
+    wrapped: true
+  source_id: object-oriented-analysis-models
+- anchor_text: sequence-diagram
+  occurrence: 0
+  targets:
+  - sequence-diagram
+  edge_type: reference
+  instances:
+  - line: 51
+    wrapped: true
+  - line: 212
+    wrapped: true
+  - line: 305
+    wrapped: true
+  - line: 586
+    wrapped: true
+  - line: 624
+    wrapped: true
+  source_id: object-oriented-analysis-models
+- anchor_text: object-oriented-method
+  occurrence: 0
+  targets:
+  - object-oriented-method
+  edge_type: reference
+  instances:
+  - line: 55
+    wrapped: true
+  source_id: object-oriented-analysis-models
+- anchor_text: object-model-construction
+  occurrence: 0
+  targets:
+  - object-model-construction
+  edge_type: reference
+  instances:
+  - line: 55
+    wrapped: true
+  - line: 231
+    wrapped: true
+  - line: 281
+    wrapped: true
+  - line: 305
+    wrapped: true
+  source_id: object-oriented-analysis-models
+- anchor_text: use-case-model-construction
+  occurrence: 0
+  targets:
+  - use-case-model-construction
+  edge_type: reference
+  instances:
+  - line: 55
+    wrapped: true
+  source_id: object-oriented-analysis-models
+- anchor_text: business-actor-identification
+  occurrence: 0
+  targets:
+  - business-actor-identification
+  edge_type: reference
+  instances:
+  - line: 64
+    wrapped: true
+  source_id: use-case-model-construction
+- anchor_text: business-use-case-identification
+  occurrence: 0
+  targets:
+  - business-use-case-identification
+  edge_type: reference
+  instances:
+  - line: 65
+    wrapped: true
+  source_id: use-case-model-construction
+- anchor_text: use-case-diagram-creation
+  occurrence: 0
+  targets:
+  - use-case-diagram-creation
+  edge_type: reference
+  instances:
+  - line: 66
+    wrapped: true
+  source_id: use-case-model-construction
+- anchor_text: communication-diagram
+  occurrence: 0
+  targets:
+  - communication-diagram
+  edge_type: reference
+  instances:
+  - line: 212
+    wrapped: true
+  - line: 586
+    wrapped: true
+  - line: 644
+    wrapped: true
+  source_id: use-case-diagram-creation
+- anchor_text: class-diagram-construction
+  occurrence: 0
+  targets:
+  - class-diagram-construction
+  edge_type: reference
+  instances:
+  - line: 217
+    wrapped: true
+  source_id: object-model-construction
+- anchor_text: subject-partitioning
+  occurrence: 0
+  targets:
+  - subject-partitioning
+  edge_type: reference
+  instances:
+  - line: 221
+    wrapped: true
+  source_id: object-model-layers
+- anchor_text: class-object-identification
+  occurrence: 0
+  targets:
+  - class-object-identification
+  edge_type: reference
+  instances:
+  - line: 231
+    wrapped: true
+  source_id: object-model-layers
+- anchor_text: structure-identification
+  occurrence: 0
+  targets:
+  - structure-identification
+  edge_type: reference
+  instances:
+  - line: 231
+    wrapped: true
+  source_id: object-model-layers
+- anchor_text: attribute-identification
+  occurrence: 0
+  targets:
+  - attribute-identification
+  edge_type: reference
+  instances:
+  - line: 231
+    wrapped: true
+  - line: 260
+    wrapped: true
+  source_id: object-model-layers
+- anchor_text: service-identification
+  occurrence: 0
+  targets:
+  - service-identification
+  edge_type: reference
+  instances:
+  - line: 231
+    wrapped: true
+  source_id: object-model-layers

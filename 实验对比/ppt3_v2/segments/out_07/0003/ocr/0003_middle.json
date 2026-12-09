@@ -1,0 +1,670 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9345,
+                    "bbox": [
+                        66,
+                        7,
+                        193,
+                        21
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                65,
+                                6,
+                                194,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        65,
+                                        6,
+                                        120,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】计算",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        120,
+                                        7,
+                                        188,
+                                        20
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ( t ) = x ( t ) ^ { * } h ( t )",
+                                    "score": 0.7086
+                                },
+                                {
+                                    "bbox": [
+                                        189,
+                                        6,
+                                        194,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "。",
+                                    "score": 0.737
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9457,
+                    "bbox": [
+                        226,
+                        4,
+                        328,
+                        23
+                    ],
+                    "index": 2,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                226,
+                                4,
+                                328,
+                                23
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        226,
+                                        4,
+                                        328,
+                                        23
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ( t ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\tau ) \\mathrm { d } \\tau",
+                                    "image_path": "d672430baab9163499edbb8905c05d3b5bf20dc213221b7d586f4e259ce42ae8.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9615,
+                    "bbox": [
+                        39,
+                        38,
+                        115,
+                        51
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                38,
+                                115,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        38,
+                                        115,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "解：综上可得：",
+                                    "score": 0.95
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        55,
+                        55,
+                        117,
+                        105
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9641,
+                            "bbox": [
+                                55,
+                                55,
+                                117,
+                                105
+                            ],
+                            "index": 4,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        55,
+                                        117,
+                                        105
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                55,
+                                                55,
+                                                117,
+                                                105
+                                            ],
+                                            "type": "image",
+                                            "image_path": "4fd953a07ff3eaa4e71e643f2dab434590e681c1a92ff849bb679028b6533443.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "score": 0.9641
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        136,
+                        55,
+                        196,
+                        105
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9576,
+                            "bbox": [
+                                136,
+                                55,
+                                196,
+                                105
+                            ],
+                            "index": 5,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        136,
+                                        55,
+                                        196,
+                                        105
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                136,
+                                                55,
+                                                196,
+                                                105
+                                            ],
+                                            "type": "image",
+                                            "image_path": "fc2b6f8344425e6cc1b5e4e51349b7eda67290f0ac5554de7223fd2d1f13ee6a.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "score": 0.9576
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        211,
+                        55,
+                        308,
+                        105
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9647,
+                            "bbox": [
+                                211,
+                                55,
+                                308,
+                                105
+                            ],
+                            "index": 6,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        211,
+                                        55,
+                                        308,
+                                        105
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                211,
+                                                55,
+                                                308,
+                                                105
+                                            ],
+                                            "type": "image",
+                                            "image_path": "b6c6a485013159716dc27844f86a4e213735d65c63fe6db6256e0863d33803d9.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "score": 0.9647
+                },
+                {
+                    "score": 0.9803,
+                    "bbox": [
+                        57,
+                        118,
+                        282,
+                        140
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                119,
+                                281,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        119,
+                                        281,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "两不等宽矩形的卷积为等腰梯形，下底为两信号宽度之和，",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                60,
+                                129,
+                                272,
+                                138
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        129,
+                                        272,
+                                        138
+                                    ],
+                                    "type": "text",
+                                    "content": "上底为两信号宽度之差，高为两信号最大重合时的面积。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.9345,
+                    "bbox": [
+                        66,
+                        7,
+                        193,
+                        21
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                65,
+                                6,
+                                194,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        65,
+                                        6,
+                                        120,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】计算",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        120,
+                                        7,
+                                        188,
+                                        20
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ( t ) = x ( t ) ^ { * } h ( t )",
+                                    "score": 0.7086
+                                },
+                                {
+                                    "bbox": [
+                                        189,
+                                        6,
+                                        194,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "。",
+                                    "score": 0.737
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        65,
+                        6,
+                        194,
+                        21
+                    ]
+                },
+                {
+                    "score": 0.9457,
+                    "bbox": [
+                        226,
+                        4,
+                        328,
+                        23
+                    ],
+                    "index": 2,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                226,
+                                4,
+                                328,
+                                23
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        226,
+                                        4,
+                                        328,
+                                        23
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ( t ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\tau ) \\mathrm { d } \\tau",
+                                    "image_path": "d672430baab9163499edbb8905c05d3b5bf20dc213221b7d586f4e259ce42ae8.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9615,
+                    "bbox": [
+                        39,
+                        38,
+                        115,
+                        51
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                38,
+                                115,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        38,
+                                        115,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "解：综上可得：",
+                                    "score": 0.95
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        39,
+                        38,
+                        115,
+                        51
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        55,
+                        55,
+                        117,
+                        105
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9641,
+                            "bbox": [
+                                55,
+                                55,
+                                117,
+                                105
+                            ],
+                            "index": 4,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        55,
+                                        117,
+                                        105
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                55,
+                                                55,
+                                                117,
+                                                105
+                                            ],
+                                            "type": "image",
+                                            "image_path": "4fd953a07ff3eaa4e71e643f2dab434590e681c1a92ff849bb679028b6533443.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "score": 0.9641
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        136,
+                        55,
+                        196,
+                        105
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9576,
+                            "bbox": [
+                                136,
+                                55,
+                                196,
+                                105
+                            ],
+                            "index": 5,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        136,
+                                        55,
+                                        196,
+                                        105
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                136,
+                                                55,
+                                                196,
+                                                105
+                                            ],
+                                            "type": "image",
+                                            "image_path": "fc2b6f8344425e6cc1b5e4e51349b7eda67290f0ac5554de7223fd2d1f13ee6a.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "score": 0.9576
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        211,
+                        55,
+                        308,
+                        105
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9647,
+                            "bbox": [
+                                211,
+                                55,
+                                308,
+                                105
+                            ],
+                            "index": 6,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        211,
+                                        55,
+                                        308,
+                                        105
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                211,
+                                                55,
+                                                308,
+                                                105
+                                            ],
+                                            "type": "image",
+                                            "image_path": "b6c6a485013159716dc27844f86a4e213735d65c63fe6db6256e0863d33803d9.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "score": 0.9647
+                },
+                {
+                    "score": 0.9803,
+                    "bbox": [
+                        57,
+                        118,
+                        282,
+                        140
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                119,
+                                281,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        119,
+                                        281,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "两不等宽矩形的卷积为等腰梯形，下底为两信号宽度之和，",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                60,
+                                129,
+                                272,
+                                138
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        129,
+                                        272,
+                                        138
+                                    ],
+                                    "type": "text",
+                                    "content": "上底为两信号宽度之差，高为两信号最大重合时的面积。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        59,
+                        119,
+                        281,
+                        138
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

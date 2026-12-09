@@ -1,0 +1,52 @@
+schema_version: 1
+file: notes/fs-files.md
+knowledge_points:
+- id: file-naming
+  name: 文件命名
+  range:
+    start:
+      snippet: '## 文件命名'
+      line_hint: 7
+    end:
+      snippet: '[[\h:#FDE8CF:#8A4B00|同一件事（「这是什么类型的文件」）在两个体系里由不同角色负责]]：UNIX 把它交给用户程序与约定，Windows
+        把'
+      line_hint: 28
+  tags:
+  - 文件系统
+  - 第4章
+  - 命名
+  - 扩展名
+- id: file-structure
+  name: 文件结构
+  range:
+    start:
+      snippet: '## 文件结构'
+      line_hint: 30
+    end:
+      snippet: 三者的取舍可以概括成一句话：**结构越少，操作系统越放手，用户程序越多活**。字节序列把「解释」全部下推给应用，代价是操作系统无法对它做任何基于内容的优化；记录
+      line_hint: 44
+  tags:
+  - 文件系统
+  - 第4章
+  - 文件结构
+  - 记录
+- id: file-types
+  name: 文件类型
+  range:
+    start:
+      snippet: '## 文件类型'
+      line_hint: 46
+    end:
+      snippet: 教材的评语是：这类「保护」对初学者有利，但[[\h:#F8D7DA:#8B1E24|有经验的用户会因要迁就系统对「合理/不合理操作」的划分而烦恼]]（`教材/0
+      line_hint: 63
+  tags:
+  - 文件系统
+  - 第4章
+  - 文件类型
+  - 魔数
+edges:
+- type: reference
+  source_id: file-types
+  targets:
+  - io-device-class
+  relevance: 0.7

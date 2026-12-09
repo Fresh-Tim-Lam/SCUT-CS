@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "txid": "20261013T134343Z-01",
+ "files": {
+  "notes/segmentation.md": {
+   "existed": true,
+   "sha256": "e18d2c825261c95e822c4605aeeac784c146e37b9ca9a843c02d1e0f4c56934f",
+   "bytes": 6038
+  },
+  ".memoria/sidecars/notes/segmentation.memoria.yaml": {
+   "existed": true,
+   "sha256": "b100a4f585880081329d725312247153f761af752d7323334fd1fd3982d1479b",
+   "bytes": 1177
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "c3a2d6fcb925be2370689b37a7a0d930e904a82762e2e27ec540c91b07ece809",
+   "bytes": 4252
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "e9b722d9043cdc5d69ec1c87ba3f7cc704d93b2a4c169a5a96e5761ae9337287",
+   "bytes": 2288084
+  }
+ }
+}

@@ -1,0 +1,80 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 基于零输入响应与零状态响应的方法"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                204,
+                39,
+                789,
+                124
+            ]
+        },
+        {
+            "type": "index",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "目录"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "√连续LTI系统零输入响应 "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "\\mathrm { y } _ { \\mathrm { z i } } ( t )"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "✓连续LTI系统的冲激响应 h(t)"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "√连续LTI系统零状态响应 "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "\\gamma _ { _ { \\mathrm { { Z S } } } } ( t )"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                127,
+                282,
+                562,
+                819
+            ]
+        }
+    ]
+]

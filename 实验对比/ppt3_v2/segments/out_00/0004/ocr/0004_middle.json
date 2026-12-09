@@ -1,0 +1,579 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9647,
+                    "bbox": [
+                        108,
+                        7,
+                        253,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 连续LTI系统的时域描述",
+                                    "score": 0.995
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        49,
+                        48,
+                        143,
+                        129
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9527,
+                            "bbox": [
+                                49,
+                                48,
+                                143,
+                                129
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        49,
+                                        48,
+                                        143,
+                                        129
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                49,
+                                                48,
+                                                143,
+                                                129
+                                            ],
+                                            "type": "image",
+                                            "image_path": "bca6a65777a668aec2d2ca6d5ea736066eb29fcf47cd2490fb5411144d7bb1ca.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9527
+                },
+                {
+                    "score": 0.7926,
+                    "bbox": [
+                        161,
+                        46,
+                        215,
+                        59
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                161,
+                                45,
+                                216,
+                                60
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        161,
+                                        45,
+                                        216,
+                                        60
+                                    ],
+                                    "type": "text",
+                                    "content": "输入：x(t);",
+                                    "score": 0.949
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7864,
+                    "bbox": [
+                        226,
+                        46,
+                        273,
+                        59
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                225,
+                                45,
+                                273,
+                                60
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        225,
+                                        45,
+                                        273,
+                                        60
+                                    ],
+                                    "type": "text",
+                                    "content": "输出：i(t)",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9188,
+                    "bbox": [
+                        161,
+                        69,
+                        239,
+                        83
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                160,
+                                68,
+                                239,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        160,
+                                        68,
+                                        239,
+                                        84
+                                    ],
+                                    "type": "text",
+                                    "content": "根据KVL，可得",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9516,
+                    "bbox": [
+                        163,
+                        99,
+                        259,
+                        128
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                163,
+                                99,
+                                259,
+                                128
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        163,
+                                        99,
+                                        259,
+                                        128
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "L \\frac { \\mathrm { d } i ( t ) } { \\mathrm { d } t } + R i ( t ) = x ( t )",
+                                    "image_path": "a9ecc6321a733106e2a4951cd8a3ece24542125499c6c4425ecd929f73c1d65e.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9539,
+                    "bbox": [
+                        39,
+                        147,
+                        312,
+                        160
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                147,
+                                312,
+                                159
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        147,
+                                        312,
+                                        159
+                                    ],
+                                    "type": "text",
+                                    "content": "LR一阶电路系统的输入-输出关系，可由一阶微分方程描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.6228,
+                    "bbox": [
+                        23,
+                        167,
+                        79,
+                        177
+                    ],
+                    "index": 8,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                167,
+                                79,
+                                177
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        167,
+                                        79,
+                                        177
+                                    ],
+                                    "type": "text",
+                                    "content": "②②②⑥②一",
+                                    "score": 0.54
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9647,
+                    "bbox": [
+                        108,
+                        7,
+                        253,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 连续LTI系统的时域描述",
+                                    "score": 0.995
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        49,
+                        48,
+                        143,
+                        129
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9527,
+                            "bbox": [
+                                49,
+                                48,
+                                143,
+                                129
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        49,
+                                        48,
+                                        143,
+                                        129
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                49,
+                                                48,
+                                                143,
+                                                129
+                                            ],
+                                            "type": "image",
+                                            "image_path": "bca6a65777a668aec2d2ca6d5ea736066eb29fcf47cd2490fb5411144d7bb1ca.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9527
+                },
+                {
+                    "score": 0.7926,
+                    "bbox": [
+                        161,
+                        46,
+                        215,
+                        59
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                161,
+                                45,
+                                216,
+                                60
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        161,
+                                        45,
+                                        216,
+                                        60
+                                    ],
+                                    "type": "text",
+                                    "content": "输入：x(t);",
+                                    "score": 0.949
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        161,
+                        45,
+                        216,
+                        60
+                    ]
+                },
+                {
+                    "score": 0.7864,
+                    "bbox": [
+                        226,
+                        46,
+                        273,
+                        59
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                225,
+                                45,
+                                273,
+                                60
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        225,
+                                        45,
+                                        273,
+                                        60
+                                    ],
+                                    "type": "text",
+                                    "content": "输出：i(t)",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        225,
+                        45,
+                        273,
+                        60
+                    ]
+                },
+                {
+                    "score": 0.9188,
+                    "bbox": [
+                        161,
+                        69,
+                        239,
+                        83
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                160,
+                                68,
+                                239,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        160,
+                                        68,
+                                        239,
+                                        84
+                                    ],
+                                    "type": "text",
+                                    "content": "根据KVL，可得",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        160,
+                        68,
+                        239,
+                        84
+                    ]
+                },
+                {
+                    "score": 0.9516,
+                    "bbox": [
+                        163,
+                        99,
+                        259,
+                        128
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                163,
+                                99,
+                                259,
+                                128
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        163,
+                                        99,
+                                        259,
+                                        128
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "L \\frac { \\mathrm { d } i ( t ) } { \\mathrm { d } t } + R i ( t ) = x ( t )",
+                                    "image_path": "a9ecc6321a733106e2a4951cd8a3ece24542125499c6c4425ecd929f73c1d65e.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9539,
+                    "bbox": [
+                        39,
+                        147,
+                        312,
+                        160
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                147,
+                                312,
+                                159
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        147,
+                                        312,
+                                        159
+                                    ],
+                                    "type": "text",
+                                    "content": "LR一阶电路系统的输入-输出关系，可由一阶微分方程描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        39,
+                        147,
+                        312,
+                        159
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

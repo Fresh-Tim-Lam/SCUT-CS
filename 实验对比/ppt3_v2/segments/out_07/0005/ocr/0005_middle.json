@@ -1,0 +1,514 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.8497,
+                    "bbox": [
+                        123,
+                        7,
+                        236,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                123,
+                                7,
+                                236,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        123,
+                                        7,
+                                        236,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的性质",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.7413,
+                    "bbox": [
+                        33,
+                        36,
+                        94,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                34,
+                                95,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        34,
+                                        95,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "平移特性：",
+                                    "score": 0.991
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7034,
+                    "bbox": [
+                        84,
+                        53,
+                        97,
+                        65
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                83,
+                                52,
+                                98,
+                                66
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        52,
+                                        98,
+                                        66
+                                    ],
+                                    "type": "text",
+                                    "content": "若",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.6136,
+                    "bbox": [
+                        86,
+                        70,
+                        97,
+                        82
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                84,
+                                69,
+                                99,
+                                83
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        84,
+                                        69,
+                                        99,
+                                        83
+                                    ],
+                                    "type": "text",
+                                    "content": "则",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.5751,
+                    "bbox": [
+                        127,
+                        54,
+                        197,
+                        66
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                127,
+                                54,
+                                197,
+                                66
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        127,
+                                        54,
+                                        197,
+                                        66
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x _ { 1 } ( \\iota ) \\ast x _ { 2 } ( \\iota ) = y ( \\iota )",
+                                    "image_path": "08c2d7b2e844fade7e05e315f4910566342e316da9b465b2f8eeb452c79d910c.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.5693,
+                    "bbox": [
+                        102,
+                        67,
+                        232,
+                        91
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                102,
+                                67,
+                                232,
+                                91
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        102,
+                                        67,
+                                        232,
+                                        91
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x _ { 1 } ( t \\underset {  } { - } t _ { 1 } ) ^ { * } x _ { 2 } ( t \\underset {  } { - } t _ { 2 } ) { = } \\big \\langle \\underset {  } { - } ( t { - } t _ { 1 } { - } t _ { 2 } ) \\big \\rangle",
+                                    "image_path": "4498eb49fa8c0140bbdd3b2479e9f07a02675696a84ff8c74f4844c930cd1136.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.4684,
+                    "bbox": [
+                        111,
+                        94,
+                        235,
+                        108
+                    ],
+                    "index": 7,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                111,
+                                94,
+                                235,
+                                108
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        111,
+                                        94,
+                                        235,
+                                        108
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x _ { 1 } ( t - 2 ) \\div x _ { 2 } ( t - 2 ) \\neq y ( t - 2 )",
+                                    "image_path": "d65e9dec69c79cbec2848e75fea2cb1b2a6b9ae688b548a51bc3e1bce51a23c0.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.8497,
+                    "bbox": [
+                        123,
+                        7,
+                        236,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                123,
+                                7,
+                                236,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        123,
+                                        7,
+                                        236,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的性质",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.7413,
+                    "bbox": [
+                        33,
+                        36,
+                        94,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                34,
+                                95,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        34,
+                                        95,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "平移特性：",
+                                    "score": 0.991
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        32,
+                        34,
+                        95,
+                        48
+                    ]
+                },
+                {
+                    "score": 0.7034,
+                    "bbox": [
+                        84,
+                        53,
+                        97,
+                        65
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                83,
+                                52,
+                                98,
+                                66
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        52,
+                                        98,
+                                        66
+                                    ],
+                                    "type": "text",
+                                    "content": "若",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        83,
+                        52,
+                        98,
+                        66
+                    ]
+                },
+                {
+                    "score": 0.6136,
+                    "bbox": [
+                        86,
+                        70,
+                        97,
+                        82
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                84,
+                                69,
+                                99,
+                                83
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        84,
+                                        69,
+                                        99,
+                                        83
+                                    ],
+                                    "type": "text",
+                                    "content": "则",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        84,
+                        69,
+                        99,
+                        83
+                    ]
+                },
+                {
+                    "score": 0.5751,
+                    "bbox": [
+                        127,
+                        54,
+                        197,
+                        66
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                127,
+                                54,
+                                197,
+                                66
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        127,
+                                        54,
+                                        197,
+                                        66
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x _ { 1 } ( \\iota ) \\ast x _ { 2 } ( \\iota ) = y ( \\iota )",
+                                    "image_path": "08c2d7b2e844fade7e05e315f4910566342e316da9b465b2f8eeb452c79d910c.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.5693,
+                    "bbox": [
+                        102,
+                        67,
+                        232,
+                        91
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                102,
+                                67,
+                                232,
+                                91
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        102,
+                                        67,
+                                        232,
+                                        91
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x _ { 1 } ( t \\underset {  } { - } t _ { 1 } ) ^ { * } x _ { 2 } ( t \\underset {  } { - } t _ { 2 } ) { = } \\big \\langle \\underset {  } { - } ( t { - } t _ { 1 } { - } t _ { 2 } ) \\big \\rangle",
+                                    "image_path": "4498eb49fa8c0140bbdd3b2479e9f07a02675696a84ff8c74f4844c930cd1136.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.4684,
+                    "bbox": [
+                        111,
+                        94,
+                        235,
+                        108
+                    ],
+                    "index": 7,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                111,
+                                94,
+                                235,
+                                108
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        111,
+                                        94,
+                                        235,
+                                        108
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x _ { 1 } ( t - 2 ) \\div x _ { 2 } ( t - 2 ) \\neq y ( t - 2 )",
+                                    "image_path": "d65e9dec69c79cbec2848e75fea2cb1b2a6b9ae688b548a51bc3e1bce51a23c0.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

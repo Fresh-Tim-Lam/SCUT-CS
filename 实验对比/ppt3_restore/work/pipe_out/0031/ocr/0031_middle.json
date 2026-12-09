@@ -1,0 +1,250 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9585,
+                    "bbox": [
+                        73,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法",
+                                    "score": 0.982
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.6596,
+                    "bbox": [
+                        32,
+                        38,
+                        88,
+                        51
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                37,
+                                88,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        37,
+                                        88,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "零状态响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        43,
+                        50,
+                        314,
+                        177
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8391,
+                            "bbox": [
+                                43,
+                                50,
+                                314,
+                                177
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        50,
+                                        314,
+                                        177
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                43,
+                                                50,
+                                                314,
+                                                177
+                                            ],
+                                            "type": "image",
+                                            "image_path": "46114f75587513e9dae379d112164e086ff213ad36529a46597a1cd8403a7a99.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.8391
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.9585,
+                    "bbox": [
+                        73,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法",
+                                    "score": 0.982
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.6596,
+                    "bbox": [
+                        32,
+                        38,
+                        88,
+                        51
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                37,
+                                88,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        37,
+                                        88,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "零状态响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        43,
+                        50,
+                        314,
+                        177
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8391,
+                            "bbox": [
+                                43,
+                                50,
+                                314,
+                                177
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        50,
+                                        314,
+                                        177
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                43,
+                                                50,
+                                                314,
+                                                177
+                                            ],
+                                            "type": "image",
+                                            "image_path": "46114f75587513e9dae379d112164e086ff213ad36529a46597a1cd8403a7a99.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.8391
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

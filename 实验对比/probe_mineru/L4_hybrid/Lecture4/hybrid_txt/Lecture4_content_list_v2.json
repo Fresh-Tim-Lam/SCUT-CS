@@ -1,0 +1,1493 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "正交投影第一步：把视体中心移到原点"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                39,
+                35,
+                682,
+                117
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "T _ {c e n t e r} = \\left[ \\begin{array}{c c c c} 1 & 0 & 0 & - \\frac {r + l}{2} \\\\ 0 & 1 & 0 & - \\frac {t + b}{2} \\\\ 0 & 0 & 1 & - \\frac {n + f}{2} \\\\ 0 & 0 & 0 & 1 \\end{array} \\right].",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/2b4a23cf702b67e13b58a0d08bb251bad14c04c77a03f754c139ba208fb8d6d2.jpg"
+                }
+            },
+            "bbox": [
+                359,
+                298,
+                635,
+                501
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "逐轴检查"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                39,
+                564,
+                143,
+                615
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "x = l"
+                    },
+                    {
+                        "type": "text",
+                        "content": "与 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x = r"
+                    },
+                    {
+                        "type": "text",
+                        "content": "会被移到关于 0 对称的位置； "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y , z"
+                    },
+                    {
+                        "type": "text",
+                        "content": "方向同理。"
+                    }
+                ]
+            },
+            "bbox": [
+                37,
+                643,
+                596,
+                694
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "此时 长方体中心正确了，但三条边的长度还不一定是 2。"
+                    }
+                ]
+            },
+            "bbox": [
+                50,
+                741,
+                607,
+                780
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Orthographic translation"
+                    }
+                ]
+            },
+            "bbox": [
+                834,
+                35,
+                955,
+                113
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "计算机图形学与虚拟现实"
+                    }
+                ]
+            },
+            "bbox": [
+                39,
+                956,
+                214,
+                992
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "投影变换"
+                    }
+                ]
+            },
+            "bbox": [
+                529,
+                960,
+                596,
+                992
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "44/62"
+                    }
+                ]
+            },
+            "bbox": [
+                911,
+                960,
+                953,
+                988
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "正交投影第二步：把三条边缩放为 2"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                39,
+                35,
+                635,
+                117
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "S _ {\\text {canonical}} = \\left[ \\begin{array}{c c c c} \\frac {2}{r - l} & 0 & 0 & 0 \\\\ 0 & \\frac {2}{t - b} & 0 & 0 \\\\ 0 & 0 & \\frac {2}{n - f} & 0 \\\\ 0 & 0 & 0 & 1 \\end{array} \\right].",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/e1018bf02f5d80b4c91fb17f5625b58159309dbb6fdd964bd9e8dfbaa1e8f822.jpg"
+                }
+            },
+            "bbox": [
+                337,
+                356,
+                657,
+                556
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "M _ {\\text {ortho}} = S _ {\\text {canonical}} T _ {\\text {center}}.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/d9c7fdbf4988fbcc480035e38209f8e497669545b835481e9a119c049e95bc18.jpg"
+                }
+            },
+            "bbox": [
+                384,
+                580,
+                609,
+                627
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "对应关系"
+                    }
+                ]
+            },
+            "bbox": [
+                50,
+                654,
+                116,
+                690
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "l \\mapsto - 1, r \\mapsto 1; b \\mapsto - 1, t \\mapsto 1; f \\mapsto - 1, n \\mapsto 1 _ {\\circ}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/05042e77c671b088dddbbc265dbdcb3a1a6ed66c853488e8608d745d0d576712.jpg"
+                }
+            },
+            "bbox": [
+                143,
+                650,
+                644,
+                694
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Orthographic scaling"
+                    }
+                ]
+            },
+            "bbox": [
+                834,
+                31,
+                955,
+                121
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "计算机图形学与虚拟现实"
+                    }
+                ]
+            },
+            "bbox": [
+                39,
+                956,
+                214,
+                992
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "投影变换"
+                    }
+                ]
+            },
+            "bbox": [
+                529,
+                960,
+                596,
+                992
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "45/62"
+                    }
+                ]
+            },
+            "bbox": [
+                911,
+                960,
+                953,
+                988
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "正交投影矩阵：平移与缩放的乘积"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                41,
+                39,
+                604,
+                113
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\boxed {M _ {o r t h o} = \\left[ \\begin{array}{c c c c} \\frac {2}{r - l} & 0 & 0 & - \\frac {r + l}{r - l} \\\\ 0 & \\frac {2}{t - b} & 0 & - \\frac {t + b}{t - b} \\\\ 0 & 0 & \\frac {2}{n - f} & - \\frac {n + f}{n - f} \\\\ 0 & 0 & 0 & 1 \\end{array} \\right]}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/8573556411ee137747442f212a2f033bde5a2944114ae56d6b216d9317f0d81a.jpg"
+                }
+            },
+            "bbox": [
+                339,
+                329,
+                657,
+                545
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "本节沿用 GAMES101 原讲义的记号"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                39,
+                600,
+                426,
+                650
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "相机观察 Z；n f是近平面、远平面的视空间z坐标，通常均为负数，因此 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n > f _ { \\circ }"
+                    }
+                ]
+            },
+            "bbox": [
+                39,
+                670,
+                759,
+                713
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Orthographic matrix"
+                    }
+                ]
+            },
+            "bbox": [
+                834,
+                39,
+                955,
+                113
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "计算机图形学与虚拟现实"
+                    }
+                ]
+            },
+            "bbox": [
+                41,
+                956,
+                214,
+                992
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "投影变换"
+                    }
+                ]
+            },
+            "bbox": [
+                529,
+                960,
+                596,
+                992
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "46/62"
+                    }
+                ]
+            },
+            "bbox": [
+                911,
+                960,
+                953,
+                988
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "透视投影：远处更小，平行线可能汇聚"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                39,
+                35,
+                682,
+                113
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/c2654e03408812eedcda442258bbf0324c5101e2e6dae125f7ff8f034793af2b.jpg"
+                },
+                "content": "image plane\neye",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "sub_type": "text_image",
+            "bbox": [
+                46,
+                305,
+                373,
+                729
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "▶ 最常见于计算机图形学、艺术和人类视觉；"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "▶ 距离越远，图像越小；"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "三维平行线在图像中可能汇聚到消失点。"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                567,
+                301,
+                951,
+                564
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "中心投影"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                551,
+                607,
+                653,
+                654
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "所有投影线都通过相机中心。"
+                    }
+                ]
+            },
+            "bbox": [
+                549,
+                686,
+                827,
+                733
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Perspective characteristics"
+                    }
+                ]
+            },
+            "bbox": [
+                827,
+                39,
+                955,
+                113
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "计算机图形学与虚拟现实"
+                    }
+                ]
+            },
+            "bbox": [
+                41,
+                956,
+                214,
+                992
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "投影变换"
+                    }
+                ]
+            },
+            "bbox": [
+                529,
+                960,
+                596,
+                992
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "47/62"
+                    }
+                ]
+            },
+            "bbox": [
+                911,
+                960,
+                955,
+                988
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "铁路并没有弯曲：汇聚来自透视成像"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                41,
+                39,
+                644,
+                113
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/07f8c1595164d74cbd29a37876eb27ca55d58f68ab1ba721b42a12212006e9ec.jpg"
+                },
+                "content": "Rear view of a railway track with wooden tracks and gravel, surrounded by trees and distant mountains (no visible text or symbols)",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "sub_type": "natural_image",
+            "bbox": [
+                110,
+                207,
+                357,
+                858
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "三维事实"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                459,
+                274,
+                562,
+                325
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "两条铁轨在世界中近似平行。"
+                    }
+                ]
+            },
+            "bbox": [
+                459,
+                356,
+                735,
+                403
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "二维图像"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                459,
+                462,
+                562,
+                513
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "它们的投影逐渐靠近，并指向同一个消失点。"
+                    }
+                ]
+            },
+            "bbox": [
+                459,
+                541,
+                889,
+                592
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "结论"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                459,
+                650,
+                512,
+                701
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "透视投影一般不保持平行性；它保持的是直线和关联关系。"
+                    }
+                ]
+            },
+            "bbox": [
+                456,
+                721,
+                949,
+                819
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Vanishing point"
+                    }
+                ]
+            },
+            "bbox": [
+                816,
+                54,
+                958,
+                98
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "计算机图形学与虚拟现实"
+                    }
+                ]
+            },
+            "bbox": [
+                41,
+                956,
+                214,
+                992
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "投影变换"
+                    }
+                ]
+            },
+            "bbox": [
+                529,
+                960,
+                596,
+                992
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "48/62"
+                    }
+                ]
+            },
+            "bbox": [
+                911,
+                960,
+                955,
+                988
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "透视推导先利用齐次坐标的等价性"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                39,
+                35,
+                604,
+                113
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "齐次坐标中，任何非零倍数表示同一个三维点："
+                    }
+                ]
+            },
+            "bbox": [
+                37,
+                262,
+                494,
+                313
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "(x, y, z, 1) ^ {\\top} \\sim (k x, k y, k z, k) ^ {\\top}.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/f4dee1fc6232ee3ff731cb5d0d84b9c21dbd760833f120940744de4efbe74a7c.jpg"
+                }
+            },
+            "bbox": [
+                364,
+                345,
+                631,
+                403
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "例如"
+                    }
+                ]
+            },
+            "bbox": [
+                39,
+                435,
+                88,
+                482
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "(1, 0, 1, 1) ^ {\\mathsf {T}} \\sim (2, 0, 2, 2) ^ {\\mathsf {T}}.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/756e3f9b316072060a6aa0e73632c3623ab886dfef68f6bbe9176401ddc9b88c.jpg"
+                }
+            },
+            "bbox": [
+                377,
+                478,
+                615,
+                533
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "透视的关键"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                39,
+                627,
+                167,
+                678
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "我们可以先构造一个四维结果，让最后的 w等于深度z，再通过齐次除法得到 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x / z"
+                    },
+                    {
+                        "type": "text",
+                        "content": "与 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y / z _ { \\mathrm { { c } } }"
+                    }
+                ]
+            },
+            "bbox": [
+                37,
+                705,
+                902,
+                756
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Homogeneous trick"
+                    }
+                ]
+            },
+            "bbox": [
+                821,
+                35,
+                955,
+                113
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "计算机图形学与虚拟现实"
+                    }
+                ]
+            },
+            "bbox": [
+                39,
+                956,
+                214,
+                992
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "投影变换"
+                    }
+                ]
+            },
+            "bbox": [
+                529,
+                960,
+                596,
+                992
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "49/62"
+                    }
+                ]
+            },
+            "bbox": [
+                911,
+                960,
+                953,
+                988
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "两阶段思路：先压缩视锥，再做正交投影"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                39,
+                35,
+                721,
+                117
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/d0dc04c0e52fbc43f36262c1f445260a32944b51cac24b9af6fb9d015af51c0c.jpg"
+                },
+                "content": "",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                46,
+                313,
+                509,
+                709
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1. "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "M _ { p e r s p  o r t h o }"
+                            },
+                            {
+                                "type": "text",
+                                "content": "：把视锥压成长方体；"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "2. "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "M _ { o r t h o }"
+                            },
+                            {
+                                "type": "text",
+                                "content": "：把长方体映射到规范立方体。"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                562,
+                298,
+                947,
+                407
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "M _ {p e r s p} = M _ {o r t h o} M _ {p e r s p \\rightarrow o r t h o} \\mid .",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/61df11b9b93fe5542979cc83e55922a754e32cb11247bbbd574998149537d8da.jpg"
+                }
+            },
+            "bbox": [
+                622,
+                423,
+                887,
+                478
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "几何分工"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                551,
+                564,
+                653,
+                619
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第一步产生近大远小；第二步只做平移和缩放。"
+                    }
+                ]
+            },
+            "bbox": [
+                547,
+                643,
+                951,
+                741
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Perspective as squish + ortho"
+                    }
+                ]
+            },
+            "bbox": [
+                823,
+                35,
+                958,
+                121
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "计算机图形学与虚拟现实"
+                    }
+                ]
+            },
+            "bbox": [
+                41,
+                956,
+                216,
+                992
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "投影变换"
+                    }
+                ]
+            },
+            "bbox": [
+                529,
+                960,
+                596,
+                992
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "50/62"
+                    }
+                ]
+            },
+            "bbox": [
+                911,
+                960,
+                955,
+                988
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "相似三角形给出x,y的透视缩放"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                39,
+                35,
+                565,
+                117
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "对视空间点 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( x , y , z )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，近平面坐标为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "( x ^ { \\prime } , y ^ { \\prime } , n )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "："
+                    }
+                ]
+            },
+            "bbox": [
+                37,
+                243,
+                479,
+                294
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\frac {x ^ {\\prime}}{x} = \\frac {n}{z}, \\quad \\frac {y ^ {\\prime}}{y} = \\frac {n}{z}.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/63e6b8d34f4ff68f396b2925b19e731607d7eda92f0ed42449d270da43dcd216.jpg"
+                }
+            },
+            "bbox": [
+                395,
+                329,
+                598,
+                431
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "因此"
+                    }
+                ]
+            },
+            "bbox": [
+                39,
+                466,
+                90,
+                513
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x ^ {\\prime} = \\frac {n}{z} x, \\qquad y ^ {\\prime} = \\frac {n}{z} y.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/62f2774981b86ad70088cc423af9ebc5ca1b2c5f6a1373f25cc6b054d8f9d31a.jpg"
+                }
+            },
+            "bbox": [
+                388,
+                505,
+                604,
+                588
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "近大远小从哪里来？"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                39,
+                666,
+                251,
+                717
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "n,z都是负的视空间坐标；点越远， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "| z |"
+                    },
+                    {
+                        "type": "text",
+                        "content": "越大，倍率 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "| n / z |"
+                    },
+                    {
+                        "type": "text",
+                        "content": "越小。"
+                    }
+                ]
+            },
+            "bbox": [
+                39,
+                737,
+                637,
+                788
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "Similar triangles"
+                    }
+                ]
+            },
+            "bbox": [
+                812,
+                54,
+                955,
+                98
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "计算机图形学与虚拟现实"
+                    }
+                ]
+            },
+            "bbox": [
+                39,
+                956,
+                214,
+                992
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "投影变换"
+                    }
+                ]
+            },
+            "bbox": [
+                529,
+                960,
+                596,
+                992
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "51/62"
+                    }
+                ]
+            },
+            "bbox": [
+                911,
+                960,
+                955,
+                988
+            ]
+        }
+    ]
+]

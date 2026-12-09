@@ -1,0 +1,4130 @@
+{
+  "source_root": "D:\\AAA_Courses\\现代操作系统\\操作系统课件",
+  "stats_by_label": {
+    "recorder_ui": 24,
+    "browser_pdf": 500,
+    "other_window": 29,
+    "ppt_edit": 19,
+    "ppt_show": 6
+  },
+  "per_folder": {
+    "01_2026-09-01第9-11节": {
+      "total": 37,
+      "kept": 30,
+      "dropped": 7
+    },
+    "03_2026-09-08第9-11节": {
+      "total": 24,
+      "kept": 23,
+      "dropped": 1
+    },
+    "04_2026-09-10第9-11节": {
+      "total": 67,
+      "kept": 62,
+      "dropped": 5
+    },
+    "05_2026-09-15第9-11节": {
+      "total": 42,
+      "kept": 39,
+      "dropped": 3
+    },
+    "06_2026-09-17第9-11节": {
+      "total": 31,
+      "kept": 29,
+      "dropped": 2
+    },
+    "07_2026-09-20第9-11节": {
+      "total": 63,
+      "kept": 53,
+      "dropped": 10
+    },
+    "08_2026-09-22第9-11节": {
+      "total": 33,
+      "kept": 30,
+      "dropped": 3
+    },
+    "09_2026-09-24第9-11节": {
+      "total": 52,
+      "kept": 52,
+      "dropped": 0
+    },
+    "10_2026-09-29第9-11节": {
+      "total": 49,
+      "kept": 37,
+      "dropped": 12
+    },
+    "13_2026-10-08第9-11节": {
+      "total": 39,
+      "kept": 39,
+      "dropped": 0
+    },
+    "14_2026-10-13第9-11节": {
+      "total": 46,
+      "kept": 44,
+      "dropped": 2
+    },
+    "15_2026-10-15第9-11节": {
+      "total": 57,
+      "kept": 52,
+      "dropped": 5
+    },
+    "16_2026-10-20第9-11节": {
+      "total": 18,
+      "kept": 16,
+      "dropped": 2
+    },
+    "17_2026-10-22第9-11节": {
+      "total": 20,
+      "kept": 19,
+      "dropped": 1
+    }
+  },
+  "items": [
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_014.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_016.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_022.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_023.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_024.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第9-11节",
+      "file": "page_037.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "03_2026-09-08第9-11节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_020.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_021.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_056.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_058.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_059.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_060.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_061.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_062.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_063.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_064.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_065.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_066.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-10第9-11节",
+      "file": "page_067.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_003.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_023.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-15第9-11节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_002.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "06_2026-09-17第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "dark slide (high contrast)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_002.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_012.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "dark slide (high contrast)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_028.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_042.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_044.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_045.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_046.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_047.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_056.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_058.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_059.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_060.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_061.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_062.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "dark slide (high contrast)"
+    },
+    {
+      "folder": "07_2026-09-20第9-11节",
+      "file": "page_063.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_002.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_003.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-09-22第9-11节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "dark slide (high contrast)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-09-24第9-11节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_012.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_013.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_014.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_015.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_016.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_017.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_018.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_036.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_037.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_038.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_039.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "10_2026-09-29第9-11节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-10-08第9-11节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_017.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_018.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "14_2026-10-13第9-11节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_002.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_023.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_024.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_039.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_056.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "15_2026-10-15第9-11节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_014.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "16_2026-10-20第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_013.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "uniform bright, no border"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "17_2026-10-22第9-11节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    }
+  ]
+}

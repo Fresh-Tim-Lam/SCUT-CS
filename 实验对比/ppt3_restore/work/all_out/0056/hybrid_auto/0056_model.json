@@ -1,0 +1,208 @@
+[
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.344,
+                0.046,
+                0.656,
+                0.126
+            ],
+            "angle": 0,
+            "content": "信号卷积积分的计算"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.12,
+                0.208,
+                0.728,
+                0.316
+            ],
+            "angle": 0,
+            "content": "图形方法： \\(y(t) = x(t)*h(t) = \\int_{-\\infty}",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.122,
+                0.352,
+                0.491,
+                0.422
+            ],
+            "angle": 0,
+            "content": "图形法计算卷积积分的步骤：",
+            "merge_prev": false
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.121,
+                0.449,
+                0.819,
+                0.914
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.129,
+                0.454,
+                0.577,
+                0.528
+            ],
+            "angle": 0,
+            "content": "(1)将 \\( x(t) \\) 和 \\( h(t) \\) 中的自变量由 \\( t \\) 为 \\( t \\) 的变量来取",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.129,
+                0.549,
+                0.815,
+                0.621
+            ],
+            "angle": 0,
+            "content": "(2)将其中一个信号翻转得 \\( h(-\\tau) \\) ，再平移t得到h(t-1)",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.18,
+                0.628,
+                0.645,
+                0.709
+            ],
+            "angle": 0,
+            "content": "\\[\nh (\\tau) \\xrightarrow {\\text {翻转}} h (- \\tau) \\xrightarrow{\\text{翻转}} t \\xrightarrow{\\text{平移} t} h (- (\\tau - t)) = h (t - \\tau)\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.129,
+                0.728,
+                0.747,
+                0.8
+            ],
+            "angle": 0,
+            "content": "(3) 将 \\(x(t)\\) 与 \\(h(t - \\tau)\\) 相相乘, 对乘积后信号进行积分。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.129,
+                0.822,
+                0.747,
+                0.909
+            ],
+            "angle": 0,
+            "content": "(4)不断改变平移量 \\( t \\) ,分别计算 \\( x\\left( t\\{x_{1},x_{2}\\} \\}\\) 分别计算",
+            "merge_prev": false
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.274,
+                0.205,
+                0.724,
+                0.314
+            ],
+            "latex": "",
+            "score": 0.9307
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.18,
+                0.627,
+                0.644,
+                0.708
+            ],
+            "latex": "",
+            "score": 0.6776
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.345,
+                0.043,
+                0.653,
+                0.126
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.121,
+                0.213,
+                0.257,
+                0.296
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.123,
+                0.349,
+                0.489,
+                0.42
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.128,
+                0.448,
+                0.576,
+                0.529
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.129,
+                0.548,
+                0.814,
+                0.619
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.129,
+                0.726,
+                0.746,
+                0.797
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.127,
+                0.815,
+                0.748,
+                0.915
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

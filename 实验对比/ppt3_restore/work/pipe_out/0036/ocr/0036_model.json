@@ -1,0 +1,251 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9093,
+                "bbox": [
+                    299,
+                    21,
+                    702,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6805,
+                "bbox": [
+                    313,
+                    100,
+                    609,
+                    137
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4946,
+                "bbox": [
+                    434,
+                    102,
+                    516,
+                    136
+                ],
+                "index": 3,
+                "latex": "\\dot { \\operatorname { W } } \\dot { \\boldsymbol { y } } _ { \\mathrm { z i } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9718,
+                "bbox": [
+                    110,
+                    153,
+                    572,
+                    190
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9504,
+                "bbox": [
+                    427,
+                    159,
+                    569,
+                    189
+                ],
+                "index": 5,
+                "latex": "s _ { 1 } , s _ { 2 } , . . . , s _ { n }"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9692,
+                "bbox": [
+                    242,
+                    195,
+                    684,
+                    235
+                ],
+                "index": 6,
+                "latex": "y _ { \\mathrm { z i } } ( t ) = K _ { \\mathrm { l } } \\mathrm { e } ^ { s _ { 1 } t } + K _ { 2 } \\mathrm { e } ^ { s _ { 2 } t } + \\cdots + K _ { n } \\mathrm { e } ^ { s _ { n } t }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9725,
+                "bbox": [
+                    110,
+                    245,
+                    610,
+                    282
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9548,
+                "bbox": [
+                    427,
+                    250,
+                    607,
+                    281
+                ],
+                "index": 8,
+                "latex": "s _ { 1 } { = } s _ { 2 } { = } . . . { = } s _ { n } { = } s"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9703,
+                "bbox": [
+                    243,
+                    290,
+                    724,
+                    333
+                ],
+                "index": 9,
+                "latex": "y _ { \\mathrm { z i } } ( t ) = K _ { \\mathrm { l } } \\mathrm { e } ^ { s t } + K _ { \\mathrm { 2 } } t \\mathrm { e } ^ { s t } + \\cdots + K _ { n } t ^ { n - 1 } \\mathrm { e } ^ { s t }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9675,
+                "bbox": [
+                    110,
+                    348,
+                    665,
+                    395
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9591,
+                "bbox": [
+                    501,
+                    349,
+                    661,
+                    396
+                ],
+                "index": 11,
+                "latex": "s _ { i } = \\sigma _ { _ i } \\pm \\mathrm { j } \\omega _ { { i } }"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9465,
+                "bbox": [
+                    238,
+                    410,
+                    655,
+                    449
+                ],
+                "index": 12,
+                "latex": "y _ { \\mathrm { z i } } ( t ) = \\mathrm { e } ^ { \\sigma _ { i } t } ( K _ { 1 } \\cos { \\omega _ { i } t } + K _ { 2 } \\sin { \\omega _ { i } t } )"
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.6103,
+                "bbox": [
+                    66,
+                    464,
+                    219,
+                    492
+                ],
+                "index": 13
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    300,
+                    21,
+                    700,
+                    61
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统的零输入响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    309,
+                    97,
+                    433,
+                    139
+                ],
+                "score": 1.0,
+                "text": "零输入响"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    517,
+                    96,
+                    612,
+                    140
+                ],
+                "score": 1.0,
+                "text": "的形式"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    109,
+                    152,
+                    426,
+                    189
+                ],
+                "score": 0.977,
+                "text": "(1) 特征根出现不等实根"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    109,
+                    244,
+                    425,
+                    281
+                ],
+                "score": 0.987,
+                "text": "(2) 特征根出现相等实根"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    110,
+                    349,
+                    497,
+                    385
+                ],
+                "score": 0.992,
+                "text": "(3) 特征根出现成对共轭复根"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    64,
+                    464,
+                    220,
+                    492
+                ],
+                "score": 0.647,
+                "text": "②②②⑥②…"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

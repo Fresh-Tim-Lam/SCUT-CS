@@ -1,0 +1,118 @@
+[
+    {
+        "type": "text",
+        "text": "【例】计算信号 $x _ { 1 } ( t )$ 与 $\\widetilde { x } _ { 2 } ( t )$ 当T=2和T=1时的卷积。",
+        "bbox": [
+            171,
+            39,
+            803,
+            112
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/b8faa5c6698d7ccc26f2feb69dfb1eeb2e8825cbca1ee02d86dea89f39ea16ac.jpg",
+        "image_caption": [
+            "三角波"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            191,
+            192,
+            349,
+            372
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/256bfe29d436f06c74e43717c016c2440e6557baa9c793b95504e4abf4e5dae4.jpg",
+        "image_caption": [
+            "T=2",
+            "周期冲激串信号"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            443,
+            186,
+            728,
+            372
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "解：周期冲激串 $\\tilde { x } _ { 2 } ( t ) = \\cdots + \\delta ( t + 2 ) + \\delta ( t ) + \\delta ( t - 2 ) + \\cdots$",
+        "bbox": [
+            105,
+            463,
+            722,
+            531
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/70e12427f7534468b184b2b760200838844fec4c8347720b658e55fe72fe0ea5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            204,
+            548,
+            393,
+            734
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/b7c0e26e1845be5c6eadc96b27da67781bf515ce6f48cf7b8900f7bc8278fd27.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            423,
+            542,
+            529,
+            751
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/ef33cfb54ecccc712712ca23aeedb034d0e1dc0d43deb6d4feb81506a292c59e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            614,
+            559,
+            778,
+            751
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/d1a63285622d9674fc66452138fbc1e591a50e87c5db39de82aa509bcf0aef11.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            254,
+            762,
+            667,
+            966
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "",
+        "bbox": [
+            63,
+            943,
+            218,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

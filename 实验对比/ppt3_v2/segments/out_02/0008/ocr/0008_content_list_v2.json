@@ -1,0 +1,108 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1. 基于求解线性常系数微分方程的方法"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                204,
+                39,
+                795,
+                124
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "基于求解常系数微分方程的方法不足之处"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                157,
+                271,
+                689,
+                344
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若输入信号发生变化，须全部重新求解"
+                    }
+                ]
+            },
+            "bbox": [
+                168,
+                423,
+                711,
+                497
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若初始条件发生变化，须全部重新求解"
+                    }
+                ]
+            },
+            "bbox": [
+                168,
+                536,
+                709,
+                610
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若微分方程激励项较复杂，则难以处理"
+                    }
+                ]
+            },
+            "bbox": [
+                168,
+                644,
+                709,
+                717
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "难以体现信号与LTI系统的内在作用机理"
+                    }
+                ]
+            },
+            "bbox": [
+                168,
+                757,
+                717,
+                830
+            ]
+        }
+    ]
+]

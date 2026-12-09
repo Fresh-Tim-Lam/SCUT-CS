@@ -1,0 +1,238 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9582,
+                "bbox": [
+                    180,
+                    17,
+                    759,
+                    53
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9395,
+                "bbox": [
+                    265,
+                    58,
+                    664,
+                    92
+                ],
+                "index": 2,
+                "latex": "y ^ { \\prime \\prime } \\left( t \\right) + 4 y ^ { \\prime } \\left( t \\right) + 4 y \\left( t \\right) = 3 x ( t ) , t > 0"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.932,
+                "bbox": [
+                    167,
+                    95,
+                    863,
+                    132
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6091,
+                "bbox": [
+                    317,
+                    96,
+                    588,
+                    129
+                ],
+                "index": 4,
+                "latex": "y ( 0 ^ { - } ) = 2 , ~ y ^ { \\prime } ( 0 ^ { - } ) = - 1"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.832,
+                "bbox": [
+                    791,
+                    97,
+                    850,
+                    131
+                ],
+                "index": 5,
+                "latex": "y _ { \\mathrm { z i } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9356,
+                "bbox": [
+                    83,
+                    171,
+                    298,
+                    208
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9236,
+                "bbox": [
+                    387,
+                    173,
+                    601,
+                    210
+                ],
+                "index": 7,
+                "latex": "s ^ { 2 } + 4 s + 4 = 0"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9283,
+                "bbox": [
+                    146,
+                    224,
+                    270,
+                    260
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8051,
+                "bbox": [
+                    384,
+                    219,
+                    558,
+                    256
+                ],
+                "index": 9,
+                "latex": "s _ { 1 } = s _ { 2 } = - 2"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9331,
+                "bbox": [
+                    375,
+                    263,
+                    654,
+                    305
+                ],
+                "index": 10,
+                "latex": "y _ { \\scriptscriptstyle \\angle \\mathrm { i } } ( t ) = K _ { 1 } \\mathrm { e } ^ { - 2 t } + K _ { 2 } t \\mathrm { e } ^ { - 2 t }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8174,
+                "bbox": [
+                    631,
+                    221,
+                    764,
+                    253
+                ],
+                "index": 11
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.7178,
+                "bbox": [
+                    66,
+                    465,
+                    220,
+                    492
+                ],
+                "index": 12
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    181,
+                    17,
+                    757,
+                    52
+                ],
+                "score": 0.979,
+                "text": "【例】已知描述某连续LTI系统的微分方程为："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    165,
+                    92,
+                    316,
+                    133
+                ],
+                "score": 1.0,
+                "text": "初始状态为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    589,
+                    94,
+                    790,
+                    132
+                ],
+                "score": 1.0,
+                "text": "，求零输入响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    851,
+                    94,
+                    863,
+                    132
+                ],
+                "score": 0.89,
+                "text": "o"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    82,
+                    168,
+                    298,
+                    209
+                ],
+                "score": 0.981,
+                "text": "解：特征方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    143,
+                    219,
+                    272,
+                    263
+                ],
+                "score": 1.0,
+                "text": "特征根为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    629,
+                    218,
+                    764,
+                    255
+                ],
+                "score": 0.96,
+                "text": "(两相等实根)"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "txid": "20260921T105942Z-01",
+ "files": {
+  "trial.md": {
+   "existed": true,
+   "sha256": "d535b3e263e92de827164e5ab894cbe247ef8659d1300320a4177b0b9a855966",
+   "bytes": 131
+  },
+  ".memoria/sidecars/trial.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "08f215d352e377adac2fde4664d85405e4034961d1e42cbeeeed899e91a434e0",
+   "bytes": 2337
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "f436f6efcf8b1d15d771792ed3549f6c25dba63106cfc3bf15aad70a2bcae989",
+   "bytes": 1208829
+  }
+ }
+}

@@ -1,0 +1,186 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1. 连续LTI系统的时域描述"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                299,
+                39,
+                698,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "连续LTI系统具有线性特性和非时变特性，因此有："
+                    }
+                ]
+            },
+            "bbox": [
+                168,
+                214,
+                814,
+                288
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "微分特性"
+                    }
+                ]
+            },
+            "bbox": [
+                166,
+                367,
+                337,
+                440
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x ( t ) \\longrightarrow y ( t )"
+                    }
+                ]
+            },
+            "bbox": [
+                163,
+                485,
+                393,
+                576
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "积分特性"
+                    }
+                ]
+            },
+            "bbox": [
+                166,
+                666,
+                337,
+                740
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x ( t ) \\longrightarrow y ( t )"
+                    }
+                ]
+            },
+            "bbox": [
+                163,
+                796,
+                393,
+                881
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "则有"
+                    }
+                ]
+            },
+            "bbox": [
+                457,
+                497,
+                523,
+                570
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\frac { \\mathrm { d } x ( t ) } { \\mathrm { d } t } \\longrightarrow \\frac { \\mathrm { d } y ( t ) } { \\mathrm { d } t }",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/a20937de3c2aad132ba87fd56cc78951801b6ef9f1de569b53a04007068b9593.jpg"
+                }
+            },
+            "bbox": [
+                548,
+                451,
+                786,
+                627
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "则有 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\int _ { - \\infty } ^ { t } x ( \\tau ) \\mathrm { d } \\tau \\longrightarrow \\int _ { - \\infty } ^ { t } y ( \\tau ) \\mathrm { d } \\tau"
+                    }
+                ]
+            },
+            "bbox": [
+                459,
+                762,
+                869,
+                887
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "④②②⑥②"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                943,
+                218,
+                1000
+            ]
+        }
+    ]
+]

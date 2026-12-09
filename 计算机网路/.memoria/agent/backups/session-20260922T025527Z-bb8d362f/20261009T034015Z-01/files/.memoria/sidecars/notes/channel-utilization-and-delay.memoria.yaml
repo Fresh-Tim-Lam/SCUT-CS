@@ -1,0 +1,65 @@
+schema_version: 1
+file: notes/channel-utilization-and-delay.md
+knowledge_points:
+- id: three-protocol-utilization
+  name: 三大协议的信道利用率（408 常考）
+  range:
+    start:
+      snippet: '## 三大协议的信道利用率（408 常考）'
+      line_hint: 5
+    end:
+      snippet: <!-- ⚠ 来源待核实：「三大协议的信道利用率」一节（含三协议对比表、做题要点与算例）整理自用户今日的学习笔记；2012 / 2014
+        真题题干与「SR 与
+      line_hint: 73
+  tags:
+  - 停等协议
+  - GBN
+  - 选择重传
+  - 信道利用率
+  - 窗口
+  - 公式
+- id: mac-throughput-formulas
+  name: 争用与受控访问协议的吞吐量
+  range:
+    start:
+      snippet: '## 争用与受控访问协议的吞吐量'
+      line_hint: 53
+    end:
+      snippet: ''
+      line_hint: 122
+  tags:
+  - ALOHA
+  - CSMA
+  - 位图协议
+  - 二进制倒计数
+  - 吞吐量
+  - 公式
+- id: tcp-rtt-estimation
+  name: TCP 的往返时间估计
+  range:
+    start:
+      snippet: '## TCP 的往返时间估计'
+      line_hint: 69
+    end:
+      snippet: ''
+      line_hint: 134
+  tags:
+  - TCP
+  - RTT
+  - SRTT
+  - RTTVAR
+  - 重传超时
+  - Karn 算法
+- id: channel-utilization-formulas
+  name: 引申：带宽时延积口径的利用率
+  range:
+    start:
+      snippet: '## 引申：带宽时延积口径的利用率'
+      line_hint: 75
+    end:
+      snippet: <!-- ⚠ 来源待核实：本小节的对照说明为本文件整理时所加，教材未在两处公式之间做显式对比。 -->
+      line_hint: 89
+  tags:
+  - 信道利用率
+  - 带宽时延积
+  - 公式

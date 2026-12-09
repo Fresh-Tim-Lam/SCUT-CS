@@ -1,0 +1,149 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9282,
+                "bbox": [
+                    206,
+                    21,
+                    799,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9322,
+                "bbox": [
+                    161,
+                    135,
+                    694,
+                    170
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9135,
+                "bbox": [
+                    172,
+                    210,
+                    714,
+                    246
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9207,
+                "bbox": [
+                    172,
+                    264,
+                    713,
+                    300
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9069,
+                "bbox": [
+                    172,
+                    319,
+                    713,
+                    354
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9205,
+                "bbox": [
+                    172,
+                    373,
+                    721,
+                    409
+                ],
+                "index": 6
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    208,
+                    22,
+                    797,
+                    59
+                ],
+                "score": 0.983,
+                "text": "1. 基于求解线性常系数微分方程的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    161,
+                    135,
+                    693,
+                    169
+                ],
+                "score": 1.0,
+                "text": "基于求解常系数微分方程的方法不足之处"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    173,
+                    210,
+                    713,
+                    245
+                ],
+                "score": 0.999,
+                "text": "若输入信号发生变化，须全部重新求解"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    173,
+                    264,
+                    712,
+                    299
+                ],
+                "score": 0.999,
+                "text": "若初始条件发生变化，须全部重新求解"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    173,
+                    318,
+                    712,
+                    353
+                ],
+                "score": 1.0,
+                "text": "若微分方程激励项较复杂，则难以处理"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    172,
+                    372,
+                    719,
+                    408
+                ],
+                "score": 0.998,
+                "text": "难以体现信号与LTI系统的内在作用机理"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

@@ -1,0 +1,40 @@
+schema_version: 1
+file: animation/boonie-bears-history.md
+knowledge_points:
+- id: boonie-bears-history
+  name: 熊出没发展历程
+  range:
+    start:
+      snippet: '## 熊出没发展历程'
+      line_hint: 3
+    end:
+      snippet: 品牌全貌见 [[boonie-bears]]；作品谱系见 [[boonie-bears-series]]；角色班底见 [[boonie-bears-charac
+      line_hint: 8
+  tags:
+  - 动画
+  - 发展
+  - IP
+- id: boonie-bears-history-phases
+  name: 发展阶段
+  range:
+    start:
+      snippet: '## 发展阶段'
+      line_hint: 10
+    end:
+      snippet: 电影线索见 [[boonie-bears-movies]]；线下体验见 [[boonie-bears-parks]]；片单与票房以官方数据为准。
+      line_hint: 15
+  tags:
+  - 动画
+  - 历程
+- id: boonie-bears-history-impact
+  name: 传播与影响
+  range:
+    start:
+      snippet: '## 传播与影响'
+      line_hint: 17
+    end:
+      snippet: 延伸看点：[[boonie-bears-highlights]]
+      line_hint: 22
+  tags:
+  - 动画
+  - 影响

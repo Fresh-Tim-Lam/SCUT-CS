@@ -1,0 +1,207 @@
+{
+ "v": 1,
+ "session_id": "session-20260922T025527Z-bb8d362f",
+ "txid": "origin",
+ "files": {
+  "教材/03_第3章.md": {
+   "existed": true,
+   "sha256": "3f0e94e64e0c26ce7d61553d6d0cf11b5cc55d311502eb4ea4e934ecd565cd26",
+   "bytes": 91934
+  },
+  ".memoria/sidecars/教材/03_第3章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "4142d4fb2a59c8532cd93e793ffdf9d77d0c22f2c2c9294054eef50f9369f94a",
+   "bytes": 3599
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "f991e578101af419a8532d64c3e1a28ce953ff5d08b65d050eb2a18f60174f71",
+   "bytes": 1209634
+  },
+  "notes/channel-utilization-and-delay.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/channel-utilization-and-delay.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/latency-and-throughput-formulas.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/latency-and-throughput-formulas.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/annotation-style.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/annotation-style.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/agent/kb-spec.zh-CN.md": {
+   "existed": true,
+   "sha256": "309679a534c899e4df284c9e9ce3d62843aa7a3aaed3188695d18890319b2076",
+   "bytes": 6985
+  },
+  ".memoria/sidecars/.memoria/agent/kb-spec.zh-CN.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/04_第4章.md": {
+   "existed": true,
+   "sha256": "5575253ccf80aa828f053a99096c7e9940a192fce9e2ec7ee835b8d7c10f6013",
+   "bytes": 168959
+  },
+  ".memoria/sidecars/教材/04_第4章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/why-mac-decides-lan.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/why-mac-decides-lan.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/who-receives-the-frame.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/who-receives-the-frame.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/ethernet-shared-vs-switched.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/ethernet-shared-vs-switched.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/.memoria/sidecars/notes/who-receives-the-frame.memoria.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/problems/who-receives-the-frame.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/.memoria/sidecars/problems/who-receives-the-frame.memoria.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "problems/who-receives-the-frame.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/switching-taxonomy.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/switching-taxonomy.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/05_第5章.md": {
+   "existed": true,
+   "sha256": "faed3ef2a84721507452872d3149146594ab2524416045bfc40f492ed6ab35c3",
+   "bytes": 398736
+  },
+  ".memoria/sidecars/教材/05_第5章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/02_第2章.md": {
+   "existed": true,
+   "sha256": "821ec50a11578cd36b82f6167f00c673dfd2def90608f1c2991528a75c1f96d9",
+   "bytes": 171674
+  },
+  ".memoria/sidecars/教材/02_第2章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/01_第1章.md": {
+   "existed": true,
+   "sha256": "d2183147c598e99080cb3792abf6cada1463797fe1b00c875587a752bac8584a",
+   "bytes": 142161
+  },
+  ".memoria/sidecars/教材/01_第1章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/06_第6章.md": {
+   "existed": true,
+   "sha256": "4218b9879843f2bff628987d99e8e7be755e4e5a409139e000d90b67243b3487",
+   "bytes": 142841
+  },
+  ".memoria/sidecars/教材/06_第6章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/07_第7章.md": {
+   "existed": true,
+   "sha256": "38d74d35d31498c68ff4e4029b62836022d2f896811cb91ab377a74e19e0127b",
+   "bytes": 150833
+  },
+  ".memoria/sidecars/教材/07_第7章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/08_第8章.md": {
+   "existed": true,
+   "sha256": "e2d8bff32d988f23956b78ab824be63d5592494edf9a1bc19a109603875ef84a",
+   "bytes": 57321
+  },
+  ".memoria/sidecars/教材/08_第8章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/09_第9章.md": {
+   "existed": true,
+   "sha256": "a3a4c2939fa7067685e8999bdaee6f13a0aa1f1b2a0d1266d12c8ab1e458a3ab",
+   "bytes": 226784
+  },
+  ".memoria/sidecars/教材/09_第9章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  }
+ }
+}

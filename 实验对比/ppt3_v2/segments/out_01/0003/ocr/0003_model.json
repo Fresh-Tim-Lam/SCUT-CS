@@ -1,0 +1,127 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9305,
+                "bbox": [
+                    299,
+                    22,
+                    702,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9546,
+                "bbox": [
+                    91,
+                    116,
+                    900,
+                    152
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9744,
+                "bbox": [
+                    173,
+                    171,
+                    855,
+                    242
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9357,
+                "bbox": [
+                    213,
+                    285,
+                    789,
+                    320
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.959,
+                "bbox": [
+                    162,
+                    344,
+                    880,
+                    436
+                ],
+                "index": 5,
+                "latex": "\\begin{array} { l } { { a _ { 0 } y [ k ] + a _ { 1 } y [ k - 1 ] + \\dots + a _ { n - 1 } y [ k - n + 1 ] + a _ { n } y [ k - n ] } } \\\\ { { \\ } } \\\\ { { = b _ { 0 } x [ k ] + b _ { 1 } x [ k - 1 ] + \\dots + b _ { m - 1 } x [ k - m + 1 ] + b _ { m } x [ k - m ] } } \\end{array}"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    299,
+                    21,
+                    701,
+                    62
+                ],
+                "score": 0.987,
+                "text": "2. 离散LTI系统的时域描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    91,
+                    115,
+                    899,
+                    151
+                ],
+                "score": 1.0,
+                "text": "不同离散时间系统的数学模型是相似的，都可用差分方程描述。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    174,
+                    170,
+                    851,
+                    204
+                ],
+                "score": 1.0,
+                "text": "可以用前向差分方程和后向差分方程描述离散系统，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    175,
+                    205,
+                    853,
+                    241
+                ],
+                "score": 1.0,
+                "text": "若输入/输出信号是因果信号，一般用后向差分方程。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    213,
+                    284,
+                    788,
+                    319
+                ],
+                "score": 1.0,
+                "text": "离散LTI系统一般用线性常系数差分方程描述"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

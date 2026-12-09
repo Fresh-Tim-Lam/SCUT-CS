@@ -1,0 +1,152 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9552,
+                "bbox": [
+                    206,
+                    21,
+                    795,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9213,
+                "bbox": [
+                    91,
+                    100,
+                    245,
+                    135
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9566,
+                "bbox": [
+                    159,
+                    149,
+                    706,
+                    184
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8982,
+                "bbox": [
+                    202,
+                    189,
+                    752,
+                    314
+                ],
+                "index": 4,
+                "latex": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\ast } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { \\ast } ( t ) + b _ { 0 } x ( t ) } } \\\\ { { \\nmid \\lambda x ( t ) = 0 } } \\end{array}"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7577,
+                "bbox": [
+                    162,
+                    284,
+                    295,
+                    313
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9245,
+                "bbox": [
+                    209,
+                    331,
+                    774,
+                    368
+                ],
+                "index": 6,
+                "latex": "y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) = 0"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9284,
+                "bbox": [
+                    124,
+                    390,
+                    804,
+                    427
+                ],
+                "index": 7
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    208,
+                    22,
+                    793,
+                    60
+                ],
+                "score": 0.976,
+                "text": "2. 基于零输入响应与零状态响应的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    89,
+                    96,
+                    246,
+                    136
+                ],
+                "score": 1.0,
+                "text": "零输入响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    158,
+                    148,
+                    705,
+                    182
+                ],
+                "score": 1.0,
+                "text": "描述连续LTI系统的线性常系数微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    159,
+                    280,
+                    201,
+                    316
+                ],
+                "score": 0.88,
+                "text": "当输"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    124,
+                    389,
+                    802,
+                    426
+                ],
+                "score": 1.0,
+                "text": "上式为齐次方程，因此零输入响应具有齐次解的形式"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

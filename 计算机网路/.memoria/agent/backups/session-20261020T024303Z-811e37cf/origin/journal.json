@@ -1,0 +1,132 @@
+{
+ "v": 1,
+ "session_id": "session-20261020T024303Z-811e37cf",
+ "txid": "origin",
+ "files": {
+  "教材/03_第3章.md": {
+   "existed": true,
+   "sha256": "90e90fec5fddfef905a7393366bb4a605208b188de54dab7837a11eddb8485d8",
+   "bytes": 92233
+  },
+  ".memoria/sidecars/教材/03_第3章.memoria.yaml": {
+   "existed": true,
+   "sha256": "3636a4a5409cff2d4472d9ec8a035cd5b7ecc32a6e976263970b90b7b2e6575a",
+   "bytes": 438
+  },
+  "教材/04_第4章.md": {
+   "existed": true,
+   "sha256": "70fea3c138312d1dd203401f1fb41ab6b703d48daa71140b3f71637a773169ec",
+   "bytes": 170237
+  },
+  ".memoria/sidecars/教材/04_第4章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "15b0c5b0db6af263d245667cb4315fc9e60a8dd9ef341a72efdba0ccbc91b4ed",
+   "bytes": 4038
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "4b3f8c28a3d5a61a51854b0657c5e6c2991367349f603665e0bc45b4c1392376",
+   "bytes": 1231164
+  },
+  "教材/05_第5章.md": {
+   "existed": true,
+   "sha256": "82efa179bfddfd8cf80088bba3db95427a21c51cb03661bf67135f3b931fa9f8",
+   "bytes": 402515
+  },
+  ".memoria/sidecars/教材/05_第5章.memoria.yaml": {
+   "existed": true,
+   "sha256": "12b6a327c3627b13eec03791c232c72aaa7985e6f30eb71ca50078107a5e4642",
+   "bytes": 5788
+  },
+  "notes/ethernet-shared-vs-switched.md": {
+   "existed": true,
+   "sha256": "ad7ede534d560c9358063d7d6e116c4f8844360dd26b82ef823d34d71fec584e",
+   "bytes": 7522
+  },
+  ".memoria/sidecars/notes/ethernet-shared-vs-switched.memoria.yaml": {
+   "existed": true,
+   "sha256": "ae8e217f5747b664ab43d066566cf034b5a4aa0ef0d2c604bafa317d981c6027",
+   "bytes": 1294
+  },
+  "notes/annotation-style.md": {
+   "existed": true,
+   "sha256": "365ddf3ccc352280808698cafa9879795f6f2b65cca6bd994d6283980dabee47",
+   "bytes": 5053
+  },
+  ".memoria/sidecars/notes/annotation-style.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/packet-anatomy.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/packet-anatomy.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/.memoria/sidecars/notes/packet-anatomy.memoria.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/mac-address-uniqueness.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/mac-address-uniqueness.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/router-forwarding-and-metric.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/router-forwarding-and-metric.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/dv-vs-ls.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/dv-vs-ls.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/ospf-basics.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/ospf-basics.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/mermaid-audit.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/mermaid-audit.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  }
+ }
+}

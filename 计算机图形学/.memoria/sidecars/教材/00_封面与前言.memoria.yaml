@@ -1,0 +1,12 @@
+schema_version: 1
+file: 教材/00_封面与前言.md
+knowledge_points:
+- id: 目录
+  name: 目录
+  range:
+    start:
+      snippet: '## 目录'
+      line_hint: 270
+    end:
+      snippet: 参考文献 527
+      line_hint: 1170

@@ -1,0 +1,191 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9551,
+                "bbox": [
+                    159,
+                    30,
+                    1156,
+                    82
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9091,
+                "bbox": [
+                    867,
+                    33,
+                    1136,
+                    79
+                ],
+                "index": 2,
+                "latex": "y ( t ) = x ( t ) ^ { * } h ( t )"
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9667,
+                "bbox": [
+                    141,
+                    159,
+                    363,
+                    345
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9711,
+                "bbox": [
+                    480,
+                    156,
+                    751,
+                    344
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9624,
+                "bbox": [
+                    99,
+                    413,
+                    564,
+                    462
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.924,
+                "bbox": [
+                    189,
+                    414,
+                    561,
+                    460
+                ],
+                "index": 6,
+                "latex": "x \\ ^ { \\prime } ( t ) = 8 \\ ( t ) - 8 \\ ( t { - } 1 )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.6925,
+                "bbox": [
+                    173,
+                    487,
+                    729,
+                    558
+                ],
+                "index": 7,
+                "latex": "y ^ { \\prime } \\left( t \\right) = x ^ { * } ( t ) ^ { * } h ( t ) = h ( t ) - h ( t - 1 )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.7903,
+                "bbox": [
+                    171,
+                    561,
+                    628,
+                    635
+                ],
+                "index": 8,
+                "latex": "y ( t ) = \\int _ { - \\infty } ^ { t } ~ [ h ( t ) - h ( t - 1 ) ] \\mathrm { d } t"
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9644,
+                "bbox": [
+                    872,
+                    166,
+                    1125,
+                    372
+                ],
+                "index": 9
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9697,
+                "bbox": [
+                    833,
+                    426,
+                    1221,
+                    626
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.4853,
+                "bbox": [
+                    11,
+                    677,
+                    235,
+                    716
+                ],
+                "index": 11
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    159,
+                    31,
+                    866,
+                    80
+                ],
+                "score": 1.0,
+                "text": "【例】利用信号卷积的等效特性，计算"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    1137,
+                    26,
+                    1158,
+                    83
+                ],
+                "score": 0.693,
+                "text": "o"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    94,
+                    408,
+                    188,
+                    466
+                ],
+                "score": 0.751,
+                "text": "解:"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    8,
+                    674,
+                    236,
+                    717
+                ],
+                "score": 0.668,
+                "text": "②②②④②O"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1290,
+            "height": 717
+        }
+    }
+]

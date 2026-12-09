@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "txid": "20261027T022320Z-01",
+ "session_id": "manual-force",
+ "ts": 1793067800505,
+ "plugin": null,
+ "tool_id": "force_save",
+ "files": [
+  {
+   "rel_path": "教材/03_第3章_模拟信号的数字编码.md",
+   "existed": true,
+   "sha256": "bf9aa96f2aa1c06afc5b016de8eba70757694948a71275db37c2331709dbe527",
+   "bytes": 190696
+  }
+ ]
+}

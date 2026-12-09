@@ -1,0 +1,76 @@
+schema_version: 1
+file: notes/page-replacement.md
+knowledge_points:
+- id: stack-replacement-algorithm
+  name: 栈置换算法
+  range:
+    start:
+      snippet: '## 栈置换算法'
+      line_hint: 5
+    end:
+      snippet: 教材呼应：3.5.1 [[local-global-allocation-policy|局部分配策略与全局分配策略]] 有「有一大类页面置换算法（包括LRU在内
+      line_hint: 25
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 页面置换
+  - 算法性质
+- id: belady-anomaly
+  name: Belady 异常
+  range:
+    start:
+      snippet: '## Belady 异常'
+      line_hint: 27
+    end:
+      snippet: '**对照**：LRU 与最优算法（OPT）都是栈算法，都不会出现该异常；只有 FIFO 这类非栈算法才会。'
+      line_hint: 35
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 页面置换
+  - 异常现象
+links:
+- anchor_text: belady-anomaly
+  occurrence: 0
+  targets:
+  - belady-anomaly
+  edge_type: reference
+  instances:
+  - line: 19
+    wrapped: true
+  source_id: stack-replacement-algorithm
+- anchor_text: local-global-allocation-policy
+  occurrence: 0
+  targets:
+  - local-global-allocation-policy
+  edge_type: reference
+  instances:
+  - line: 23
+    wrapped: true
+  - line: 25
+    wrapped: true
+  source_id: stack-replacement-algorithm
+- anchor_text: stack-replacement-algorithm
+  occurrence: 0
+  targets:
+  - stack-replacement-algorithm
+  edge_type: reference
+  instances:
+  - line: 33
+    wrapped: true
+  source_id: belady-anomaly
+- anchor_text: 从数学上求最佳页面大小
+  occurrence: 0
+  targets:
+  - page-size-tradeoff
+  edge_type: reference
+  target_edges:
+    page-size-tradeoff:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 38
+    wrapped: true
+  excluded: []
+  pool:
+  - page-size-tradeoff

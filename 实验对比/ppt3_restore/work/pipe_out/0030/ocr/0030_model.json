@@ -1,0 +1,139 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9429,
+                "bbox": [
+                    206,
+                    21,
+                    795,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9241,
+                "bbox": [
+                    91,
+                    111,
+                    364,
+                    148
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9481,
+                "bbox": [
+                    136,
+                    203,
+                    810,
+                    242
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9497,
+                "bbox": [
+                    137,
+                    272,
+                    850,
+                    311
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9472,
+                "bbox": [
+                    137,
+                    337,
+                    856,
+                    376
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4766,
+                "bbox": [
+                    792,
+                    340,
+                    852,
+                    375
+                ],
+                "index": 6,
+                "latex": "y _ { \\mathrm { z s } } ( t )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    208,
+                    22,
+                    793,
+                    60
+                ],
+                "score": 0.977,
+                "text": "2. 基于零输入响应与零状态响应的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    91,
+                    110,
+                    363,
+                    147
+                ],
+                "score": 1.0,
+                "text": "零状态响应分析方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    136,
+                    204,
+                    809,
+                    241
+                ],
+                "score": 0.99,
+                "text": "(1) 输入信号x(t)表示为单位冲激信号δ(t)的线性组合"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    137,
+                    271,
+                    849,
+                    311
+                ],
+                "score": 0.997,
+                "text": "(2) 分析δ(t)作用于LTI系统的零状态响应—冲激响应h(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    138,
+                    338,
+                    791,
+                    375
+                ],
+                "score": 0.977,
+                "text": "(3) 利用LTI系统的特性，即可得系统的零状态响应"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

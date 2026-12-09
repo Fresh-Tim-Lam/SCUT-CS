@@ -1,0 +1,400 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.4909,
+                    "bbox": [
+                        37,
+                        34,
+                        179,
+                        131
+                    ],
+                    "index": 1,
+                    "type": "index",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                34,
+                                124,
+                                47
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        34,
+                                        124,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "信号的时域分析",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                55,
+                                54,
+                                134,
+                                63
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        54,
+                                        134,
+                                        63
+                                    ],
+                                    "type": "text",
+                                    "content": "✓连续时间基本信号",
+                                    "score": 0.973
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                40,
+                                71,
+                                124,
+                                82
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        40,
+                                        73,
+                                        48,
+                                        79
+                                    ],
+                                    "type": "text",
+                                    "content": "A",
+                                    "score": 0.81
+                                },
+                                {
+                                    "bbox": [
+                                        49,
+                                        71,
+                                        124,
+                                        82
+                                    ],
+                                    "type": "text",
+                                    "content": "系统的时域分析",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                55,
+                                88,
+                                169,
+                                97
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        88,
+                                        169,
+                                        97
+                                    ],
+                                    "type": "text",
+                                    "content": "✓线性非时变系统的时域描述",
+                                    "score": 0.975
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                55,
+                                104,
+                                174,
+                                113
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        104,
+                                        174,
+                                        113
+                                    ],
+                                    "type": "text",
+                                    "content": "✓连续LTI系统响应的时域分析",
+                                    "score": 0.973
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                55,
+                                120,
+                                178,
+                                129
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        120,
+                                        178,
+                                        129
+                                    ],
+                                    "type": "text",
+                                    "content": "✓冲激响应表示的连续系统特性",
+                                    "score": 0.975
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9165,
+                    "bbox": [
+                        28,
+                        8,
+                        52,
+                        21
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                26,
+                                6,
+                                54,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        6,
+                                        54,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "目录",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.4909,
+                    "bbox": [
+                        37,
+                        34,
+                        179,
+                        131
+                    ],
+                    "index": 1,
+                    "type": "index",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                34,
+                                124,
+                                47
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        34,
+                                        124,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "信号的时域分析",
+                                    "score": 1.0
+                                }
+                            ],
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                55,
+                                54,
+                                134,
+                                63
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        54,
+                                        134,
+                                        63
+                                    ],
+                                    "type": "text",
+                                    "content": "✓连续时间基本信号",
+                                    "score": 0.973
+                                }
+                            ],
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                40,
+                                71,
+                                124,
+                                82
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        40,
+                                        73,
+                                        48,
+                                        79
+                                    ],
+                                    "type": "text",
+                                    "content": "A",
+                                    "score": 0.81
+                                },
+                                {
+                                    "bbox": [
+                                        49,
+                                        71,
+                                        124,
+                                        82
+                                    ],
+                                    "type": "text",
+                                    "content": "系统的时域分析",
+                                    "score": 1.0
+                                }
+                            ],
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                55,
+                                88,
+                                169,
+                                97
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        88,
+                                        169,
+                                        97
+                                    ],
+                                    "type": "text",
+                                    "content": "✓线性非时变系统的时域描述",
+                                    "score": 0.975
+                                }
+                            ],
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                55,
+                                104,
+                                174,
+                                113
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        104,
+                                        174,
+                                        113
+                                    ],
+                                    "type": "text",
+                                    "content": "✓连续LTI系统响应的时域分析",
+                                    "score": 0.973
+                                }
+                            ],
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                55,
+                                120,
+                                178,
+                                129
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        120,
+                                        178,
+                                        129
+                                    ],
+                                    "type": "text",
+                                    "content": "✓冲激响应表示的连续系统特性",
+                                    "score": 0.975
+                                }
+                            ],
+                            "is_list_start_line": true
+                        }
+                    ],
+                    "bbox_fs": [
+                        39,
+                        34,
+                        178,
+                        129
+                    ]
+                },
+                {
+                    "score": 0.9165,
+                    "bbox": [
+                        28,
+                        8,
+                        52,
+                        21
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                26,
+                                6,
+                                54,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        6,
+                                        54,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "目录",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

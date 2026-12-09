@@ -1,0 +1,102 @@
+[
+    {
+        "type": "image",
+        "img_path": "images/6e0fb3591d5e3acb02d7b4bc9267d0df1d425ff0126dfb6630f8c5d7bd9a63b7.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            249,
+            576,
+            872,
+            881
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【例】计算 $y ( t ) = x ( t ) ^ { * } h ( t )$ 。",
+        "bbox": [
+            182,
+            33,
+            537,
+            118
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a7a5ac822edb2c93610915444e061a958bfbb29549c5e5878f5949197435254c.jpg",
+        "text": "$$\ny ( t ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\tau ) \\mathrm { d } \\tau\n$$",
+        "text_format": "latex",
+        "bbox": [
+            623,
+            22,
+            908,
+            129
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "解：",
+        "bbox": [
+            108,
+            209,
+            157,
+            288
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/ca768d2078479774fb61d272994d9ad792e6819a553810a8821035524d989be0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            174,
+            203,
+            346,
+            463
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/65169a3a856efeed4b070b307fece659a5b9ff5f516e77c4f2db199dbceecb7a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            368,
+            209,
+            531,
+            468
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/bc1684e8141910a92e9ed19635e98632336ff1b2060055ce83739a29f476bc72.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            551,
+            220,
+            714,
+            474
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/68c5d3040b05136c2f16155f0783de75cadb99f0bcca6136b5e0e8ce65c73506.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            736,
+            225,
+            900,
+            474
+        ],
+        "page_idx": 0
+    }
+]

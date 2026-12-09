@@ -1,0 +1,318 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        74,
+                        8,
+                        285,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                8,
+                                285,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        8,
+                                        285,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        35,
+                        42,
+                        305,
+                        70
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                42,
+                                305,
+                                70
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        42,
+                                        305,
+                                        70
+                                    ],
+                                    "type": "text",
+                                    "content": "根据LTI系统的线性特性，将系统响应看作是由系统的初始状态与输入信号分别作用于系统而产生的响应之叠加。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        57,
+                        91,
+                        301,
+                        125
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                57,
+                                91,
+                                301,
+                                125
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        91,
+                                        301,
+                                        125
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                57,
+                                                91,
+                                                301,
+                                                125
+                                            ],
+                                            "type": "image",
+                                            "content": "```mermaid\ngraph LR\n  A[\"&quot;初始状态: y(0-)\"] --> B[\"输入信号: x(t)\"]\n  B --> C[\"连续LTI系统\"]\n  C --> D[\"零输入响应: y_i(t)\"]\n  D --> E[\"零状态响应: y_zs(t)\"]\n```",
+                                            "image_path": "42a10490411914152f07bbbb126b0f4a3ed4ac02bffd84ecd0af1e6dd0333760.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        59,
+                        144,
+                        294,
+                        157
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                144,
+                                294,
+                                157
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        144,
+                                        294,
+                                        157
+                                    ],
+                                    "type": "text",
+                                    "content": "完全响应 \\( y(t) = \\) 零输入响应 \\( y_{\\mathrm{zi}}(t) + \\) 零状态响应 \\( y_{\\mathrm{zs}}"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        74,
+                        8,
+                        285,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                8,
+                                285,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        8,
+                                        285,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        35,
+                        42,
+                        305,
+                        70
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                42,
+                                305,
+                                70
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        42,
+                                        305,
+                                        70
+                                    ],
+                                    "type": "text",
+                                    "content": "根据LTI系统的线性特性，将系统响应看作是由系统的初始状态与输入信号分别作用于系统而产生的响应之叠加。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        57,
+                        91,
+                        301,
+                        125
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                57,
+                                91,
+                                301,
+                                125
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        91,
+                                        301,
+                                        125
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                57,
+                                                91,
+                                                301,
+                                                125
+                                            ],
+                                            "type": "image",
+                                            "content": "```mermaid\ngraph LR\n  A[\"&quot;初始状态: y(0-)\"] --> B[\"输入信号: x(t)\"]\n  B --> C[\"连续LTI系统\"]\n  C --> D[\"零输入响应: y_i(t)\"]\n  D --> E[\"零状态响应: y_zs(t)\"]\n```",
+                                            "image_path": "42a10490411914152f07bbbb126b0f4a3ed4ac02bffd84ecd0af1e6dd0333760.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 2
+                        }
+                    ],
+                    "index": 2,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        59,
+                        144,
+                        294,
+                        157
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                144,
+                                294,
+                                157
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        144,
+                                        294,
+                                        157
+                                    ],
+                                    "type": "text",
+                                    "content": "完全响应 \\( y(t) = \\) 零输入响应 \\( y_{\\mathrm{zi}}(t) + \\) 零状态响应 \\( y_{\\mathrm{zs}}"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

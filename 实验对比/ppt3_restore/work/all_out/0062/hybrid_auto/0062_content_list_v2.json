@@ -1,0 +1,151 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "信号卷积积分的性质"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                343,
+                45,
+                653,
+                118
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "※ 等效特性: \\( x_{1}(t)*x_{2}(t)=x_{1}^{(-1)}\\(\\times\\)等效特性:"
+                    }
+                ]
+            },
+            "bbox": [
+                96,
+                175,
+                864,
+                310
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "※ 微分特性:"
+                    }
+                ]
+            },
+            "bbox": [
+                96,
+                338,
+                260,
+                401
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若 \\(x(t)*h'(t) = y'(t)\\) ，则 \\(x^{\\prime}(t)*h(t)则"
+                    }
+                ]
+            },
+            "bbox": [
+                204,
+                435,
+                869,
+                531
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x (t) * \\delta (t) = x (t) \\longrightarrow x (t) * \\delta^ \\prime",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/b0daf90775e5184ca3aeaffe97c81f629a18595bce1364d3e6292e50c3bfad8f.jpg"
+                }
+            },
+            "bbox": [
+                296,
+                536,
+                795,
+                604
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "※ 积分特性:"
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                644,
+                268,
+                706
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x(t)*h(t) = y(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，则  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x^{(-1)}(t)*h(t) = y(t) = 1"
+                    }
+                ]
+            },
+            "bbox": [
+                155,
+                711,
+                891,
+                830
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x (t) * \\delta (t) = x (t) \\quad \\longrightarrow x (t) * \\mathrm{u} \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (\\tau) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow \\tau (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/d4a604f235fa48fce91a99364bac934311ce125b598de32a8df908286d086b8d.jpg"
+                }
+            },
+            "bbox": [
+                199,
+                836,
+                869,
+                943
+            ]
+        }
+    ]
+]

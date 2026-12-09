@@ -1,0 +1,120 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】计算 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x ( t ) ^ { \\ast } h ( t ) , x \\Big ( t ) = { \\mathrm e } ^ { - t } { \\mathrm u } ( t ) , \\Big ( \\underbrace { h ( t ) = \\mathrm u ( t ) } _ { \\displaystyle \\sqrt { \\mathrm { ~ e ~ n ~ e ~ } } }"
+                    }
+                ]
+            },
+            "bbox": [
+                191,
+                16,
+                850,
+                152
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解：由卷积定义"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                197,
+                357,
+                271
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array} { r l } { x ( t ) * h ( \\underline { { t } } ) = \\displaystyle \\int _ { - \\infty } ^ { \\infty } } & { { } x ( \\tau ) \\cdot \\underbrace { h ( t - \\tau ) } _ { = \\underline { { \\tau } } } \\mathrm { d } \\tau } \\\\ { = \\displaystyle \\int _ { - \\infty } ^ { \\infty } } & { { } \\mathrm { e } ^ { - \\tau } \\mathbf { u } ( \\tau ) \\cdot \\mathbf { u } ( t - \\tau ) \\mathrm { d } \\tau } \\end{array} \\qquad \\Longrightarrow { }",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/8160ced56776f217d4545e7ef008b58eb056c74e22f41070d06a88a488f75d60.jpg"
+                }
+            },
+            "bbox": [
+                204,
+                282,
+                642,
+                514
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm { u } ( \\tau ) \\mathrm { u } ( t - \\tau )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "得到"
+                    }
+                ]
+            },
+            "bbox": [
+                216,
+                519,
+                465,
+                587
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "= \\left\\{ \\begin{array} { l l } { \\displaystyle \\int _ { 0 } ^ { t } \\ e ^ { - \\tau } \\mathrm { d } \\tau = \\underbrace { 1 - \\mathrm { e } ^ { - \\tau } , } _ { \\displaystyle t < 0 } , } \\end{array} \\right.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/c1faa0594dafa633c550af447bac5baab887c20be3a61d4e33790a91b0b5b5ec.jpg"
+                }
+            },
+            "bbox": [
+                346,
+                598,
+                695,
+                796
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由此可得 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x ( t ) ^ { * } h ( t ) = ( 1 - \\mathrm { e } ^ { - t } ) \\mathsf { u } ( t )"
+                    }
+                ]
+            },
+            "bbox": [
+                213,
+                824,
+                662,
+                898
+            ]
+        }
+    ]
+]

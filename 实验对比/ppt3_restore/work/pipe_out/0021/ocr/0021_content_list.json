@@ -1,0 +1,71 @@
+[
+    {
+        "type": "text",
+        "text": "1. 基于求解线性常系数微分方程的方法",
+        "text_level": 2,
+        "bbox": [
+            202,
+            39,
+            797,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "[例]已知描述某连续LTI系统的微分方程为",
+        "bbox": [
+            91,
+            192,
+            637,
+            265
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/146b54639ef750c793378f515f78da5c86855fc25cfa4989331cec9118720477.jpg",
+        "text": "$$\ny \" ( t ) + 6 y \" ( t ) + 8 y ( t ) = x ( t ) , t > 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            193,
+            276,
+            614,
+            344
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "初始条件 ${ } \\cdot y ( 0 ^ { + } ) { = } 1 , y ^ { \\prime } ( 0 ^ { + } ) { = } 2 .$ 输入信号 $\\mathtt { \\Delta } x ( t ) { \\mathrm { = } } \\mathrm e ^ { - 1 } \\mathrm { \\ u { u } } ( t )$ ，求全解y(t)。",
+        "bbox": [
+            144,
+            361,
+            914,
+            440
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "解:（1）确定齐次方程 $y ^ { * } ( t ) + 6 y ^ { * } ( t ) + 8 y ( t ) = 0$ 的齐次解 $y _ { \\mathrm { h } } ( t )$ 的形式特征方程为 $s ^ { 2 } + 6 s + 8 = 0$ 特征根为 $s _ { 1 } = - 2 , s _ { 2 } = - 4$ 齐次解 $y _ { \\mathrm { h } } ( t )$ $y _ { \\mathrm { h } } ( t ) = A  { \\mathrm { e } } ^ { - 2 t } + B  { \\mathrm { e } } ^ { - 4 t }$ t>04",
+        "bbox": [
+            99,
+            474,
+            897,
+            943
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "②②②⑥②",
+        "bbox": [
+            63,
+            943,
+            218,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

@@ -1,0 +1,292 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        108,
+                        8,
+                        251,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                8,
+                                251,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        8,
+                                        251,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 连续LTI系统的时域描述"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        72,
+                        38,
+                        281,
+                        66
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                38,
+                                281,
+                                66
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        38,
+                                        281,
+                                        66
+                                    ],
+                                    "type": "text",
+                                    "content": "描述不同连续时间系统的数学模型是相似的，其输入-输出关系都可利用微分方程进行描述。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        96,
+                        81,
+                        255,
+                        109
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                96,
+                                81,
+                                255,
+                                109
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        96,
+                                        81,
+                                        255,
+                                        109
+                                    ],
+                                    "type": "text",
+                                    "content": "连续时间LTI系统的输入-输出关系可由线性常系数微分方程进行描述"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        60,
+                        121,
+                        297,
+                        154
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                60,
+                                121,
+                                297,
+                                154
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        121,
+                                        297,
+                                        154
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array}{l} y ^ {(n)} (t) + a _ {n - 1} y ^ {(n - 1)} (t) + \\dots + a _ {1} y ^ \\prime \\\\ = b _ {m} x ^ {(m)} (t) + b _ {m - 1} x ^ {(m - 1)} (t) + \\dots + b _ {m} (t) + b _ {0} x (t) \\\\ \\end{array}",
+                                    "image_path": "d847ce26ecd235c4a54d27eb8dc2ed011d4eadebce5905e51ca7c344d1f87675.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        108,
+                        8,
+                        251,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                8,
+                                251,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        8,
+                                        251,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 连续LTI系统的时域描述"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        72,
+                        38,
+                        281,
+                        66
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                38,
+                                281,
+                                66
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        38,
+                                        281,
+                                        66
+                                    ],
+                                    "type": "text",
+                                    "content": "描述不同连续时间系统的数学模型是相似的，其输入-输出关系都可利用微分方程进行描述。"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        96,
+                        81,
+                        255,
+                        109
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                96,
+                                81,
+                                255,
+                                109
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        96,
+                                        81,
+                                        255,
+                                        109
+                                    ],
+                                    "type": "text",
+                                    "content": "连续时间LTI系统的输入-输出关系可由线性常系数微分方程进行描述"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        60,
+                        121,
+                        297,
+                        154
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                60,
+                                121,
+                                297,
+                                154
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        121,
+                                        297,
+                                        154
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array}{l} y ^ {(n)} (t) + a _ {n - 1} y ^ {(n - 1)} (t) + \\dots + a _ {1} y ^ \\prime \\\\ = b _ {m} x ^ {(m)} (t) + b _ {m - 1} x ^ {(m - 1)} (t) + \\dots + b _ {m} (t) + b _ {0} x (t) \\\\ \\end{array}",
+                                    "image_path": "d847ce26ecd235c4a54d27eb8dc2ed011d4eadebce5905e51ca7c344d1f87675.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

@@ -1,0 +1,867 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9507,
+                    "bbox": [
+                        73,
+                        7,
+                        288,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                288,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        288,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 基于求解线性常系数微分方程的方法",
+                                    "score": 0.989
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.8036,
+                    "bbox": [
+                        33,
+                        34,
+                        230,
+                        47
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                34,
+                                229,
+                                47
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        34,
+                                        229,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "[例]已知描述某连续LTI系统的微分方程为",
+                                    "score": 0.99
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7096,
+                    "bbox": [
+                        70,
+                        49,
+                        222,
+                        61
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                70,
+                                49,
+                                222,
+                                61
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        49,
+                                        222,
+                                        61
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y \" ( t ) + 6 y \" ( t ) + 8 y ( t ) = x ( t ) , t > 0",
+                                    "image_path": "146b54639ef750c793378f515f78da5c86855fc25cfa4989331cec9118720477.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7817,
+                    "bbox": [
+                        52,
+                        64,
+                        330,
+                        78
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                63,
+                                330,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        63,
+                                        94,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "初始条件",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        95,
+                                        65,
+                                        171,
+                                        77
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "{ } \\cdot y ( 0 ^ { + } ) { = } 1 , y ^ { \\prime } ( 0 ^ { + } ) { = } 2 .",
+                                    "score": 0.8546
+                                },
+                                {
+                                    "bbox": [
+                                        171,
+                                        63,
+                                        216,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "输入信号",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        217,
+                                        65,
+                                        267,
+                                        77
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\mathtt { \\Delta } x ( t ) { \\mathrm { = } } \\mathrm e ^ { - 1 } \\mathrm { \\ u { u } } ( t )",
+                                    "score": 0.9459
+                                },
+                                {
+                                    "bbox": [
+                                        267,
+                                        64,
+                                        330,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "，求全解y(t)。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.726,
+                    "bbox": [
+                        36,
+                        84,
+                        324,
+                        167
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                84,
+                                323,
+                                98
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        84,
+                                        146,
+                                        97
+                                    ],
+                                    "type": "text",
+                                    "content": "解:（1）确定齐次方程",
+                                    "score": 0.943
+                                },
+                                {
+                                    "bbox": [
+                                        146,
+                                        85,
+                                        231,
+                                        97
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ^ { * } ( t ) + 6 y ^ { * } ( t ) + 8 y ( t ) = 0",
+                                    "score": 0.8552
+                                },
+                                {
+                                    "bbox": [
+                                        231,
+                                        84,
+                                        272,
+                                        97
+                                    ],
+                                    "type": "text",
+                                    "content": "的齐次解",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        272,
+                                        86,
+                                        290,
+                                        98
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { h } } ( t )",
+                                    "score": 0.8904
+                                },
+                                {
+                                    "bbox": [
+                                        290,
+                                        84,
+                                        323,
+                                        97
+                                    ],
+                                    "type": "text",
+                                    "content": "的形式",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                77,
+                                105,
+                                237,
+                                119
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        106,
+                                        131,
+                                        119
+                                    ],
+                                    "type": "text",
+                                    "content": "特征方程为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        167,
+                                        105,
+                                        237,
+                                        118
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s ^ { 2 } + 6 s + 8 = 0",
+                                    "score": 0.7451
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                77,
+                                125,
+                                246,
+                                139
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        126,
+                                        122,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": "特征根为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        167,
+                                        125,
+                                        246,
+                                        139
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s _ { 1 } = - 2 , s _ { 2 } = - 4",
+                                    "score": 0.6723
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                76,
+                                143,
+                                295,
+                                161
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        146,
+                                        109,
+                                        161
+                                    ],
+                                    "type": "text",
+                                    "content": "齐次解",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        109,
+                                        147,
+                                        128,
+                                        160
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { h } } ( t )",
+                                    "score": 0.8826
+                                },
+                                {
+                                    "bbox": [
+                                        165,
+                                        143,
+                                        261,
+                                        160
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { h } } ( t ) = A  { \\mathrm { e } } ^ { - 2 t } + B  { \\mathrm { e } } ^ { - 4 t }",
+                                    "score": 0.7348
+                                },
+                                {
+                                    "bbox": [
+                                        276,
+                                        146,
+                                        295,
+                                        159
+                                    ],
+                                    "type": "text",
+                                    "content": "t>0",
+                                    "score": 0.995
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                233,
+                                160,
+                                238,
+                                166
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        233,
+                                        160,
+                                        238,
+                                        166
+                                    ],
+                                    "type": "text",
+                                    "content": "4",
+                                    "score": 0.823
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.7421,
+                    "bbox": [
+                        23,
+                        167,
+                        79,
+                        177
+                    ],
+                    "index": 6,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                167,
+                                79,
+                                177
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        167,
+                                        79,
+                                        177
+                                    ],
+                                    "type": "text",
+                                    "content": "②②②⑥②",
+                                    "score": 0.61
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9507,
+                    "bbox": [
+                        73,
+                        7,
+                        288,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                288,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        288,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 基于求解线性常系数微分方程的方法",
+                                    "score": 0.989
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.8036,
+                    "bbox": [
+                        33,
+                        34,
+                        230,
+                        47
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                34,
+                                34,
+                                229,
+                                47
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        34,
+                                        229,
+                                        47
+                                    ],
+                                    "type": "text",
+                                    "content": "[例]已知描述某连续LTI系统的微分方程为",
+                                    "score": 0.99
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        34,
+                        34,
+                        229,
+                        47
+                    ]
+                },
+                {
+                    "score": 0.7096,
+                    "bbox": [
+                        70,
+                        49,
+                        222,
+                        61
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                70,
+                                49,
+                                222,
+                                61
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        49,
+                                        222,
+                                        61
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y \" ( t ) + 6 y \" ( t ) + 8 y ( t ) = x ( t ) , t > 0",
+                                    "image_path": "146b54639ef750c793378f515f78da5c86855fc25cfa4989331cec9118720477.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7817,
+                    "bbox": [
+                        52,
+                        64,
+                        330,
+                        78
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                63,
+                                330,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        63,
+                                        94,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "初始条件",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        95,
+                                        65,
+                                        171,
+                                        77
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "{ } \\cdot y ( 0 ^ { + } ) { = } 1 , y ^ { \\prime } ( 0 ^ { + } ) { = } 2 .",
+                                    "score": 0.8546
+                                },
+                                {
+                                    "bbox": [
+                                        171,
+                                        63,
+                                        216,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "输入信号",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        217,
+                                        65,
+                                        267,
+                                        77
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\mathtt { \\Delta } x ( t ) { \\mathrm { = } } \\mathrm e ^ { - 1 } \\mathrm { \\ u { u } } ( t )",
+                                    "score": 0.9459
+                                },
+                                {
+                                    "bbox": [
+                                        267,
+                                        64,
+                                        330,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "，求全解y(t)。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        51,
+                        63,
+                        330,
+                        78
+                    ]
+                },
+                {
+                    "score": 0.726,
+                    "bbox": [
+                        36,
+                        84,
+                        324,
+                        167
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                84,
+                                323,
+                                98
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        84,
+                                        146,
+                                        97
+                                    ],
+                                    "type": "text",
+                                    "content": "解:（1）确定齐次方程",
+                                    "score": 0.943
+                                },
+                                {
+                                    "bbox": [
+                                        146,
+                                        85,
+                                        231,
+                                        97
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ^ { * } ( t ) + 6 y ^ { * } ( t ) + 8 y ( t ) = 0",
+                                    "score": 0.8552
+                                },
+                                {
+                                    "bbox": [
+                                        231,
+                                        84,
+                                        272,
+                                        97
+                                    ],
+                                    "type": "text",
+                                    "content": "的齐次解",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        272,
+                                        86,
+                                        290,
+                                        98
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { h } } ( t )",
+                                    "score": 0.8904
+                                },
+                                {
+                                    "bbox": [
+                                        290,
+                                        84,
+                                        323,
+                                        97
+                                    ],
+                                    "type": "text",
+                                    "content": "的形式",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                77,
+                                105,
+                                237,
+                                119
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        106,
+                                        131,
+                                        119
+                                    ],
+                                    "type": "text",
+                                    "content": "特征方程为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        167,
+                                        105,
+                                        237,
+                                        118
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s ^ { 2 } + 6 s + 8 = 0",
+                                    "score": 0.7451
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                77,
+                                125,
+                                246,
+                                139
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        126,
+                                        122,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": "特征根为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        167,
+                                        125,
+                                        246,
+                                        139
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s _ { 1 } = - 2 , s _ { 2 } = - 4",
+                                    "score": 0.6723
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                76,
+                                143,
+                                295,
+                                161
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        76,
+                                        146,
+                                        109,
+                                        161
+                                    ],
+                                    "type": "text",
+                                    "content": "齐次解",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        109,
+                                        147,
+                                        128,
+                                        160
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { h } } ( t )",
+                                    "score": 0.8826
+                                },
+                                {
+                                    "bbox": [
+                                        165,
+                                        143,
+                                        261,
+                                        160
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { h } } ( t ) = A  { \\mathrm { e } } ^ { - 2 t } + B  { \\mathrm { e } } ^ { - 4 t }",
+                                    "score": 0.7348
+                                },
+                                {
+                                    "bbox": [
+                                        276,
+                                        146,
+                                        295,
+                                        159
+                                    ],
+                                    "type": "text",
+                                    "content": "t>0",
+                                    "score": 0.995
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                233,
+                                160,
+                                238,
+                                166
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        233,
+                                        160,
+                                        238,
+                                        166
+                                    ],
+                                    "type": "text",
+                                    "content": "4",
+                                    "score": 0.823
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        37,
+                        84,
+                        323,
+                        166
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

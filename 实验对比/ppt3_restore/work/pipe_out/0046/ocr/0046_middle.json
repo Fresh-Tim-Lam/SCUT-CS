@@ -1,0 +1,638 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "type": "code",
+                    "bbox": [
+                        33,
+                        45,
+                        261,
+                        177
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.4653,
+                            "bbox": [
+                                33,
+                                45,
+                                261,
+                                177
+                            ],
+                            "index": 1,
+                            "type": "code_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        44,
+                                        166,
+                                        60
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                33,
+                                                44,
+                                                54,
+                                                60
+                                            ],
+                                            "type": "text",
+                                            "content": "解:",
+                                            "score": 0.896
+                                        },
+                                        {
+                                            "bbox": [
+                                                64,
+                                                47,
+                                                166,
+                                                60
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota )",
+                                            "score": 0.6228
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        62,
+                                        61,
+                                        237,
+                                        79
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                62,
+                                                64,
+                                                94,
+                                                78
+                                            ],
+                                            "type": "text",
+                                            "content": "特征根",
+                                            "score": 1.0
+                                        },
+                                        {
+                                            "bbox": [
+                                                95,
+                                                61,
+                                                127,
+                                                79
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "s = \\widehat { - 3 }",
+                                            "score": 0.4979
+                                        },
+                                        {
+                                            "bbox": [
+                                                171,
+                                                63,
+                                                237,
+                                                78
+                                            ],
+                                            "type": "text",
+                                            "content": "(h(t) = Ae−3 tu(t)",
+                                            "score": 0.876
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        63,
+                                        79,
+                                        231,
+                                        93
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                63,
+                                                79,
+                                                128,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": "代入微分方程",
+                                            "score": 1.0
+                                        },
+                                        {
+                                            "bbox": [
+                                                128,
+                                                81,
+                                                231,
+                                                93
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota )",
+                                            "score": 0.6588
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        68,
+                                        98,
+                                        236,
+                                        112
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                68,
+                                                98,
+                                                236,
+                                                112
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "\\begin{array} { r } { [ A \\textrm { e } ^ { - 3 \\iota } \\mathsf { u } \\left( t \\right) ] ^ { \\prime } + 3 A \\textrm { e } ^ { - 3 \\iota } \\mathsf { u } \\left( t \\right) = 2 \\delta \\left( t \\right) } \\end{array}",
+                                            "score": 0.5272
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        115,
+                                        258,
+                                        130
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                75,
+                                                115,
+                                                258,
+                                                130
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "- 3 A \\mathrm { e } ^ { - 3 t } \\mathrm { u } \\left( t \\right) + 4 \\delta \\left( t \\right) + 3 A \\mathrm { e } ^ { - 3 t } \\mathrm { u } \\left( t \\right) = 2 \\delta \\left( t \\right)",
+                                            "score": 0.5024
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        129,
+                                        136,
+                                        244,
+                                        149
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                129,
+                                                136,
+                                                244,
+                                                149
+                                            ],
+                                            "type": "text",
+                                            "content": "A δ(t) = 2 δ(t) A=2",
+                                            "score": 0.945
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        131,
+                                        153,
+                                        197,
+                                        167
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                131,
+                                                153,
+                                                197,
+                                                167
+                                            ],
+                                            "type": "text",
+                                            "content": "h(t)=2e−3tu(t)",
+                                            "score": 0.962
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "score": 0.4653,
+                    "sub_type": "algorithm"
+                },
+                {
+                    "score": 0.8705,
+                    "bbox": [
+                        61,
+                        6,
+                        246,
+                        19
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                5,
+                                245,
+                                18
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        5,
+                                        245,
+                                        18
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】描述某连续LTI系统的微分方程为",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7408,
+                    "bbox": [
+                        68,
+                        22,
+                        293,
+                        38
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                69,
+                                21,
+                                293,
+                                38
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        22,
+                                        189,
+                                        37
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\boxed { y ^ { * } ( t ) + 3 y ( t ) = 2 x ( t ) , t > 0 }",
+                                    "score": 0.8797
+                                },
+                                {
+                                    "bbox": [
+                                        189,
+                                        21,
+                                        293,
+                                        38
+                                    ],
+                                    "type": "text",
+                                    "content": "试求系统的冲激响应。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "type": "code",
+                    "bbox": [
+                        33,
+                        45,
+                        261,
+                        177
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.4653,
+                            "bbox": [
+                                33,
+                                45,
+                                261,
+                                177
+                            ],
+                            "index": 1,
+                            "type": "code_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        44,
+                                        166,
+                                        60
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                33,
+                                                44,
+                                                54,
+                                                60
+                                            ],
+                                            "type": "text",
+                                            "content": "解:",
+                                            "score": 0.896
+                                        },
+                                        {
+                                            "bbox": [
+                                                64,
+                                                47,
+                                                166,
+                                                60
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota )",
+                                            "score": 0.6228
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        62,
+                                        61,
+                                        237,
+                                        79
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                62,
+                                                64,
+                                                94,
+                                                78
+                                            ],
+                                            "type": "text",
+                                            "content": "特征根",
+                                            "score": 1.0
+                                        },
+                                        {
+                                            "bbox": [
+                                                95,
+                                                61,
+                                                127,
+                                                79
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "s = \\widehat { - 3 }",
+                                            "score": 0.4979
+                                        },
+                                        {
+                                            "bbox": [
+                                                171,
+                                                63,
+                                                237,
+                                                78
+                                            ],
+                                            "type": "text",
+                                            "content": "(h(t) = Ae−3 tu(t)",
+                                            "score": 0.876
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        63,
+                                        79,
+                                        231,
+                                        93
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                63,
+                                                79,
+                                                128,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": "代入微分方程",
+                                            "score": 1.0
+                                        },
+                                        {
+                                            "bbox": [
+                                                128,
+                                                81,
+                                                231,
+                                                93
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota )",
+                                            "score": 0.6588
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        68,
+                                        98,
+                                        236,
+                                        112
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                68,
+                                                98,
+                                                236,
+                                                112
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "\\begin{array} { r } { [ A \\textrm { e } ^ { - 3 \\iota } \\mathsf { u } \\left( t \\right) ] ^ { \\prime } + 3 A \\textrm { e } ^ { - 3 \\iota } \\mathsf { u } \\left( t \\right) = 2 \\delta \\left( t \\right) } \\end{array}",
+                                            "score": 0.5272
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        75,
+                                        115,
+                                        258,
+                                        130
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                75,
+                                                115,
+                                                258,
+                                                130
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "- 3 A \\mathrm { e } ^ { - 3 t } \\mathrm { u } \\left( t \\right) + 4 \\delta \\left( t \\right) + 3 A \\mathrm { e } ^ { - 3 t } \\mathrm { u } \\left( t \\right) = 2 \\delta \\left( t \\right)",
+                                            "score": 0.5024
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        129,
+                                        136,
+                                        244,
+                                        149
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                129,
+                                                136,
+                                                244,
+                                                149
+                                            ],
+                                            "type": "text",
+                                            "content": "A δ(t) = 2 δ(t) A=2",
+                                            "score": 0.945
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                },
+                                {
+                                    "bbox": [
+                                        131,
+                                        153,
+                                        197,
+                                        167
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                131,
+                                                153,
+                                                197,
+                                                167
+                                            ],
+                                            "type": "text",
+                                            "content": "h(t)=2e−3tu(t)",
+                                            "score": 0.962
+                                        }
+                                    ],
+                                    "is_list_start_line": true
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "score": 0.4653,
+                    "sub_type": "algorithm"
+                },
+                {
+                    "score": 0.8705,
+                    "bbox": [
+                        61,
+                        6,
+                        246,
+                        19
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                5,
+                                245,
+                                18
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        5,
+                                        245,
+                                        18
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】描述某连续LTI系统的微分方程为",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        61,
+                        5,
+                        245,
+                        18
+                    ]
+                },
+                {
+                    "score": 0.7408,
+                    "bbox": [
+                        68,
+                        22,
+                        293,
+                        38
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                69,
+                                21,
+                                293,
+                                38
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        22,
+                                        189,
+                                        37
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\boxed { y ^ { * } ( t ) + 3 y ( t ) = 2 x ( t ) , t > 0 }",
+                                    "score": 0.8797
+                                },
+                                {
+                                    "bbox": [
+                                        189,
+                                        21,
+                                        293,
+                                        38
+                                    ],
+                                    "type": "text",
+                                    "content": "试求系统的冲激响应。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        69,
+                        21,
+                        293,
+                        38
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

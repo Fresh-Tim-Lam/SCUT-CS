@@ -1,0 +1,262 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9274,
+                "bbox": [
+                    343,
+                    21,
+                    659,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8778,
+                "bbox": [
+                    92,
+                    86,
+                    869,
+                    156
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9,
+                "bbox": [
+                    286,
+                    87,
+                    867,
+                    155
+                ],
+                "index": 3,
+                "latex": "\\underbrace { x _ { 1 } ( t ) * x _ { 2 } ( t ) } _ { \\substack { \\longrightarrow } } = \\underbrace { x _ { 1 } ^ { ( \\star \\bigtriangledown ) } ( t ) } _ { \\substack { \\longrightarrow } } * \\underbrace { x _ { 2 } ^ { ( \\star ) } ( t ) } _ { \\substack { \\longrightarrow } } = \\widehat { x _ { 1 } ^ { ( \\star ) } ( t ) } * \\widehat { x _ { 2 } ^ { ( \\star ) } ( t ) }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8094,
+                "bbox": [
+                    96,
+                    165,
+                    266,
+                    202
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8961,
+                "bbox": [
+                    287,
+                    215,
+                    414,
+                    252
+                ],
+                "index": 5,
+                "latex": "* h ( t ) = y ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8835,
+                "bbox": [
+                    207,
+                    214,
+                    875,
+                    258
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9138,
+                "bbox": [
+                    480,
+                    215,
+                    873,
+                    258
+                ],
+                "index": 7,
+                "latex": "x ^ { \\prime } ( t ) \\ast h ( t ) = x ( t ) \\ast \\underline { { h ^ { \\prime } ( t ) } } = y ^ { \\prime } ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.5204,
+                "bbox": [
+                    296,
+                    261,
+                    803,
+                    323
+                ],
+                "index": 8,
+                "latex": "x ( t ) \\xrightarrow { * } \\delta ( t ) = x ( t ) \\implies \\underbracket { x ( t ) ^ { * } \\delta ^ { * } ( t ) = x ^ { * } ( t ) }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8176,
+                "bbox": [
+                    103,
+                    316,
+                    273,
+                    352
+                ],
+                "index": 9
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8308,
+                "bbox": [
+                    198,
+                    363,
+                    358,
+                    395
+                ],
+                "index": 10,
+                "latex": "( t ) ^ { * } h ( t ) = y ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9127,
+                "bbox": [
+                    152,
+                    353,
+                    897,
+                    410
+                ],
+                "index": 11
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9398,
+                "bbox": [
+                    413,
+                    353,
+                    895,
+                    410
+                ],
+                "index": 12,
+                "latex": "\\underline { { { x } } } ^ { ( - 1 ) } ( t ) * h ( t ) = x ( t ) * \\widetilde { h ^ { ( - 1 ) } } ( t ) = \\widehat { { y } } ^ { ( - 1 ) } ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.7203,
+                "bbox": [
+                    198,
+                    412,
+                    875,
+                    467
+                ],
+                "index": 13,
+                "latex": "x ( t ) ^ { * } \\textrm { \\& } ( t ) = x ( t ) \\implies x ( t ) ^ { * } \\textrm { u } ( t ) = \\int _ { \\infty } ^ { t } x ( \\tau ) \\textrm { d } \\tau = x ^ { ( - 1 ) } ( t )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    344,
+                    21,
+                    657,
+                    61
+                ],
+                "score": 1.0,
+                "text": "信号卷积积分的性质"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    94,
+                    99,
+                    263,
+                    140
+                ],
+                "score": 0.988,
+                "text": "等效特性："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    93,
+                    162,
+                    267,
+                    203
+                ],
+                "score": 0.956,
+                "text": "微分特性："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    205,
+                    212,
+                    286,
+                    260
+                ],
+                "score": 0.969,
+                "text": "若x(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    415,
+                    210,
+                    479,
+                    262
+                ],
+                "score": 1.0,
+                "text": "，则"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    100,
+                    313,
+                    274,
+                    353
+                ],
+                "score": 0.976,
+                "text": "积分特性："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    149,
+                    353,
+                    197,
+                    412
+                ],
+                "score": 0.988,
+                "text": "若x"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    359,
+                    354,
+                    412,
+                    410
+                ],
+                "score": 1.0,
+                "text": "，则"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

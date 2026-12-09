@@ -1,0 +1,215 @@
+schema_version: 1
+file: 教材/05_第5章.md
+knowledge_points:
+- id: datagram-network
+  name: 5.1.1 无连接的服务
+  range:
+    start:
+      snippet: '## 5.1.1 无连接的服务'
+      line_hint: 25
+    end:
+      snippet: 可见,无连接的数据分组传输有优点,也有缺点,但IP分组传输作为一个最的例子,“战胜”了曾经风光无限的公共交换电话网络(提供面向连接的语音通信显了无连接的服务的魅
+      line_hint: 131
+  tags:
+  - 网络层
+  - 分组交换
+  - 数据报网络
+  - 无连接服务
+  - 第5章
+- id: virtual-circuit-network
+  name: 5.1.2 面向连接的服务
+  range:
+    start:
+      snippet: '## 5.1.2 面向连接的服务'
+      line_hint: 133
+    end:
+      snippet: (6) 服务质量保证：可以容易地进行拥塞控制和服务质量保证。
+      line_hint: 182
+  tags:
+  - 网络层
+  - 分组交换
+  - 虚电路网络
+  - 面向连接服务
+  - 标签交换
+  - 第5章
+- id: vlsm
+  name: 可变长的子网掩码(VLSM)
+  range:
+    start:
+      snippet: '### 3. 可变长的子网掩码(VLSM)'
+      line_hint: 857
+    end:
+      snippet: VLSM 的好处。
+      line_hint: 933
+  tags:
+  - 网络层
+  - IP地址
+  - 子网划分
+  - VLSM
+- id: cidr
+  name: 无类域间路由(CIDR)
+  range:
+    start:
+      snippet: '## 5.2.6 无类域间路由(CIDR)'
+      line_hint: 1116
+    end:
+      snippet: 图 5-25 CIDR 报告：BGP 路由器中活跃的路由表条数随年增长
+      line_hint: 1321
+  tags:
+  - 网络层
+  - IP地址
+  - 无类编址
+  - 路由汇聚
+- id: longest-prefix-match
+  name: 最长地址前缀匹配
+  range:
+    start:
+      snippet: '### 3. 最长地址前缀匹配'
+      line_hint: 1323
+    end:
+      snippet: '[[\h:#fff176:#000000|最长前缀地址匹配算法]]让路由器在有多个目的网络地址匹配时,[[\h:#a5d6a7:#1b5e20|选择前缀长的那也'
+      line_hint: 1380
+  tags:
+  - 网络层
+  - 路由表
+  - 无类路由
+- id: routing-protocol-classification
+  name: 4. 路由选择协议的分类
+  range:
+    start:
+      snippet: '### 4. 路由选择协议的分类'
+      line_hint: 3364
+    end:
+      snippet: 'RPF 检查的工作思路是这样的: 广播分组到达路由器后, 路由器检查该分组到的接口是不是自己到广播源的转出接口, 如果是, 则表明通过了
+        RPF 检查, 该分组'
+      line_hint: 3391
+  tags:
+  - 网络层
+  - 路由选择协议
+  - 单播
+  - 组播
+  - 广播
+  - 任播
+  - 泛洪
+- id: distance-vector-routing
+  name: 5.5.2 距离矢量路由协议
+  range:
+    start:
+      snippet: '## 5.5.2 距离矢量路由协议'
+      line_hint: 3418
+    end:
+      snippet: 距离矢量路由协议因简单,在早期 IP 网络中广为使用,但因为计数到无穷、路由环、收敛慢等问题,且不适用大型网络;尽管规定了代价的最大数,且采用上述这些手段,一定
+      line_hint: 3712
+  tags:
+  - 网络层
+  - 路由选择协议
+  - 距离矢量
+  - RIP
+  - 第5章
+- id: link-state-routing
+  name: 5.5.3 链路状态路由协议
+  range:
+    start:
+      snippet: '## 5.5.3 链路状态路由协议'
+      line_hint: 3716
+    end:
+      snippet: 使用链路本地地址（fe80::/64）：除了虚连接，所有的路由器使用链路本地地址作为 OSPFv3 报文的源地址，且使用链路本地地址作为下一跳地址；但是虚连接
+      line_hint: 4074
+  tags:
+  - 网络层
+  - 路由选择协议
+  - 链路状态
+  - OSPF
+  - IS-IS
+  - 第5章
+- id: ospf-dr-election
+  name: 5. 选举 DR 和 BDR
+  range:
+    start:
+      snippet: '### 5. 选举 DR 和 BDR'
+      line_hint: 3906
+    end:
+      snippet: '[[\h:#a5d6a7:#1b5e20|继承性]]：当选了 DR 的路由器承担与所有其他路由器[[\h:#fff176:#000000|建立全毗邻关系]]的重'
+      line_hint: 3983
+  tags:
+  - 网络层
+  - 路由选择协议
+  - OSPF
+  - DR
+  - BDR
+  - 链路状态
+  - 第5章
+- id: leaky-bucket
+  name: 漏桶算法
+  range:
+    start:
+      snippet: '#### 1）漏桶算法'
+      line_hint: 5146
+    end:
+      snippet: 图5-106 漏桶算法的工作机制和效果
+      line_hint: 5157
+  tags:
+  - 服务质量
+  - 流量整形
+  - 区分服务
+  - 漏桶
+- id: token-bucket
+  name: 令牌桶算法
+  range:
+    start:
+      snippet: '#### 2）令牌桶算法'
+      line_hint: 5161
+    end:
+      snippet: 如果令牌桶较大,突发的量比较大,可能造成对网络的冲击;所以,有些整形器,在令牌桶后接一个漏桶,用来削平峰值,但是会付出时间代价,也就是说,需要花更多的时间推送分
+      line_hint: 5179
+  tags:
+  - 服务质量
+  - 流量整形
+  - 区分服务
+  - 令牌桶
+edges:
+- type: reference
+  source_id: datagram-network
+  targets:
+  - virtual-circuit-network
+  relevance: 0.7
+- type: reference
+  source_id: datagram-network
+  targets:
+  - routing-protocol-classification
+  relevance: 0.7
+- type: reference
+  source_id: routing-protocol-classification
+  targets:
+  - distance-vector-routing
+  relevance: 0.7
+- type: reference
+  source_id: routing-protocol-classification
+  targets:
+  - link-state-routing
+  relevance: 0.7
+- type: reference
+  source_id: vlsm
+  targets:
+  - cidr
+  relevance: 0.7
+- type: reference
+  source_id: cidr
+  targets:
+  - longest-prefix-match
+  relevance: 0.7
+- type: reference
+  source_id: link-state-routing
+  targets:
+  - ospf-dr-election
+  relevance: 0.7
+- type: reference
+  source_id: leaky-bucket
+  targets:
+  - token-bucket
+  relevance: 0.7
+- type: reference
+  source_id: token-bucket
+  targets:
+  - leaky-bucket
+  relevance: 0.7

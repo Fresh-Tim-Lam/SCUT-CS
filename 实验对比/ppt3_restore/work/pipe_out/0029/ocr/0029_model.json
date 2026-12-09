@@ -1,0 +1,230 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9668,
+                "bbox": [
+                    206,
+                    21,
+                    795,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9593,
+                "bbox": [
+                    91,
+                    101,
+                    245,
+                    135
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9816,
+                "bbox": [
+                    92,
+                    146,
+                    867,
+                    218
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9017,
+                "bbox": [
+                    387,
+                    184,
+                    444,
+                    216
+                ],
+                "index": 4,
+                "latex": "y _ { \\mathrm { z s } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9735,
+                "bbox": [
+                    99,
+                    299,
+                    348,
+                    389
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9617,
+                "bbox": [
+                    361,
+                    243,
+                    569,
+                    428
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.9365,
+                "bbox": [
+                    387,
+                    439,
+                    522,
+                    466
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9449,
+                "bbox": [
+                    612,
+                    256,
+                    842,
+                    428
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.9454,
+                "bbox": [
+                    640,
+                    437,
+                    796,
+                    465
+                ],
+                "index": 9
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    208,
+                    22,
+                    793,
+                    59
+                ],
+                "score": 0.974,
+                "text": "2. 基于零输入响应与零状态响应的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    90,
+                    99,
+                    245,
+                    136
+                ],
+                "score": 1.0,
+                "text": "零状态响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    152,
+                    145,
+                    865,
+                    181
+                ],
+                "score": 1.0,
+                "text": "初始状态为零，仅由系统的外部信号x(t)产生的响应称为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    95,
+                    182,
+                    386,
+                    215
+                ],
+                "score": 1.0,
+                "text": "系统的零状态响应，用"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    445,
+                    179,
+                    520,
+                    219
+                ],
+                "score": 1.0,
+                "text": "表示。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    104,
+                    300,
+                    338,
+                    327
+                ],
+                "score": 1.0,
+                "text": "电容的初始储能为零，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    104,
+                    331,
+                    344,
+                    355
+                ],
+                "score": 1.0,
+                "text": "仅由外部输入作用而产"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    102,
+                    358,
+                    215,
+                    389
+                ],
+                "score": 1.0,
+                "text": "生的输出。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    384,
+                    437,
+                    523,
+                    467
+                ],
+                "score": 0.855,
+                "text": "屯容充电系统"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    640,
+                    436,
+                    795,
+                    464
+                ],
+                "score": 0.967,
+                "text": "电容电压示总图"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

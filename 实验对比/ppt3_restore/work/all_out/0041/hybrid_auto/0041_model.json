@@ -1,0 +1,118 @@
+[
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.316,
+                0.046,
+                0.682,
+                0.126
+            ],
+            "angle": 0,
+            "content": "连续LTI系统的冲激响应"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.176,
+                0.221,
+                0.811,
+                0.4
+            ],
+            "angle": 0,
+            "content": "在系统初始状态为零的条件下，以冲激信号 \\( \\delta(t) \\) 激励系统所产生的输出响应，称为系统的冲激响应，以符号 \\( h(t) \\) 表示。",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.239,
+                0.496,
+                0.729,
+                0.731
+            ],
+            "angle": 0,
+            "content": "```mermaid\ngraph LR\n  A[\"δ(t)\"] --> B[\"连续LTI系统\"]\n  B --> C[\"h(t)\"]\n```",
+            "sub_type": "flowchart"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.197,
+                0.769,
+                0.747,
+                0.83
+            ],
+            "angle": 0,
+            "content": "系统的冲激响应 \\( h(t) \\) 反映了连续LTI系统的时域特性。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.198,
+                0.861,
+                0.797,
+                0.923
+            ],
+            "angle": 0,
+            "content": "其只与系统本身特性有关，而与系统的输入和输出无关。",
+            "merge_prev": false
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.315,
+                0.043,
+                0.68,
+                0.126
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.18,
+                0.227,
+                0.779,
+                0.282
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.182,
+                0.325,
+                0.805,
+                0.379
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.197,
+                0.771,
+                0.745,
+                0.826
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.199,
+                0.862,
+                0.795,
+                0.919
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

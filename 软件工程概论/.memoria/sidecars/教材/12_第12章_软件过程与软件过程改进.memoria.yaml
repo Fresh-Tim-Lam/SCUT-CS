@@ -1,0 +1,208 @@
+schema_version: 1
+file: 教材/12_第12章_软件过程与软件过程改进.md
+knowledge_points:
+- id: software-process-overview
+  name: 12.1 软件过程概述
+  range:
+    start:
+      snippet: '## 12.1 软件过程概述'
+      line_hint: 12
+    end:
+      snippet: 总之，应该以过程思维来重新认识软件业存在的问题，重视提高软件组织的过程成熟度，实施过程评估，找出已有过程的不足和缺陷，进而改进软件过程。把对软件产品本身的关注转移到对软件过程的关注上来，因为只有软件过程的问题解决好了，按其过程开发的软件产品才能符合要求。
+      line_hint: 73
+- id: software-lifecycle-process-standard
+  name: 12.2 软件生存期过程国际标准
+  range:
+    start:
+      snippet: '## 12.2 软件生存期过程国际标准'
+      line_hint: 75
+    end:
+      snippet: '- 复用方案管理过程。该过程要策划、制定、管理、控制和监督组织的复用方案，并且系统地探索复用的可能机会。'
+      line_hint: 317
+- id: software-process-maturity
+  name: 12.3 软件过程成熟度
+  range:
+    start:
+      snippet: '## 12.3 软件过程成熟度'
+      line_hint: 319
+    end:
+      snippet: '## 12.3 软件过程成熟度'
+      line_hint: 319
+- id: process-maturity-concepts
+  name: 12.3.1 什么是软件过程成熟度
+  range:
+    start:
+      snippet: '### 12.3.1 什么是软件过程成熟度'
+      line_hint: 321
+    end:
+      snippet: '| 预见性 | *质量不可把握,它依赖于个人*进度和预算不能根据以往的经验确定 | *项目的进度和产品的质量均可预见*进度和预算可根据以往项目的经验确定,并且是符合实际的
+        |'
+      line_hint: 350
+- id: process-institutionalization
+  name: 12.3.2 过程制度化
+  range:
+    start:
+      snippet: '### 12.3.2 过程制度化'
+      line_hint: 352
+    end:
+      snippet: 图 12-9 软件过程技术基础设施结构
+      line_hint: 452
+- id: software-capability-maturity-model
+  name: 12.4 软件能力成熟度模型
+  range:
+    start:
+      snippet: '## 12.4 软件能力成熟度模型'
+      line_hint: 454
+    end:
+      snippet: '## 12.4 软件能力成熟度模型'
+      line_hint: 454
+- id: cmm-and-sei
+  name: 12.4.1 CMM 与 SEI
+  range:
+    start:
+      snippet: '### 12.4.1 CMM 与 SEI'
+      line_hint: 456
+    end:
+      snippet: SEI 开展的有关过程的课题包括以下领域：CMM；基于 CMM 的过程评估；软件过程定义；个人软件过程（PSP）；团组软件过程（TSP）；软件工程测量与分析。
+      line_hint: 488
+- id: cmm-evolution
+  name: 12.4.2 CMM 的演化
+  range:
+    start:
+      snippet: '### 12.4.2 CMM 的演化'
+      line_hint: 490
+    end:
+      snippet: 在经过 CMM 1.1 大量使用和征求意见的基础上，再次修改，1997 年发布了 CMM 2.0。尽管这个版本曾有草稿 A、B 和 C，但始终没有推广，并且开展了
+        CMMI 的工作时 CMM 2.0 的工作就停止了。
+      line_hint: 504
+- id: cmm-family-and-cmmi
+  name: 12.4.3 CMM族和CMMI
+  range:
+    start:
+      snippet: '### 12.4.3 CMM族和CMMI'
+      line_hint: 506
+    end:
+      snippet: CMMI 开发模型所包含的实践覆盖了项目管理、过程管理、系统工程、硬件工程、软件工程以及其他用于开发与维护的支持过程。
+      line_hint: 532
+- id: cmmi-13-introduction
+  name: 12.4.4 CMMI 1.3 简介
+  range:
+    start:
+      snippet: '### 12.4.4 CMMI 1.3 简介'
+      line_hint: 534
+    end:
+      snippet: 制度化是 CMMI 模型中的一个重要概念，它在共用目标的叙述中一再出现，体现了对过程改进的不容忽视的要求，并且表明了在过程改进的各个环节要求软件人员所形成的工作习惯和自觉行动。正如传统所言：不守规矩难成方圆。
+      line_hint: 862
+- id: cmmi-appraisal
+  name: 12.4.5 CMMI 评估
+  range:
+    start:
+      snippet: '### 12.4.5 CMMI 评估'
+      line_hint: 864
+    end:
+      snippet: '- 制定评估实施计划。'
+      line_hint: 894
+- id: software-process-improvement
+  name: 12.5 软件过程改进
+  range:
+    start:
+      snippet: '## 12.5 软件过程改进'
+      line_hint: 896
+    end:
+      snippet: 本节将就软件组织如何开展过程改进提供实施方面的指导，这将涉及软件过程改进的一些总体部署问题，也是软件组织的管理者和过程改进实施小组负责人最为关心的问题。这包括IDEAL模型、软件过程改进的总体框架，以及如何建立[[effective-software-process|有效的软件过程]]等。
+      line_hint: 898
+- id: ideal-process-improvement-model
+  name: 12.5.1 软件过程改进的IDEAL模型
+  range:
+    start:
+      snippet: '### 12.5.1 软件过程改进的IDEAL模型'
+      line_hint: 900
+    end:
+      snippet: 从图 12-17 可看出，除去启动阶段以外，后面 4 个阶段构成了一个环形，这表示过程改进工作实际上要持续地进行。在完成了第 5 阶段之后所提供的后续改进行动建议正是为下一轮改进循环打下基础。[[\h|总之，软件过程改进将会沿着
+        DEAL 的顺序往复地进行，并无止境]]。
+      line_hint: 983
+- id: software-process-improvement-framework
+  name: 12.5.2 软件过程改进框架
+  range:
+    start:
+      snippet: '### 12.5.2 软件过程改进框架'
+      line_hint: 985
+    end:
+      snippet: 图12-19 过程改进循环
+      line_hint: 1055
+- id: effective-software-process
+  name: 12.5.3 有效的软件过程
+  range:
+    start:
+      snippet: '### 12.5.3 有效的软件过程'
+      line_hint: 1057
+    end:
+      snippet: 12.8 [[cmmi-appraisal|CMMI 评估]]是一种认证吗？为什么？
+      line_hint: 1123
+links:
+- anchor_text: software-capability-maturity-model
+  occurrence: 0
+  targets:
+  - software-capability-maturity-model
+  edge_type: reference
+  instances:
+  - line: 61
+    wrapped: true
+  - line: 524
+    wrapped: true
+  - line: 546
+    wrapped: true
+  source_id: software-process-overview
+- anchor_text: effective-software-process
+  occurrence: 0
+  targets:
+  - effective-software-process
+  edge_type: reference
+  instances:
+  - line: 71
+    wrapped: true
+  - line: 898
+    wrapped: true
+  source_id: software-process-overview
+- anchor_text: software-process-improvement
+  occurrence: 0
+  targets:
+  - software-process-improvement
+  edge_type: reference
+  instances:
+  - line: 329
+    wrapped: true
+  - line: 427
+    wrapped: true
+  - line: 486
+    wrapped: true
+  - line: 502
+    wrapped: true
+  source_id: process-maturity-concepts
+- anchor_text: software-process-maturity
+  occurrence: 0
+  targets:
+  - software-process-maturity
+  edge_type: reference
+  instances:
+  - line: 496
+    wrapped: true
+  source_id: cmm-evolution
+- anchor_text: process-institutionalization
+  occurrence: 0
+  targets:
+  - process-institutionalization
+  edge_type: reference
+  instances:
+  - line: 1118
+    wrapped: true
+  source_id: effective-software-process
+- anchor_text: cmmi-appraisal
+  occurrence: 0
+  targets:
+  - cmmi-appraisal
+  edge_type: reference
+  instances:
+  - line: 1123
+    wrapped: true
+  source_id: effective-software-process

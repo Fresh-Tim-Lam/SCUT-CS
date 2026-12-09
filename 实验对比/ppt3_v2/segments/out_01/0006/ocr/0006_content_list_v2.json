@@ -1,0 +1,223 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】已知离散时间LTI系统在 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x _ { 1 } [ k ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "激励下产生的响应为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y _ { \\mathrm { 1 } } [ k ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "试求该系统在 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x _ { 2 } [ k ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "激励下产生的响应 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y _ { 2 } [ k ]"
+                    }
+                ]
+            },
+            "bbox": [
+                177,
+                11,
+                825,
+                152
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/52e8e797b202af1b3a7b41b4b5f0ea9f6ce94bace5f5c47eb5c5919332f31343.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                110,
+                169,
+                337,
+                497
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/225adc7a84cd656000c289640f4ac0f0c6eba47af5fa30009243e67c5b6ec657.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                357,
+                180,
+                634,
+                497
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/af3349c340cd429088038bb8b13348a1b4b487bc52d188389280cbc947a8a6fe.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                664,
+                169,
+                883,
+                497
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解：从 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x _ { 1 } [ k ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "和 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "| x _ { 2 } [ k ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "图形可以看得出， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x _ { 2 } [ k ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "与 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x _ { 1 } [ k ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "存在以下关系"
+                    }
+                ]
+            },
+            "bbox": [
+                102,
+                519,
+                775,
+                593
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x _ { 2 } [ k ] = \\nabla x _ { 1 } [ k ] = x _ { 1 } [ k ] - x _ { 1 } [ k - 1 ]",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/65c4dfc2e77e59d610f9061c93cd19959005e6659f5c128af6cd21b925265b67.jpg"
+                }
+            },
+            "bbox": [
+                249,
+                615,
+                659,
+                694
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "因此， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y _ { 2 } [ k ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "与 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y _ { 1 } [ k ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "之间也存在同样的关系"
+                    }
+                ]
+            },
+            "bbox": [
+                166,
+                734,
+                689,
+                807
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y _ { 2 } [ k ] = \\nabla y _ { 1 } [ k ] = y _ { 1 } [ k ] - y _ { 1 } [ k - 1 ] = \\{ 1 , 1 , 1 , - 1 , - 1 , - 1 ; k = 1 , 2 , 3 , 4 , 5 , 6 \\}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/3ad3618b223e1b77d5ca351b19df8ee4f061bca239558f639bc13bcf86472429.jpg"
+                }
+            },
+            "bbox": [
+                116,
+                836,
+                833,
+                937
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": []
+            },
+            "bbox": [
+                63,
+                943,
+                216,
+                1000
+            ]
+        }
+    ]
+]

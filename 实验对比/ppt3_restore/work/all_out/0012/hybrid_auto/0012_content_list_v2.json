@@ -1,0 +1,76 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 离散LTI系统的时域描述"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                299,
+                45,
+                695,
+                118
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "离散LTI系统一般用线性常系数差分方程描述"
+                    }
+                ]
+            },
+            "bbox": [
+                155,
+                214,
+                725,
+                282
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} a _ {0} y [ k ] + a _ {1} y [ k - 1 ] + \\dots + a _ {n - 1} y [ k - n + 1 ] + a _ {n} y [ k - n ] \\\\ = b _ {0} x [ k ] + b _ {1} x [ k - 1 ] + \\dots + b _ {m - 1} x [ k - m + 1 ] + b _ {m} x [ k - m ] \\\\ \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/64b36e0f5037962675a2e25781b1486134895baa0190a1b4b29fb9ac963fc27d.jpg"
+                }
+            },
+            "bbox": [
+                146,
+                350,
+                828,
+                525
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "或简写成  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\sum_{i=0}^{n} a_i y[k-i] = \\sum_{j=0}^{m} b_j x[k-j]"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                598,
+                695,
+                768
+            ]
+        }
+    ]
+]

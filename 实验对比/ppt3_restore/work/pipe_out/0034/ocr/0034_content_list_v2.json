@@ -1,0 +1,97 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "连续LTI系统的零输入响应"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                296,
+                39,
+                698,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "输入信号为零，仅由系统的初始状态单独作用而产生的响应称为零输入响应，记为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y _ { \\mathrm { z i } } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "。"
+                    }
+                ]
+            },
+            "bbox": [
+                216,
+                310,
+                806,
+                491
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "数学模型:"
+                    }
+                ]
+            },
+            "bbox": [
+                207,
+                593,
+                340,
+                661
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) = 0",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/084df91f6eefe798263694ce621557fc39dd3fc586ab36aef65eb58ba56eae5a.jpg"
+                }
+            },
+            "bbox": [
+                218,
+                717,
+                839,
+                807
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "②6②"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                943,
+                216,
+                1000
+            ]
+        }
+    ]
+]

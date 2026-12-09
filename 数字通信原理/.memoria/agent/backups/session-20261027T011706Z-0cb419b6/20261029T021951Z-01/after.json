@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "txid": "20261029T021951Z-01",
+ "session_id": "session-20261027T011706Z-0cb419b6",
+ "plain": false,
+ "files": {
+  "img/ch04-信息论基础.md": {
+   "existed": true,
+   "sha256": "45b6165b13c6801352b29e6beb912b104330da02069bdfd703734d8ecca495e9",
+   "bytes": 77205
+  },
+  ".memoria/sidecars/img/ch04-信息论基础.memoria.yaml": {
+   "existed": true,
+   "sha256": "7b7a55cec3934cfae3a0f6eca8b71b257ca45806b4605306482e5650414c84e6",
+   "bytes": 11474
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "d8d8701ee113755fc336b99e2a36411388edda1547e71b33cf7662b25d216987",
+   "bytes": 7421
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "3bc837fd6d1c341642b2ecff8d6fecf003d317005347259e9ee60336f48b4f5e",
+   "bytes": 1013320
+  }
+ }
+}

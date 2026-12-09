@@ -1,0 +1,952 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        124,
+                        8,
+                        236,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                124,
+                                8,
+                                236,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        124,
+                                        8,
+                                        236,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的计算"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        43,
+                        36,
+                        262,
+                        55
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                36,
+                                262,
+                                55
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        36,
+                                        262,
+                                        55
+                                    ],
+                                    "type": "text",
+                                    "content": "图形方法： \\(y(t) = x(t)*h(t) = \\int_{-\\infty}"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        44,
+                        62,
+                        177,
+                        74
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                44,
+                                62,
+                                177,
+                                74
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        62,
+                                        177,
+                                        74
+                                    ],
+                                    "type": "text",
+                                    "content": "图形法计算卷积积分的步骤："
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        43,
+                        79,
+                        295,
+                        161
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 3,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                46,
+                                80,
+                                208,
+                                93
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        80,
+                                        208,
+                                        93
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": "(1)将 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "x(t)"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": " 和 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "h(t)"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": " 中的自变量由 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "t"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": " 为 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "t"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": " 的变量来取"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                46,
+                                97,
+                                294,
+                                109
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        97,
+                                        294,
+                                        109
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                46,
+                                                97,
+                                                294,
+                                                109
+                                            ],
+                                            "type": "text",
+                                            "content": "(2)将其中一个信号翻转得 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                97,
+                                                294,
+                                                109
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "h(-\\tau)"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                97,
+                                                294,
+                                                109
+                                            ],
+                                            "type": "text",
+                                            "content": " ，再平移t得到h(t-1)"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                46,
+                                128,
+                                269,
+                                141
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        128,
+                                        269,
+                                        141
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                46,
+                                                128,
+                                                269,
+                                                141
+                                            ],
+                                            "type": "text",
+                                            "content": "(3) 将 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                128,
+                                                269,
+                                                141
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "x(t)"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                128,
+                                                269,
+                                                141
+                                            ],
+                                            "type": "text",
+                                            "content": " 与 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                128,
+                                                269,
+                                                141
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "h(t - \\tau)"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                128,
+                                                269,
+                                                141
+                                            ],
+                                            "type": "text",
+                                            "content": " 相相乘, 对乘积后信号进行积分。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 7,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                46,
+                                145,
+                                269,
+                                160
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        145,
+                                        269,
+                                        160
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                46,
+                                                145,
+                                                269,
+                                                160
+                                            ],
+                                            "type": "text",
+                                            "content": "(4)不断改变平移量 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                145,
+                                                269,
+                                                160
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "t"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                145,
+                                                269,
+                                                160
+                                            ],
+                                            "type": "text",
+                                            "content": " ,分别计算 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                145,
+                                                269,
+                                                160
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "x\\left( t\\{x_{1},x_{2}\\} \\}"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                145,
+                                                269,
+                                                160
+                                            ],
+                                            "type": "text",
+                                            "content": " 分别计算"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 8,
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        64,
+                        111,
+                        232,
+                        125
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                64,
+                                111,
+                                232,
+                                125
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        64,
+                                        111,
+                                        232,
+                                        125
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "h (\\tau) \\xrightarrow {\\text {翻转}} h (- \\tau) \\xrightarrow{\\text{翻转}} t \\xrightarrow{\\text{平移} t} h (- (\\tau - t)) = h (t - \\tau)",
+                                    "image_path": "9d2e4451f96c4f9851f47b5e3ba465f8ddbf6bc8b755f7276bd0cbf2a7f044fa.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        124,
+                        8,
+                        236,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                124,
+                                8,
+                                236,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        124,
+                                        8,
+                                        236,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的计算"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        43,
+                        36,
+                        262,
+                        55
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                43,
+                                36,
+                                262,
+                                55
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        36,
+                                        262,
+                                        55
+                                    ],
+                                    "type": "text",
+                                    "content": "图形方法： \\(y(t) = x(t)*h(t) = \\int_{-\\infty}"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        44,
+                        62,
+                        177,
+                        74
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                44,
+                                62,
+                                177,
+                                74
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        44,
+                                        62,
+                                        177,
+                                        74
+                                    ],
+                                    "type": "text",
+                                    "content": "图形法计算卷积积分的步骤："
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        43,
+                        79,
+                        295,
+                        161
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 3,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                46,
+                                80,
+                                208,
+                                93
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        80,
+                                        208,
+                                        93
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": "(1)将 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "x(t)"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": " 和 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "h(t)"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": " 中的自变量由 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "t"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": " 为 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "t"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                80,
+                                                208,
+                                                93
+                                            ],
+                                            "type": "text",
+                                            "content": " 的变量来取"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                46,
+                                97,
+                                294,
+                                109
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        97,
+                                        294,
+                                        109
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                46,
+                                                97,
+                                                294,
+                                                109
+                                            ],
+                                            "type": "text",
+                                            "content": "(2)将其中一个信号翻转得 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                97,
+                                                294,
+                                                109
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "h(-\\tau)"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                97,
+                                                294,
+                                                109
+                                            ],
+                                            "type": "text",
+                                            "content": " ，再平移t得到h(t-1)"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                46,
+                                128,
+                                269,
+                                141
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        128,
+                                        269,
+                                        141
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                46,
+                                                128,
+                                                269,
+                                                141
+                                            ],
+                                            "type": "text",
+                                            "content": "(3) 将 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                128,
+                                                269,
+                                                141
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "x(t)"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                128,
+                                                269,
+                                                141
+                                            ],
+                                            "type": "text",
+                                            "content": " 与 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                128,
+                                                269,
+                                                141
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "h(t - \\tau)"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                128,
+                                                269,
+                                                141
+                                            ],
+                                            "type": "text",
+                                            "content": " 相相乘, 对乘积后信号进行积分。"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 7,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                46,
+                                145,
+                                269,
+                                160
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        46,
+                                        145,
+                                        269,
+                                        160
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                46,
+                                                145,
+                                                269,
+                                                160
+                                            ],
+                                            "type": "text",
+                                            "content": "(4)不断改变平移量 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                145,
+                                                269,
+                                                160
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "t"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                145,
+                                                269,
+                                                160
+                                            ],
+                                            "type": "text",
+                                            "content": " ,分别计算 "
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                145,
+                                                269,
+                                                160
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "x\\left( t\\{x_{1},x_{2}\\} \\}"
+                                        },
+                                        {
+                                            "bbox": [
+                                                46,
+                                                145,
+                                                269,
+                                                160
+                                            ],
+                                            "type": "text",
+                                            "content": " 分别计算"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 8,
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        64,
+                        111,
+                        232,
+                        125
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                64,
+                                111,
+                                232,
+                                125
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        64,
+                                        111,
+                                        232,
+                                        125
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "h (\\tau) \\xrightarrow {\\text {翻转}} h (- \\tau) \\xrightarrow{\\text{翻转}} t \\xrightarrow{\\text{平移} t} h (- (\\tau - t)) = h (t - \\tau)",
+                                    "image_path": "9d2e4451f96c4f9851f47b5e3ba465f8ddbf6bc8b755f7276bd0cbf2a7f044fa.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

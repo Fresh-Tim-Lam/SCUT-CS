@@ -1,0 +1,60 @@
+{
+  "file": "14_第14章_软件工程标准及软件文档.md",
+  "kps": [
+    {
+      "line": 7,
+      "name": "14.1 软件工程标准",
+      "id": "software-engineering-standards"
+    },
+    {
+      "line": 9,
+      "name": "14.1.1 标准的概念",
+      "id": "standards-concepts"
+    },
+    {
+      "line": 23,
+      "name": "14.1.2 软件标准化的意义",
+      "id": "software-standardization-benefits"
+    },
+    {
+      "line": 42,
+      "name": "14.1.3 标准的分类与分级",
+      "id": "standards-classification-levels"
+    },
+    {
+      "line": 202,
+      "name": "14.1.4 软件工程标准的制定与实施",
+      "id": "standards-development-implementation"
+    },
+    {
+      "line": 268,
+      "name": "14.1.5 软件组织内的标准化工作",
+      "id": "software-organization-standardization"
+    },
+    {
+      "line": 288,
+      "name": "14.2 软件文档",
+      "id": "software-documents"
+    },
+    {
+      "line": 290,
+      "name": "14.2.1 软件文档的作用和分类",
+      "id": "software-documents-roles-classification"
+    },
+    {
+      "line": 353,
+      "name": "14.2.2 软件基本文档的内容要求",
+      "id": "software-basic-document-requirements"
+    },
+    {
+      "line": 462,
+      "name": "14.2.3 对文档编制的质量要求",
+      "id": "document-quality-requirements"
+    },
+    {
+      "line": 547,
+      "name": "14.2.4 文档的管理和维护",
+      "id": "document-management-and-maintenance"
+    }
+  ]
+}

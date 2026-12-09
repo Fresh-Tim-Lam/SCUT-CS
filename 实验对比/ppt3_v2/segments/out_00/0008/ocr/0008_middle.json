@@ -1,0 +1,1125 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9707,
+                    "bbox": [
+                        66,
+                        3,
+                        289,
+                        27
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                67,
+                                3,
+                                282,
+                                14
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        67,
+                                        3,
+                                        172,
+                                        13
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】已知某连续LTI系统在",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        173,
+                                        4,
+                                        188,
+                                        14
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } ( t )",
+                                    "score": 0.7448
+                                },
+                                {
+                                    "bbox": [
+                                        189,
+                                        3,
+                                        266,
+                                        13
+                                    ],
+                                    "type": "text",
+                                    "content": "激励下产生的响应为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        267,
+                                        3,
+                                        282,
+                                        14
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 1 } ( t )",
+                                    "score": 0.6197
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                88,
+                                16,
+                                241,
+                                27
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        16,
+                                        141,
+                                        27
+                                    ],
+                                    "type": "text",
+                                    "content": "试求该系统在",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        142,
+                                        17,
+                                        157,
+                                        27
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 2 } ( t )",
+                                    "score": 0.8861
+                                },
+                                {
+                                    "bbox": [
+                                        158,
+                                        16,
+                                        226,
+                                        27
+                                    ],
+                                    "type": "text",
+                                    "content": "激励下产生的响应",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        227,
+                                        17,
+                                        241,
+                                        27
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 2 } ( t )",
+                                    "score": 0.891
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        40,
+                        30,
+                        120,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9131,
+                            "bbox": [
+                                40,
+                                30,
+                                120,
+                                88
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        40,
+                                        30,
+                                        120,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                40,
+                                                30,
+                                                120,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "d4be1bd049e4fe602b3cc7df47a3894843f881cc89ad2637d0a0524ff7fd68f9.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9131
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        123,
+                        32,
+                        212,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8733,
+                            "bbox": [
+                                123,
+                                32,
+                                212,
+                                88
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        123,
+                                        32,
+                                        212,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                123,
+                                                32,
+                                                212,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "8fee8e87c202e342f8632c7a86c5e5a1b29f666081b9dd74076397b133d08fc8.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.8733
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        229,
+                        31,
+                        329,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9479,
+                            "bbox": [
+                                229,
+                                31,
+                                329,
+                                88
+                            ],
+                            "index": 4,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        229,
+                                        31,
+                                        329,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                229,
+                                                31,
+                                                329,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "36ecc3589ab94064ed102ac69440721e9286054124a5a4efa6f15ee22b534649.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "score": 0.9479
+                },
+                {
+                    "score": 0.9647,
+                    "bbox": [
+                        37,
+                        90,
+                        273,
+                        102
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                89,
+                                274,
+                                102
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        89,
+                                        55,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": "解：",
+                                    "score": 0.928
+                                },
+                                {
+                                    "bbox": [
+                                        64,
+                                        91,
+                                        87,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\mathcal { N } x _ { 1 } ( t )",
+                                    "score": 0.6998
+                                },
+                                {
+                                    "bbox": [
+                                        88,
+                                        90,
+                                        95,
+                                        101
+                                    ],
+                                    "type": "text",
+                                    "content": "和",
+                                    "score": 0.992
+                                },
+                                {
+                                    "bbox": [
+                                        95,
+                                        91,
+                                        111,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "| x _ { 2 } ( t )",
+                                    "score": 0.9128
+                                },
+                                {
+                                    "bbox": [
+                                        112,
+                                        90,
+                                        180,
+                                        101
+                                    ],
+                                    "type": "text",
+                                    "content": "图形可以看得出，",
+                                    "score": 0.998
+                                },
+                                {
+                                    "bbox": [
+                                        180,
+                                        91,
+                                        196,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 2 } ( t )",
+                                    "score": 0.9306
+                                },
+                                {
+                                    "bbox": [
+                                        197,
+                                        90,
+                                        204,
+                                        101
+                                    ],
+                                    "type": "text",
+                                    "content": "与",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        205,
+                                        91,
+                                        220,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } ( t )",
+                                    "score": 0.9088
+                                },
+                                {
+                                    "bbox": [
+                                        221,
+                                        89,
+                                        274,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": "存在以下关系",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9618,
+                    "bbox": [
+                        105,
+                        106,
+                        231,
+                        125
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                105,
+                                106,
+                                231,
+                                125
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        105,
+                                        106,
+                                        231,
+                                        125
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x _ { 2 } ( t ) = x _ { 1 } ^ { \\scriptscriptstyle ( - 1 ) } ( t ) = \\int _ { - \\infty } ^ { t } x _ { 1 } ( \\tau ) \\mathrm { d } \\tau",
+                                    "image_path": "140dba8cb8265709679373310c837376f483160c1b1dc0d9677d1391fe6dd0c9.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9365,
+                    "bbox": [
+                        60,
+                        130,
+                        245,
+                        144
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                129,
+                                245,
+                                145
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        129,
+                                        91,
+                                        145
+                                    ],
+                                    "type": "text",
+                                    "content": "因此，",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        91,
+                                        131,
+                                        111,
+                                        143
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 2 } ( t )",
+                                    "score": 0.9324
+                                },
+                                {
+                                    "bbox": [
+                                        111,
+                                        129,
+                                        121,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "与",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        122,
+                                        131,
+                                        140,
+                                        143
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 1 } ( t )",
+                                    "score": 0.657
+                                },
+                                {
+                                    "bbox": [
+                                        140,
+                                        129,
+                                        245,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "之间也存在同样的关系",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.925,
+                    "bbox": [
+                        73,
+                        150,
+                        181,
+                        169
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                150,
+                                181,
+                                169
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        150,
+                                        181,
+                                        169
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { 2 } ( t ) = y _ { 1 } ^ { ( - 1 ) } ( t ) = \\int _ { \\bar { y } - \\infty } ^ { t } y _ { 1 } ( \\tau ) \\mathrm { d } \\tau",
+                                    "image_path": "4b9ca49a712787e4473df8725706bb766a56194e130d6fe6fc4cc13bf18ea254.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.7331,
+                    "bbox": [
+                        23,
+                        167,
+                        78,
+                        177
+                    ],
+                    "index": 9,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                167,
+                                79,
+                                177
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        167,
+                                        79,
+                                        177
+                                    ],
+                                    "type": "text",
+                                    "content": "②②④⑥②②",
+                                    "score": 0.577
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9707,
+                    "bbox": [
+                        66,
+                        3,
+                        289,
+                        27
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                67,
+                                3,
+                                282,
+                                14
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        67,
+                                        3,
+                                        172,
+                                        13
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】已知某连续LTI系统在",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        173,
+                                        4,
+                                        188,
+                                        14
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } ( t )",
+                                    "score": 0.7448
+                                },
+                                {
+                                    "bbox": [
+                                        189,
+                                        3,
+                                        266,
+                                        13
+                                    ],
+                                    "type": "text",
+                                    "content": "激励下产生的响应为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        267,
+                                        3,
+                                        282,
+                                        14
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 1 } ( t )",
+                                    "score": 0.6197
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                88,
+                                16,
+                                241,
+                                27
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        16,
+                                        141,
+                                        27
+                                    ],
+                                    "type": "text",
+                                    "content": "试求该系统在",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        142,
+                                        17,
+                                        157,
+                                        27
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 2 } ( t )",
+                                    "score": 0.8861
+                                },
+                                {
+                                    "bbox": [
+                                        158,
+                                        16,
+                                        226,
+                                        27
+                                    ],
+                                    "type": "text",
+                                    "content": "激励下产生的响应",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        227,
+                                        17,
+                                        241,
+                                        27
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 2 } ( t )",
+                                    "score": 0.891
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        67,
+                        3,
+                        282,
+                        27
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        40,
+                        30,
+                        120,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9131,
+                            "bbox": [
+                                40,
+                                30,
+                                120,
+                                88
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        40,
+                                        30,
+                                        120,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                40,
+                                                30,
+                                                120,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "d4be1bd049e4fe602b3cc7df47a3894843f881cc89ad2637d0a0524ff7fd68f9.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9131
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        123,
+                        32,
+                        212,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8733,
+                            "bbox": [
+                                123,
+                                32,
+                                212,
+                                88
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        123,
+                                        32,
+                                        212,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                123,
+                                                32,
+                                                212,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "8fee8e87c202e342f8632c7a86c5e5a1b29f666081b9dd74076397b133d08fc8.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.8733
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        229,
+                        31,
+                        329,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9479,
+                            "bbox": [
+                                229,
+                                31,
+                                329,
+                                88
+                            ],
+                            "index": 4,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        229,
+                                        31,
+                                        329,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                229,
+                                                31,
+                                                329,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "36ecc3589ab94064ed102ac69440721e9286054124a5a4efa6f15ee22b534649.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "score": 0.9479
+                },
+                {
+                    "score": 0.9647,
+                    "bbox": [
+                        37,
+                        90,
+                        273,
+                        102
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                89,
+                                274,
+                                102
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        89,
+                                        55,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": "解：",
+                                    "score": 0.928
+                                },
+                                {
+                                    "bbox": [
+                                        64,
+                                        91,
+                                        87,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\mathcal { N } x _ { 1 } ( t )",
+                                    "score": 0.6998
+                                },
+                                {
+                                    "bbox": [
+                                        88,
+                                        90,
+                                        95,
+                                        101
+                                    ],
+                                    "type": "text",
+                                    "content": "和",
+                                    "score": 0.992
+                                },
+                                {
+                                    "bbox": [
+                                        95,
+                                        91,
+                                        111,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "| x _ { 2 } ( t )",
+                                    "score": 0.9128
+                                },
+                                {
+                                    "bbox": [
+                                        112,
+                                        90,
+                                        180,
+                                        101
+                                    ],
+                                    "type": "text",
+                                    "content": "图形可以看得出，",
+                                    "score": 0.998
+                                },
+                                {
+                                    "bbox": [
+                                        180,
+                                        91,
+                                        196,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 2 } ( t )",
+                                    "score": 0.9306
+                                },
+                                {
+                                    "bbox": [
+                                        197,
+                                        90,
+                                        204,
+                                        101
+                                    ],
+                                    "type": "text",
+                                    "content": "与",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        205,
+                                        91,
+                                        220,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } ( t )",
+                                    "score": 0.9088
+                                },
+                                {
+                                    "bbox": [
+                                        221,
+                                        89,
+                                        274,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": "存在以下关系",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        36,
+                        89,
+                        274,
+                        102
+                    ]
+                },
+                {
+                    "score": 0.9618,
+                    "bbox": [
+                        105,
+                        106,
+                        231,
+                        125
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                105,
+                                106,
+                                231,
+                                125
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        105,
+                                        106,
+                                        231,
+                                        125
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x _ { 2 } ( t ) = x _ { 1 } ^ { \\scriptscriptstyle ( - 1 ) } ( t ) = \\int _ { - \\infty } ^ { t } x _ { 1 } ( \\tau ) \\mathrm { d } \\tau",
+                                    "image_path": "140dba8cb8265709679373310c837376f483160c1b1dc0d9677d1391fe6dd0c9.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9365,
+                    "bbox": [
+                        60,
+                        130,
+                        245,
+                        144
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                129,
+                                245,
+                                145
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        129,
+                                        91,
+                                        145
+                                    ],
+                                    "type": "text",
+                                    "content": "因此，",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        91,
+                                        131,
+                                        111,
+                                        143
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 2 } ( t )",
+                                    "score": 0.9324
+                                },
+                                {
+                                    "bbox": [
+                                        111,
+                                        129,
+                                        121,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "与",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        122,
+                                        131,
+                                        140,
+                                        143
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 1 } ( t )",
+                                    "score": 0.657
+                                },
+                                {
+                                    "bbox": [
+                                        140,
+                                        129,
+                                        245,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "之间也存在同样的关系",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        59,
+                        129,
+                        245,
+                        145
+                    ]
+                },
+                {
+                    "score": 0.925,
+                    "bbox": [
+                        73,
+                        150,
+                        181,
+                        169
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                150,
+                                181,
+                                169
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        150,
+                                        181,
+                                        169
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { 2 } ( t ) = y _ { 1 } ^ { ( - 1 ) } ( t ) = \\int _ { \\bar { y } - \\infty } ^ { t } y _ { 1 } ( \\tau ) \\mathrm { d } \\tau",
+                                    "image_path": "4b9ca49a712787e4473df8725706bb766a56194e130d6fe6fc4cc13bf18ea254.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

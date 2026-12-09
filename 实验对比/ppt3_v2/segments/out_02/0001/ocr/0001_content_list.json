@@ -1,0 +1,28 @@
+[
+    {
+        "type": "text",
+        "text": "【例】利用M点的滑动平均系统滤除信号噪声。",
+        "text_level": 2,
+        "bbox": [
+            196,
+            39,
+            792,
+            118
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "code",
+        "sub_type": "code",
+        "code_caption": [],
+        "code_footnote": [],
+        "code_body": "```matlab\n% Signal Smoothing by Moving Average Filter\nN = 201;\nn = 1.0*rand(1,N)-0.5;\nk=0:N-1;\ns=2*k.*(0.9.^k)+2.0*cos(0.02*pi*k)+5.0;\nx=s+n;\nsubplot(2,1,1);\nplot(k,n,'k-', k,s,'b--', k,x,'m-');\nxlabel('Time index k'); legend('n[k]','s[k]', 'x[k]');\nM =5; b = ones(M,1)/M; a =[1];\ny = filter(b,a,x);\nsubplot(2,1,2);\nplot(k,s,'b-', k,y,'r-');\nxlabel('Time index k'); legend('s[k]','y[k]);\n```",
+        "bbox": [
+            188,
+            175,
+            639,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

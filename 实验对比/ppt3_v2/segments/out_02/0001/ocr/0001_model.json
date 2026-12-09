@@ -1,0 +1,200 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6226,
+                "bbox": [
+                    198,
+                    20,
+                    795,
+                    59
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 1,
+                "label": "algorithm",
+                "score": 0.9449,
+                "bbox": [
+                    190,
+                    87,
+                    642,
+                    493
+                ],
+                "index": 2
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    199,
+                    21,
+                    794,
+                    58
+                ],
+                "score": 1.0,
+                "text": "【例】利用M点的滑动平均系统滤除信号噪声。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    196,
+                    92,
+                    614,
+                    118
+                ],
+                "score": 0.99,
+                "text": "% Signal Smoothing by Moving Average Filter"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    195,
+                    119,
+                    280,
+                    144
+                ],
+                "score": 0.904,
+                "text": "N = 201;"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    196,
+                    147,
+                    400,
+                    170
+                ],
+                "score": 0.981,
+                "text": "n = 1.0*rand(1,N)-0.5;"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    196,
+                    172,
+                    282,
+                    196
+                ],
+                "score": 1.0,
+                "text": "k=0:N-1;"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    196,
+                    198,
+                    567,
+                    223
+                ],
+                "score": 1.0,
+                "text": "s=2*k.*(0.9.^k)+2.0*cos(0.02*pi*k)+5.0;"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    195,
+                    225,
+                    264,
+                    250
+                ],
+                "score": 0.997,
+                "text": "x=s+n;"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    197,
+                    252,
+                    329,
+                    276
+                ],
+                "score": 1.0,
+                "text": "subplot(2,1,1);"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    197,
+                    279,
+                    464,
+                    302
+                ],
+                "score": 0.967,
+                "text": "plot(k,n,'k-', k,s,'b--', k,x,'m-');"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    197,
+                    303,
+                    639,
+                    329
+                ],
+                "score": 0.982,
+                "text": "xlabel('Time index k'); legend('n[k]','s[k]', 'x[k]');"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    197,
+                    329,
+                    497,
+                    355
+                ],
+                "score": 0.938,
+                "text": "M =5; b = ones(M,1)/M; a =[1];"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    195,
+                    355,
+                    342,
+                    382
+                ],
+                "score": 0.981,
+                "text": "y = filter(b,a,x);"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    197,
+                    384,
+                    331,
+                    408
+                ],
+                "score": 1.0,
+                "text": "subplot(2,1,2);"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    197,
+                    411,
+                    376,
+                    434
+                ],
+                "score": 0.975,
+                "text": "plot(k,s,'b-', k,y,'r-');"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    196,
+                    435,
+                    580,
+                    460
+                ],
+                "score": 0.973,
+                "text": "xlabel('Time index k'); legend('s[k]','y[k]);"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

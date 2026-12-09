@@ -1,0 +1,51 @@
+schema_version: 1
+file: notes/router-forwarding-and-metric.md
+knowledge_points:
+- id: router-three-steps
+  name: 一、路由器收到一个分组的 3 步
+  range:
+    start:
+      snippet: '## 一、路由器收到一个分组的 3 步'
+      line_hint: 5
+    end:
+      snippet: 配套：路由器与集线器/交换机的分工、逐跳解析的必然性，见 [[packet-anatomy]] 与 [[mac-decides-lan]]
+        的关联讨论。
+      line_hint: 26
+  tags:
+  - 网络层
+  - 路由器
+  - 转发
+  - 解封装
+  - TTL
+- id: path-metric-not-hop-count
+  name: 二、路径优劣看量度，不看跳了几条边
+  range:
+    start:
+      snippet: '## 二、路径优劣看量度，不看跳了几条边'
+      line_hint: 28
+    end:
+      snippet: <!-- ⚠ 来源待核实：第 3 节「转发平面 / 控制平面」的对照属本文件的归纳框架，教材未使用这两个术语；表内各项事实分别有前两节出处支持。
+        -->
+      line_hint: 59
+  tags:
+  - 路由选择
+  - 量度
+  - 代价
+  - 跳数
+  - 易错点
+edges:
+- type: reference
+  source_id: router-three-steps
+  targets:
+  - path-metric-not-hop-count
+  relevance: 0.7
+- type: reference
+  source_id: path-metric-not-hop-count
+  targets:
+  - distance-vector-routing
+  relevance: 0.7
+- type: reference
+  source_id: path-metric-not-hop-count
+  targets:
+  - link-state-routing
+  relevance: 0.7

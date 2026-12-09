@@ -1,0 +1,248 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.8262,
+                    "bbox": [
+                        105,
+                        7,
+                        255,
+                        23
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                106,
+                                7,
+                                254,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        106,
+                                        7,
+                                        254,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "线性非时变系统的时域描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        101,
+                        43,
+                        254,
+                        114
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8702,
+                            "bbox": [
+                                101,
+                                43,
+                                254,
+                                114
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        101,
+                                        43,
+                                        254,
+                                        114
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                101,
+                                                43,
+                                                254,
+                                                114
+                                            ],
+                                            "type": "image",
+                                            "image_path": "4f34de69a11de0b4f3b83c173cb8698177553241acd337ce170c27502c720393.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.5824,
+                            "bbox": [
+                                68,
+                                139,
+                                291,
+                                153
+                            ],
+                            "index": 3,
+                            "type": "image_footnote",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        68,
+                                        139,
+                                        291,
+                                        152
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                68,
+                                                139,
+                                                291,
+                                                152
+                                            ],
+                                            "type": "text",
+                                            "content": "时域描述：建立系统输出与输入之间的约束关系",
+                                            "score": 0.999
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.8702
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.8262,
+                    "bbox": [
+                        105,
+                        7,
+                        255,
+                        23
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                106,
+                                7,
+                                254,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        106,
+                                        7,
+                                        254,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "线性非时变系统的时域描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        101,
+                        43,
+                        254,
+                        114
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8702,
+                            "bbox": [
+                                101,
+                                43,
+                                254,
+                                114
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        101,
+                                        43,
+                                        254,
+                                        114
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                101,
+                                                43,
+                                                254,
+                                                114
+                                            ],
+                                            "type": "image",
+                                            "image_path": "4f34de69a11de0b4f3b83c173cb8698177553241acd337ce170c27502c720393.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.5824,
+                            "bbox": [
+                                68,
+                                139,
+                                291,
+                                153
+                            ],
+                            "index": 3,
+                            "type": "image_footnote",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        68,
+                                        139,
+                                        291,
+                                        152
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                68,
+                                                139,
+                                                291,
+                                                152
+                                            ],
+                                            "type": "text",
+                                            "content": "时域描述：建立系统输出与输入之间的约束关系",
+                                            "score": 0.999
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.8702
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

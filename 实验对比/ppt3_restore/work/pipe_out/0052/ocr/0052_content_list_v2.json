@@ -1,0 +1,80 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "连续LTI系统的零状态响应"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                296,
+                39,
+                700,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若输入信号为x(t)，连续时间LTI系统的冲激响应为h(t)，则系统的零状态响应 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\gamma _ { \\mathrm { z s } } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "为："
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                254,
+                864,
+                423
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y _ { z s } ( t ) = \\overbrace { \\sum ( \\underbrace { x ( t ) * h ( t ) } } ^ { = } ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\overbrace { \\tau ) \\mathrm { d } \\tau } ^ { = } \\quad \\overbrace { ( \\frac { \\mathrm { d } \\mathrm { d } } { \\mathrm { d } \\tau } \\mathrm { d } \\tau ) } ^ { = \\infty }",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/47887928fd2d474f2d6a97b7aaecd0de24359cb669d1794f2e4eed06b480a4aa.jpg"
+                }
+            },
+            "bbox": [
+                213,
+                468,
+                825,
+                649
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由此可见，连续LTI系统的零状态响应是输入信号与系统冲激响应的卷积积分，此揭示了信号与LTI系统在时域的内在作用机理。"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                689,
+                839,
+                926
+            ]
+        }
+    ]
+]

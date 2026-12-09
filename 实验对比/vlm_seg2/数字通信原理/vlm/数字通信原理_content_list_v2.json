@@ -1,0 +1,2314 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(5) 便于采用大规模集成电路实现 数字集成电路具有集成度高、一致性好和易于实现等特点, 这是数字通信系统得以广泛应用的关键之一。随着微电子、嵌入式系统、信号处理和软件无线电等技术的发展, 各种通信设备, 包括基站和终端设备, 很大程度上就是一个基于大规模集成电路、可编程阵列和数字信号处理器等的由数字运算器件构成的系统。"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                79,
+                931,
+                156
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "数字通信也有缺点。相对于模拟通信系统，数字通信需要较为复杂的符号同步技术，一旦发生失步，数字通信系统即使接收了信号，也无法正确地恢复出原来的消息。另外，当噪声、干扰和信道不完善导致的失真超过信号恢复所需达到的门限时，数字通信系统的传输质量会迅速劣化，使接收端得不到任何有用的信息。随着数字信号处理技术的提高，数字通信系统的上述不足正在不断地得到改善。从目前的发展来看，在模拟通信系统最后的主要应用领域——语音和电视的地面和有线广播，也正在被数字通信系统所取代。"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                162,
+                933,
+                265
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.4 数字通信系统的基本性能指标及其度量参数"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                61,
+                285,
+                655,
+                309
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "衡量数字通信系统的性能有许多不同的指标和参数，本节介绍最基本的性能指标及其度量参数。"
+                    }
+                ]
+            },
+            "bbox": [
+                100,
+                327,
+                918,
+                345
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "比特率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{\\mathrm{b}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 比特率是指在单位时间内传输的二进制数据（“0”或“1”）的位数，单位是比特每秒，通常可记为比特/秒、bit/s、b/s或bps（bits per second）。比特率通常又称数据速率，是数字通信系统的主要性能指标之一。比特率有时也称信息速率，但严格来说只有在传输没有错误时，比特率和信息速率才是等价的。"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                350,
+                933,
+                432
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "码元速率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{\\mathrm{S}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 又称符号速率、波特率, 指单位时间内传输的码元的个数, 单位是波特 (Baud)。对于一个  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 进制的传输系统, 一般有  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 种不同的码元符号, 传输时对应  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 种不同的信号波形:  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "s_{0}(t), s_{1}(t), s_{2}(t), \\dots, s_{M-1}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。信号波形的区别, 可以是不同的幅度、不同的相位、不同的频率或不同的脉冲宽度等。 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 进制传输系统的每个码元可以携带  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathrm{lb} M"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 比特的信息, 码元速率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{\\mathrm{S}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 与比特率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{\\mathrm{b}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 之间的关系如下:"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                437,
+                933,
+                539
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "R _ {\\mathrm{b}} = R _ {\\mathrm{S}} \\mathrm{lb} M \\tag {1.4.1}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/577c180913c45d7910794552321bf730ef840448eab39059ac198b0f53fdc363.jpg"
+                }
+            },
+            "bbox": [
+                438,
+                545,
+                918,
+                562
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "通过后面的内容会了解到, 某个数字通信系统所需的频带宽度主要由其符号速率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{\\mathrm{S}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 决定。从式 (1.4.1) 可见, 一个通信系统可以获得的比特率, 与符号速率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{\\mathrm{S}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 和进制数  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 有关,  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的取值主要受信道的特性、噪声和干扰大小的制约。"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                570,
+                933,
+                631
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例 1.4.1】已知某一采用六十四进制的数据传输系统，码元速率是 1000 波特，求该系统的比特率。"
+                    }
+                ]
+            },
+            "bbox": [
+                100,
+                636,
+                842,
+                654
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解：由式（1.4.1），系统的比特率为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{\\mathrm{b}} = R_{\\mathrm{s}} \\mathrm{lb} M = 1000 \\times \\mathrm{lb} 64 = 6000 \\mathrm{bps}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "。"
+                    }
+                ]
+            },
+            "bbox": [
+                101,
+                661,
+                707,
+                678
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "带宽 W 信号带宽一般是指该信号所占据的频带宽度，单位为赫兹。由于实际信号都是时间有限的，理论上其所具有的频谱宽度延伸到无限大，但在分析实际问题时往往可根据信号的特点，将信号幅度或功率小于某一定值所对应的频率之外的信号成分忽略不计。对不同类型的信号或通信系统、不同的通信标准和协议，带宽可能有不同的定义。"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                686,
+                933,
+                766
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "带宽利用率   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\eta"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  在本书中，带宽利用率   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\eta_{b}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  定义为"
+                    }
+                ]
+            },
+            "bbox": [
+                101,
+                771,
+                523,
+                790
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\eta_ {\\mathrm{b}} = R _ {\\mathrm{b}} / W \\tag {1.4.2}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/7833fa4728bb1d8f8117dea163cc4ec426cd1a7b1b77b23f11c84d283a412e42.jpg"
+                }
+            },
+            "bbox": [
+                446,
+                800,
+                918,
+                818
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "带宽利用率的单位为  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "b/(s \\cdot Hz)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。在式（1.4.2）中，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{b}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 为比特率，W为带宽。  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\eta"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的物理意义是每秒每赫兹带宽可传输的比特位数。在同样的传输条件下，频带利用率是衡量不同数字通信系统的重要性能指标。另外，人们也常用带宽利用率来描述每秒每赫兹带宽可传输的符号的个数。此时，带宽利用率定义为波特率与带宽的比值，即"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                825,
+                933,
+                906
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\eta_ {\\mathrm{B}} = R _ {\\mathrm{S}} / W \\tag {1.4.3}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/8b3a987b7fdb6a3bafa43c2952fa95c37558b2daa55eb467b3152e7fac036659.jpg"
+                }
+            },
+            "bbox": [
+                445,
+                917,
+                918,
+                935
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "equation_inline",
+                        "content": "\\eta_{B}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  也称符号带宽利用率，单位为 Baud/Hz。"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                941,
+                431,
+                959
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "006"
+                    }
+                ]
+            },
+            "bbox": [
+                61,
+                41,
+                92,
+                53
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "数字通信原理（第3版）"
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                40,
+                276,
+                55
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "信噪比SNR 在通信系统中，信号和噪声通常都是随机信号，用某一时刻的信号幅度与噪声幅度的比值衡量两者间的关系意义不大。信噪比一般定义为信号的平均功率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "S"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 与噪声的平均功率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "N"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 之比，即"
+                    }
+                ]
+            },
+            "bbox": [
+                58,
+                66,
+                928,
+                123
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\mathrm{SNR} = S / N \\tag {1.4.4}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/100d2ece9bae895dcecee7c393e7dde0515d289113e12dea3a02a8c0c2f252d4.jpg"
+                }
+            },
+            "bbox": [
+                441,
+                135,
+                910,
+                148
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "信噪比SNR 是一个无量纲的标量。在通信系统中，经常用信噪比的分贝值（dB）来表示信噪比的大小，此时上式变为"
+                    }
+                ]
+            },
+            "bbox": [
+                58,
+                155,
+                928,
+                192
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "(\\mathrm{SNR}) _ {\\mathrm{dB}} = 1 0 \\lg (S / N) \\tag {1.4.5}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/51994949911d29f04cee67ce08e01769077926c7db9303fd49e2c2f572319874.jpg"
+                }
+            },
+            "bbox": [
+                400,
+                200,
+                910,
+                216
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "比特能量  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E_{\\mathrm{b}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 与噪声功率谱密度  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "N_{0}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的比  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "(E_{\\mathrm{b}} / N_{0})"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 比特能量  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E_{\\mathrm{b}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是指传输1比特信息所需要的能量，噪声功率谱密度  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "N_{0}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是指单位频带所含噪声功率的大小。在数字通信系统中，通常SNR越大，传输过程中出现错误的概率越小。在一定的噪声环境下，SNR越大意味着所需的信号功率越大。对于  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 进制的数字通信系统， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 取值不同，每个码元携带的信息量或比特数也不同。简单地根据SNR还不能准确地描述系统的性能，例如，两个具有相同SNR的通信系统，若它们具有相同的误比特率，如果一个是  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M = 4"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，那么每个符号可携带2比特数据；如果另一个是  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "M = 16"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，那么每个符号可携带4比特数据。显然，后者的传输能力是前者的2倍。换句话说，后者传输1比特数据所需的能量是前者的  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "1 / 2"
+                    },
+                    {
+                        "type": "text",
+                        "content": "。为了更有效地比较不同数字通信系统的性能，引入比特能量  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E_{\\mathrm{b}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 与噪声功率谱密度  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "N_{0}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的比这一指标，即  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E_{\\mathrm{b}} / N_{0}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "。在同样的错误概率情况下，有较小  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E_{\\mathrm{b}} / N_{0}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 取值的系统传输每个比特所需的能量较小，因而具有较好的能量利用效率。注意， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E_{\\mathrm{b}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的单位为焦耳，噪声功率谱密度  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "N_{0}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 表示单位频带上的平均噪声功率的大小，其单位为瓦/赫兹，或（焦耳/秒）/赫兹，因此比值  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E_{\\mathrm{b}} / N_{0}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 也是无量纲的标量。通过后面的内容将了解到，已知符号速率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{\\mathrm{s}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "、比特率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "R_{\\mathrm{b}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，可以确定  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E_{\\mathrm{b}} / N_{0}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 与SNR之间的关系。"
+                    }
+                ]
+            },
+            "bbox": [
+                57,
+                223,
+                930,
+                467
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "误码率   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{s}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  误码率是衡量通信系统符号出错概率的一个性能指标，它定义为"
+                    }
+                ]
+            },
+            "bbox": [
+                96,
+                473,
+                751,
+                491
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "P _ {\\mathrm{S}} = \\frac {\\text {出错的码元数}}{\\text {发送的总码元数}} \\tag {1.4.6}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/87b92660b8aefa97a411b27303a69b417eaaa0166510b641857023aaf7d6f936.jpg"
+                }
+            },
+            "bbox": [
+                406,
+                500,
+                910,
+                533
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "误比特率   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{b}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  误比特率是衡量通信系统比特出错概率的一个性能指标，它定义为"
+                    }
+                ]
+            },
+            "bbox": [
+                96,
+                541,
+                793,
+                559
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "P _ {\\mathrm{b}} = \\frac {\\text {出错的比特数}}{\\text {发送的总比特数}} \\tag {1.4.7}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/2cabda784e08ed551af59ac91e96e8dfe5dd35c734e2e59edc9b43f29601a45f.jpg"
+                }
+            },
+            "bbox": [
+                405,
+                568,
+                910,
+                602
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "误比特率是数字通信系统的重要指标之一。误比特率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{\\mathrm{b}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 与误码率  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "P_{\\mathrm{s}}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 之间有一定的关系，视不同的系统而异，具体将在后面的章节中介绍。"
+                    }
+                ]
+            },
+            "bbox": [
+                58,
+                609,
+                927,
+                648
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1.5 本书的内容安排"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                60,
+                671,
+                320,
+                694
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "数字通信原理是一门系统性的理论课程，本书一般不涉及通信系统具体的电路实现，通过对本课程的学习，试图让读者比较完整地掌握数字通信系统的基本概念、原理和方法。数字通信原理涉及的内容很多，在本书中主要包括：通信中常用的信号类型，随机信号与噪声，信道特性，数字基带信号传输，信息论基础，调制解调技术，锁相环与同步理论和技术，信源编码，差错控制编码，扩频通信技术，信道复用与多址技术等。上述的每个专题都有专门的论著对其进行深入的讨论和分析，本课程主要介绍其基础部分，并力图将上述各个方面有机地联系起来，使读者对数字通信系统有一个完整的认识，为进一步深入学习通信系统的专门知识打下基础。"
+                    }
+                ]
+            },
+            "bbox": [
+                57,
+                711,
+                928,
+                849
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "作为一般主要面向大学本科阶段数字通信原理课程的入门教材和参考书，本书努力在保证理论的严谨性的同时，用尽可能浅显的语言、大量的图示和精选的例子，系统地介绍数字通信的基本内容。考虑到现代通信设备已基本采用大规模集成电路构建，或基于计算机或数字信号处理器实现，通信系统的设计很大程度上已变成算法的设计，因此本书基本上不再讨论通信系统的具体电路实现。"
+                    }
+                ]
+            },
+            "bbox": [
+                57,
+                853,
+                927,
+                931
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 2 章介绍数字通信系统经常涉及的信号与噪声的基本概念和有关的分析计算方法。主要讨论"
+                    }
+                ]
+            },
+            "bbox": [
+                96,
+                936,
+                927,
+                955
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第1章 绪论"
+                    }
+                ]
+            },
+            "bbox": [
+                770,
+                35,
+                882,
+                49
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "007"
+                    }
+                ]
+            },
+            "bbox": [
+                896,
+                36,
+                925,
+                48
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "信号的向量表示、希尔伯特变换、平稳随机信号的主要统计特性、信号的功率谱密度计算和匹配滤波器等。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                78,
+                933,
+                115
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 3 章讨论模拟信号的数字编码，主要研究在通信系统中实现模拟信号数字化的基本方法，引入脉冲编码调制的概念，介绍各种常用的数字编码实现方法。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                122,
+                933,
+                161
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 4 章介绍信息论基础，包括信息的度量方法和熵的概念，分析信道传输信息的极限能力：信道容量。本章同时还将介绍信源和信道编码的基本原理与方法。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                168,
+                933,
+                207
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 5 章介绍基带信号的传输与接收方法，包括基带信号的波形设计与编码、基带信号的功率谱、信号传输无失真的条件、部分响应系统和信号的最佳接收方法。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                214,
+                925,
+                253
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 6 章介绍数字通信的调制解调技术，分析数字载波调制的基本原理与方法，研究载波调制的各种具体实现方法和有关的性能。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                260,
+                933,
+                299
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 7 章讨论通信系统的传输信道，分析不同环境下的传输特性及其对信道容量的影响，研究信道估计与均衡的基本方法。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                306,
+                933,
+                345
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 8 章讨论差错控制编码，介绍差错控制的基本概念和信道编码的数学基础，讨论信道编码中最主要的两种编码方法：分组码和卷积码，同时分析调制与编码的权衡问题。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                352,
+                933,
+                391
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 9 章分析同步原理与技术，介绍锁相环的基本概念，分析载波同步和数字通信系统中特有的符号同步与帧同步的基本方法。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                398,
+                933,
+                437
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 10 章讨论扩展频谱通信技术，介绍伪随机序列的概念，分析扩频通信的特点、实现方法和有关的应用。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                444,
+                933,
+                483
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 11 章简要介绍信道复用与多址技术，包括频分、时分、码分、空分以及统计复用技术等，讨论有关多用户接入系统的基本概念。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                490,
+                933,
+                529
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "第 12 章介绍空时编码技术的基本概念，讨论如何利用该技术提升无线通信系统的容量，提高信息传输的可靠性，以及对抗同频信道上的干扰等。"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                536,
+                933,
+                575
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "书中标有“*”号的小节是超过大学本科阶段数字通信原理课程要求的内容，供读者选择学习。本书每章均列有习题，以帮助读者理解每章的基本内容和方法。完成这些练习，是学好数字通信原理课程的必经之路。为便于读者查阅，本书的开头给出了常用符号列表，附录中给出了英文缩写的索引表，在这些表格中的每一条目后，标注了该符号或缩写在书中首次出现时所在章节的位置。书中经常出现的符号“□”表示一个定理证明的结束或一个例题的结束。"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                582,
+                936,
+                685
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "习题"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                458,
+                707,
+                545,
+                729
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.1 数字通信系统有哪些主要的功能模块，这些功能模块各起什么作用？"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.2 对于已调数字信号，如果呈现为连续的信号波形，如何理解它传输的是一个数字信号？"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.3 已知一个数字传输系统的比特率为 64kbps，如果采用一个十六进制的系统传输这些数据，其符号速率是多少？"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.4 试述数字通信的优点有哪些，为什么？"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.5 已知二进制信号在 3 分钟内共传送了 72000 个码元。（1）其码元速率和信息速率分别是多少？（2）如果码元脉冲宽度保持不变，但改为八进制数字信号，则其码元速率和信息速率又为多少？"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.6 已知某八进制数字传输系统的信息速率为 3600bps，接收端在 1 小时内共收到 216 个错误码元，求系统的误码率。"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "1.7 已经 A、B 两个八进制数字传输系统，它们的码元传输速率相同，假定接收端在相同的 T 分钟内，A 共接收到 m 个错误码元，B 共接收到   "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "m + 3"
+                            },
+                            {
+                                "type": "text",
+                                "content": "  个错误比特。两个系统中哪个系统的性能较好？为什么？"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                749,
+                935,
+                962
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "008"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                39,
+                96,
+                51
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "数字通信原理（第3版）"
+                    }
+                ]
+            },
+            "bbox": [
+                107,
+                39,
+                280,
+                53
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "主要参考文献"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                402,
+                67,
+                571,
+                89
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "reference_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[1] 张传生. 数字通信原理[M]. 西安：西安交通大学出版社，1990."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[2] 曹志刚，钱亚生．现代通信原理[M]. 北京：清华大学出版社，1991."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[3] [美]John G. Proakis. 数字通信（第3版）[M]. 张力军等译. 北京：电子工业出版社，2001."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[4] [美]A. S. Tanenbaum. 计算机网络（第3版）[M]. 北京：清华大学出版社，1997."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[5] [美]Bernard Sklar. 数字通信：基础与应用（第2版）[M]. 徐平平等译. 北京：电子工业出版社，2002."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[6] 黄昭文. 5G 网络协议与用户感知[M]. 北京：人民邮电出版社，2020."
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "[7] 冯穗力，董守斌．网络通信原理[M]. 北京：科学出版社，2017."
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                88,
+                108,
+                920,
+                250
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第1章 绪论"
+                    }
+                ]
+            },
+            "bbox": [
+                762,
+                35,
+                878,
+                49
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "009"
+                    }
+                ]
+            },
+            "bbox": [
+                890,
+                36,
+                920,
+                48
+            ]
+        }
+    ],
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "第2章 信号分析基础"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                315,
+                119,
+                675,
+                150
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.1 引言"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                60,
+                177,
+                185,
+                201
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "在通信系统中，涉及的信号包括确定信号与随机信号两大类。确定信号是指描述信号的时间函数  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是完全确定的，给定时刻  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，即可确定信号在该时刻的各有关参数取值；而随机信号是指含有不可预测成分的信号。确定信号分析是研究随机信号的基础。在通信系统中，主要有两种类型的随机信号，一种是作为信道中固有干扰存在的噪声信号，这种信号的幅度和相位变化一般都不可预测，通常是一种纯随机信号；另一种是作为信息载体的信号，这种信号也是一种随机信号，但通常具有某些已知的特征。在数字通信系统中传输的信号，一般都是以码元周期为时间单位的、在一个有限信号集合中选取的信号，信号集合中的每个信号都是一个确定信号。发送信号的随机性体现在接收端并不知道发送端发送过来的是信号集合中的具体哪一个信号，而噪声的干扰则会增加信号检测时的不确定性。另外，传输信道的不完善也会使信号发生畸变，增加对信号判别的难度，甚至可能导致接收的错误。信号的构建、传输和检测，是本课程研究的基本问题之一。本章将简要回顾确定信号的分析方法，并在此基础上重点讨论数字通信系统中涉及的随机信号的基本特性和处理方法。"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                217,
+                933,
+                442
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2.2 确定信号分析方法回顾"
+                    }
+                ],
+                "level": 1
+            },
+            "bbox": [
+                60,
+                463,
+                405,
+                487
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "本节主要对在信号与系统等课程中学习过的有关确定信号的分析方法进行简要归纳。"
+                    }
+                ]
+            },
+            "bbox": [
+                100,
+                504,
+                820,
+                522
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "周期信号与其傅里叶级数展开式 对任意的 t，若均有"
+                    }
+                ]
+            },
+            "bbox": [
+                100,
+                529,
+                570,
+                547
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "f (t) = f (t + T) \\tag {2.2.1}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/133c570828418590a31152342f69155c67014407472d463fe17a95365fdb84cc.jpg"
+                }
+            },
+            "bbox": [
+                432,
+                556,
+                915,
+                571
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中，T 是满足上述关系式的最小常数，则称   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  是周期为 T 的周期信号。"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                580,
+                700,
+                598
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "一般地，若周期信号满足狄里赫利条件  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "^{[9]}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，则可用傅里叶级数展开为"
+                    }
+                ]
+            },
+            "bbox": [
+                100,
+                607,
+                690,
+                626
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "f (t) = a _ {0} + \\sum_ {n = 1} ^ {\\infty} \\left(a _ {n} \\cos n \\omega_ {0} t + b _ {n} \\sin n \\omega_ {0} t\\right) \\tag {2.2.2}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/14f3d91a459b2593cd2af65274665f459b4a1bf2581b4a8cf900678c69a6a0b8.jpg"
+                }
+            },
+            "bbox": [
+                325,
+                639,
+                915,
+                661
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a_0 = \\frac{1}{T}\\int_{c}^{c + T}f(t)\\mathrm{d}t"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "a_{n} = \\frac{2}{T}\\int_{c}^{c + T}f(t)\\cos n\\omega_{0}t\\mathrm{d}t"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "b_{n} = \\frac{2}{T}\\int_{c}^{c + T}f(t)\\sin n\\omega_{0}t\\mathrm{d}t"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "c"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 是任意常数。傅里叶级数展开式也可以采用指数形式："
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                671,
+                930,
+                722
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "f (t) = \\sum_ {n = - \\infty} ^ {\\infty} F _ {n} \\mathrm{e} ^ {\\mathrm{j} n \\omega_ {0} t} \\tag {2.2.3}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/98af2e61497d569eec9b928f8bfd27e50585bdd1f52465b80ad4070e629fb6fc.jpg"
+                }
+            },
+            "bbox": [
+                407,
+                735,
+                915,
+                758
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "F_{n} = \\frac{1}{T}\\int_{-T / 2}^{T / 2}f(t)\\mathrm{e}^{-\\mathrm{j}n\\omega_0t}\\mathrm{d}t"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。"
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                767,
+                330,
+                798
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "非周期信号与其傅里叶变换式 对于非周期信号  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，若满足绝对可积的条件  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\int_{-\\infty}^{\\infty}|f(t)|\\mathrm{d}t < \\infty"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，在任一有限区间只有有限个极大值和极小值，且只有有限个不连续点的条件，则存在如下傅里叶变换和傅里叶反变换的关系式："
+                    }
+                ]
+            },
+            "bbox": [
+                60,
+                809,
+                931,
+                876
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "F (f) = \\int_ {- \\infty} ^ {\\infty} f (t) \\mathrm{e} ^ {- \\mathrm{j} 2 \\pi f t} \\mathrm{d} t \\tag {2.2.4}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/8aba8cb7b13ced8ac16b06bbc026baffa79e5b73869bacbd7d4f96917d274e54.jpg"
+                }
+            },
+            "bbox": [
+                398,
+                889,
+                915,
+                914
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "f (t) = \\int_ {- \\infty} ^ {\\infty} F (f) \\mathrm{e} ^ {\\mathrm{j} 2 \\pi f t} \\mathrm{d} f \\tag {2.2.5}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/30d2aa136f2829b5403962b6c27a44aa481b6fe4f465c9bda10d40edd9fab601.jpg"
+                }
+            },
+            "bbox": [
+                400,
+                929,
+                915,
+                955
+            ]
+        }
+    ],
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "傅里叶变换和傅里叶反变换也可以采用角频率的表示形式："
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                68,
+                568,
+                86
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "F (\\omega) = \\int_ {- \\infty} ^ {\\infty} f (t) \\mathrm{e} ^ {- \\mathrm{j} \\omega t} \\mathrm{d} t \\tag {2.2.6}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/e2703450feaed7375bfe25a17421d4f61d9cd2c5bde741f38089c9aa3178c4fe.jpg"
+                }
+            },
+            "bbox": [
+                407,
+                96,
+                920,
+                122
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "f (t) = \\frac {1}{2 \\pi} \\int_ {- \\infty} ^ {\\infty} F (\\omega) \\mathrm{e} ^ {\\mathrm{j} \\omega t} \\mathrm{d} \\omega \\tag {2.2.7}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/8c15a520b9a74de8b57ee31b065103c7c5167879bc0fd6a0743acab2f23113e8.jpg"
+                }
+            },
+            "bbox": [
+                398,
+                134,
+                920,
+                160
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "式中，  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\omega=2\\pi f"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 。"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                168,
+                211,
+                185
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "能量信号与其能量谱密度 对于实信号   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，若其满足条件"
+                    }
+                ]
+            },
+            "bbox": [
+                106,
+                195,
+                626,
+                214
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\int_ {- \\infty} ^ {\\infty} f ^ {2} (t) \\mathrm{d} t <   \\infty \\tag {2.2.8}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/0bf89652dc4aa5d62e09f660e2f0fadd1136e3b5878af64dca847fa609750630.jpg"
+                }
+            },
+            "bbox": [
+                433,
+                226,
+                920,
+                252
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "即信号的功率   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f^{2}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  在整个时间域上是可积的，则称这种信号为能量信号。能量信号的能量可以表示为"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                262,
+                937,
+                281
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{l} E = \\int_ {- \\infty} ^ {\\infty} f ^ {2} (t) \\mathrm{d} t = \\int_ {- \\infty} ^ {\\infty} f (t) \\left(\\frac {1}{2 \\pi} \\int_ {- \\infty} ^ {\\infty} F (\\omega) \\mathrm{e} ^ {\\mathrm{j} \\omega t} \\mathrm{d} \\omega\\right) \\mathrm{d} t = \\frac {1}{2 \\pi} \\int_ {- \\infty} ^ {\\infty} F (\\omega) \\left(\\int_ {- \\infty} ^ {\\infty} f (t) \\mathrm{e} ^ {\\mathrm{j} \\omega t} \\mathrm{d} t\\right) \\mathrm{d} \\omega \\tag {2.2.9} \\\\ = \\frac {1}{2 \\pi} \\int_ {- \\infty} ^ {\\infty} F (\\omega) F ^ {*} (\\omega) \\mathrm{d} \\omega = \\frac {1}{2 \\pi} \\int_ {- \\infty} ^ {\\infty} \\left| F (\\omega) \\right| ^ {2} \\mathrm{d} \\omega \\\\ \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/78f57cd310387124163b638e7031e4eb29ed6b3af90bc26f674c4576b73c7402.jpg"
+                }
+            },
+            "bbox": [
+                173,
+                292,
+                920,
+                352
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "上式表明信号的能量沿时域分布的累加和，与沿频域分布的累加和是相同的，这一关系式又称帕塞瓦尔（Parseval）定理。经过简单变换，式（2.2.9）又可表示为"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                362,
+                937,
+                401
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "E = \\int_ {- \\infty} ^ {\\infty} f ^ {2} (t) \\mathrm{d} t = \\frac {1}{2 \\pi} \\int_ {- \\infty} ^ {\\infty} | F (\\omega) | ^ {2} \\mathrm{d} \\omega = \\int_ {- \\infty} ^ {\\infty} | F (2 \\pi f) | ^ {2} \\mathrm{d} f \\tag {2.2.10}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/b273fe47c634949a336425ac3ad2fa7ef0b5dda9f921d7aecce94c4f4aa5ec4c.jpg"
+                }
+            },
+            "bbox": [
+                292,
+                414,
+                920,
+                439
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "或简单记为"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                450,
+                170,
+                468
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "E = \\int_ {- \\infty} ^ {\\infty} f ^ {2} (t) \\mathrm{d} t = \\int_ {- \\infty} ^ {\\infty} \\left| F (f) \\right| ^ {2} \\mathrm{d} f \\tag {2.2.11}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/675c0057aa7e8f1ae124369ec2ae73a3d3ffdb2b74833aae702efd68f58da448.jpg"
+                }
+            },
+            "bbox": [
+                373,
+                479,
+                920,
+                504
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由此可以定义信号的能量密度谱为"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                513,
+                366,
+                531
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "E (\\omega) = \\left| F (\\omega) \\right| ^ {2} \\text {或} E (f) = \\left| F (f) \\right| ^ {2} \\tag {2.2.12}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/821c7b70915e7fcae833700bf4be9bd926301af3eb7f8c064514c8fc681ff015.jpg"
+                }
+            },
+            "bbox": [
+                358,
+                542,
+                920,
+                563
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "能量密度谱的单位为焦耳/赫兹，对于实信号，能量密度谱为偶函数。能量密度谱描述了信号的能量沿频域分布的特性。"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                575,
+                937,
+                614
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "功率信号与其功率谱密度 许多信号不满足条件  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\int_{-\\infty}^{\\infty}f^2 (t)\\mathrm{d}t <   \\infty"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，但若这些信号满足条件"
+                    }
+                ]
+            },
+            "bbox": [
+                106,
+                624,
+                878,
+                651
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\lim _ {T \\to \\infty} \\frac {1}{T} \\int_ {- T / 2} ^ {T / 2} f ^ {2} (t) \\mathrm{d} t <   \\infty \\tag {2.2.13}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/add1afd277dc75001b678a9d27bbe30b20b140e3259ac1b3a55b385a46442968.jpg"
+                }
+            },
+            "bbox": [
+                406,
+                661,
+                920,
+                689
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "则称这种信号为功率信号。定义功率信号   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的截短函数为"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                698,
+                588,
+                718
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "f _ {\\mathrm{T}} (t) = \\left\\{ \\begin{array}{c c} f (t), & - T / 2 \\leqslant t \\leqslant T / 2 \\\\ 0, & \\text {其他} \\end{array} \\right. \\tag {2.2.14}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/6410da65ba2f81735341afd1a30637e0beaa86a6821cf967ea7d338a840ff050.jpg"
+                }
+            },
+            "bbox": [
+                372,
+                732,
+                920,
+                766
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "对任意给定的  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "T"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，若有  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\int_{-\\infty}^{\\infty}f_{\\mathrm{T}}^{2}(t)\\mathrm{d}t <   \\infty"
+                    },
+                    {
+                        "type": "text",
+                        "content": " ，则  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f_{\\mathrm{T}}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的傅里叶变换一定存在，即有"
+                    }
+                ]
+            },
+            "bbox": [
+                65,
+                779,
+                748,
+                805
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "F _ {\\mathrm{T}} (\\omega) = \\int_ {- \\infty} ^ {\\infty} f _ {\\mathrm{T}} (t) \\mathrm{e} ^ {- \\mathrm{j} \\omega t} \\mathrm{d} t = \\int_ {- T / 2} ^ {T / 2} f _ {\\mathrm{T}} (t) \\mathrm{e} ^ {- \\mathrm{j} \\omega t} \\mathrm{d} t \\tag {2.2.15}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/f2e480a0db7e875f4040d73c0a47ea62cfb3369f8b1ff158246e47a62a9f5a97.jpg"
+                }
+            },
+            "bbox": [
+                328,
+                818,
+                920,
+                847
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "由此可以定义  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f_{\\mathrm{T}}(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 的能量密度谱  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E_{\\mathrm{T}}(\\omega) = \\left|F_{\\mathrm{T}}(\\omega)\\right|^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": " 或  "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "E_{\\mathrm{T}}(f) = \\left|F_{\\mathrm{T}}(f)\\right|^{2}"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，若"
+                    }
+                ]
+            },
+            "bbox": [
+                66,
+                858,
+                695,
+                880
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\lim _ {T \\rightarrow \\infty} \\frac {E _ {\\mathrm{T}} (\\omega)}{T} = \\lim _ {T \\rightarrow \\infty} \\frac {\\left| F _ {\\mathrm{T}} (\\omega) \\right| ^ {2}}{T} <   \\infty \\text {或} \\lim _ {T \\rightarrow \\infty} \\frac {E _ {\\mathrm{T}} (f)}{T} = \\lim _ {T \\rightarrow \\infty} \\frac {\\left| F _ {\\mathrm{T}} (f) \\right| ^ {2}}{T} <   \\infty \\tag {2.2.16}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/747c7acb825d816bb643b60e32901ee57d776f9778388ae333471135f2b0d024.jpg"
+                }
+            },
+            "bbox": [
+                237,
+                893,
+                920,
+                930
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "即上述的极限存在，则将其定义为信号   "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "f(t)"
+                    },
+                    {
+                        "type": "text",
+                        "content": "  的功率密度谱，"
+                    }
+                ]
+            },
+            "bbox": [
+                67,
+                938,
+                570,
+                956
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "第 2 章 信号分析基础"
+                    }
+                ]
+            },
+            "bbox": [
+                732,
+                35,
+                895,
+                50
+            ]
+        },
+        {
+            "type": "page_number",
+            "content": {
+                "page_number_content": [
+                    {
+                        "type": "text",
+                        "content": "011"
+                    }
+                ]
+            },
+            "bbox": [
+                907,
+                36,
+                935,
+                49
+            ]
+        }
+    ]
+]

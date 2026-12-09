@@ -1,0 +1,107 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 离散LTI系统的时域描述"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                296,
+                39,
+                700,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "离散LTI系统具有线性特性和非时变特性，因此有:"
+                    }
+                ]
+            },
+            "bbox": [
+                141,
+                214,
+                786,
+                288
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "※ 差分特性"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                367,
+                321,
+                435
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若 \\(x[k] \\longrightarrow y[k]\\) 则有 \\(\\nabla [0,1]"
+                    }
+                ]
+            },
+            "bbox": [
+                149,
+                485,
+                814,
+                587
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "※ 求和特性"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                666,
+                318,
+                728
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若 \\(x[k] \\longrightarrow y[k]\\) 则有 \\(\\sum_{n \\(\\sum_{n=0}^{\\infty} x_{n}^{n}\\)"
+                    }
+                ]
+            },
+            "bbox": [
+                149,
+                785,
+                814,
+                903
+            ]
+        }
+    ]
+]

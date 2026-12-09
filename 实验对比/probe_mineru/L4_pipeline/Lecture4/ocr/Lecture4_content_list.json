@@ -1,0 +1,1932 @@
+[
+    {
+        "type": "equation",
+        "img_path": "images/e42d5bc2bbd6801d9dc65918d21ee556a38deeefd3227dfc4238f5b271eb876e.jpg",
+        "text": "$$\nT _ { c e n t e r } = \\left[ \\begin{array} { c c c c } { { 1 } } & { { 0 } } & { { 0 } } & { { - \\frac { { r + l } } { 2 } } } \\\\ { { 0 } } & { { 1 } } & { { 0 } } & { { - \\frac { { t + b } } { 2 } } } \\\\ { { 0 } } & { { 0 } } & { { 1 } } & { { - \\frac { { n + f } } { 2 } } } \\\\ { { 0 } } & { { 0 } } & { { 0 } } & { { 1 } } \\end{array} \\right] .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            362,
+            301,
+            631,
+            501
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "逐轴检查",
+        "text_level": 2,
+        "bbox": [
+            39,
+            568,
+            143,
+            619
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$x = l$ 与 $x = r$ 会被移到关于0对称的位置； $y , z$ 方向同理。",
+        "bbox": [
+            37,
+            647,
+            598,
+            694
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "此时 长方体中心正确了，但三条边的长度还不一定是2。",
+        "bbox": [
+            50,
+            733,
+            609,
+            780
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "正交投影第一步：把视体中心移到原点",
+        "bbox": [
+            41,
+            39,
+            682,
+            113
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "Orthographic translation",
+        "bbox": [
+            836,
+            39,
+            958,
+            117
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            216,
+            992
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            529,
+            960,
+            598,
+            992
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "44/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9621d240e23f8e9a18b44c433a81117be191032e1f05dafb39c788432b9443e1.jpg",
+        "text": "$$\nS _ { c a n o n i c a l } = \\left[ \\begin{array} { c c c c } { { \\frac { 2 } { r - l } } } & { { 0 } } & { { 0 } } & { { 0 } } \\\\ { { 0 } } & { { \\frac { 2 } { t - b } } } & { { 0 } } & { { 0 } } \\\\ { { 0 } } & { { 0 } } & { { \\frac { 2 } { n - t } } } & { { 0 } } \\\\ { { 0 } } & { { 0 } } & { { 0 } } & { { 1 } } \\end{array} \\right] .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            337,
+            356,
+            657,
+            560
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/436d381cae042b2bf02c359bcd1607f047974b11872f90746f3b548425a600a2.jpg",
+        "text": "$$\nM _ { o r t h o } = S _ { c a n o n i c a l } T _ { c e n t e r } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            384,
+            580,
+            611,
+            627
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "对应关系",
+        "bbox": [
+            50,
+            658,
+            119,
+            694
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a5470155f647b525deaefda6e33476ff5638d7187a7ca0b41512dec0389abe66.jpg",
+        "text": "$$\nl \\mapsto - 1 , \\ r \\mapsto 1 ; \\ b \\mapsto - 1 , \\ t \\mapsto 1 ; \\ f \\mapsto - 1 , \\ n \\mapsto 1 _ { \\circ }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            143,
+            650,
+            642,
+            694
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "正交投影第二步：把三条边缩放为2",
+        "bbox": [
+            41,
+            39,
+            637,
+            113
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "header",
+        "text": "Orthographic scaling",
+        "bbox": [
+            836,
+            35,
+            958,
+            117
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            216,
+            992
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            529,
+            960,
+            598,
+            992
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "45/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e8d2878dc8300eec16a33588c15b3206f864cedf0bba8acf00b2689b2f9d5373.jpg",
+        "text": "$$\n\\begin{array} { r } { M _ { o r t h o } = \\left[ { \\begin{array} { c c c c } { \\frac { 2 } { r - l } } & { 0 } & { 0 } & { - \\frac { r + l } { r - l } } \\\\ { 0 } & { \\frac { 2 } { t - b } } & { 0 } & { - \\frac { t + b } { t - b } } \\\\ { 0 } & { 0 } & { \\frac { 2 } { n - f } } & { - \\frac { n + f } { n - f } } \\\\ { 0 } & { 0 } & { 0 } & { 1 } \\end{array} } \\right] } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            342,
+            333,
+            655,
+            541
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "本节沿用 GAMES101原讲义的记号",
+        "text_level": 2,
+        "bbox": [
+            39,
+            600,
+            426,
+            650
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "相机观察-Z；n,f是近平面、远平面的视空间z坐标，通常均为负数，因此 $n > f _ { \\circ }$",
+        "bbox": [
+            39,
+            670,
+            759,
+            713
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "正交投影矩阵：平移与缩放的乘积",
+        "bbox": [
+            41,
+            39,
+            607,
+            113
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "Orthographic matrix",
+        "bbox": [
+            836,
+            39,
+            958,
+            117
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            214,
+            992
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            532,
+            960,
+            598,
+            992
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "46/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/1bdd0efc4e23e617fd8d233c5914149fe84266f161aff589b3cfbb9a52db4015.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            48,
+            309,
+            370,
+            725
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "最常见于计算机图形学、艺术和人类视觉；",
+        "bbox": [
+            569,
+            301,
+            953,
+            400
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "距离越远，图像越小；",
+        "bbox": [
+            569,
+            407,
+            807,
+            458
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "三维平行线在图像中可能汇聚到消失点。",
+        "bbox": [
+            569,
+            466,
+            953,
+            564
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "中心投影",
+        "text_level": 2,
+        "bbox": [
+            551,
+            607,
+            653,
+            658
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "所有投影线都通过相机中心。",
+        "bbox": [
+            549,
+            686,
+            827,
+            733
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "透视投影：远处更小，平行线可能汇聚",
+        "bbox": [
+            39,
+            39,
+            682,
+            113
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "header",
+        "text": "Perspective characteristics",
+        "bbox": [
+            830,
+            39,
+            958,
+            117
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            41,
+            956,
+            214,
+            992
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            532,
+            960,
+            598,
+            992
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "page_number",
+        "text": "47/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "铁路并没有弯曲：汇聚来自透视成像",
+        "text_level": 2,
+        "bbox": [
+            41,
+            39,
+            642,
+            113
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/c40c2f69bfd1554cd1871a67222b5cf0d0ed14568cd7fcd759ef1fb59596611d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            112,
+            207,
+            355,
+            854
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "三维事实",
+        "text_level": 2,
+        "bbox": [
+            459,
+            274,
+            562,
+            325
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "两条铁轨在世界中近似平行。",
+        "bbox": [
+            459,
+            356,
+            737,
+            403
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "二维图像",
+        "text_level": 2,
+        "bbox": [
+            459,
+            462,
+            560,
+            513
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "它们的投影逐渐靠近，并指向同一个消失点。",
+        "bbox": [
+            461,
+            541,
+            889,
+            592
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "结论",
+        "text_level": 2,
+        "bbox": [
+            459,
+            650,
+            512,
+            705
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "透视投影一般不保持平行性；它保持的是直线和关联关系。",
+        "bbox": [
+            459,
+            721,
+            949,
+            819
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "header",
+        "text": "Vanishing point",
+        "bbox": [
+            816,
+            54,
+            958,
+            98
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            41,
+            956,
+            214,
+            992
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            532,
+            960,
+            596,
+            992
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "page_number",
+        "text": "48/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "齐次坐标中，任何非零倍数表示同一个三维点：",
+        "bbox": [
+            37,
+            262,
+            494,
+            313
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cbca232f56540c6d233be8450053df4b4095b3f130fd35f5ced11dcb6145ee23.jpg",
+        "text": "$$\n( x , y , z , 1 ) ^ { \\mathsf { T } } \\sim ( k x , k y , k z , k ) ^ { \\mathsf { T } } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            345,
+            631,
+            400
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "例如",
+        "bbox": [
+            39,
+            435,
+            90,
+            482
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/60d82473d6fcfe63fed78a8e1cf40d1b517a59b54e4e361ae7b36748e305558e.jpg",
+        "text": "$$\n( 1 , 0 , 1 , 1 ) ^ { \\top } \\sim ( 2 , 0 , 2 , 2 ) ^ { \\top } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            379,
+            478,
+            615,
+            533
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "透视的关键",
+        "text_level": 2,
+        "bbox": [
+            39,
+            627,
+            167,
+            678
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "我们可以先构造一个四维结果，让最后的w等于深度z，再通过齐次除法得到 $x / z$ 与 $y / z _ { \\mathrm { { c } } }$",
+        "bbox": [
+            39,
+            705,
+            902,
+            756
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "透视推导先利用齐次坐标的等价性",
+        "bbox": [
+            39,
+            39,
+            607,
+            113
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "header",
+        "text": "Homogeneous trick",
+        "bbox": [
+            823,
+            39,
+            958,
+            117
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            216,
+            992
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            529,
+            956,
+            598,
+            992
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "page_number",
+        "text": "49/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/bf98179ce6151d38492b3a3401638cffd04f207f4c676d52395bf6502153913c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            46,
+            305,
+            509,
+            713
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "1. $M _ { p e r s p  o r t h o }$ ：把视锥压成长方体；",
+        "bbox": [
+            565,
+            298,
+            916,
+            352
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "2. $M _ { o r t h o }$ ：把长方体映射到规范立方体。",
+        "bbox": [
+            562,
+            356,
+            947,
+            407
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/29def81c6961ccd166a8cd6e4132fc18fdef7b38430b493fac296932e47356a4.jpg",
+        "text": "$$\n\\boxed { M _ { p e r s p } = M _ { o r t h o } M _ { p e r s p \\to o r t h o } } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            620,
+            419,
+            887,
+            482
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "几何分工",
+        "text_level": 2,
+        "bbox": [
+            551,
+            568,
+            653,
+            619
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "第一步产生近大远小；第二步只做平移和缩放。",
+        "bbox": [
+            549,
+            647,
+            951,
+            741
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "两阶段思路：先压缩视锥，再做正交投影",
+        "bbox": [
+            41,
+            39,
+            719,
+            113
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "header",
+        "text": "Perspective as squish + ortho",
+        "bbox": [
+            823,
+            35,
+            958,
+            117
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            214,
+            992
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            529,
+            960,
+            598,
+            992
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "page_number",
+        "text": "50/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "相似三角形给出 x, y 的透视缩放",
+        "text_level": 2,
+        "bbox": [
+            39,
+            35,
+            567,
+            109
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "对视空间点 $( x , y , z )$ ，近平面坐标为 $( x ^ { \\prime } , y ^ { \\prime } , n )$ 。。",
+        "bbox": [
+            37,
+            247,
+            479,
+            294
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/178fcc87b5a16e8c319452c29252fd36d43edf63f26abbd85c8e749269349872.jpg",
+        "text": "$$\n{ \\frac { x ^ { \\prime } } { x } } = { \\frac { n } { z } } , \\qquad { \\frac { y ^ { \\prime } } { y } } = { \\frac { n } { z } } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            397,
+            329,
+            598,
+            431
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "因此",
+        "bbox": [
+            39,
+            466,
+            92,
+            513
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/1295464c70c850f76ad9f9fdaa592070792775019d04aa9d96cfd6edfcdc69de.jpg",
+        "text": "$$\nX ^ { \\prime } = \\frac { n } { z } x , \\qquad y ^ { \\prime } = \\frac { n } { z } y .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            388,
+            505,
+            604,
+            592
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "近大远小从哪里来？",
+        "text_level": 2,
+        "bbox": [
+            39,
+            662,
+            251,
+            717
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "n,z都是负的视空间坐标；点越远， $| z |$ 越大，倍率 $| n / z |$ 越小。",
+        "bbox": [
+            39,
+            737,
+            640,
+            784
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "header",
+        "text": "Similar triangles",
+        "bbox": [
+            812,
+            54,
+            955,
+            94
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            216,
+            992
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            529,
+            960,
+            598,
+            992
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "page_number",
+        "text": "51/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "我们希望",
+        "bbox": [
+            39,
+            247,
+            134,
+            290
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7f0b6ef36c22a478d00441425ddf2b71680de62c611a21b200595a3cb76411c6.jpg",
+        "text": "$$\n{ \\begin{array} { l } { \\left[ { \\boldsymbol { X } } \\right] } \\\\ { \\left[ { \\boldsymbol { y } } \\right] } \\\\ { \\left[ { \\boldsymbol { Z } } \\right] } \\end{array} } \\longmapsto { \\left[ \\begin{array} { l } { n x / z } \\\\ { n y / z } \\\\ { z } \\\\ { 1 } \\end{array} \\right] } \\sim \\left[ { \\begin{array} { l } { n x } \\\\ { n y } \\\\ { z ^ { 2 } } \\\\ { z } \\end{array} } \\right] .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            375,
+            286,
+            624,
+            486
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "因而矩阵形式必为",
+        "bbox": [
+            39,
+            501,
+            220,
+            549
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4fb640febbec4af072fb25d78e0246db04b7e328c324dc03ae0884aaf6f680b6.jpg",
+        "text": "$$\nM _ { p e r s p  o r t h o } = [ { \\begin{array} { c c c c } { n } & { 0 } & { 0 } & { 0 } \\\\ { 0 } & { n } & { 0 } & { 0 } \\\\ { 0 } & { 0 } & { A } & { B } \\\\ { 0 } & { 0 } & { 1 } & { 0 } \\end{array} } ] .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            348,
+            541,
+            646,
+            741
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/e47caba32af1717d856d5c4fd99655142f1f1f5aeed03b45fab444da72042b15.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            50,
+            768,
+            88,
+            803
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "已知 前两行产生 $\\boldsymbol { n } \\boldsymbol { x } , \\boldsymbol { n } \\boldsymbol { y } ;$ 最后一行产生 $w ^ { \\prime } = z ;$ 只剩 $A , B _ { \\circ }$",
+        "bbox": [
+            48,
+            760,
+            629,
+            807
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "齐次形式直接确定压缩矩阵的三行",
+        "bbox": [
+            39,
+            39,
+            607,
+            113
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "header",
+        "text": "Squish matrix structure",
+        "bbox": [
+            834,
+            39,
+            958,
+            117
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            216,
+            992
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            529,
+            960,
+            598,
+            992
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "page_number",
+        "text": "52/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "近平面满足 $z = n ,$ 。齐次变换后：",
+        "bbox": [
+            37,
+            215,
+            353,
+            258
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "要让它与原点齐次等价，应满足",
+        "bbox": [
+            39,
+            470,
+            353,
+            517
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "因此",
+        "bbox": [
+            39,
+            725,
+            92,
+            772
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f9930f8e253559f63cff4006b7316b0de0e4842952bd5fcd84040e4ca733c884.jpg",
+        "text": "$$\n\\left[ { \\begin{array} { } { c } \\\\ { y } \\\\ { n } \\\\ { 1 } \\end{array} } \\right] \\longmapsto \\left[ { \\begin{array} { c } { n x } \\\\ { n y } \\\\ { A n + B } \\\\ { n } \\end{array} } \\right] .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            250,
+            593,
+            450
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/64ffbbe89ab7ca62806b00e929413ece809ae5d60ab5c30af5fbb69ea2cd0ccb.jpg",
+        "text": "$$\n{ \\Bigg [ } { \\begin{array} { c } { n x } \\\\ { n y } \\\\ { A n + B } \\\\ { n } \\end{array} } { \\Bigg ] } = n { \\Bigg [ } { \\begin{array} { c } { x } \\\\ { y } \\\\ { n } \\\\ { 1 } \\end{array} } { \\Bigg ] } ~ ;\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            509,
+            591,
+            709
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/55cc4bb8f85e2c5ae3e4d3bb4c66ed4d2c6131e2358ab418c4ce8f4a3ed49fb1.jpg",
+        "text": "$$\n\\boxed { A n + B = n ^ { 2 } } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            428,
+            772,
+            567,
+            835
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "近平面上的点在压缩后保持不变",
+        "bbox": [
+            39,
+            39,
+            569,
+            113
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "header",
+        "text": "Near plane constraint",
+        "bbox": [
+            856,
+            39,
+            958,
+            117
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            216,
+            992
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            529,
+            960,
+            598,
+            992
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "page_number",
+        "text": "53/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "对远平面中心 $( 0 , 0 , f , 1 ) ^ { \\top }$",
+        "bbox": [
+            39,
+            223,
+            289,
+            274
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/1373cab84bcc573f286253f903aec2f9c854c9f79d3db305df5ff8e84b35befe.jpg",
+        "text": "$$\n\\left[ \\begin{array} { c } { { 0 } } \\\\ { { 0 } } \\\\ { { f } } \\\\ { { 1 } } \\end{array} \\right] \\longmapsto \\left[ \\begin{array} { c } { { 0 } } \\\\ { { 0 } } \\\\ { { A f + B } } \\\\ { { f } } \\end{array} \\right] \\sim \\left[ \\begin{array} { c } { { 0 } } \\\\ { { 0 } } \\\\ { { f } } \\\\ { { 1 } } \\end{array} \\right] .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            373,
+            266,
+            626,
+            470
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "因而",
+        "bbox": [
+            39,
+            486,
+            90,
+            533
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/64847b652f16b10d857b7e5c898e237010ad5dd5695c6b97b0f814e440050a25.jpg",
+        "text": "$$\n\\boxed { A f + B = f ^ { 2 } } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            434,
+            529,
+            560,
+            596
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "注意",
+        "bbox": [
+            39,
+            682,
+            94,
+            733
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "这里只约束远平面的深度；远平面上的x,y会按 $n / f$ 缩小，从而与近平面大小匹配。",
+        "bbox": [
+            37,
+            764,
+            841,
+            815
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "远平面的深度也保持为f",
+        "bbox": [
+            39,
+            39,
+            445,
+            113
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "header",
+        "text": "Far plane constraint",
+        "bbox": [
+            865,
+            39,
+            958,
+            117
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            216,
+            992
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            529,
+            956,
+            598,
+            992
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "page_number",
+        "text": "54/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "联立",
+        "bbox": [
+            37,
+            309,
+            92,
+            356
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/63677f89525702c366d20b823c405945dc7709254c1921e5c5008285a67aa4de.jpg",
+        "text": "$$\nA n + B = n ^ { 2 } , \\qquad A f + B = f ^ { 2 } ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            350,
+            352,
+            644,
+            407
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "两式相减得到",
+        "bbox": [
+            39,
+            427,
+            178,
+            474
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ee6a26a1fc717941f37e8e1e676d1e07ac9e3ca10e365c9a09fe57827a7b5269.jpg",
+        "text": "$$\nA ( n - f ) = ( n - f ) ( n + f ) \\quad \\Longrightarrow \\quad A = n + f .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            282,
+            474,
+            710,
+            525
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "代回得到",
+        "bbox": [
+            39,
+            541,
+            134,
+            592
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/22bd11e69b24841721a7e570f5d92ca154a7fec4564b43beaf484a4f7b464727.jpg",
+        "text": "$$\nB = n ^ { 2 } - n ( n + f ) = - n f .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            375,
+            588,
+            620,
+            639
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "结果 深度行是 $( 0 , 0 , n + f , - n f )$ o",
+        "bbox": [
+            46,
+            662,
+            370,
+            709
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "解出第三行：A=n+f，B=−nf",
+        "bbox": [
+            39,
+            39,
+            580,
+            113
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "header",
+        "text": "Solving the depth row",
+        "bbox": [
+            796,
+            35,
+            958,
+            117
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            216,
+            992
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            529,
+            956,
+            598,
+            992
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "page_number",
+        "text": "55/62",
+        "bbox": [
+            913,
+            960,
+            958,
+            992
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/60a444ec946a6e69c0fe87e01ce128a474fb72cdf39f351808046f439513a088.jpg",
+        "text": "$$\n\\boxed { M _ { p e r s p  o r t h o } = [ \\begin{array} { c c c c } { n } & { 0 } & { 0 } & { 0 } \\\\ { 0 } & { n } & { 0 } & { 0 } \\\\ { 0 } & { 0 } & { n + f } & { - n f } \\\\ { 0 } & { 0 } & { 1 } & { 0 } \\end{array} ] }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            322,
+            282,
+            675,
+            494
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/121ae8d4767b40a7bbfecf716750f1890725795fc45cc294b950e42d3e807503.jpg",
+        "text": "$$\n\\boxed { M _ { p e r s p } = M _ { o r t h o } M _ { p e r s p  o r t h o } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            525,
+            626,
+            588
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "完成投影后",
+        "text_level": 2,
+        "bbox": [
+            39,
+            674,
+            165,
+            725
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "矩阵先输出 clip 齐次坐标；随后除以w才得到 NDC。",
+        "bbox": [
+            39,
+            745,
+            551,
+            792
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "视锥压缩矩阵已经完全确定",
+        "bbox": [
+            39,
+            39,
+            494,
+            113
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "header",
+        "text": "Perspective-toortho matrix",
+        "bbox": [
+            818,
+            39,
+            958,
+            117
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            214,
+            992
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "footer",
+        "text": "投影变换",
+        "bbox": [
+            529,
+            960,
+            598,
+            992
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "page_number",
+        "text": "56/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "例题：按顺序缩放、旋转、平移一个三维点",
+        "text_level": 2,
+        "bbox": [
+            41,
+            39,
+            757,
+            113
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "已知局部点",
+        "text_level": 2,
+        "bbox": [
+            41,
+            235,
+            156,
+            282
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8d18b8fc414b0c299c5758fd75f372be7a4f2fb90c1a4902869dcda3ee97f40a.jpg",
+        "text": "$$\n\\pmb { p } = ( 1 , 0 , 1 , 1 ) ^ { \\top } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            419,
+            278,
+            571,
+            333
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "依次执行：",
+        "text_level": 2,
+        "bbox": [
+            39,
+            352,
+            143,
+            400
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "1. 沿x轴放大 2 倍：S(2,1,1)；",
+        "bbox": [
+            55,
+            411,
+            359,
+            462
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "2. 绕z轴逆时针旋转 $9 0 ^ { \\circ } : \\ R _ { z } ( 9 0 ^ { \\circ } )$",
+        "bbox": [
+            52,
+            470,
+            403,
+            517
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "3.平移(3,2,-1)：T(3,2,-1)。",
+        "bbox": [
+            52,
+            529,
+            355,
+            576
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "问题",
+        "bbox": [
+            39,
+            623,
+            94,
+            674
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "求最终世界坐标，并写出一个合并矩阵M。",
+        "bbox": [
+            39,
+            694,
+            450,
+            745
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "先判断对列向量，M 应该写成 TRS 还是 SRT?",
+        "bbox": [
+            278,
+            776,
+            730,
+            823
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "header",
+        "text": "Worked example",
+        "bbox": [
+            805,
+            54,
+            955,
+            94
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            216,
+            996
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "footer",
+        "text": "三维变换例题",
+        "bbox": [
+            516,
+            956,
+            611,
+            992
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "page_number",
+        "text": "57/62",
+        "bbox": [
+            913,
+            960,
+            958,
+            992
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b7944a3ba5ef99d075bc6dd3aa9a9fc1b91220c2269f3ff84852a72e3793c67e.jpg",
+        "text": "$$\nS { \\pmb p } = { \\left[ \\begin{array} { l l l l } { 2 } & { 0 } & { 0 } & { 0 } \\\\ { 0 } & { 1 } & { 0 } & { 0 } \\\\ { 0 } & { 0 } & { 1 } & { 0 } \\\\ { 0 } & { 0 } & { 0 } & { 1 } \\end{array} \\right] } { \\left[ \\begin{array} { l } { 1 } \\\\ { 0 } \\\\ { 1 } \\\\ { 1 } \\end{array} \\right] } = { \\left[ \\begin{array} { l } { 2 } \\\\ { 0 } \\\\ { 1 } \\\\ { 1 } \\end{array} \\right] } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            337,
+            286,
+            657,
+            486
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cfc28ac46ef26ae418e46cfe065d3ca59c21a26d08e91311fc081dbe6d858c20.jpg",
+        "text": "$$\nR _ { z } ( 9 0 ^ { \\circ } ) S { \\pmb p } = \\left[ \\begin{array} { c c c c c c } { 0 } \\\\ { 2 } \\\\ { 1 } \\\\ { 1 } \\end{array} \\right] , \\qquad T R _ { z } S { \\pmb p } = \\left[ \\begin{array} { c c c c c c } { 3 } \\\\ { 4 } \\\\ { 0 } \\\\ { 1 } \\end{array} \\right] .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            311,
+            509,
+            682,
+            725
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/65f80a61ae89a99a1713f4434da5db9242f043cf9f47df8b8ca18a5d892d0ec5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            48,
+            752,
+            92,
+            796
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "检查 旋转把(2,0)变成(0,2)；最后才加平移。",
+        "bbox": [
+            48,
+            745,
+            507,
+            796
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "例题第1步：逐步计算最容易检查",
+        "bbox": [
+            41,
+            39,
+            611,
+            109
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "header",
+        "text": "Step-by-step calculation",
+        "bbox": [
+            838,
+            39,
+            958,
+            117
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            214,
+            992
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "footer",
+        "text": "三维变换例题",
+        "bbox": [
+            516,
+            960,
+            611,
+            992
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "page_number",
+        "text": "58/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "例题第2步：把三步合并成一个矩阵",
+        "text_level": 2,
+        "bbox": [
+            39,
+            39,
+            649,
+            113
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bf145a76e0ba328a383504f3d507c83ebfbcafc4a245ad6c22cbe567b2eb49ad.jpg",
+        "text": "$$\nM = T R _ { z } S = \\left[ \\begin{array} { c c c c } { 1 } & { 0 } & { 0 } & { 3 } \\\\ { 0 } & { 1 } & { 0 } & { 2 } \\\\ { 0 } & { 0 } & { 1 } & { - 1 } \\\\ { 0 } & { 0 } & { 0 } & { 1 } \\end{array} \\right] \\left[ \\begin{array} { c c c c } { 0 } & { - 1 } & { 0 } & { 0 } \\\\ { 1 } & { 0 } & { 0 } & { 0 } \\\\ { 0 } & { 0 } & { 1 } & { 0 } \\\\ { 0 } & { 0 } & { 0 } & { 1 } \\end{array} \\right] \\left[ \\begin{array} { c c c c } { 2 } & { 0 } & { 0 } & { 0 } \\\\ { 0 } & { 1 } & { 0 } & { 0 } \\\\ { 0 } & { 0 } & { 1 } & { 0 } \\\\ { 0 } & { 0 } & { 0 } & { 1 } \\end{array} \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            220,
+            305,
+            770,
+            486
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6025820be50f6537f4ce8024b42b54cdc3c7ba5cb6a6c72770d017ebc75c3722.jpg",
+        "text": "$$\nM = { \\left[ \\begin{array} { l l l l } { 0 } & { - 1 } & { 0 } & { 3 } \\\\ { 2 } & { 0 } & { 0 } & { 2 } \\\\ { 0 } & { 0 } & { 1 } & { - 1 } \\\\ { 0 } & { 0 } & { 0 } & { 1 } \\end{array} \\right] } ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            311,
+            505,
+            540,
+            701
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5da2891b42e8edc623d5f08357cd89ed7af7b4b491cb4b70619161602b5ae29e.jpg",
+        "text": "$$\nM \\pmb { p } = \\left[ \\begin{array} { c } { 3 } \\\\ { 4 } \\\\ { 0 } \\\\ { 1 } \\end{array} \\right] .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            580,
+            513,
+            686,
+            690
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "结论写成 $T R S _ { \\nu }$ 执行顺序却是 $S  R  T _ { \\mathrm { { c } } }$",
+        "bbox": [
+            48,
+            721,
+            441,
+            764
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "header",
+        "text": "Combined matrix",
+        "bbox": [
+            801,
+            58,
+            958,
+            94
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "footer",
+        "text": "计算机图形学与虚拟现实",
+        "bbox": [
+            39,
+            956,
+            214,
+            992
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "footer",
+        "text": "三维变换例题",
+        "bbox": [
+            516,
+            960,
+            611,
+            992
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "page_number",
+        "text": "59/62",
+        "bbox": [
+            913,
+            960,
+            955,
+            992
+        ],
+        "page_idx": 15
+    }
+]

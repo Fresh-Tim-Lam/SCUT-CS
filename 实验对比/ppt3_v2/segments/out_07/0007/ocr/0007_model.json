@@ -1,0 +1,233 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 13,
+                "label": "header_image",
+                "score": 0.6747,
+                "bbox": [
+                    73,
+                    3,
+                    143,
+                    69
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.679,
+                "bbox": [
+                    174,
+                    20,
+                    808,
+                    58
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9585,
+                "bbox": [
+                    199,
+                    100,
+                    407,
+                    219
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.8477,
+                "bbox": [
+                    261,
+                    230,
+                    329,
+                    257
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9451,
+                "bbox": [
+                    466,
+                    92,
+                    848,
+                    226
+                ],
+                "index": 9
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.8477,
+                "bbox": [
+                    543,
+                    229,
+                    701,
+                    258
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9107,
+                "bbox": [
+                    402,
+                    298,
+                    816,
+                    330
+                ],
+                "index": 11,
+                "latex": "\\tilde { x } _ { 2 } ( \\iota ) = \\cdots + \\delta ( \\iota + T ) + \\delta ( \\iota ) + \\delta ( \\iota - T ) + \\cdots"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9697,
+                "bbox": [
+                    116,
+                    296,
+                    820,
+                    459
+                ],
+                "index": 12
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9257,
+                "bbox": [
+                    434,
+                    340,
+                    724,
+                    390
+                ],
+                "index": 13,
+                "latex": "x ( t ) \\ast \\delta \\left( t - T \\right) = \\underline { { x ( t - T ) } }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8945,
+                "bbox": [
+                    391,
+                    389,
+                    447,
+                    423
+                ],
+                "index": 14,
+                "latex": "\\widetilde { x } _ { 2 } ( t )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    176,
+                    21,
+                    807,
+                    57
+                ],
+                "score": 0.984,
+                "text": "【例】计算信号x1(t)与x2(t)当T=2和T=1时的卷积。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    257,
+                    227,
+                    331,
+                    259
+                ],
+                "score": 0.885,
+                "text": "三角波"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    542,
+                    227,
+                    702,
+                    259
+                ],
+                "score": 0.975,
+                "text": "周期冲激串信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    119,
+                    296,
+                    161,
+                    324
+                ],
+                "score": 0.948,
+                "text": "解："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    190,
+                    297,
+                    360,
+                    325
+                ],
+                "score": 1.0,
+                "text": "周期冲激串信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    192,
+                    346,
+                    410,
+                    370
+                ],
+                "score": 0.998,
+                "text": "利用卷积的平移特性"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    195,
+                    392,
+                    390,
+                    421
+                ],
+                "score": 0.998,
+                "text": "求出三角波分别与"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    448,
+                    392,
+                    679,
+                    420
+                ],
+                "score": 0.997,
+                "text": "中各冲激信号的卷积，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    195,
+                    428,
+                    642,
+                    452
+                ],
+                "score": 0.997,
+                "text": "利用卷积分配律将各个卷积结果相加即可。"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

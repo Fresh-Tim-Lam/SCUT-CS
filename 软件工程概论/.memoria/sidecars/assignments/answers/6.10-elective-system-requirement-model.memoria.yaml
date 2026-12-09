@@ -1,0 +1,94 @@
+schema_version: 1
+file: assignments/answers/6.10-elective-system-requirement-model.md
+knowledge_points:
+- id: elective-system-requirement-model
+  name: 0. 总览与系统边界
+  range:
+    start:
+      snippet: '## 0. 总览与系统边界'
+      line_hint: 8
+    end:
+      snippet: 判据：由环境图可直接读出「4 类参与者」，见 `教材/06_第6章_面向对象分析.md:103`（图 6-2 环境图在 `:105`）。反例口诀：**问题域里存
+      line_hint: 30
+  tags:
+  - 习题作答
+  - 面向对象分析
+  - 系统边界
+- id: elective-system-use-case-model
+  name: 1. 用例模型
+  range:
+    start:
+      snippet: '## 1. 用例模型'
+      line_hint: 32
+    end:
+      snippet: '> 说明：教材表 6-1 把「查找成绩信息」「接收归档的成绩」的参与者直接记成学籍档案系统，本图照此连线；再加两条 include
+        是为了表达「选课时每次都必做'
+      line_hint: 130
+  tags:
+  - 习题作答
+  - 用例图
+  - 参与者
+  - include
+  - extend
+- id: elective-system-object-model
+  name: 2. 对象模型
+  range:
+    start:
+      snippet: '## 2. 对象模型'
+      line_hint: 132
+    end:
+      snippet: '| 泛化（继承） | 「是一种」，子类继承父类属性与服务 | Student／Teacher／Administrator ⊳ User（登录与角色统一在父类）'
+      line_hint: 241
+  tags:
+  - 习题作答
+  - 类图
+  - 对象模型
+  - 关联类
+- id: elective-system-dynamic-model
+  name: 3. 动态模型
+  range:
+    start:
+      snippet: '## 3. 动态模型'
+      line_hint: 243
+    end:
+      snippet: 为什么画 CourseTask 而不画 Student：状态图只给**具有明显状态特征、且状态-事件-响应行为比较复杂**的类画。一门教学任务在选课期会经历「可
+      line_hint: 289
+  tags:
+  - 习题作答
+  - 顺序图
+  - 状态图
+  - 动态模型
+- id: elective-system-model-crosscheck
+  name: 4. 三模型咬合与自查
+  range:
+    start:
+      snippet: '## 4. 三模型咬合与自查'
+      line_hint: 291
+    end:
+      snippet: '| 本题题面 | `:685` |'
+      line_hint: 329
+  tags:
+  - 习题作答
+  - 答案自查
+  - 追溯
+edges:
+- type: reference
+  source_id: elective-system-requirement-model
+  targets:
+  - system-boundary-determination
+  relevance: 0.7
+- type: reference
+  source_id: elective-system-use-case-model
+  targets:
+  - use-case-model-construction
+  relevance: 0.7
+- type: reference
+  source_id: elective-system-object-model
+  targets:
+  - object-model-construction
+  relevance: 0.7
+- type: reference
+  source_id: elective-system-dynamic-model
+  targets:
+  - dynamic-model-construction
+  relevance: 0.7

@@ -1,0 +1,35 @@
+schema_version: 1
+file: notes/segmentation.md
+knowledge_points:
+- id: segmentation-vs-paging
+  name: 分段不是「动态大小的分页」：界划在「逻辑单位」上
+  range:
+    start:
+      snippet: '## 分段不是「动态大小的分页」：界划在「逻辑单位」上'
+      line_hint: 5
+    end:
+      snippet: '- 教材把废除的原因写成[[\h:#FDE8CF:#8A4B00|「软件层并没有使用相关的功能」]]（`教材/03_第3章.md:1239`）：不是分段做不到，'
+      line_hint: 44
+  tags:
+  - 辨析
+  - 分段
+  - 分页
+  - 逻辑地址空间
+  - 外部碎片
+  - 用户直觉
+- id: segmentation-idea-echoes
+  name: 「感觉在哪学过」：库内的三处同源
+  range:
+    start:
+      snippet: '## 「感觉在哪学过」：库内的三处同源'
+      line_hint: 46
+    end:
+      snippet: 3. **文件系统的分配方式**（`教材/04_第4章.md:888`）—— 教材自己点明：在存储管理系统中，分段与分页之间「也要进行同样的权衡」。连续分配
+        ⇔
+      line_hint: 54
+  tags:
+  - 索引
+  - 分段
+  - 空闲内存管理
+  - 文件系统
+  - 跨章联系

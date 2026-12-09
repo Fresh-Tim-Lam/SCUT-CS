@@ -1,0 +1,11 @@
+{
+ "v": 1,
+ "txid": "20261013T134030Z-01",
+ "files": {
+  ".memoria/agent/review/progress.json": {
+   "existed": true,
+   "sha256": "65e45849a2006601668685c74041188e4c75026a1b1aa5cefd1c30392cb4b55c",
+   "bytes": 1517
+  }
+ }
+}

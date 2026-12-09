@@ -1,0 +1,56 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 基于零输入响应与零状态响应的方法"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                202,
+                39,
+                792,
+                124
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "零状态响应"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                88,
+                214,
+                243,
+                288
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/46114f75587513e9dae379d112164e086ff213ad36529a46597a1cd8403a7a99.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                119,
+                282,
+                869,
+                1000
+            ]
+        }
+    ]
+]

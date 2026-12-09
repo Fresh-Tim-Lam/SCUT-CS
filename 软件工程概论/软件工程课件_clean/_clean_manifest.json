@@ -1,0 +1,5753 @@
+{
+  "source_root": "D:\\AAA_Courses\\软件工程概论\\软件工程课件",
+  "stats_by_label": {
+    "browser_pdf": 47,
+    "ppt_show": 724,
+    "ppt_edit": 8,
+    "recorder_ui": 17,
+    "dark_screen": 3,
+    "ppt_blank": 8,
+    "other_window": 4
+  },
+  "per_folder": {
+    "01_2026-09-01第5-7节": {
+      "total": 30,
+      "kept": 30,
+      "dropped": 0
+    },
+    "02_2026-09-08第5-7节": {
+      "total": 60,
+      "kept": 58,
+      "dropped": 2
+    },
+    "03_2026-09-15第5-7节": {
+      "total": 101,
+      "kept": 101,
+      "dropped": 0
+    },
+    "04_2026-09-20第5-7节": {
+      "total": 104,
+      "kept": 96,
+      "dropped": 8
+    },
+    "05_2026-09-22第5-7节": {
+      "total": 85,
+      "kept": 85,
+      "dropped": 0
+    },
+    "06_2026-09-29第5-7节": {
+      "total": 8,
+      "kept": 0,
+      "dropped": 8
+    },
+    "08_2026-10-20第5-7节": {
+      "total": 86,
+      "kept": 84,
+      "dropped": 2
+    },
+    "09_2026-10-27第5-7节": {
+      "total": 44,
+      "kept": 44,
+      "dropped": 0
+    },
+    "10_2026-11-03第5-7节": {
+      "total": 72,
+      "kept": 72,
+      "dropped": 0
+    },
+    "11_2026-11-10第5-7节": {
+      "total": 81,
+      "kept": 80,
+      "dropped": 1
+    },
+    "12_2026-11-17第5-6节": {
+      "total": 32,
+      "kept": 32,
+      "dropped": 0
+    },
+    "13_2026-11-24第5-7节": {
+      "total": 108,
+      "kept": 97,
+      "dropped": 11
+    }
+  },
+  "items": [
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "01_2026-09-01第5-7节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_056.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_058.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_059.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "02_2026-09-08第5-7节",
+      "file": "page_060.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_056.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_058.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_059.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_060.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_061.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_062.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_063.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_064.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_065.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_066.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_067.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_068.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_069.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_070.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_071.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_072.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_073.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_074.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_075.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_076.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_077.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_078.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_079.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_080.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_081.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_082.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_083.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_084.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_085.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_086.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_087.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_088.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_089.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_090.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_091.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_092.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_093.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_094.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_095.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_096.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_097.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_098.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_099.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_100.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "03_2026-09-15第5-7节",
+      "file": "page_101.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_002.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_056.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_058.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_059.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_060.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_061.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_062.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_063.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_064.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_065.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_066.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_067.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_068.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_069.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_070.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_071.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_072.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_073.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_074.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_075.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_076.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_077.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_078.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_079.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_080.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_081.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_082.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_083.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_084.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_085.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_086.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_087.jpg",
+      "action": "discard",
+      "label": "dark_screen",
+      "reason": "bright_all<0.08"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_088.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_089.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_090.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_091.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_092.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_093.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_094.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_095.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_096.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_097.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_098.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_099.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_100.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_101.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_102.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_103.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "04_2026-09-20第5-7节",
+      "file": "page_104.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_056.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_058.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_059.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_060.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_061.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_062.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_063.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_064.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_065.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_066.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_067.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_068.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_069.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_070.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_071.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_072.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_073.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_074.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_075.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_076.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_077.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_078.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_079.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_080.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_081.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_082.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_083.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_084.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "05_2026-09-22第5-7节",
+      "file": "page_085.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "06_2026-09-29第5-7节",
+      "file": "page_001.jpg",
+      "action": "discard",
+      "label": "ppt_blank",
+      "reason": "low contrast + left thumb + gray edge"
+    },
+    {
+      "folder": "06_2026-09-29第5-7节",
+      "file": "page_002.jpg",
+      "action": "discard",
+      "label": "ppt_blank",
+      "reason": "low contrast + left thumb + gray edge"
+    },
+    {
+      "folder": "06_2026-09-29第5-7节",
+      "file": "page_003.jpg",
+      "action": "discard",
+      "label": "ppt_blank",
+      "reason": "low contrast + left thumb + gray edge"
+    },
+    {
+      "folder": "06_2026-09-29第5-7节",
+      "file": "page_004.jpg",
+      "action": "discard",
+      "label": "ppt_blank",
+      "reason": "low contrast + left thumb + gray edge"
+    },
+    {
+      "folder": "06_2026-09-29第5-7节",
+      "file": "page_005.jpg",
+      "action": "discard",
+      "label": "ppt_blank",
+      "reason": "low contrast + left thumb + gray edge"
+    },
+    {
+      "folder": "06_2026-09-29第5-7节",
+      "file": "page_006.jpg",
+      "action": "discard",
+      "label": "ppt_blank",
+      "reason": "low contrast + left thumb + gray edge"
+    },
+    {
+      "folder": "06_2026-09-29第5-7节",
+      "file": "page_007.jpg",
+      "action": "discard",
+      "label": "ppt_blank",
+      "reason": "low contrast + left thumb + gray edge"
+    },
+    {
+      "folder": "06_2026-09-29第5-7节",
+      "file": "page_008.jpg",
+      "action": "discard",
+      "label": "ppt_blank",
+      "reason": "low contrast + left thumb + gray edge"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_056.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_058.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_059.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_060.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_061.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_062.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_063.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_064.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_065.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_066.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_067.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_068.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_069.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_070.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_071.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_072.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_073.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_074.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_075.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_076.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_077.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_078.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_079.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_080.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_081.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_082.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_083.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_084.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_085.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "08_2026-10-20第5-7节",
+      "file": "page_086.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "09_2026-10-27第5-7节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_056.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_058.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_059.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_060.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_061.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_062.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_063.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_064.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_065.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_066.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_067.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_068.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_069.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_070.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_071.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "10_2026-11-03第5-7节",
+      "file": "page_072.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "dark slide (high contrast)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "dark slide (high contrast)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_056.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_058.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_059.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_060.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_061.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_062.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_063.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_064.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_065.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_066.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_067.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_068.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_069.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_070.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_071.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_072.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_073.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_074.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_075.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_076.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_077.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_078.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_079.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_080.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "11_2026-11-10第5-7节",
+      "file": "page_081.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "ppt_edit",
+      "reason": "left thumb + bright center (edit mode)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "12_2026-11-17第5-6节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_001.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_002.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_003.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_004.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_005.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_006.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_007.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_008.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_009.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_010.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_011.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_012.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_013.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_014.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_015.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_016.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_017.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_018.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_019.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_020.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_021.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_022.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_023.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_024.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_025.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_026.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_027.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_028.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_029.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_030.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_031.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_032.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_033.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_034.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_035.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_036.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_037.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_038.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_039.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_040.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_041.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_042.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_043.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_044.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_045.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_046.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_047.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "bright + contrast (fallback)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_048.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_049.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_050.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_051.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_052.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_053.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_054.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_055.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_056.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_057.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_058.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_059.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_060.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_061.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_062.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_063.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_064.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_065.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_066.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_067.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_068.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_069.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_070.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_071.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_072.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_073.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_074.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_075.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_076.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_077.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_078.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_079.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_080.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_081.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_082.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_083.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_084.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_085.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_086.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_087.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_088.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_089.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_090.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_091.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_092.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_093.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_094.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_095.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_096.jpg",
+      "action": "keep",
+      "label": "ppt_show",
+      "reason": "black border + bright center"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_097.jpg",
+      "action": "keep",
+      "label": "browser_pdf",
+      "reason": "browser PDF (Edge viewer)"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_098.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_099.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_100.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_101.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_102.jpg",
+      "action": "discard",
+      "label": "other_window",
+      "reason": "fallback suspicious"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_103.jpg",
+      "action": "discard",
+      "label": "dark_screen",
+      "reason": "bright_all<0.08"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_104.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_105.jpg",
+      "action": "discard",
+      "label": "dark_screen",
+      "reason": "bright_all<0.08"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_106.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_107.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    },
+    {
+      "folder": "13_2026-11-24第5-7节",
+      "file": "page_108.jpg",
+      "action": "discard",
+      "label": "recorder_ui",
+      "reason": "dark UI, low contrast"
+    }
+  ]
+}

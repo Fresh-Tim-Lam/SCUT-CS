@@ -1,0 +1,336 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.8256,
+                    "bbox": [
+                        74,
+                        7,
+                        285,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法",
+                                    "score": 0.979
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.5186,
+                    "bbox": [
+                        46,
+                        50,
+                        203,
+                        145
+                    ],
+                    "index": 2,
+                    "type": "index",
+                    "lines": [
+                        {
+                            "bbox": [
+                                45,
+                                49,
+                                73,
+                                66
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        45,
+                                        49,
+                                        73,
+                                        66
+                                    ],
+                                    "type": "text",
+                                    "content": "目录",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                59,
+                                80,
+                                201,
+                                92
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        80,
+                                        181,
+                                        91
+                                    ],
+                                    "type": "text",
+                                    "content": "√连续LTI系统零输入响应",
+                                    "score": 0.987
+                                },
+                                {
+                                    "bbox": [
+                                        181,
+                                        80,
+                                        201,
+                                        92
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\mathrm { y } _ { \\mathrm { z i } } ( t )",
+                                    "score": 0.7559
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                59,
+                                105,
+                                201,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        105,
+                                        201,
+                                        117
+                                    ],
+                                    "type": "text",
+                                    "content": "✓连续LTI系统的冲激响应 h(t)",
+                                    "score": 0.956
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                59,
+                                131,
+                                201,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        131,
+                                        181,
+                                        142
+                                    ],
+                                    "type": "text",
+                                    "content": "√连续LTI系统零状态响应",
+                                    "score": 0.991
+                                },
+                                {
+                                    "bbox": [
+                                        181,
+                                        131,
+                                        201,
+                                        144
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\gamma _ { _ { \\mathrm { { Z S } } } } ( t )",
+                                    "score": 0.826
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.8256,
+                    "bbox": [
+                        74,
+                        7,
+                        285,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法",
+                                    "score": 0.979
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.5186,
+                    "bbox": [
+                        46,
+                        50,
+                        203,
+                        145
+                    ],
+                    "index": 2,
+                    "type": "index",
+                    "lines": [
+                        {
+                            "bbox": [
+                                45,
+                                49,
+                                73,
+                                66
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        45,
+                                        49,
+                                        73,
+                                        66
+                                    ],
+                                    "type": "text",
+                                    "content": "目录",
+                                    "score": 1.0
+                                }
+                            ],
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                59,
+                                80,
+                                201,
+                                92
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        80,
+                                        181,
+                                        91
+                                    ],
+                                    "type": "text",
+                                    "content": "√连续LTI系统零输入响应",
+                                    "score": 0.987
+                                },
+                                {
+                                    "bbox": [
+                                        181,
+                                        80,
+                                        201,
+                                        92
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\mathrm { y } _ { \\mathrm { z i } } ( t )",
+                                    "score": 0.7559
+                                }
+                            ],
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                59,
+                                105,
+                                201,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        105,
+                                        201,
+                                        117
+                                    ],
+                                    "type": "text",
+                                    "content": "✓连续LTI系统的冲激响应 h(t)",
+                                    "score": 0.956
+                                }
+                            ],
+                            "is_list_start_line": true
+                        },
+                        {
+                            "bbox": [
+                                59,
+                                131,
+                                201,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        131,
+                                        181,
+                                        142
+                                    ],
+                                    "type": "text",
+                                    "content": "√连续LTI系统零状态响应",
+                                    "score": 0.991
+                                },
+                                {
+                                    "bbox": [
+                                        181,
+                                        131,
+                                        201,
+                                        144
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\gamma _ { _ { \\mathrm { { Z S } } } } ( t )",
+                                    "score": 0.826
+                                }
+                            ],
+                            "is_list_start_line": true
+                        }
+                    ],
+                    "bbox_fs": [
+                        45,
+                        49,
+                        201,
+                        144
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

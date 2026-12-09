@@ -1,0 +1,71 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "信号卷积积分的性质"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                343,
+                45,
+                653,
+                124
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "(1) 交换律:  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "x_{1}(t) * x_{2}(t) = x_{2}(t) * x_{1}(t) = \\frac{1}{(t - 1)}"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "(2) 分配律： \\([x_{1}(t) + x_{2}(t)]^{*}x_{3}(t) = x (t))"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "(3) 结合律：  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "[x_{1}(t)*x_{2}(t)]*x_{3}(t) = x_{1}(x_{1})^{2} + (x_{2})^{2} + (x_{3})^{2 + 1} + (x_{4})^{2 + 1} + (x_{5})^{2 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                110,
+                316,
+                872,
+                717
+            ]
+        }
+    ]
+]

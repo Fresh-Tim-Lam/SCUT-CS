@@ -1,0 +1,228 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】已知某连续LTI系统在 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x _ { 1 } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "激励下产生的响应为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y _ { 1 } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "试求该系统在 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x _ { 2 } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "激励下产生的响应 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y _ { 2 } ( t )"
+                    }
+                ]
+            },
+            "bbox": [
+                182,
+                16,
+                800,
+                152
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/d4be1bd049e4fe602b3cc7df47a3894843f881cc89ad2637d0a0524ff7fd68f9.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                110,
+                169,
+                332,
+                497
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/8fee8e87c202e342f8632c7a86c5e5a1b29f666081b9dd74076397b133d08fc8.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                340,
+                180,
+                587,
+                497
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/36ecc3589ab94064ed102ac69440721e9286054124a5a4efa6f15ee22b534649.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                634,
+                175,
+                911,
+                497
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解： "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\mathcal { N } x _ { 1 } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "和 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "| x _ { 2 } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "图形可以看得出， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x _ { 2 } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "与 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x _ { 1 } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "存在以下关系"
+                    }
+                ]
+            },
+            "bbox": [
+                102,
+                508,
+                756,
+                576
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x _ { 2 } ( t ) = x _ { 1 } ^ { \\scriptscriptstyle ( - 1 ) } ( t ) = \\int _ { - \\infty } ^ { t } x _ { 1 } ( \\tau ) \\mathrm { d } \\tau",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/140dba8cb8265709679373310c837376f483160c1b1dc0d9677d1391fe6dd0c9.jpg"
+                }
+            },
+            "bbox": [
+                290,
+                598,
+                639,
+                706
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "因此， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y _ { 2 } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "与 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y _ { 1 } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "之间也存在同样的关系"
+                    }
+                ]
+            },
+            "bbox": [
+                166,
+                734,
+                678,
+                813
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y _ { 2 } ( t ) = y _ { 1 } ^ { ( - 1 ) } ( t ) = \\int _ { \\bar { y } - \\infty } ^ { t } y _ { 1 } ( \\tau ) \\mathrm { d } \\tau",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/4b9ca49a712787e4473df8725706bb766a56194e130d6fe6fc4cc13bf18ea254.jpg"
+                }
+            },
+            "bbox": [
+                202,
+                847,
+                501,
+                954
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "②②④⑥②②"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                943,
+                216,
+                1000
+            ]
+        }
+    ]
+]

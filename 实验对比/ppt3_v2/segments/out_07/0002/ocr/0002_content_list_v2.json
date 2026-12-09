@@ -1,0 +1,179 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】计算 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y ( t ) = x ( t ) ^ { * } h ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "。"
+                    }
+                ]
+            },
+            "bbox": [
+                182,
+                33,
+                537,
+                118
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y ( t ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\tau ) \\mathrm { d } \\tau",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/a04d4f96af3458bc9c8a0f9d320fb86978e175ee62062340f6be0aeaaf34b5d8.jpg"
+                }
+            },
+            "bbox": [
+                623,
+                22,
+                908,
+                129
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解："
+                    }
+                ]
+            },
+            "bbox": [
+                108,
+                209,
+                157,
+                288
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/016c2073b905a997a610c05dcfe5dfbc22db7820b49970c1ee54271e024b9e09.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                174,
+                203,
+                346,
+                463
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/1c538587699d43b89201bfe5df469df4c4df34cd54ba44412963e46d2e14e161.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                368,
+                209,
+                531,
+                468
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/7a7e10566d41fd3a8fff9254b586daf15c557952660543e419aeb18a48fe74f6.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                551,
+                220,
+                714,
+                474
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/5738f771216fc6f69f511255b69a8ae6c06b9229bec8dce99c9a8907b74b134e.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                736,
+                225,
+                900,
+                474
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "(2) "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "0 \\leq t < 1"
+                    }
+                ]
+            },
+            "bbox": [
+                180,
+                525,
+                326,
+                610
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/f557328f5c132a7a79cb894f3dd1aa553ea3bc3429e1f95f8869055ffb98ac88.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                199,
+                615,
+                443,
+                920
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array} { l } { { \\displaystyle y ( { \\boldsymbol { \\dot { \\iota } } } ) = \\int _ { - \\infty } ^ { \\infty } x ( { \\boldsymbol { \\tau } } ) h ( { \\boldsymbol { \\iota } } - { \\boldsymbol { \\tau } } ) \\mathrm { d } { \\boldsymbol { \\tau } } } } \\\\ { { \\displaystyle \\ = \\int _ { 0 } ^ { \\tau } 1 \\times 1 \\mathrm { ~ d } { \\boldsymbol { \\tau } } = { \\boldsymbol { \\iota } } } } \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/ad95f9cf1cee1c60dc9c2ccd06e9ea301984ebacd9099e1334493cc3a3631475.jpg"
+                }
+            },
+            "bbox": [
+                542,
+                677,
+                842,
+                920
+            ]
+        }
+    ]
+]

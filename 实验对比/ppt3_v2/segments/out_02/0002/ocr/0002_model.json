@@ -1,0 +1,123 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9132,
+                "bbox": [
+                    78,
+                    22,
+                    146,
+                    59
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 4,
+                "label": "content",
+                "score": 0.5363,
+                "bbox": [
+                    104,
+                    97,
+                    500,
+                    364
+                ],
+                "index": 2
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    73,
+                    17,
+                    150,
+                    63
+                ],
+                "score": 1.0,
+                "text": "目录"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    107,
+                    99,
+                    347,
+                    131
+                ],
+                "score": 1.0,
+                "text": "信号的时域分析"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    153,
+                    149,
+                    374,
+                    174
+                ],
+                "score": 0.973,
+                "text": "✓连续时间基本信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    113,
+                    203,
+                    134,
+                    220
+                ],
+                "score": 0.731,
+                "text": "A"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    140,
+                    199,
+                    347,
+                    227
+                ],
+                "score": 1.0,
+                "text": "系统的时域分析"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    153,
+                    245,
+                    472,
+                    271
+                ],
+                "score": 0.976,
+                "text": "✓线性非时变系统的时域描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    154,
+                    290,
+                    484,
+                    315
+                ],
+                "score": 0.975,
+                "text": "✓连续LTI系统响应的时域分析"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    155,
+                    335,
+                    497,
+                    359
+                ],
+                "score": 0.97,
+                "text": "✓冲激响应表示的连续系统特性"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

@@ -1,0 +1,327 @@
+schema_version: 1
+file: 教材/05_第5章.md
+knowledge_points:
+- id: datagram-network
+  name: 5.1.1 无连接的服务
+  range:
+    start:
+      snippet: '## 5.1.1 无连接的服务'
+      line_hint: 25
+    end:
+      snippet: 可见,无连接的数据分组传输有优点,也有缺点,但IP分组传输作为一个最的例子,“战胜”了曾经风光无限的公共交换电话网络(提供面向连接的语音通信显了无连接的服务的魅
+      line_hint: 131
+  tags:
+  - 网络层
+  - 分组交换
+  - 数据报网络
+  - 无连接服务
+  - 第5章
+- id: virtual-circuit-network
+  name: 5.1.2 面向连接的服务
+  range:
+    start:
+      snippet: '## 5.1.2 面向连接的服务'
+      line_hint: 133
+    end:
+      snippet: (6) 服务质量保证：可以容易地进行拥塞控制和服务质量保证。
+      line_hint: 182
+  tags:
+  - 网络层
+  - 分组交换
+  - 虚电路网络
+  - 面向连接服务
+  - 标签交换
+  - 第5章
+- id: vlsm
+  name: 可变长的子网掩码(VLSM)
+  range:
+    start:
+      snippet: '### 3. 可变长的子网掩码(VLSM)'
+      line_hint: 857
+    end:
+      snippet: VLSM 的好处。
+      line_hint: 933
+  tags:
+  - 网络层
+  - IP地址
+  - 子网划分
+  - VLSM
+- id: cidr
+  name: 无类域间路由(CIDR)
+  range:
+    start:
+      snippet: '## 5.2.6 无类域间路由(CIDR)'
+      line_hint: 1116
+    end:
+      snippet: 图 5-25 CIDR 报告：BGP 路由器中活跃的路由表条数随年增长
+      line_hint: 1321
+  tags:
+  - 网络层
+  - IP地址
+  - 无类编址
+  - 路由汇聚
+- id: longest-prefix-match
+  name: 最长地址前缀匹配
+  range:
+    start:
+      snippet: '### 3. 最长地址前缀匹配'
+      line_hint: 1323
+    end:
+      snippet: '[[\h:#fff176:#000000|最长前缀地址匹配算法]]让路由器在有多个目的网络地址匹配时,[[\h:#a5d6a7:#1b5e20|选择前缀长的那也'
+      line_hint: 1380
+  tags:
+  - 网络层
+  - 路由表
+  - 无类路由
+- id: icmp
+  name: 互联网控制消息协议(ICMP)
+  range:
+    start:
+      snippet: '## 5.3.2 互联网控制消息协议(ICMP)'
+      line_hint: 1562
+    end:
+      snippet: 在探测的过程中,源主机每次收到 ICMP 差错报告消息(类型 3,代码 4)时,都要提取消息中的下一跳 MTU,如果其小于当前 PMTU,会更新
+        PMTU;并重
+      line_hint: 1829
+  tags:
+  - 网络层
+  - ICMP
+  - 差错报告
+  - 查询消息
+  - 第5章
+- id: ping
+  name: 通达测试工具 ping
+  range:
+    start:
+      snippet: '### 1. 通达测试工具 ping'
+      line_hint: 1618
+    end:
+      snippet: 当网管人员发现网络故障时,经常使用 ping 应用工具尝试定位和排除故障果发现本机和目的主机不通畅,且相距遥远,通常还会使用 Traceroute
+        应用工具定位
+      line_hint: 1674
+  tags:
+  - 网络层
+  - ICMP
+  - ping
+  - 回声请求
+  - 回声应答
+  - 通达性测试
+- id: traceroute
+  name: 路由追踪工具 Traceroute
+  range:
+    start:
+      snippet: '### 2. 路由追踪工具 Traceroute'
+      line_hint: 1676
+    end:
+      snippet: 每个分组是独立寻径的,所以,从源主机到目的主机的分组走的路径不一定一每次追踪路由的结果不一定相同。
+      line_hint: 1783
+  tags:
+  - 网络层
+  - ICMP
+  - Traceroute
+  - tracert
+  - TTL
+  - 超时消息
+  - 端口不可达
+- id: pmtu-discovery
+  name: PMTU 发现
+  range:
+    start:
+      snippet: '### 3. PMTU 发现'
+      line_hint: 1785
+    end:
+      snippet: 在探测的过程中,源主机每次收到 ICMP 差错报告消息(类型 3,代码 4)时,都要提取消息中的下一跳 MTU,如果其小于当前 PMTU,会更新
+        PMTU;并重
+      line_hint: 1829
+  tags:
+  - 网络层
+  - ICMP
+  - PMTU
+  - MTU
+  - 分片
+  - DF位
+- id: routing-protocol-classification
+  name: 4. 路由选择协议的分类
+  range:
+    start:
+      snippet: '### 4. 路由选择协议的分类'
+      line_hint: 3364
+    end:
+      snippet: RPF 检查不仅用于抑制广播,也用于组播分组的转发前检查。5.5.5 节将介绍更多关于 IP 组播的内容。
+      line_hint: 3414
+  tags:
+  - 网络层
+  - 路由选择协议
+  - 单播
+  - 组播
+  - 广播
+  - 任播
+  - 泛洪
+- id: distance-vector-routing
+  name: 5.5.2 距离矢量路由协议
+  range:
+    start:
+      snippet: '## 5.5.2 距离矢量路由协议'
+      line_hint: 3418
+    end:
+      snippet: 距离矢量路由协议因简单,在早期 IP 网络中广为使用,但因为计数到无穷、路由环、收敛慢等问题,且不适用大型网络;尽管规定了代价的最大数,且采用上述这些手段,一定
+      line_hint: 3712
+  tags:
+  - 网络层
+  - 路由选择协议
+  - 距离矢量
+  - RIP
+  - 第5章
+- id: link-state-routing
+  name: 5.5.3 链路状态路由协议
+  range:
+    start:
+      snippet: '## 5.5.3 链路状态路由协议'
+      line_hint: 3716
+    end:
+      snippet: 图 5-81 OSPF 路由器状态迁移
+      line_hint: 3874
+  tags:
+  - 网络层
+  - 路由选择协议
+  - 链路状态
+  - OSPF
+  - IS-IS
+  - 第5章
+- id: ospf-dr-election
+  name: 5. 选举 DR 和 BDR
+  range:
+    start:
+      snippet: '### 5. 选举 DR 和 BDR'
+      line_hint: 3880
+    end:
+      snippet: '[[\h:#a5d6a7:#1b5e20|继承性]]：当选了 DR 的路由器承担与所有其他路由器[[\h:#fff176:#000000|建立全毗邻关系]]的重'
+      line_hint: 3942
+  tags:
+  - 网络层
+  - 路由选择协议
+  - OSPF
+  - DR
+  - BDR
+  - 链路状态
+  - 第5章
+- id: leaky-bucket
+  name: 漏桶算法
+  range:
+    start:
+      snippet: '#### 1）漏桶算法'
+      line_hint: 5056
+    end:
+      snippet: 图5-106 漏桶算法的工作机制和效果
+      line_hint: 5067
+  tags:
+  - 服务质量
+  - 流量整形
+  - 区分服务
+  - 漏桶
+- id: token-bucket
+  name: 令牌桶算法
+  range:
+    start:
+      snippet: '#### 2）令牌桶算法'
+      line_hint: 5071
+    end:
+      snippet: 如果令牌桶较大,突发的量比较大,可能造成对网络的冲击;所以,有些整形器,在令牌桶后接一个漏桶,用来削平峰值,但是会付出时间代价,也就是说,需要花更多的时间推送分
+      line_hint: 5089
+  tags:
+  - 服务质量
+  - 流量整形
+  - 区分服务
+  - 令牌桶
+edges:
+- type: reference
+  source_id: datagram-network
+  targets:
+  - virtual-circuit-network
+  relevance: 0.7
+- type: reference
+  source_id: datagram-network
+  targets:
+  - routing-protocol-classification
+  relevance: 0.7
+- type: reference
+  source_id: routing-protocol-classification
+  targets:
+  - distance-vector-routing
+  relevance: 0.7
+- type: reference
+  source_id: routing-protocol-classification
+  targets:
+  - link-state-routing
+  relevance: 0.7
+- type: reference
+  source_id: vlsm
+  targets:
+  - cidr
+  relevance: 0.7
+- type: reference
+  source_id: cidr
+  targets:
+  - longest-prefix-match
+  relevance: 0.7
+- type: reference
+  source_id: link-state-routing
+  targets:
+  - ospf-dr-election
+  relevance: 0.7
+- type: reference
+  source_id: leaky-bucket
+  targets:
+  - token-bucket
+  relevance: 0.7
+- type: reference
+  source_id: token-bucket
+  targets:
+  - leaky-bucket
+  relevance: 0.7
+links:
+- anchor_text: 这一对 ICMP 查询消息
+  occurrence: 0
+  targets:
+  - icmp
+  edge_type: reference
+  target_edges:
+    icmp:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 1620
+    wrapped: true
+  excluded: []
+  pool:
+  - icmp
+- anchor_text: ICMP 超时消息和端口不可达消息
+  occurrence: 0
+  targets:
+  - icmp
+  edge_type: reference
+  target_edges:
+    icmp:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 1684
+    wrapped: true
+  excluded: []
+  pool:
+  - icmp
+- anchor_text: 探测过程使用了 ICMP 消息
+  occurrence: 0
+  targets:
+  - icmp
+  edge_type: reference
+  target_edges:
+    icmp:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 1791
+    wrapped: true
+  excluded: []
+  pool:
+  - icmp

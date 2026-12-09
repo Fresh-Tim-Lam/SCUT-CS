@@ -1,0 +1,261 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.938,
+                "bbox": [
+                    201,
+                    20,
+                    799,
+                    58
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9507,
+                "bbox": [
+                    152,
+                    106,
+                    722,
+                    144
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9368,
+                "bbox": [
+                    331,
+                    159,
+                    657,
+                    253
+                ],
+                "index": 3,
+                "latex": "y [ k ] = { \\frac { 1 } { M } } \\sum _ { n = 0 } ^ { M - 1 } \\ x [ k - n ]"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.863,
+                "bbox": [
+                    222,
+                    274,
+                    359,
+                    311
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.693,
+                "bbox": [
+                    474,
+                    274,
+                    836,
+                    311
+                ],
+                "index": 5,
+                "latex": "s [ k ] = 5 + 2 \\cos ( 0 . 0 2 \\pi k ) + ( 2 k ) 0 . 9 ^ { k }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8664,
+                "bbox": [
+                    222,
+                    315,
+                    359,
+                    351
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.6372,
+                "bbox": [
+                    480,
+                    316,
+                    534,
+                    351
+                ],
+                "index": 7,
+                "latex": "n [ k ]"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8464,
+                "bbox": [
+                    222,
+                    355,
+                    359,
+                    392
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.761,
+                "bbox": [
+                    479,
+                    353,
+                    656,
+                    393
+                ],
+                "index": 9,
+                "latex": "x [ k ] { = } s [ k ] { + } n [ k ]"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.935,
+                "bbox": [
+                    146,
+                    409,
+                    854,
+                    448
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5214,
+                "bbox": [
+                    553,
+                    412,
+                    601,
+                    446
+                ],
+                "index": 11,
+                "latex": "x [ k ]"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6472,
+                "bbox": [
+                    803,
+                    412,
+                    851,
+                    446
+                ],
+                "index": 12,
+                "latex": "n [ k ]"
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.7246,
+                "bbox": [
+                    66,
+                    464,
+                    220,
+                    492
+                ],
+                "index": 13
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    202,
+                    20,
+                    797,
+                    56
+                ],
+                "score": 1.0,
+                "text": "【例】利用M点的滑动平均系统滤除信号噪声。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    153,
+                    106,
+                    721,
+                    142
+                ],
+                "score": 0.982,
+                "text": "解：M点的滑动平均系统的输入-输出关系为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    220,
+                    271,
+                    360,
+                    313
+                ],
+                "score": 0.923,
+                "text": "原始信号："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    219,
+                    312,
+                    359,
+                    353
+                ],
+                "score": 0.985,
+                "text": "噪声信号："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    220,
+                    352,
+                    360,
+                    394
+                ],
+                "score": 0.985,
+                "text": "加噪信号："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    144,
+                    408,
+                    552,
+                    448
+                ],
+                "score": 1.0,
+                "text": "利用M点的滑动平均系统从信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    602,
+                    409,
+                    802,
+                    447
+                ],
+                "score": 0.999,
+                "text": "中滤除噪声信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    65,
+                    464,
+                    220,
+                    492
+                ],
+                "score": 0.633,
+                "text": "②②②⑥②"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

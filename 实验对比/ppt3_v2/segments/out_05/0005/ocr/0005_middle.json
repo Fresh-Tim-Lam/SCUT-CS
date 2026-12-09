@@ -1,0 +1,536 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.851,
+                    "bbox": [
+                        113,
+                        7,
+                        246,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                7,
+                                246,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        7,
+                                        246,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.8961,
+                    "bbox": [
+                        37,
+                        33,
+                        332,
+                        64
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                33,
+                                331,
+                                45
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        33,
+                                        219,
+                                        44
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】描述某连续LTI系统的微分方程为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        220,
+                                        34,
+                                        299,
+                                        45
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ^ { \\prime } ( t ) + 3 y ( t ) = 2 x ( t )",
+                                    "score": 0.5282
+                                },
+                                {
+                                    "bbox": [
+                                        310,
+                                        34,
+                                        331,
+                                        44
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "t > 0",
+                                    "score": 0.5447
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                52,
+                                168,
+                                63
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        52,
+                                        168,
+                                        63
+                                    ],
+                                    "type": "text",
+                                    "content": "试求系统的冲激响应。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7955,
+                    "bbox": [
+                        104,
+                        73,
+                        238,
+                        86
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                104,
+                                72,
+                                238,
+                                86
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        104,
+                                        72,
+                                        238,
+                                        86
+                                    ],
+                                    "type": "text",
+                                    "content": "如何确定齐次解的待定系数?",
+                                    "score": 0.985
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.6805,
+                    "bbox": [
+                        52,
+                        97,
+                        257,
+                        111
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                97,
+                                256,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        97,
+                                        159,
+                                        110
+                                    ],
+                                    "type": "text",
+                                    "content": "将齐次解代入微分方程",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        170,
+                                        98,
+                                        256,
+                                        111
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h ^ { \\prime } ( t ) + 3 h ( t ) = 2 8 ( t )",
+                                    "score": 0.7164
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.728,
+                    "bbox": [
+                        52,
+                        122,
+                        284,
+                        135
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                122,
+                                284,
+                                134
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        122,
+                                        263,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "使方程两边同类项平衡，求出待定系数，得到",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        264,
+                                        122,
+                                        280,
+                                        134
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h ( t )",
+                                    "score": 0.5117
+                                },
+                                {
+                                    "bbox": [
+                                        280,
+                                        122,
+                                        284,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "o",
+                                    "score": 0.911
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.851,
+                    "bbox": [
+                        113,
+                        7,
+                        246,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                7,
+                                246,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        7,
+                                        246,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.8961,
+                    "bbox": [
+                        37,
+                        33,
+                        332,
+                        64
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                33,
+                                331,
+                                45
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        33,
+                                        219,
+                                        44
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】描述某连续LTI系统的微分方程为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        220,
+                                        34,
+                                        299,
+                                        45
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ^ { \\prime } ( t ) + 3 y ( t ) = 2 x ( t )",
+                                    "score": 0.5282
+                                },
+                                {
+                                    "bbox": [
+                                        310,
+                                        34,
+                                        331,
+                                        44
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "t > 0",
+                                    "score": 0.5447
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                52,
+                                168,
+                                63
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        52,
+                                        168,
+                                        63
+                                    ],
+                                    "type": "text",
+                                    "content": "试求系统的冲激响应。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        38,
+                        33,
+                        331,
+                        63
+                    ]
+                },
+                {
+                    "score": 0.7955,
+                    "bbox": [
+                        104,
+                        73,
+                        238,
+                        86
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                104,
+                                72,
+                                238,
+                                86
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        104,
+                                        72,
+                                        238,
+                                        86
+                                    ],
+                                    "type": "text",
+                                    "content": "如何确定齐次解的待定系数?",
+                                    "score": 0.985
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        104,
+                        72,
+                        238,
+                        86
+                    ]
+                },
+                {
+                    "score": 0.6805,
+                    "bbox": [
+                        52,
+                        97,
+                        257,
+                        111
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                97,
+                                256,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        97,
+                                        159,
+                                        110
+                                    ],
+                                    "type": "text",
+                                    "content": "将齐次解代入微分方程",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        170,
+                                        98,
+                                        256,
+                                        111
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h ^ { \\prime } ( t ) + 3 h ( t ) = 2 8 ( t )",
+                                    "score": 0.7164
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        53,
+                        97,
+                        256,
+                        111
+                    ]
+                },
+                {
+                    "score": 0.728,
+                    "bbox": [
+                        52,
+                        122,
+                        284,
+                        135
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                122,
+                                284,
+                                134
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        122,
+                                        263,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "使方程两边同类项平衡，求出待定系数，得到",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        264,
+                                        122,
+                                        280,
+                                        134
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "h ( t )",
+                                    "score": 0.5117
+                                },
+                                {
+                                    "bbox": [
+                                        280,
+                                        122,
+                                        284,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "o",
+                                    "score": 0.911
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        52,
+                        122,
+                        284,
+                        134
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

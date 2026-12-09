@@ -1,0 +1,107 @@
+schema_version: 1
+file: animation/boonie-bears-movies.md
+knowledge_points:
+- id: boonie-bears-movies
+  name: 熊出没系列电影
+  range:
+    start:
+      snippet: '## 熊出没系列电影'
+      line_hint: 3
+    end:
+      snippet: 所属作品见 [[boonie-bears]]；作品全貌见 [[boonie-bears-series]]；登场角色见 [[boonie-bears-charac
+      line_hint: 8
+  tags:
+  - 动画
+  - 电影
+  - 熊出没
+- id: boonie-bears-movies-vs-tv
+  name: 电影与电视动画的关系
+  range:
+    start:
+      snippet: '## 电影与电视动画的关系'
+      line_hint: 10
+    end:
+      snippet: <!-- ⚠ 来源待核实：本节为助手依据公开常识补充，未逐条核对具体影片设定。 -->
+      line_hint: 13
+  tags:
+  - 动画
+  - 电影
+  - 熊出没
+- id: boonie-bears-movies-ip
+  name: 电影在 IP 中的位置
+  range:
+    start:
+      snippet: '## 电影在 IP 中的位置'
+      line_hint: 15
+    end:
+      snippet: 延伸阅读：[[boonie-bears-highlights]]；发展历程见 [[boonie-bears-history]]；线下体验见
+        [[boonie-b
+      line_hint: 18
+  tags:
+  - 动画
+  - 电影
+  - IP
+links:
+- anchor_text: boonie-bears
+  occurrence: 0
+  targets:
+  - boonie-bears
+  edge_type: reference
+  instances:
+  - line: 8
+    wrapped: true
+  source_id: boonie-bears-movies
+- anchor_text: boonie-bears-series
+  occurrence: 0
+  targets:
+  - boonie-bears-series
+  edge_type: reference
+  instances:
+  - line: 8
+    wrapped: true
+  source_id: boonie-bears-movies
+- anchor_text: boonie-bears-characters
+  occurrence: 0
+  targets:
+  - boonie-bears-characters
+  edge_type: reference
+  instances:
+  - line: 8
+    wrapped: true
+  source_id: boonie-bears-movies
+- anchor_text: guangtou-qiang
+  occurrence: 0
+  targets:
+  - guangtou-qiang
+  edge_type: reference
+  instances:
+  - line: 11
+    wrapped: true
+  source_id: boonie-bears-movies-vs-tv
+- anchor_text: boonie-bears-highlights
+  occurrence: 0
+  targets:
+  - boonie-bears-highlights
+  edge_type: reference
+  instances:
+  - line: 18
+    wrapped: true
+  source_id: boonie-bears-movies-ip
+- anchor_text: boonie-bears-history
+  occurrence: 0
+  targets:
+  - boonie-bears-history
+  edge_type: reference
+  instances:
+  - line: 18
+    wrapped: true
+  source_id: boonie-bears-movies-ip
+- anchor_text: boonie-bears-parks
+  occurrence: 0
+  targets:
+  - boonie-bears-parks
+  edge_type: reference
+  instances:
+  - line: 18
+    wrapped: true
+  source_id: boonie-bears-movies-ip

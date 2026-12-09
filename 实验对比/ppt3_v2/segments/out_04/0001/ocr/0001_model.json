@@ -1,0 +1,73 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.6957,
+                "bbox": [
+                    206,
+                    21,
+                    795,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.759,
+                "bbox": [
+                    690,
+                    169,
+                    750,
+                    210
+                ],
+                "index": 2,
+                "latex": "\\nu _ { \\mathrm { z i } } ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.5051,
+                "bbox": [
+                    721,
+                    251,
+                    770,
+                    289
+                ],
+                "index": 3,
+                "latex": "h ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8592,
+                "bbox": [
+                    690,
+                    333,
+                    752,
+                    373
+                ],
+                "index": 4,
+                "latex": "\\nu _ { \\mathrm { z s } } ( t )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    208,
+                    22,
+                    793,
+                    60
+                ],
+                "score": 0.981,
+                "text": "2. 基于零输入响应与零状态响应的方法"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

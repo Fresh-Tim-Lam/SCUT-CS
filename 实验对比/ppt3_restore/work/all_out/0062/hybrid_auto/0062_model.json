@@ -1,0 +1,240 @@
+[
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.344,
+                0.046,
+                0.654,
+                0.123
+            ],
+            "angle": 0,
+            "content": "信号卷积积分的性质"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.097,
+                0.18,
+                0.866,
+                0.316
+            ],
+            "angle": 0,
+            "content": "※ 等效特性: \\( x_{1}(t)*x_{2}(t)=x_{1}^{(-1)}\\(\\times\\)等效特性:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.098,
+                0.339,
+                0.262,
+                0.406
+            ],
+            "angle": 0,
+            "content": "※ 微分特性:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.207,
+                0.436,
+                0.87,
+                0.533
+            ],
+            "angle": 0,
+            "content": "若 \\(x(t)*h'(t) = y'(t)\\) ，则 \\(x^{\\prime}(t)*h(t)则",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.298,
+                0.538,
+                0.796,
+                0.609
+            ],
+            "angle": 0,
+            "content": "\\[\nx (t) * \\delta (t) = x (t) \\longrightarrow x (t) * \\delta^ \\prime\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.106,
+                0.647,
+                0.269,
+                0.71
+            ],
+            "angle": 0,
+            "content": "※ 积分特性:",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.156,
+                0.717,
+                0.893,
+                0.833
+            ],
+            "angle": 0,
+            "content": "若 \\(x(t)*h(t) = y(t)\\) ，则 \\(x^{(-1)}(t)*h(t) = y(t) = 1\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.201,
+                0.839,
+                0.87,
+                0.946
+            ],
+            "angle": 0,
+            "content": "\\[\nx (t) * \\delta (t) = x (t) \\quad \\longrightarrow x (t) * \\mathrm{u} \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (\\tau) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow \\tau (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow\n\\]"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.285,
+                0.176,
+                0.864,
+                0.314
+            ],
+            "latex": "",
+            "score": 0.9
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.286,
+                0.436,
+                0.413,
+                0.511
+            ],
+            "latex": "",
+            "score": 0.8962
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.479,
+                0.436,
+                0.87,
+                0.523
+            ],
+            "latex": "",
+            "score": 0.9138
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.197,
+                0.736,
+                0.357,
+                0.801
+            ],
+            "latex": "",
+            "score": 0.8308
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.412,
+                0.716,
+                0.892,
+                0.832
+            ],
+            "latex": "",
+            "score": 0.9398
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.345,
+                0.045,
+                0.652,
+                0.118
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.094,
+                0.203,
+                0.26,
+                0.278
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.335,
+                0.261,
+                0.408
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.202,
+                0.426,
+                0.285,
+                0.538
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.414,
+                0.426,
+                0.478,
+                0.535
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.103,
+                0.639,
+                0.269,
+                0.71
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.714,
+                0.196,
+                0.836
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.358,
+                0.712,
+                0.411,
+                0.838
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

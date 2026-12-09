@@ -1,0 +1,53 @@
+[
+    {
+        "type": "text",
+        "text": "2. 基于零输入响应与零状态响应的方法",
+        "text_level": 2,
+        "bbox": [
+            204,
+            39,
+            792,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f4fc009821f0c35a1eaf624c34898608c2efb6be9163163d11949a7cd3c7fdde.jpg",
+        "text": "$$\n\\nu _ { \\mathrm { z i } } ( t )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            686,
+            338,
+            747,
+            423
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/486a89dd1519da4cf6fce33de77bb8de399bc4279fa3ce2f1267a7d75fb3c2ac.jpg",
+        "text": "$$\nh ( t )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            717,
+            508,
+            767,
+            587
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e4a977bdfb0cf5cc1c42b28f24526ab9ea2f44381cc097c669daf3410dd47c91.jpg",
+        "text": "$$\n\\nu _ { \\mathrm { z s } } ( t )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            686,
+            672,
+            747,
+            757
+        ],
+        "page_idx": 0
+    }
+]

@@ -1,0 +1,76 @@
+schema_version: 1
+file: notes/dv-vs-ls.md
+knowledge_points:
+- id: routing-protocol-taxonomy
+  name: 一、按位置分：IGP 与 EGP
+  range:
+    start:
+      snippet: '## 一、按位置分：IGP 与 EGP'
+      line_hint: 5
+    end:
+      snippet: '**按位置分之外还有别的尺子**——按目的地址类型可分为单播、组播、广播、任播路由，泛洪也被当作一种（按本地设备结构决定的）算法：见
+        [[routing-pro'
+      line_hint: 22
+  tags:
+  - 路由选择协议
+  - IGP
+  - EGP
+  - BGP
+  - 自治系统
+- id: dv-ls-taxonomy
+  name: 二、按算法分：DV 与 LS
+  range:
+    start:
+      snippet: '## 二、按算法分：DV 与 LS'
+      line_hint: 24
+    end:
+      snippet: '**记两个实例就够了**：DV = RIP / IGRP；LS = OSPF / IS-IS。'
+      line_hint: 30
+  tags:
+  - 路由选择协议
+  - 距离矢量
+  - 链路状态
+  - 分类
+- id: dv-ls-comparison
+  name: 三、DV 与 LS 到底差在哪
+  range:
+    start:
+      snippet: '## 三、DV 与 LS 到底差在哪'
+      line_hint: 32
+    end:
+      snippet: <!-- ⚠ 来源待核实：第 4 节第 3 条「一个协议同时占两个坐标」为本文的归纳提法，教材分节讲述两把尺子但未显式声明其正交关系。
+        -->
+      line_hint: 96
+  tags:
+  - 距离矢量
+  - 链路状态
+  - 对比
+  - Bellman-Ford
+  - Dijkstra
+  - 路由环
+edges:
+- type: reference
+  source_id: routing-protocol-taxonomy
+  targets:
+  - routing-protocol-classification
+  relevance: 0.7
+- type: reference
+  source_id: routing-protocol-taxonomy
+  targets:
+  - dv-ls-taxonomy
+  relevance: 0.7
+- type: reference
+  source_id: dv-ls-taxonomy
+  targets:
+  - dv-ls-comparison
+  relevance: 0.7
+- type: reference
+  source_id: dv-ls-comparison
+  targets:
+  - distance-vector-routing
+  relevance: 0.7
+- type: reference
+  source_id: dv-ls-comparison
+  targets:
+  - link-state-routing
+  relevance: 0.7

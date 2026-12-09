@@ -1,0 +1,68 @@
+schema_version: 1
+file: notes/switching-taxonomy.md
+knowledge_points:
+- id: switching-taxonomy
+  name: 分组交换 / 数据报 / 泛洪：三者不在同一维度
+  range:
+    start:
+      snippet: '# 分组交换 / 数据报 / 泛洪：三者不在同一维度'
+      line_hint: 1
+    end:
+      snippet: '- 共享式 / 交换式以太网与拓扑的关系（同理：协议不跟物理拓扑走）：[[ethernet-shared-vs-switched]]'
+      line_hint: 96
+  tags:
+  - 网络
+  - 交换技术
+  - 数据报
+  - 泛洪
+  - 路由
+edges:
+- type: reference
+  source_id: switching-taxonomy
+  targets:
+  - datagram-network
+  relevance: 0.7
+- type: reference
+  source_id: switching-taxonomy
+  targets:
+  - virtual-circuit-network
+  relevance: 0.7
+- type: reference
+  source_id: switching-taxonomy
+  targets:
+  - routing-protocol-classification
+  relevance: 0.7
+- type: reference
+  source_id: switching-taxonomy
+  targets:
+  - distance-vector-routing
+  relevance: 0.7
+- type: reference
+  source_id: switching-taxonomy
+  targets:
+  - link-state-routing
+  relevance: 0.7
+- type: reference
+  source_id: switching-taxonomy
+  targets:
+  - switching-office
+  relevance: 0.7
+links:
+- anchor_text: mac-decides-lan
+  occurrence: 0
+  targets:
+  - mac-decides-lan
+  edge_type: reference
+  instances:
+  - line: 95
+    wrapped: true
+  source_id: switching-taxonomy
+- anchor_text: ethernet-shared-vs-switched
+  occurrence: 0
+  targets:
+  - ethernet-shared-vs-switched
+  edge_type: reference
+  instances:
+  - line: 96
+    wrapped: true
+  source_id: switching-taxonomy

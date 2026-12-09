@@ -1,0 +1,733 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9093,
+                    "bbox": [
+                        107,
+                        7,
+                        252,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的零输入响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.6805,
+                    "bbox": [
+                        112,
+                        36,
+                        219,
+                        49
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                111,
+                                34,
+                                220,
+                                50
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        111,
+                                        34,
+                                        155,
+                                        50
+                                    ],
+                                    "type": "text",
+                                    "content": "零输入响",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        156,
+                                        36,
+                                        185,
+                                        48
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\dot { \\operatorname { W } } \\dot { \\boldsymbol { y } } _ { \\mathrm { z i } } ( t )",
+                                    "score": 0.4946
+                                },
+                                {
+                                    "bbox": [
+                                        186,
+                                        34,
+                                        220,
+                                        50
+                                    ],
+                                    "type": "text",
+                                    "content": "的形式",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9718,
+                    "bbox": [
+                        39,
+                        55,
+                        205,
+                        68
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                54,
+                                204,
+                                68
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        54,
+                                        153,
+                                        68
+                                    ],
+                                    "type": "text",
+                                    "content": "(1) 特征根出现不等实根",
+                                    "score": 0.977
+                                },
+                                {
+                                    "bbox": [
+                                        153,
+                                        57,
+                                        204,
+                                        68
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s _ { 1 } , s _ { 2 } , . . . , s _ { n }",
+                                    "score": 0.9504
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9692,
+                    "bbox": [
+                        87,
+                        70,
+                        246,
+                        84
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                70,
+                                246,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        70,
+                                        246,
+                                        84
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t ) = K _ { \\mathrm { l } } \\mathrm { e } ^ { s _ { 1 } t } + K _ { 2 } \\mathrm { e } ^ { s _ { 2 } t } + \\cdots + K _ { n } \\mathrm { e } ^ { s _ { n } t }",
+                                    "image_path": "6b4e363fdbaed004e69a4a3adf87103ccda3c671b0ef4bd18c4051937eae9c15.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9725,
+                    "bbox": [
+                        39,
+                        88,
+                        219,
+                        101
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                87,
+                                218,
+                                101
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        87,
+                                        153,
+                                        101
+                                    ],
+                                    "type": "text",
+                                    "content": "(2) 特征根出现相等实根",
+                                    "score": 0.987
+                                },
+                                {
+                                    "bbox": [
+                                        153,
+                                        90,
+                                        218,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s _ { 1 } { = } s _ { 2 } { = } . . . { = } s _ { n } { = } s",
+                                    "score": 0.9548
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9703,
+                    "bbox": [
+                        87,
+                        104,
+                        260,
+                        119
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                104,
+                                260,
+                                119
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        104,
+                                        260,
+                                        119
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t ) = K _ { \\mathrm { l } } \\mathrm { e } ^ { s t } + K _ { \\mathrm { 2 } } t \\mathrm { e } ^ { s t } + \\cdots + K _ { n } t ^ { n - 1 } \\mathrm { e } ^ { s t }",
+                                    "image_path": "0e65000e01879e31a9a840e6ed37e64a36e3540e8cd4309bb4c51840c126fca9.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9675,
+                    "bbox": [
+                        39,
+                        125,
+                        239,
+                        142
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                125,
+                                237,
+                                142
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        125,
+                                        178,
+                                        138
+                                    ],
+                                    "type": "text",
+                                    "content": "(3) 特征根出现成对共轭复根",
+                                    "score": 0.992
+                                },
+                                {
+                                    "bbox": [
+                                        180,
+                                        125,
+                                        237,
+                                        142
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s _ { i } = \\sigma _ { _ i } \\pm \\mathrm { j } \\omega _ { { i } }",
+                                    "score": 0.9591
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9465,
+                    "bbox": [
+                        85,
+                        147,
+                        235,
+                        161
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                85,
+                                147,
+                                235,
+                                161
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        85,
+                                        147,
+                                        235,
+                                        161
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t ) = \\mathrm { e } ^ { \\sigma _ { i } t } ( K _ { 1 } \\cos { \\omega _ { i } t } + K _ { 2 } \\sin { \\omega _ { i } t } )",
+                                    "image_path": "632b7438e1e4065ff74e22fa2ccc009b40b0e18bbac80fae461cc68c7bf5b365.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.6103,
+                    "bbox": [
+                        23,
+                        167,
+                        78,
+                        177
+                    ],
+                    "index": 9,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                167,
+                                79,
+                                177
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        167,
+                                        79,
+                                        177
+                                    ],
+                                    "type": "text",
+                                    "content": "②②②⑥②…",
+                                    "score": 0.647
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9093,
+                    "bbox": [
+                        107,
+                        7,
+                        252,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的零输入响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.6805,
+                    "bbox": [
+                        112,
+                        36,
+                        219,
+                        49
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                111,
+                                34,
+                                220,
+                                50
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        111,
+                                        34,
+                                        155,
+                                        50
+                                    ],
+                                    "type": "text",
+                                    "content": "零输入响",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        156,
+                                        36,
+                                        185,
+                                        48
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\dot { \\operatorname { W } } \\dot { \\boldsymbol { y } } _ { \\mathrm { z i } } ( t )",
+                                    "score": 0.4946
+                                },
+                                {
+                                    "bbox": [
+                                        186,
+                                        34,
+                                        220,
+                                        50
+                                    ],
+                                    "type": "text",
+                                    "content": "的形式",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        111,
+                        34,
+                        220,
+                        50
+                    ]
+                },
+                {
+                    "score": 0.9718,
+                    "bbox": [
+                        39,
+                        55,
+                        205,
+                        68
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                54,
+                                204,
+                                68
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        54,
+                                        153,
+                                        68
+                                    ],
+                                    "type": "text",
+                                    "content": "(1) 特征根出现不等实根",
+                                    "score": 0.977
+                                },
+                                {
+                                    "bbox": [
+                                        153,
+                                        57,
+                                        204,
+                                        68
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s _ { 1 } , s _ { 2 } , . . . , s _ { n }",
+                                    "score": 0.9504
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        39,
+                        54,
+                        204,
+                        68
+                    ]
+                },
+                {
+                    "score": 0.9692,
+                    "bbox": [
+                        87,
+                        70,
+                        246,
+                        84
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                70,
+                                246,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        70,
+                                        246,
+                                        84
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t ) = K _ { \\mathrm { l } } \\mathrm { e } ^ { s _ { 1 } t } + K _ { 2 } \\mathrm { e } ^ { s _ { 2 } t } + \\cdots + K _ { n } \\mathrm { e } ^ { s _ { n } t }",
+                                    "image_path": "6b4e363fdbaed004e69a4a3adf87103ccda3c671b0ef4bd18c4051937eae9c15.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9725,
+                    "bbox": [
+                        39,
+                        88,
+                        219,
+                        101
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                87,
+                                218,
+                                101
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        87,
+                                        153,
+                                        101
+                                    ],
+                                    "type": "text",
+                                    "content": "(2) 特征根出现相等实根",
+                                    "score": 0.987
+                                },
+                                {
+                                    "bbox": [
+                                        153,
+                                        90,
+                                        218,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s _ { 1 } { = } s _ { 2 } { = } . . . { = } s _ { n } { = } s",
+                                    "score": 0.9548
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        39,
+                        87,
+                        218,
+                        101
+                    ]
+                },
+                {
+                    "score": 0.9703,
+                    "bbox": [
+                        87,
+                        104,
+                        260,
+                        119
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                104,
+                                260,
+                                119
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        104,
+                                        260,
+                                        119
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t ) = K _ { \\mathrm { l } } \\mathrm { e } ^ { s t } + K _ { \\mathrm { 2 } } t \\mathrm { e } ^ { s t } + \\cdots + K _ { n } t ^ { n - 1 } \\mathrm { e } ^ { s t }",
+                                    "image_path": "0e65000e01879e31a9a840e6ed37e64a36e3540e8cd4309bb4c51840c126fca9.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9675,
+                    "bbox": [
+                        39,
+                        125,
+                        239,
+                        142
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                125,
+                                237,
+                                142
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        125,
+                                        178,
+                                        138
+                                    ],
+                                    "type": "text",
+                                    "content": "(3) 特征根出现成对共轭复根",
+                                    "score": 0.992
+                                },
+                                {
+                                    "bbox": [
+                                        180,
+                                        125,
+                                        237,
+                                        142
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "s _ { i } = \\sigma _ { _ i } \\pm \\mathrm { j } \\omega _ { { i } }",
+                                    "score": 0.9591
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        39,
+                        125,
+                        237,
+                        142
+                    ]
+                },
+                {
+                    "score": 0.9465,
+                    "bbox": [
+                        85,
+                        147,
+                        235,
+                        161
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                85,
+                                147,
+                                235,
+                                161
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        85,
+                                        147,
+                                        235,
+                                        161
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t ) = \\mathrm { e } ^ { \\sigma _ { i } t } ( K _ { 1 } \\cos { \\omega _ { i } t } + K _ { 2 } \\sin { \\omega _ { i } t } )",
+                                    "image_path": "632b7438e1e4065ff74e22fa2ccc009b40b0e18bbac80fae461cc68c7bf5b365.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

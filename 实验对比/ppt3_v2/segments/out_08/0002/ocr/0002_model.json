@@ -1,0 +1,223 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9124,
+                "bbox": [
+                    168,
+                    30,
+                    1090,
+                    84
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8548,
+                "bbox": [
+                    448,
+                    35,
+                    526,
+                    82
+                ],
+                "index": 2,
+                "latex": "x _ { 1 } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.91,
+                "bbox": [
+                    574,
+                    33,
+                    657,
+                    79
+                ],
+                "index": 3,
+                "latex": "\\widetilde { x } _ { 2 } ( t )"
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8198,
+                "bbox": [
+                    197,
+                    138,
+                    424,
+                    267
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.7176,
+                "bbox": [
+                    241,
+                    274,
+                    346,
+                    311
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8299,
+                "bbox": [
+                    565,
+                    137,
+                    981,
+                    270
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 7,
+                "label": "figure_title",
+                "score": 0.6402,
+                "bbox": [
+                    655,
+                    274,
+                    888,
+                    314
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9304,
+                "bbox": [
+                    73,
+                    323,
+                    927,
+                    372
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9262,
+                "bbox": [
+                    343,
+                    327,
+                    922,
+                    370
+                ],
+                "index": 9,
+                "latex": "\\tilde { x } _ { 2 } ( t ) = \\cdots + \\delta ( t + 1 ) + \\delta ( t ) + \\delta ( t - 1 ) + \\cdots"
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.5727,
+                "bbox": [
+                    281,
+                    379,
+                    1172,
+                    684
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 9,
+                "label": "footer_image",
+                "score": 0.5168,
+                "bbox": [
+                    10,
+                    677,
+                    236,
+                    716
+                ],
+                "index": 11
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    166,
+                    27,
+                    447,
+                    85
+                ],
+                "score": 1.0,
+                "text": "【例】计算信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    527,
+                    24,
+                    573,
+                    88
+                ],
+                "score": 1.0,
+                "text": "与"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    658,
+                    28,
+                    1090,
+                    85
+                ],
+                "score": 1.0,
+                "text": "当T=2和T=1时的卷积。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    237,
+                    269,
+                    349,
+                    315
+                ],
+                "score": 1.0,
+                "text": "三角波"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    653,
+                    271,
+                    890,
+                    316
+                ],
+                "score": 0.997,
+                "text": "周期冲激串信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    71,
+                    321,
+                    342,
+                    373
+                ],
+                "score": 0.979,
+                "text": "解：周期冲激串"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    7,
+                    674,
+                    236,
+                    717
+                ],
+                "score": 0.691,
+                "text": "④②②④②…"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1290,
+            "height": 717
+        }
+    }
+]

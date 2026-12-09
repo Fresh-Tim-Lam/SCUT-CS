@@ -1,0 +1,115 @@
+schema_version: 1
+file: 教材/03_第3章.md
+knowledge_points:
+- id: local-global-allocation-policy
+  name: 3.5.1 局部分配策略与全局分配策略
+  range:
+    start:
+      snippet: '## 3.5.1 局部分配策略与全局分配策略'
+      line_hint: 650
+    end:
+      snippet: 另一方面，对于其他的页面置换算法，只有采用局部策略才有意义。特别是工作集和WSClock算法是针对某些特定进程的而且必须应用在这些进程的上下文中。实际上没有针对
+      line_hint: 684
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 页框分配
+  - 分配策略
+- id: page-size-tradeoff
+  name: 3.5.3 页面大小
+  range:
+    start:
+      snippet: '## 3.5.3 页面大小'
+      line_hint: 696
+    end:
+      snippet: 对于s = 1MB和每个页表项e = 8B，[[\h:#DFF0D8:#1E5B2A|最优页面大小是4KB]]。商用计算机使用的页面大小一般在512B到64KB
+      line_hint: 728
+  tags:
+  - 虚拟内存
+  - 分页
+  - 页面大小
+  - 内部碎片
+  - 开销权衡
+- id: split-id-space
+  name: 3.5.4 分离的指令空间和数据空间
+  range:
+    start:
+      snippet: '## 3.5.4 分离的指令空间和数据空间'
+      line_hint: 730
+    end:
+      snippet: 尽管现在的地址空间已经很大，但其大小曾是一个很严重的问题。即便是在今天[[\h:#D6E9F8:#0B4A6F|把地址空间划分成I和D层]]也很常见。[[现在的
+      line_hint: 741
+  tags:
+  - 虚拟内存
+  - 地址空间
+  - I空间
+  - D空间
+  - PDP-11
+- id: shared-pages
+  name: 3.5.5 共享页面
+  range:
+    start:
+      snippet: '## 3.5.5 共享页面'
+      line_hint: 743
+    end:
+      snippet: 只要这两个进程都仅仅是读数据，而不做更改，这种情况就可以保持下去。但只要有一个进程更新了一点数据，就会触发只读保护，并引发操作系统陷阱。然后会生成一个该页的副本
+      line_hint: 773
+  tags:
+  - 操作系统
+  - 虚拟内存
+  - 共享页面
+  - 写时复制
+  - fork
+  - 共享库
+links:
+- anchor_text: 有一大类页面置换算法（包括LRU在内），缺页中断率都会随着分配的页面的增加而降低
+  occurrence: 0
+  targets:
+  - stack-replacement-algorithm
+  edge_type: reference
+  target_edges:
+    stack-replacement-algorithm:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 671
+    wrapped: true
+  excluded: []
+  pool:
+  - stack-replacement-algorithm
+- anchor_text: 现在的地址空间经常被划分到一级缓存里
+  occurrence: 0
+  targets:
+  - split-id-space-abandoned
+  edge_type: reference
+  target_edges:
+    split-id-space-abandoned:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 741
+    wrapped: true
+  excluded: []
+  pool:
+  - split-id-space-abandoned
+- anchor_text: 如果系统支持分离的I空间和D空间
+  occurrence: 0
+  targets:
+  - split-id-space
+  edge_type: reference
+  target_edges:
+    split-id-space:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 749
+    wrapped: true
+  excluded: []
+  pool:
+  - split-id-space
+edges:
+- type: reference
+  source_id: page-size-tradeoff
+  targets:
+  - local-global-allocation-policy
+  relevance: 0.7

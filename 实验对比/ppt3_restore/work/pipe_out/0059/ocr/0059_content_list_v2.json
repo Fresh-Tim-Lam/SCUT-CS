@@ -1,0 +1,127 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】计算 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y ( t ) = x ( t ) ^ { * } h ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "。"
+                    }
+                ]
+            },
+            "bbox": [
+                182,
+                39,
+                534,
+                118
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y ( t ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\tau ) \\mathrm { d } \\tau",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/d672430baab9163499edbb8905c05d3b5bf20dc213221b7d586f4e259ce42ae8.jpg"
+                }
+            },
+            "bbox": [
+                626,
+                22,
+                908,
+                129
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解：综上可得："
+                    }
+                ]
+            },
+            "bbox": [
+                108,
+                214,
+                318,
+                288
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/4fd953a07ff3eaa4e71e643f2dab434590e681c1a92ff849bb679028b6533443.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                152,
+                310,
+                324,
+                593
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/fc2b6f8344425e6cc1b5e4e51349b7eda67290f0ac5554de7223fd2d1f13ee6a.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                376,
+                310,
+                542,
+                593
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/b6c6a485013159716dc27844f86a4e213735d65c63fe6db6256e0863d33803d9.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                584,
+                310,
+                853,
+                593
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "两不等宽矩形的卷积为等腰梯形，下底为两信号宽度之和，上底为两信号宽度之差，高为两信号最大重合时的面积。"
+                    }
+                ]
+            },
+            "bbox": [
+                157,
+                666,
+                781,
+                790
+            ]
+        }
+    ]
+]

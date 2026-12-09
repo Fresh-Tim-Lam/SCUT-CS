@@ -1,0 +1,731 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9402,
+                    "bbox": [
+                        73,
+                        7,
+                        288,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                288,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        288,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 基于求解线性常系数微分方程的方法",
+                                    "score": 0.99
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.8874,
+                    "bbox": [
+                        57,
+                        36,
+                        254,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                35,
+                                254,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        35,
+                                        254,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统可由线性常系数微分方程描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.938,
+                    "bbox": [
+                        54,
+                        55,
+                        264,
+                        84
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                55,
+                                264,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        55,
+                                        264,
+                                        84
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { \\ } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { * } ( t ) + b _ { 0 } x ( t ) } } \\end{array}",
+                                    "image_path": "9fe4603bbeeecd5580e3924221f852bcb8e44bb6d7597b85b706a22e2176b03c.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9018,
+                    "bbox": [
+                        56,
+                        91,
+                        263,
+                        106
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                90,
+                                264,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        91,
+                                        173,
+                                        106
+                                    ],
+                                    "type": "text",
+                                    "content": "微分方程的全解由齐次解",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        173,
+                                        92,
+                                        191,
+                                        104
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { h } } ( t )",
+                                    "score": 0.8046
+                                },
+                                {
+                                    "bbox": [
+                                        191,
+                                        90,
+                                        223,
+                                        106
+                                    ],
+                                    "type": "text",
+                                    "content": "和特解",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        223,
+                                        92,
+                                        240,
+                                        106
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { p } } ( t )",
+                                    "score": 0.923
+                                },
+                                {
+                                    "bbox": [
+                                        240,
+                                        90,
+                                        264,
+                                        107
+                                    ],
+                                    "type": "text",
+                                    "content": "组成",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9584,
+                    "bbox": [
+                        117,
+                        109,
+                        211,
+                        124
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                117,
+                                109,
+                                211,
+                                124
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        117,
+                                        109,
+                                        211,
+                                        124
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ( t ) = y _ { \\mathrm { h } } \\left( t \\right) + y _ { \\mathrm { p } } \\left( t \\right)",
+                                    "image_path": "f7c98efe64c78bd5553f9048b1d3a00bfe66d2390f2678b613281789390e4435.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9441,
+                    "bbox": [
+                        56,
+                        130,
+                        288,
+                        144
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                129,
+                                288,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        129,
+                                        100,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "√齐次解",
+                                    "score": 0.85
+                                },
+                                {
+                                    "bbox": [
+                                        100,
+                                        131,
+                                        118,
+                                        143
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { h } } ( t )",
+                                    "score": 0.9062
+                                },
+                                {
+                                    "bbox": [
+                                        119,
+                                        130,
+                                        288,
+                                        143
+                                    ],
+                                    "type": "text",
+                                    "content": "的形式由微分方程对应的特征根确定",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9327,
+                    "bbox": [
+                        57,
+                        146,
+                        288,
+                        160
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                144,
+                                288,
+                                162
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        144,
+                                        90,
+                                        162
+                                    ],
+                                    "type": "text",
+                                    "content": "✓特解",
+                                    "score": 0.828
+                                },
+                                {
+                                    "bbox": [
+                                        90,
+                                        147,
+                                        108,
+                                        160
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { p } } ( t )",
+                                    "score": 0.9067
+                                },
+                                {
+                                    "bbox": [
+                                        108,
+                                        146,
+                                        288,
+                                        160
+                                    ],
+                                    "type": "text",
+                                    "content": "的形式由方程右边激励信号的形式确定",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.6793,
+                    "bbox": [
+                        23,
+                        167,
+                        78,
+                        177
+                    ],
+                    "index": 8,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                167,
+                                79,
+                                177
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        167,
+                                        79,
+                                        177
+                                    ],
+                                    "type": "text",
+                                    "content": "②②⑥②",
+                                    "score": 0.56
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9402,
+                    "bbox": [
+                        73,
+                        7,
+                        288,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                288,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        288,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 基于求解线性常系数微分方程的方法",
+                                    "score": 0.99
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.8874,
+                    "bbox": [
+                        57,
+                        36,
+                        254,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                35,
+                                254,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        35,
+                                        254,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统可由线性常系数微分方程描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        57,
+                        35,
+                        254,
+                        48
+                    ]
+                },
+                {
+                    "score": 0.938,
+                    "bbox": [
+                        54,
+                        55,
+                        264,
+                        84
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                55,
+                                264,
+                                84
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        55,
+                                        264,
+                                        84
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { \\ } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { * } ( t ) + b _ { 0 } x ( t ) } } \\end{array}",
+                                    "image_path": "9fe4603bbeeecd5580e3924221f852bcb8e44bb6d7597b85b706a22e2176b03c.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9018,
+                    "bbox": [
+                        56,
+                        91,
+                        263,
+                        106
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                90,
+                                264,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        91,
+                                        173,
+                                        106
+                                    ],
+                                    "type": "text",
+                                    "content": "微分方程的全解由齐次解",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        173,
+                                        92,
+                                        191,
+                                        104
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { h } } ( t )",
+                                    "score": 0.8046
+                                },
+                                {
+                                    "bbox": [
+                                        191,
+                                        90,
+                                        223,
+                                        106
+                                    ],
+                                    "type": "text",
+                                    "content": "和特解",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        223,
+                                        92,
+                                        240,
+                                        106
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { p } } ( t )",
+                                    "score": 0.923
+                                },
+                                {
+                                    "bbox": [
+                                        240,
+                                        90,
+                                        264,
+                                        107
+                                    ],
+                                    "type": "text",
+                                    "content": "组成",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        55,
+                        90,
+                        264,
+                        107
+                    ]
+                },
+                {
+                    "score": 0.9584,
+                    "bbox": [
+                        117,
+                        109,
+                        211,
+                        124
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                117,
+                                109,
+                                211,
+                                124
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        117,
+                                        109,
+                                        211,
+                                        124
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ( t ) = y _ { \\mathrm { h } } \\left( t \\right) + y _ { \\mathrm { p } } \\left( t \\right)",
+                                    "image_path": "f7c98efe64c78bd5553f9048b1d3a00bfe66d2390f2678b613281789390e4435.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9441,
+                    "bbox": [
+                        56,
+                        130,
+                        288,
+                        144
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                129,
+                                288,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        129,
+                                        100,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "√齐次解",
+                                    "score": 0.85
+                                },
+                                {
+                                    "bbox": [
+                                        100,
+                                        131,
+                                        118,
+                                        143
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { h } } ( t )",
+                                    "score": 0.9062
+                                },
+                                {
+                                    "bbox": [
+                                        119,
+                                        130,
+                                        288,
+                                        143
+                                    ],
+                                    "type": "text",
+                                    "content": "的形式由微分方程对应的特征根确定",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        56,
+                        129,
+                        288,
+                        144
+                    ]
+                },
+                {
+                    "score": 0.9327,
+                    "bbox": [
+                        57,
+                        146,
+                        288,
+                        160
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                144,
+                                288,
+                                162
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        144,
+                                        90,
+                                        162
+                                    ],
+                                    "type": "text",
+                                    "content": "✓特解",
+                                    "score": 0.828
+                                },
+                                {
+                                    "bbox": [
+                                        90,
+                                        147,
+                                        108,
+                                        160
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { p } } ( t )",
+                                    "score": 0.9067
+                                },
+                                {
+                                    "bbox": [
+                                        108,
+                                        146,
+                                        288,
+                                        160
+                                    ],
+                                    "type": "text",
+                                    "content": "的形式由方程右边激励信号的形式确定",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        55,
+                        144,
+                        288,
+                        162
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

@@ -1,0 +1,428 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        107,
+                        7,
+                        253,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                107,
+                                7,
+                                253,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        107,
+                                        7,
+                                        253,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 离散LTI系统的时域描述"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        51,
+                        38,
+                        284,
+                        51
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                38,
+                                284,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        38,
+                                        284,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "离散LTI系统具有线性特性和非时变特性，因此有:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        53,
+                        65,
+                        116,
+                        77
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                65,
+                                116,
+                                77
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        65,
+                                        116,
+                                        77
+                                    ],
+                                    "type": "text",
+                                    "content": "※ 差分特性"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        54,
+                        86,
+                        294,
+                        104
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                86,
+                                294,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        86,
+                                        294,
+                                        104
+                                    ],
+                                    "type": "text",
+                                    "content": "若 \\(x[k] \\longrightarrow y[k]\\) 则有 \\(\\nabla [0,1]"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        53,
+                        118,
+                        115,
+                        129
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                118,
+                                115,
+                                129
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        118,
+                                        115,
+                                        129
+                                    ],
+                                    "type": "text",
+                                    "content": "※ 求和特性"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        54,
+                        139,
+                        294,
+                        160
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                139,
+                                294,
+                                160
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        139,
+                                        294,
+                                        160
+                                    ],
+                                    "type": "text",
+                                    "content": "若 \\(x[k] \\longrightarrow y[k]\\) 则有 \\(\\sum_{n \\(\\sum_{n=0}^{\\infty} x_{n}^{n}\\)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        107,
+                        7,
+                        253,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                107,
+                                7,
+                                253,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        107,
+                                        7,
+                                        253,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 离散LTI系统的时域描述"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        51,
+                        38,
+                        284,
+                        51
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                38,
+                                284,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        38,
+                                        284,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "离散LTI系统具有线性特性和非时变特性，因此有:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        53,
+                        65,
+                        116,
+                        77
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                65,
+                                116,
+                                77
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        65,
+                                        116,
+                                        77
+                                    ],
+                                    "type": "text",
+                                    "content": "※ 差分特性"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        54,
+                        86,
+                        294,
+                        104
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                86,
+                                294,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        86,
+                                        294,
+                                        104
+                                    ],
+                                    "type": "text",
+                                    "content": "若 \\(x[k] \\longrightarrow y[k]\\) 则有 \\(\\nabla [0,1]"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        53,
+                        118,
+                        115,
+                        129
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                118,
+                                115,
+                                129
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        118,
+                                        115,
+                                        129
+                                    ],
+                                    "type": "text",
+                                    "content": "※ 求和特性"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        54,
+                        139,
+                        294,
+                        160
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                139,
+                                294,
+                                160
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        139,
+                                        294,
+                                        160
+                                    ],
+                                    "type": "text",
+                                    "content": "若 \\(x[k] \\longrightarrow y[k]\\) 则有 \\(\\sum_{n \\(\\sum_{n=0}^{\\infty} x_{n}^{n}\\)"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

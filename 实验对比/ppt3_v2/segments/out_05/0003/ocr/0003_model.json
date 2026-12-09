@@ -1,0 +1,106 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8964,
+                "bbox": [
+                    315,
+                    21,
+                    686,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9633,
+                "bbox": [
+                    159,
+                    100,
+                    736,
+                    136
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.962,
+                "bbox": [
+                    179,
+                    144,
+                    802,
+                    243
+                ],
+                "index": 3,
+                "latex": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { = b _ { m } \\underline { { { x ^ { ( m ) } ( t ) } } } + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { \\prime } ( t ) + b _ { 0 } x ( t ) } } \\end{array}"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9584,
+                "bbox": [
+                    154,
+                    272,
+                    626,
+                    309
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9043,
+                "bbox": [
+                    195,
+                    315,
+                    838,
+                    472
+                ],
+                "index": 5,
+                "latex": "\\begin{array}{c} = \\frac { h ^ { ( n ) } \\left( { \\iota } \\right) + } { b _ { m } \\delta ^ { ( m ) } \\left( { \\iota } \\right) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } \\left( { \\iota } \\right) + \\cdots + b _ { 1 } \\delta ^ { \\prime } \\left( { \\iota } \\right) + a _ { \\circ } h \\left( { \\iota } \\right) }  \\\\ { = \\underbrace { \\frac { h ^ { ( n ) } \\left( { \\iota } \\right) + } { \\left( { \\iota } \\right) + { \\iota } } \\frac { h ^ { ( n - 1 ) } \\left( { \\iota } \\right) + \\cdots + { \\iota } } { \\left( { \\iota } \\right) + { \\iota } \\left( { \\iota } \\right) + { \\iota } \\left( { \\iota } \\right) + { \\iota } \\left( { \\iota } \\right) + b _ { 0 } \\delta \\left( { \\iota } \\right) } } _ { \\underline { { \\mathrm { { u b } } } } \\underline { { \\mathrm { { \\Sigma } } } } \\underline { { \\mathrm { { \\Sigma } } } } } } \\\\ { = \\underbrace { \\mathrm { { u b } } _ { m } \\delta ^ { ( m ) } \\left( { \\iota } \\right) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } \\left( { \\iota } \\right) + \\cdots + { \\iota } \\frac { { \\iota } \\delta \\left( { \\iota } \\right) + { \\iota } \\left( { \\iota } \\right) + { \\iota } \\left( { \\iota } \\right) } _ { \\underline { { \\mathrm { { u b } } } } \\underline { { \\mathrm { { \\Sigma } } } } \\underline { { \\mathrm { { \\Sigma } } } } } } _ { \\underline { { \\mathrm { { \\Sigma } } } } } } \\end{array}"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    316,
+                    21,
+                    684,
+                    61
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统的冲激响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    159,
+                    99,
+                    735,
+                    135
+                ],
+                "score": 1.0,
+                "text": "若描述连续LTI系统的线性常系数微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    154,
+                    271,
+                    624,
+                    308
+                ],
+                "score": 1.0,
+                "text": "则连续LTI系统的冲激响应h(t)应满足"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

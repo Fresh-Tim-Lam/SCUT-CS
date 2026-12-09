@@ -1,0 +1,318 @@
+schema_version: 1
+file: 教材/11_第11章_软件维护.md
+knowledge_points:
+- id: software-maintenance-concepts
+  name: 11.1 软件维护的概念
+  range:
+    start:
+      snippet: '## 11.1 软件维护的概念'
+      line_hint: 5
+    end:
+      snippet: '## 11.1 软件维护的概念'
+      line_hint: 5
+- id: software-maintenance-definition
+  name: 11.1.1 软件维护的定义
+  range:
+    start:
+      snippet: '### 11.1.1 软件维护的定义'
+      line_hint: 7
+    end:
+      snippet: 图11-2 维护在[[software-life-cycle|软件生存期]]内成本所占比例
+      line_hint: 57
+- id: maintenance-workload-factors
+  name: 11.1.2 影响维护工作量的因素
+  range:
+    start:
+      snippet: '### 11.1.2 影响维护工作量的因素'
+      line_hint: 59
+    end:
+      snippet: 此外，许多软件在开发时并未考虑将来的修改，这为软件的维护带来许多问题。
+      line_hint: 63
+- id: software-maintenance-strategies
+  name: 11.1.3 软件维护的策略
+  range:
+    start:
+      snippet: '### 11.1.3 软件维护的策略'
+      line_hint: 65
+    end:
+      snippet: 此外，建立软件系统的原型，把它在实际系统开发之前提供给用户，用户通过研究原型，进一步完善他们的功能要求，可以减少以后完善性维护的需要。
+      line_hint: 99
+- id: software-maintenance-activities
+  name: 11.2 软件维护活动
+  range:
+    start:
+      snippet: '## 11.2 软件维护活动'
+      line_hint: 101
+    end:
+      snippet: 为了有效地进行软件维护，应事先就开始做组织工作，确定实施维护的机构，明确提出维护申请报告的过程及评价的过程；为每一个维护申请规定标准的处理步骤；还必须建立维护活动的记录制度以及规定评价和评审的标准。
+      line_hint: 103
+- id: maintenance-request-report
+  name: 11.2.1 软件维护申请报告
+  range:
+    start:
+      snippet: '### 11.2.1 软件维护申请报告'
+      line_hint: 105
+    end:
+      snippet: 软件修改报告应提交修改负责人，经批准后才能开始进一步安排维护工作。
+      line_hint: 116
+- id: maintenance-workflow
+  name: 11.2.2 软件维护工作流程
+  range:
+    start:
+      snippet: '### 11.2.2 软件维护工作流程'
+      line_hint: 118
+    end:
+      snippet: 情况评审对将来的维护工作如何进行会产生重要的影响，并可为软件机构的有效管理提供重要的反馈信息。
+      line_hint: 163
+- id: maintenance-records
+  name: 11.2.3 维护档案记录
+  range:
+    start:
+      snippet: '### 11.2.3 维护档案记录'
+      line_hint: 165
+    end:
+      snippet: 为了估计软件维护的有效程度，确定软件产品的质量，同时确定维护的实际开销，需要在维护过程中做好维护档案记录。其内容包括程序名称、源程序语句条数、机器代码指令条数、所用的[[programming-language|程序设计语言]]、程序安装的日期、程序安装后的运行次数、与程序安装后运行次数有关的处理故障次数、程序改变的层次及名称、[[program-modification|修改程序]]所增加的源程序语句条数、修改程序所减少的源程序语句条数、每次修改所付出的“人时”数、修改程序的日期、软件维护人员的姓名、维护申请报告的名称、维护类型、维护开始时间和维护结束时间、花费在维护上的累计“人时”数、维护工作的净收益等。对每项维护任务都应该收集上述数据。
+      line_hint: 167
+- id: maintenance-evaluation
+  name: 11.2.4 维护评价
+  range:
+    start:
+      snippet: '### 11.2.4 维护评价'
+      line_hint: 169
+    end:
+      snippet: 这 7 种度量值提供了定量的数据，据此可对开发技术、语言选择、维护工作计划、资源分配以及其他许多方面做出判定。[[\h|因此，这些数据可以用来评价维护工作]]。
+      line_hint: 181
+- id: reverse-engineering
+  name: 11.3 逆向工程
+  range:
+    start:
+      snippet: '## 11.3 逆向工程'
+      line_hint: 183
+    end:
+      snippet: 逆向工程技术发展至今已经研发出许多工具，这些工具主要以源代码为输入，生成结构、过程、数据、行为的设计表示。例如 Imagix 4D 能够为
+        C 及 C++ 程序编写文档，Understand 能够分析 C、C++、Java、Python 等多种语言编写的程序，生成相应的文档，辅助软件维护。另外，在很多分析和设计工具软件中也集成了逆向工程技术，例如
+        Enterprise Architecture、Rationa Software Architect 等。
+      line_hint: 191
+- id: code-refactoring
+  name: 11.4 重构
+  range:
+    start:
+      snippet: '## 11.4 重构'
+      line_hint: 193
+    end:
+      snippet: 实现重构时，一般都涉及多处代码的修改。例如将一段代码提炼为一个方法后，所有使用这段代码的地方都要修改；再如修改类名、方法名等，所有涉及的地方都要随之修改。[[\h|因此，手工重构存在耗时耗力、成本高、容易引入新的缺陷等问题]]。重构工具的使用使重构更容易，效率更高，成本更低，且无须测试。常用的编程语言如
+        Java、C++ 等，其重构工具一般都比较成熟，这些工具常常与开发环境集成起来，便于使用。例如，在 Eclipse 中提供了重构菜单，包含的重构功能非常丰富。
+      line_hint: 229
+- id: program-modification-side-effects
+  name: 11.5 程序修改的步骤和修改的副作用
+  range:
+    start:
+      snippet: '## 11.5 程序修改的步骤和修改的副作用'
+      line_hint: 231
+    end:
+      snippet: 在软件维护时，必然会对源程序进行修改。通常对源程序的修改不能无计划地仓促上阵，为了正确、有效地修改，需要经历三个步骤：[[program-analysis-understanding|分析和理解程序]]、实施修改以及[[program-revalidation|重新验证程序]]。
+      line_hint: 233
+- id: program-analysis-understanding
+  name: 11.5.1 分析和理解程序
+  range:
+    start:
+      snippet: '### 11.5.1 分析和理解程序'
+      line_hint: 235
+    end:
+      snippet: 6）如有可能，争取参加开发工作。
+      line_hint: 275
+- id: program-modification
+  name: 11.5.2 修改程序
+  range:
+    start:
+      snippet: '### 11.5.2 修改程序'
+      line_hint: 277
+    end:
+      snippet: 7）如果程序结构混乱，修改受到干扰，可抛弃程序重新编写。
+      line_hint: 328
+- id: modification-side-effects-control
+  name: 11.5.3 修改程序的副作用及其控制
+  range:
+    start:
+      snippet: '### 11.5.3 修改程序的副作用及其控制'
+      line_hint: 330
+    end:
+      snippet: 4）对于每个修改了的模块，在安排修改下一个模块之前，要确定这个修改的副作用。可以使用交叉引用表、存储映像表、执行流程跟踪等。
+      line_hint: 352
+- id: program-revalidation
+  name: 11.5.4 重新验证程序
+  range:
+    start:
+      snippet: '### 11.5.4 重新验证程序'
+      line_hint: 354
+    end:
+      snippet: 4）维护工序和责任是明确的。
+      line_hint: 387
+- id: software-maintainability
+  name: 11.6 软件的维护性
+  range:
+    start:
+      snippet: '## 11.6 软件的维护性'
+      line_hint: 389
+    end:
+      snippet: 许多软件的维护十分困难，原因在于这些软件的文档和源程序难于理解，又难于修改。从原则上讲，软件开发工作应严格按照软件工程的要求，遵循特定的软件标准或规范进行。但实际上往往由于种种原因并不能真正做到。例如，文档不全，质量差，开发过程不注意采用结构化方法，忽视[[programming-style|程序设计风格]]等。[[\h|因此，造成软件维护工作量加大，成本上升，修改出错率升高]]。此外，许多维护要求并不是因为程序中出错而提出的，而是为适应环境变化或需求变化而提出的。由于维护工作面广，维护难度大，稍有不慎，就会在修改中给软件带来新的问题或引入新的差错。所以，为了使得软件能够易于维护，必须考虑使软件具有维护性。
+      line_hint: 391
+- id: maintainability-definition
+  name: 11.6.1 软件维护性定义
+  range:
+    start:
+      snippet: '### 11.6.1 软件维护性定义'
+      line_hint: 393
+    end:
+      snippet: 图 11-4 维护性的子特性
+      line_hint: 427
+- id: maintainability-metrics
+  name: 11.6.2 软件维护性度量
+  range:
+    start:
+      snippet: '### 11.6.2 软件维护性度量'
+      line_hint: 429
+    end:
+      snippet: 5）维护性的依从性度量——软件产品不遵循所要求的与维护性相关的标准、约定或法规的功能数和出现依从性问题的数量。
+      line_hint: 471
+- id: improving-software-maintainability
+  name: 11.7 提高软件维护性的方法
+  range:
+    start:
+      snippet: '## 11.7 提高软件维护性的方法'
+      line_hint: 473
+    end:
+      snippet: 可以采用以下几个方法**提高软件维护性**。
+      line_hint: 479
+- id: maintainability-techniques-tools
+  name: 11.7.1 使用提高软件维护性的开发技术和工具
+  range:
+    start:
+      snippet: '### 11.7.1 使用提高软件维护性的开发技术和工具'
+      line_hint: 481
+    end:
+      snippet: 5）采用结构化小组。在软件开发过程中，建立主程序员小组，实现严格的组织化结构，强调规范，明确领导以及职能分工，能够改善通信，提高程序生产率；在检查程序质量时，采取有组织分工的结构普查，分工合作，各司其职，能够有效地实施质量检查。同样，在软件维护过程中，维护小组也可以采取与主程序员小组和结构普查类似的方式，以保证程序的质量。
+      line_hint: 501
+- id: maintainability-review
+  name: 11.7.2 实施开发阶段产品的维护性审查
+  range:
+    start:
+      snippet: '### 11.7.2 实施开发阶段产品的维护性审查'
+      line_hint: 503
+    end:
+      snippet: 该检验程序检查软件包程序所执行的功能是否与用户的要求和条件相一致。为了建立这个程序，维护人员可以利用开发商提供的验收测试实例，还可以自己重新设计新的测试实例。根据测试结果，检查和验证软件包的参数或控制结构，以完成软件包的维护。
+      line_hint: 562
+- id: documentation-improvement
+  name: 11.7.3 改进文档
+  range:
+    start:
+      snippet: '### 11.7.3 改进文档'
+      line_hint: 564
+    end:
+      snippet: 11.6 如何做才能提高软件的维护性？
+      line_hint: 588
+links:
+- anchor_text: software-maintenance-activities
+  occurrence: 0
+  targets:
+  - software-maintenance-activities
+  edge_type: reference
+  instances:
+  - line: 29
+    wrapped: true
+  source_id: software-maintenance-definition
+- anchor_text: software-life-cycle
+  occurrence: 0
+  targets:
+  - software-life-cycle
+  edge_type: reference
+  instances:
+  - line: 57
+    wrapped: true
+  - line: 475
+    wrapped: true
+  source_id: software-maintenance-definition
+- anchor_text: programming-language
+  occurrence: 0
+  targets:
+  - programming-language
+  edge_type: reference
+  instances:
+  - line: 61
+    wrapped: true
+  - line: 167
+    wrapped: true
+  - line: 336
+    wrapped: true
+  - line: 542
+    wrapped: true
+  source_id: maintenance-workload-factors
+- anchor_text: program-modification
+  occurrence: 0
+  targets:
+  - program-modification
+  edge_type: reference
+  instances:
+  - line: 91
+    wrapped: true
+  - line: 167
+    wrapped: true
+  - line: 371
+    wrapped: true
+  source_id: software-maintenance-strategies
+- anchor_text: architecture-design
+  occurrence: 0
+  targets:
+  - architecture-design
+  edge_type: reference
+  instances:
+  - line: 227
+    wrapped: true
+  source_id: code-refactoring
+- anchor_text: program-analysis-understanding
+  occurrence: 0
+  targets:
+  - program-analysis-understanding
+  edge_type: reference
+  instances:
+  - line: 233
+    wrapped: true
+  source_id: program-modification-side-effects
+- anchor_text: program-revalidation
+  occurrence: 0
+  targets:
+  - program-revalidation
+  edge_type: reference
+  instances:
+  - line: 233
+    wrapped: true
+  source_id: program-modification-side-effects
+- anchor_text: programming-style
+  occurrence: 0
+  targets:
+  - programming-style
+  edge_type: reference
+  instances:
+  - line: 391
+    wrapped: true
+  source_id: software-maintainability
+- anchor_text: software-maintainability
+  occurrence: 0
+  targets:
+  - software-maintainability
+  edge_type: reference
+  instances:
+  - line: 399
+    wrapped: true
+  - line: 586
+    wrapped: true
+  source_id: maintainability-definition
+- anchor_text: structured-programming
+  occurrence: 0
+  targets:
+  - structured-programming
+  edge_type: reference
+  instances:
+  - line: 489
+    wrapped: true
+  source_id: maintainability-techniques-tools

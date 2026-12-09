@@ -1,0 +1,578 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.7489,
+                    "bbox": [
+                        113,
+                        7,
+                        246,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                6,
+                                246,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        6,
+                                        246,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9518,
+                    "bbox": [
+                        37,
+                        33,
+                        321,
+                        64
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                33,
+                                320,
+                                45
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        33,
+                                        219,
+                                        45
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】描述某连续LTI系统的微分方程为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        221,
+                                        34,
+                                        292,
+                                        45
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ^ { \\prime } ( \\iota ) + 3 y ( \\iota ) = 2 x ( \\iota )",
+                                    "score": 0.5748
+                                },
+                                {
+                                    "bbox": [
+                                        302,
+                                        35,
+                                        320,
+                                        44
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\iota > 0",
+                                    "score": 0.4837
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                67,
+                                51,
+                                191,
+                                62
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        67,
+                                        51,
+                                        191,
+                                        62
+                                    ],
+                                    "type": "text",
+                                    "content": "试求该系统的冲激响应h(t)。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.4751,
+                    "bbox": [
+                        35,
+                        70,
+                        288,
+                        156
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                70,
+                                286,
+                                83
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        70,
+                                        286,
+                                        83
+                                    ],
+                                    "type": "text",
+                                    "content": "分析：当系统输入信号x(t)为δ(t)，输出信号y(t)则为h(t)",
+                                    "score": 0.998
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                88,
+                                173,
+                                99
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        88,
+                                        173,
+                                        99
+                                    ],
+                                    "type": "text",
+                                    "content": "描述系统的微分方程为",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                133,
+                                104,
+                                216,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        133,
+                                        104,
+                                        216,
+                                        117
+                                    ],
+                                    "type": "text",
+                                    "content": "h'(t) + 3h(t) = 2δ(t)",
+                                    "score": 0.964
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                60,
+                                122,
+                                258,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        122,
+                                        73,
+                                        136
+                                    ],
+                                    "type": "text",
+                                    "content": "当",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        74,
+                                        123,
+                                        95,
+                                        134
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "t > 0",
+                                    "score": 0.5288
+                                },
+                                {
+                                    "bbox": [
+                                        95,
+                                        122,
+                                        111,
+                                        136
+                                    ],
+                                    "type": "text",
+                                    "content": "时，",
+                                    "score": 0.992
+                                },
+                                {
+                                    "bbox": [
+                                        116,
+                                        123,
+                                        144,
+                                        137
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\delta ( t ) = 0",
+                                    "score": 0.706
+                                },
+                                {
+                                    "bbox": [
+                                        145,
+                                        123,
+                                        258,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "，描述系统的微分方程为",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                131,
+                                138,
+                                214,
+                                151
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        131,
+                                        138,
+                                        214,
+                                        151
+                                    ],
+                                    "type": "text",
+                                    "content": "h'(t) + 3 h(t) = 0.",
+                                    "score": 0.96
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.7489,
+                    "bbox": [
+                        113,
+                        7,
+                        246,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                6,
+                                246,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        6,
+                                        246,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9518,
+                    "bbox": [
+                        37,
+                        33,
+                        321,
+                        64
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                33,
+                                320,
+                                45
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        33,
+                                        219,
+                                        45
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】描述某连续LTI系统的微分方程为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        221,
+                                        34,
+                                        292,
+                                        45
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ^ { \\prime } ( \\iota ) + 3 y ( \\iota ) = 2 x ( \\iota )",
+                                    "score": 0.5748
+                                },
+                                {
+                                    "bbox": [
+                                        302,
+                                        35,
+                                        320,
+                                        44
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\iota > 0",
+                                    "score": 0.4837
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                67,
+                                51,
+                                191,
+                                62
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        67,
+                                        51,
+                                        191,
+                                        62
+                                    ],
+                                    "type": "text",
+                                    "content": "试求该系统的冲激响应h(t)。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        38,
+                        33,
+                        320,
+                        62
+                    ]
+                },
+                {
+                    "score": 0.4751,
+                    "bbox": [
+                        35,
+                        70,
+                        288,
+                        156
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                70,
+                                286,
+                                83
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        70,
+                                        286,
+                                        83
+                                    ],
+                                    "type": "text",
+                                    "content": "分析：当系统输入信号x(t)为δ(t)，输出信号y(t)则为h(t)",
+                                    "score": 0.998
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                69,
+                                88,
+                                173,
+                                99
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        69,
+                                        88,
+                                        173,
+                                        99
+                                    ],
+                                    "type": "text",
+                                    "content": "描述系统的微分方程为",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                133,
+                                104,
+                                216,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        133,
+                                        104,
+                                        216,
+                                        117
+                                    ],
+                                    "type": "text",
+                                    "content": "h'(t) + 3h(t) = 2δ(t)",
+                                    "score": 0.964
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                60,
+                                122,
+                                258,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        122,
+                                        73,
+                                        136
+                                    ],
+                                    "type": "text",
+                                    "content": "当",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        74,
+                                        123,
+                                        95,
+                                        134
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "t > 0",
+                                    "score": 0.5288
+                                },
+                                {
+                                    "bbox": [
+                                        95,
+                                        122,
+                                        111,
+                                        136
+                                    ],
+                                    "type": "text",
+                                    "content": "时，",
+                                    "score": 0.992
+                                },
+                                {
+                                    "bbox": [
+                                        116,
+                                        123,
+                                        144,
+                                        137
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\delta ( t ) = 0",
+                                    "score": 0.706
+                                },
+                                {
+                                    "bbox": [
+                                        145,
+                                        123,
+                                        258,
+                                        134
+                                    ],
+                                    "type": "text",
+                                    "content": "，描述系统的微分方程为",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                131,
+                                138,
+                                214,
+                                151
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        131,
+                                        138,
+                                        214,
+                                        151
+                                    ],
+                                    "type": "text",
+                                    "content": "h'(t) + 3 h(t) = 0.",
+                                    "score": 0.96
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        36,
+                        70,
+                        286,
+                        151
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

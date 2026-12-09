@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "txid": "20260921T143322Z-01",
+ "files": {
+  "animation/boonie-bears.md": {
+   "existed": true,
+   "sha256": "a4420c4bd91fa72d0e8841516de9c6820825125b810213fa47a7d790dc8019f4",
+   "bytes": 1138
+  },
+  ".memoria/sidecars/animation/boonie-bears.memoria.yaml": {
+   "existed": true,
+   "sha256": "4da98cfa8fea90a78c9a5cd2121b40290ca6e282f65b0562424f68241292e747",
+   "bytes": 2373
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "e0ad6d2b6760277ba8c8afaeda7e46ae48dd96c6a7d994eb26fe23b99553d7a9",
+   "bytes": 2442
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "f4a2a02366e7a1979b2d426832895a215b7489622da0c2d778ab40f01dc97245",
+   "bytes": 1209242
+  }
+ }
+}

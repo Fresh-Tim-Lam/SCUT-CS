@@ -1,0 +1,35 @@
+schema_version: 1
+file: notes/address-space.md
+knowledge_points:
+- id: split-id-space-abandoned
+  name: 分离 I/D 空间：为什么现在不用了
+  range:
+    start:
+      snippet: '## 分离 I/D 空间：为什么现在不用了'
+      line_hint: 5
+    end:
+      snippet: 所以准确的说法不是「分离 I/D 不好」，而是[[\h:#DFF0D8:#1E5B2A|它被拆成了两半：地址空间那一半合并了，cache
+        那一半留了下来]]。留
+      line_hint: 87
+  tags:
+  - 地址空间
+  - 分离I/D
+  - 设计权衡
+  - 历史
+- id: id-separation-modern-survivals
+  name: 现代系统里的逻辑分离延伸形式
+  range:
+    start:
+      snippet: '### 6. 现代系统里的逻辑分离延伸形式'
+      line_hint: 89
+    end:
+      snippet: <!-- ⚠ 来源待核实：表中「ELF 的 .text / .data 分离」一行、以及 iTLB/dTLB 与 I/D-Cache
+        的哈佛式区分，均为智能体补
+      line_hint: 114
+  tags:
+  - 地址空间
+  - 分离I/D
+  - 段式管理
+  - TLB
+  - Cache
+  - 延伸形式

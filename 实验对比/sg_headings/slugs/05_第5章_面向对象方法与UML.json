@@ -1,0 +1,33 @@
+{
+  "file": "05_第5章_面向对象方法与UML.md",
+  "kps": [
+    {"line": 9, "name": "5.1 面向对象的概念与开发方法", "id": "object-oriented-concepts-and-methods"},
+    {"line": 23, "name": "5.1.1 对象", "id": "object"},
+    {"line": 66, "name": "5.1.2 类与封装", "id": "class-and-encapsulation"},
+    {"line": 108, "name": "5.1.3 继承", "id": "inheritance"},
+    {"line": 128, "name": "5.1.4 多态", "id": "polymorphism"},
+    {"line": 136, "name": "5.1.5 消息通信", "id": "message-communication"},
+    {"line": 148, "name": "5.1.6 面向对象的软件开发方法", "id": "object-oriented-development-methods"},
+    {"line": 208, "name": "5.2 UML 简介", "id": "uml-overview"},
+    {"line": 212, "name": "5.2.1 UML 的产生和发展", "id": "uml-origin-and-development"},
+    {"line": 256, "name": "5.2.2 UML的特点", "id": "uml-characteristics"},
+    {"line": 267, "name": "5.2.3 UML的基本模型", "id": "uml-basic-model"},
+    {"line": 294, "name": "5.3 UML 的事物", "id": "uml-things"},
+    {"line": 319, "name": "5.3.1 结构事物", "id": "structural-things"},
+    {"line": 333, "name": "5.3.2 行为事物", "id": "behavioral-things"},
+    {"line": 357, "name": "5.3.3 分组事物", "id": "grouping-things"},
+    {"line": 361, "name": "5.3.4 注释事物", "id": "annotation-things"},
+    {"line": 365, "name": "5.4 UML 的关系", "id": "uml-relationship"},
+    {"line": 390, "name": "5.4.1 依赖关系", "id": "dependency-relationship"},
+    {"line": 436, "name": "5.4.2 关联关系", "id": "association-relationship"},
+    {"line": 627, "name": "5.4.3 泛化关系", "id": "generalization-relationship"},
+    {"line": 704, "name": "5.4.4 实现关系", "id": "realization-relationship"},
+    {"line": 729, "name": "5.5 UML 的图", "id": "uml-diagrams"},
+    {"line": 809, "name": "5.5.1 用例图", "id": "use-case-diagram"},
+    {"line": 857, "name": "5.5.2 类图", "id": "class-diagram"},
+    {"line": 966, "name": "5.5.3 顺序图与通信图", "id": "sequence-and-communication-diagram"},
+    {"line": 1067, "name": "5.5.4 状态图", "id": "state-diagram"},
+    {"line": 1106, "name": "5.5.5 活动图", "id": "activity-diagram"},
+    {"line": 1194, "name": "5.5.6 构件图与部署图", "id": "component-and-deployment-diagram"}
+  ]
+}

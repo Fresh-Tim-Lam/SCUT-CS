@@ -1,0 +1,835 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.938,
+                    "bbox": [
+                        72,
+                        7,
+                        287,
+                        20
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                7,
+                                286,
+                                20
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        7,
+                                        286,
+                                        20
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】利用M点的滑动平均系统滤除信号噪声。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9507,
+                    "bbox": [
+                        54,
+                        38,
+                        259,
+                        51
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                38,
+                                259,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        38,
+                                        259,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "解：M点的滑动平均系统的输入-输出关系为",
+                                    "score": 0.982
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9368,
+                    "bbox": [
+                        119,
+                        57,
+                        236,
+                        91
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                119,
+                                57,
+                                236,
+                                91
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        119,
+                                        57,
+                                        236,
+                                        91
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y [ k ] = { \\frac { 1 } { M } } \\sum _ { n = 0 } ^ { M - 1 } \\ x [ k - n ]",
+                                    "image_path": "ed6dbb5183a4aa53e6386155467748c4e5fbdbf8d99303ddc30219ec156d9c2b.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.863,
+                    "bbox": [
+                        79,
+                        98,
+                        129,
+                        111
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                97,
+                                129,
+                                112
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        97,
+                                        129,
+                                        112
+                                    ],
+                                    "type": "text",
+                                    "content": "原始信号：",
+                                    "score": 0.923
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.693,
+                    "bbox": [
+                        170,
+                        98,
+                        300,
+                        111
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                170,
+                                98,
+                                300,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        170,
+                                        98,
+                                        300,
+                                        111
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "s [ k ] = 5 + 2 \\cos ( 0 . 0 2 \\pi k ) + ( 2 k ) 0 . 9 ^ { k }",
+                                    "image_path": "1a473796f23d7b87b93da7964ae27172e27ada1f658de267959d115ebd4dc3f9.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8664,
+                    "bbox": [
+                        79,
+                        113,
+                        129,
+                        126
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                78,
+                                112,
+                                129,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        78,
+                                        112,
+                                        129,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "噪声信号：",
+                                    "score": 0.985
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.6372,
+                    "bbox": [
+                        172,
+                        113,
+                        192,
+                        126
+                    ],
+                    "index": 7,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                172,
+                                113,
+                                192,
+                                126
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        172,
+                                        113,
+                                        192,
+                                        126
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "n [ k ]",
+                                    "image_path": "dc31b9f9b9b9fee9d57e6d1b0e4132734389dc36508558854aeb79e548103565.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8464,
+                    "bbox": [
+                        79,
+                        127,
+                        129,
+                        141
+                    ],
+                    "index": 8,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                126,
+                                129,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        126,
+                                        129,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "加噪信号：",
+                                    "score": 0.985
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.761,
+                    "bbox": [
+                        172,
+                        127,
+                        236,
+                        141
+                    ],
+                    "index": 9,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                172,
+                                127,
+                                236,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        172,
+                                        127,
+                                        236,
+                                        141
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x [ k ] { = } s [ k ] { + } n [ k ]",
+                                    "image_path": "5c3743f1552e42ff7d6391b12de306bb60af562d4296560bbd5ca78a14272e96.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.935,
+                    "bbox": [
+                        52,
+                        147,
+                        307,
+                        161
+                    ],
+                    "index": 10,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                146,
+                                306,
+                                161
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        146,
+                                        198,
+                                        161
+                                    ],
+                                    "type": "text",
+                                    "content": "利用M点的滑动平均系统从信号",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        199,
+                                        148,
+                                        216,
+                                        160
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x [ k ]",
+                                    "score": 0.5214
+                                },
+                                {
+                                    "bbox": [
+                                        216,
+                                        147,
+                                        288,
+                                        160
+                                    ],
+                                    "type": "text",
+                                    "content": "中滤除噪声信号",
+                                    "score": 0.999
+                                },
+                                {
+                                    "bbox": [
+                                        289,
+                                        148,
+                                        306,
+                                        160
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n [ k ]",
+                                    "score": 0.6472
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.7246,
+                    "bbox": [
+                        23,
+                        167,
+                        79,
+                        177
+                    ],
+                    "index": 11,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                167,
+                                79,
+                                177
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        167,
+                                        79,
+                                        177
+                                    ],
+                                    "type": "text",
+                                    "content": "②②②⑥②",
+                                    "score": 0.633
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.938,
+                    "bbox": [
+                        72,
+                        7,
+                        287,
+                        20
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                7,
+                                286,
+                                20
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        7,
+                                        286,
+                                        20
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】利用M点的滑动平均系统滤除信号噪声。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        72,
+                        7,
+                        286,
+                        20
+                    ]
+                },
+                {
+                    "score": 0.9507,
+                    "bbox": [
+                        54,
+                        38,
+                        259,
+                        51
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                38,
+                                259,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        38,
+                                        259,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "解：M点的滑动平均系统的输入-输出关系为",
+                                    "score": 0.982
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        55,
+                        38,
+                        259,
+                        51
+                    ]
+                },
+                {
+                    "score": 0.9368,
+                    "bbox": [
+                        119,
+                        57,
+                        236,
+                        91
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                119,
+                                57,
+                                236,
+                                91
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        119,
+                                        57,
+                                        236,
+                                        91
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y [ k ] = { \\frac { 1 } { M } } \\sum _ { n = 0 } ^ { M - 1 } \\ x [ k - n ]",
+                                    "image_path": "ed6dbb5183a4aa53e6386155467748c4e5fbdbf8d99303ddc30219ec156d9c2b.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.863,
+                    "bbox": [
+                        79,
+                        98,
+                        129,
+                        111
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                97,
+                                129,
+                                112
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        97,
+                                        129,
+                                        112
+                                    ],
+                                    "type": "text",
+                                    "content": "原始信号：",
+                                    "score": 0.923
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        79,
+                        97,
+                        129,
+                        112
+                    ]
+                },
+                {
+                    "score": 0.693,
+                    "bbox": [
+                        170,
+                        98,
+                        300,
+                        111
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                170,
+                                98,
+                                300,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        170,
+                                        98,
+                                        300,
+                                        111
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "s [ k ] = 5 + 2 \\cos ( 0 . 0 2 \\pi k ) + ( 2 k ) 0 . 9 ^ { k }",
+                                    "image_path": "1a473796f23d7b87b93da7964ae27172e27ada1f658de267959d115ebd4dc3f9.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8664,
+                    "bbox": [
+                        79,
+                        113,
+                        129,
+                        126
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                78,
+                                112,
+                                129,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        78,
+                                        112,
+                                        129,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "噪声信号：",
+                                    "score": 0.985
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        78,
+                        112,
+                        129,
+                        127
+                    ]
+                },
+                {
+                    "score": 0.6372,
+                    "bbox": [
+                        172,
+                        113,
+                        192,
+                        126
+                    ],
+                    "index": 7,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                172,
+                                113,
+                                192,
+                                126
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        172,
+                                        113,
+                                        192,
+                                        126
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "n [ k ]",
+                                    "image_path": "dc31b9f9b9b9fee9d57e6d1b0e4132734389dc36508558854aeb79e548103565.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8464,
+                    "bbox": [
+                        79,
+                        127,
+                        129,
+                        141
+                    ],
+                    "index": 8,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                79,
+                                126,
+                                129,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        79,
+                                        126,
+                                        129,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "加噪信号：",
+                                    "score": 0.985
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        79,
+                        126,
+                        129,
+                        141
+                    ]
+                },
+                {
+                    "score": 0.761,
+                    "bbox": [
+                        172,
+                        127,
+                        236,
+                        141
+                    ],
+                    "index": 9,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                172,
+                                127,
+                                236,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        172,
+                                        127,
+                                        236,
+                                        141
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x [ k ] { = } s [ k ] { + } n [ k ]",
+                                    "image_path": "5c3743f1552e42ff7d6391b12de306bb60af562d4296560bbd5ca78a14272e96.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.935,
+                    "bbox": [
+                        52,
+                        147,
+                        307,
+                        161
+                    ],
+                    "index": 10,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                146,
+                                306,
+                                161
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        146,
+                                        198,
+                                        161
+                                    ],
+                                    "type": "text",
+                                    "content": "利用M点的滑动平均系统从信号",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        199,
+                                        148,
+                                        216,
+                                        160
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x [ k ]",
+                                    "score": 0.5214
+                                },
+                                {
+                                    "bbox": [
+                                        216,
+                                        147,
+                                        288,
+                                        160
+                                    ],
+                                    "type": "text",
+                                    "content": "中滤除噪声信号",
+                                    "score": 0.999
+                                },
+                                {
+                                    "bbox": [
+                                        289,
+                                        148,
+                                        306,
+                                        160
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "n [ k ]",
+                                    "score": 0.6472
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        51,
+                        146,
+                        306,
+                        161
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

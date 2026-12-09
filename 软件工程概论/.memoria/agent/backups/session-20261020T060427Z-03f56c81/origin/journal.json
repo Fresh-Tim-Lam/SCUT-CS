@@ -1,0 +1,167 @@
+{
+ "v": 1,
+ "session_id": "session-20261020T060427Z-03f56c81",
+ "txid": "origin",
+ "files": {
+  ".memoria/agent/local.zh-CN.md": {
+   "existed": true,
+   "sha256": "875425e4e7e0fad9e7d8bbc63bfb7cc98f5f7e2ac7ae7133d5d63714afc26ece",
+   "bytes": 10405
+  },
+  ".memoria/sidecars/.memoria/agent/local.zh-CN.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/09_第9章_软件实现.md": {
+   "existed": true,
+   "sha256": "ce28e4a1712ffe121481a8885d889aa61ce20ca1e6527c3d5293bc776ffe9ee7",
+   "bytes": 54850
+  },
+  ".memoria/sidecars/教材/09_第9章_软件实现.memoria.yaml": {
+   "existed": true,
+   "sha256": "cb2ce9a3b740fd56848b2bff42055f5d9b79cd3ae9b00a6f85ab3f4da57f5b2d",
+   "bytes": 9194
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "33288c33de512ba30fdf2eb1e7f2e5ad1ede8d16dfa676c9c318281cb40cff9f",
+   "bytes": 4940
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "f07e2cdc2d2f8f33e866458d12cdf4a23f6e68844d5bac19d67e8040fea9977d",
+   "bytes": 2236552
+  },
+  "教材/01_第1章_软件与软件工程的概念.md": {
+   "existed": true,
+   "sha256": "366c2e7894b56b98b52bcbf378b07f1e93314709dda4d8887e1a3ebdd384ced1",
+   "bytes": 76145
+  },
+  ".memoria/sidecars/教材/01_第1章_软件与软件工程的概念.memoria.yaml": {
+   "existed": true,
+   "sha256": "5040fac7ae3211e8078468211b9de85ba1c15d2bd7c5c2e0555def00e3fafc3c",
+   "bytes": 16132
+  },
+  "教材/02_第2章_软件生存期模型.md": {
+   "existed": true,
+   "sha256": "0b647e39eb75c85d4597a8b2a74e6462d188d8cb815ecfda3b93a83fc3273bb4",
+   "bytes": 42506
+  },
+  ".memoria/sidecars/教材/02_第2章_软件生存期模型.memoria.yaml": {
+   "existed": true,
+   "sha256": "b6d24f4cf59deb7bdde79cf715efd7a9f5bb9edbda290e27007405d0a03f494c",
+   "bytes": 5554
+  },
+  "教材/03_第3章_软件需求获取与结构化分析方法.md": {
+   "existed": true,
+   "sha256": "524d90356810c7a2a6fd176211278b26e648f50dac93489fd403dc78b5ecee31",
+   "bytes": 89473
+  },
+  ".memoria/sidecars/教材/03_第3章_软件需求获取与结构化分析方法.memoria.yaml": {
+   "existed": true,
+   "sha256": "00a8b3f1fb65163344782b3ef81618f89f97b289491d2156e5e07f45d8e7fb9e",
+   "bytes": 11433
+  },
+  "assignments/weekly-homework.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/assignments/weekly-homework.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "教材/04_第4章_结构化设计方法.md": {
+   "existed": true,
+   "sha256": "0f4d07477055ce12f1b45bb7bbd89fcdbb571859ed14784f3bd76982872e3f7c",
+   "bytes": 167188
+  },
+  ".memoria/sidecars/教材/04_第4章_结构化设计方法.memoria.yaml": {
+   "existed": true,
+   "sha256": "2cd4471a8c96a27eb7bbc507addc612da31875b454a7925129840538d31a955f",
+   "bytes": 19077
+  },
+  "教材/05_第5章_面向对象方法与UML.md": {
+   "existed": true,
+   "sha256": "7ee1c4b1eee4b0bb762cd4dc67e6d1d0f0d7e3b85dd2b317b40c8e398ef022c3",
+   "bytes": 70813
+  },
+  ".memoria/sidecars/教材/05_第5章_面向对象方法与UML.memoria.yaml": {
+   "existed": true,
+   "sha256": "af7305ec83fddcffcff26caf283caad472072a4384e49865ab672e5cef2c81a6",
+   "bytes": 14758
+  },
+  "教材/06_第6章_面向对象分析.md": {
+   "existed": true,
+   "sha256": "6d39fd475f947ae4c0f95ebbabef4f78cbcf3aef6b0f834d392c1d685f3a540b",
+   "bytes": 48510
+  },
+  ".memoria/sidecars/教材/06_第6章_面向对象分析.memoria.yaml": {
+   "existed": true,
+   "sha256": "efe1382a8a6abf78263ef9bdb7572c212498e24daf92aa1ec08923cc228fa3f2",
+   "bytes": 12670
+  },
+  "教材/07_第7章_软件体系结构与设计模式.md": {
+   "existed": true,
+   "sha256": "76e7bbfcaf4d3a0a932f645a2b1e4f76521f9f4a8ab20d78394214e6355a6581",
+   "bytes": 91189
+  },
+  ".memoria/sidecars/教材/07_第7章_软件体系结构与设计模式.memoria.yaml": {
+   "existed": true,
+   "sha256": "babac2f584d32489fd9098bd4c181c8cfa9c8ee5a1c4addd68439e038abd1e45",
+   "bytes": 14096
+  },
+  "教材/10_第10章_软件测试方法.md": {
+   "existed": true,
+   "sha256": "2d7405ec2eb296b7463271d8fb3368085822a3718af3e425df06670bdf1d4f05",
+   "bytes": 125088
+  },
+  ".memoria/sidecars/教材/10_第10章_软件测试方法.memoria.yaml": {
+   "existed": true,
+   "sha256": "efd33a514b314a15e2d37a5ddeb598790c46693ab72ef6be2481818616f8fdc8",
+   "bytes": 18850
+  },
+  "assignments/answers/6.10-elective-system-requirement-model.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/assignments/answers/6.10-elective-system-requirement-model.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "assignments/answers/7.10-elective-system-architecture.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/assignments/answers/7.10-elective-system-architecture.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "assignments/answers/8.5-8.6-online-bookstore.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/assignments/answers/8.5-8.6-online-bookstore.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "assignments/作业.md": {
+   "existed": true,
+   "sha256": "c07bb60e91be6d7b86b88fa17833f217b648e3bf6bdf1d578ff7db2e500b9818",
+   "bytes": 6303
+  },
+  ".memoria/sidecars/assignments/作业.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  }
+ }
+}

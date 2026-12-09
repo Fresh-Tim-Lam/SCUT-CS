@@ -1,0 +1,89 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "信号卷积积分的计算"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                340,
+                39,
+                656,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解析方法："
+                    }
+                ]
+            },
+            "bbox": [
+                116,
+                242,
+                254,
+                316
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "直接按照卷积积分的表达式进行计算"
+                    }
+                ]
+            },
+            "bbox": [
+                238,
+                350,
+                714,
+                423
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y ( \\iota ) = \\widehat { \\vert x ( \\iota ) \\vert } ^ { * } h ( \\iota ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( \\iota - \\tau ) \\mathrm { d } \\tau",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/e7a9e83a8e74fdbabd062fd90d2bc29f51401c38a7571b9909f931efdcfb48d9.jpg"
+                }
+            },
+            "bbox": [
+                240,
+                497,
+                709,
+                610
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若信号x(t)与h(t)可用解析函数式表达，则可以利用解析方法来计算卷积积分。"
+                    }
+                ]
+            },
+            "bbox": [
+                229,
+                672,
+                725,
+                870
+            ]
+        }
+    ]
+]

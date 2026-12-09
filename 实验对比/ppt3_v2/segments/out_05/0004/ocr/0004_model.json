@@ -1,0 +1,209 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7489,
+                "bbox": [
+                    315,
+                    20,
+                    686,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9518,
+                "bbox": [
+                    104,
+                    92,
+                    894,
+                    179
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5748,
+                "bbox": [
+                    614,
+                    96,
+                    813,
+                    126
+                ],
+                "index": 3,
+                "latex": "y ^ { \\prime } ( \\iota ) + 3 y ( \\iota ) = 2 x ( \\iota )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4837,
+                "bbox": [
+                    840,
+                    98,
+                    891,
+                    124
+                ],
+                "index": 4,
+                "latex": "\\iota > 0"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.4751,
+                "bbox": [
+                    98,
+                    195,
+                    800,
+                    434
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5288,
+                "bbox": [
+                    206,
+                    342,
+                    264,
+                    374
+                ],
+                "index": 6,
+                "latex": "t > 0"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.706,
+                "bbox": [
+                    324,
+                    342,
+                    402,
+                    382
+                ],
+                "index": 7,
+                "latex": "\\delta ( t ) = 0"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    316,
+                    19,
+                    684,
+                    62
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统的冲激响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    106,
+                    92,
+                    611,
+                    127
+                ],
+                "score": 1.0,
+                "text": "【例】描述某连续LTI系统的微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    187,
+                    144,
+                    533,
+                    174
+                ],
+                "score": 1.0,
+                "text": "试求该系统的冲激响应h(t)。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    100,
+                    195,
+                    796,
+                    232
+                ],
+                "score": 0.998,
+                "text": "分析：当系统输入信号x(t)为δ(t)，输出信号y(t)则为h(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    192,
+                    245,
+                    483,
+                    275
+                ],
+                "score": 1.0,
+                "text": "描述系统的微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    371,
+                    291,
+                    600,
+                    325
+                ],
+                "score": 0.964,
+                "text": "h'(t) + 3h(t) = 2δ(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    169,
+                    339,
+                    205,
+                    380
+                ],
+                "score": 1.0,
+                "text": "当"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    265,
+                    339,
+                    310,
+                    380
+                ],
+                "score": 0.992,
+                "text": "时，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    403,
+                    344,
+                    719,
+                    374
+                ],
+                "score": 1.0,
+                "text": "，描述系统的微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    364,
+                    386,
+                    597,
+                    421
+                ],
+                "score": 0.96,
+                "text": "h'(t) + 3 h(t) = 0."
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

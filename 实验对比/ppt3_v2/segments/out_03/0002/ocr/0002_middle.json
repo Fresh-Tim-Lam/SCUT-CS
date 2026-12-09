@@ -1,0 +1,478 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9629,
+                    "bbox": [
+                        74,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2.基于零输入响应与零状态响应的方法",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9377,
+                    "bbox": [
+                        32,
+                        36,
+                        88,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                35,
+                                88,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        35,
+                                        88,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "零输入响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9817,
+                    "bbox": [
+                        32,
+                        53,
+                        329,
+                        83
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                53,
+                                327,
+                                64
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        53,
+                                        327,
+                                        64
+                                    ],
+                                    "type": "text",
+                                    "content": "输入信号为零，仅由系统的初始状态单独作用于系统而产生",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                33,
+                                69,
+                                205,
+                                82
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        70,
+                                        174,
+                                        81
+                                    ],
+                                    "type": "text",
+                                    "content": "的响应称为零输入响应，记为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        176,
+                                        69,
+                                        202,
+                                        82
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t )",
+                                    "score": 0.9044
+                                },
+                                {
+                                    "bbox": [
+                                        202,
+                                        75,
+                                        205,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "o",
+                                    "score": 0.57
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        134,
+                        87,
+                        207,
+                        153
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9662,
+                            "bbox": [
+                                134,
+                                87,
+                                207,
+                                153
+                            ],
+                            "index": 4,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        134,
+                                        87,
+                                        207,
+                                        153
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                134,
+                                                87,
+                                                207,
+                                                153
+                                            ],
+                                            "type": "image",
+                                            "image_path": "1b47c197b73815baa58cf5eec68cdad20e440dbbfc2422762f8465a4819d1839.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.7808,
+                            "bbox": [
+                                141,
+                                158,
+                                190,
+                                167
+                            ],
+                            "index": 5,
+                            "type": "image_caption",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        140,
+                                        157,
+                                        190,
+                                        168
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                140,
+                                                157,
+                                                190,
+                                                168
+                                            ],
+                                            "type": "text",
+                                            "content": "屯容放屯系统",
+                                            "score": 0.874
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "score": 0.9662
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.9629,
+                    "bbox": [
+                        74,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2.基于零输入响应与零状态响应的方法",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9377,
+                    "bbox": [
+                        32,
+                        36,
+                        88,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                35,
+                                88,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        35,
+                                        88,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "零输入响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9817,
+                    "bbox": [
+                        32,
+                        53,
+                        329,
+                        83
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                53,
+                                327,
+                                64
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        53,
+                                        327,
+                                        64
+                                    ],
+                                    "type": "text",
+                                    "content": "输入信号为零，仅由系统的初始状态单独作用于系统而产生",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                33,
+                                69,
+                                205,
+                                82
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        33,
+                                        70,
+                                        174,
+                                        81
+                                    ],
+                                    "type": "text",
+                                    "content": "的响应称为零输入响应，记为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        176,
+                                        69,
+                                        202,
+                                        82
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t )",
+                                    "score": 0.9044
+                                },
+                                {
+                                    "bbox": [
+                                        202,
+                                        75,
+                                        205,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "o",
+                                    "score": 0.57
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        33,
+                        53,
+                        327,
+                        82
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        134,
+                        87,
+                        207,
+                        153
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9662,
+                            "bbox": [
+                                134,
+                                87,
+                                207,
+                                153
+                            ],
+                            "index": 4,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        134,
+                                        87,
+                                        207,
+                                        153
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                134,
+                                                87,
+                                                207,
+                                                153
+                                            ],
+                                            "type": "image",
+                                            "image_path": "1b47c197b73815baa58cf5eec68cdad20e440dbbfc2422762f8465a4819d1839.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.7808,
+                            "bbox": [
+                                141,
+                                158,
+                                190,
+                                167
+                            ],
+                            "index": 5,
+                            "type": "image_caption",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        140,
+                                        157,
+                                        190,
+                                        168
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                140,
+                                                157,
+                                                190,
+                                                168
+                                            ],
+                                            "type": "text",
+                                            "content": "屯容放屯系统",
+                                            "score": 0.874
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "score": 0.9662
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

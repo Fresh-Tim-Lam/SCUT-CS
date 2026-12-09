@@ -1,0 +1,88 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "连续LTI系统的冲激响应"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                313,
+                39,
+                681,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若描述连续LTI系统的线性常系数微分方程为"
+                    }
+                ]
+            },
+            "bbox": [
+                157,
+                203,
+                731,
+                271
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { = b _ { m } \\underline { { { x ^ { ( m ) } ( t ) } } } + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { \\prime } ( t ) + b _ { 0 } x ( t ) } } \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/1b2951cd5c3d6f8e8ed7ead0259e939595e42124a1b33bc9942077e44c02ed3e.jpg"
+                }
+            },
+            "bbox": [
+                177,
+                288,
+                797,
+                491
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "则连续LTI系统的冲激响应h(t)应满足"
+                    }
+                ]
+            },
+            "bbox": [
+                152,
+                548,
+                623,
+                627
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{c} = \\frac { h ^ { ( n ) } \\left( { \\iota } \\right) + } { b _ { m } \\delta ^ { ( m ) } \\left( { \\iota } \\right) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } \\left( { \\iota } \\right) + \\cdots + b _ { 1 } \\delta ^ { \\prime } \\left( { \\iota } \\right) + a _ { \\circ } h \\left( { \\iota } \\right) }  \\\\ { = \\underbrace { \\frac { h ^ { ( n ) } \\left( { \\iota } \\right) + } { \\left( { \\iota } \\right) + { \\iota } } \\frac { h ^ { ( n - 1 ) } \\left( { \\iota } \\right) + \\cdots + { \\iota } } { \\left( { \\iota } \\right) + { \\iota } \\left( { \\iota } \\right) + { \\iota } \\left( { \\iota } \\right) + { \\iota } \\left( { \\iota } \\right) + b _ { 0 } \\delta \\left( { \\iota } \\right) } } _ { \\underline { { \\mathrm { { u b } } } } \\underline { { \\mathrm { { \\Sigma } } } } \\underline { { \\mathrm { { \\Sigma } } } } } } \\\\ { = \\underbrace { \\mathrm { { u b } } _ { m } \\delta ^ { ( m ) } \\left( { \\iota } \\right) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } \\left( { \\iota } \\right) + \\cdots + { \\iota } \\frac { { \\iota } \\delta \\left( { \\iota } \\right) + { \\iota } \\left( { \\iota } \\right) + { \\iota } \\left( { \\iota } \\right) } _ { \\underline { { \\mathrm { { u b } } } } \\underline { { \\mathrm { { \\Sigma } } } } \\underline { { \\mathrm { { \\Sigma } } } } } } _ { \\underline { { \\mathrm { { \\Sigma } } } } } } \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/be8fe0186fda617f344e58652f94c82a84984dc8092a56334deceef6f4292afc.jpg"
+                }
+            },
+            "bbox": [
+                193,
+                638,
+                833,
+                954
+            ]
+        }
+    ]
+]

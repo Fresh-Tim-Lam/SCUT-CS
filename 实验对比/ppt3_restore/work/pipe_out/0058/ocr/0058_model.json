@@ -1,0 +1,203 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9149,
+                "bbox": [
+                    185,
+                    18,
+                    539,
+                    61
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6676,
+                "bbox": [
+                    335,
+                    22,
+                    524,
+                    58
+                ],
+                "index": 2,
+                "latex": "y ( t ) = x ( t ) ^ { * } h ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.775,
+                "bbox": [
+                    627,
+                    13,
+                    912,
+                    66
+                ],
+                "index": 3,
+                "latex": "y ( t ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\tau ) \\mathrm { d } \\tau"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.816,
+                "bbox": [
+                    111,
+                    105,
+                    161,
+                    143
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9456,
+                "bbox": [
+                    177,
+                    102,
+                    349,
+                    230
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9347,
+                "bbox": [
+                    371,
+                    104,
+                    534,
+                    231
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9399,
+                "bbox": [
+                    555,
+                    110,
+                    719,
+                    235
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9422,
+                "bbox": [
+                    741,
+                    113,
+                    904,
+                    236
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6901,
+                "bbox": [
+                    181,
+                    259,
+                    329,
+                    302
+                ],
+                "index": 9
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5472,
+                "bbox": [
+                    223,
+                    261,
+                    327,
+                    291
+                ],
+                "index": 10,
+                "latex": "0 \\leq t < 1"
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9343,
+                "bbox": [
+                    202,
+                    304,
+                    447,
+                    454
+                ],
+                "index": 11
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.7172,
+                "bbox": [
+                    546,
+                    336,
+                    847,
+                    453
+                ],
+                "index": 12,
+                "latex": "\\begin{array} { l } { { \\displaystyle y ( { \\boldsymbol { \\dot { \\iota } } } ) = \\int _ { - \\infty } ^ { \\infty } x ( { \\boldsymbol { \\tau } } ) h ( { \\boldsymbol { \\iota } } - { \\boldsymbol { \\tau } } ) \\mathrm { d } { \\boldsymbol { \\tau } } } } \\\\ { { \\displaystyle \\ = \\int _ { 0 } ^ { \\tau } 1 \\times 1 \\mathrm { ~ d } { \\boldsymbol { \\tau } } = { \\boldsymbol { \\iota } } } } \\end{array}"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    183,
+                    17,
+                    334,
+                    61
+                ],
+                "score": 1.0,
+                "text": "【例】计算"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    525,
+                    16,
+                    541,
+                    61
+                ],
+                "score": 0.962,
+                "text": "。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    106,
+                    99,
+                    164,
+                    147
+                ],
+                "score": 0.838,
+                "text": "解："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    177,
+                    255,
+                    222,
+                    304
+                ],
+                "score": 1.0,
+                "text": "(2)"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

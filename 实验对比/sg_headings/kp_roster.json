@@ -1,0 +1,2840 @@
+{
+ "count": 315,
+ "kps": [
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 11,
+   "name": "1.1 软件的概念、特性和分类",
+   "id": "software-concept-and-classification",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 13,
+   "name": "1.1.1 软件的概念及特性",
+   "id": "software-concepts-and-characteristics",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 81,
+   "name": "1.1.2 软件的分类",
+   "id": "software-classification",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 105,
+   "name": "1.2 软件危机与软件工程",
+   "id": "software-crisis-and-engineering",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 107,
+   "name": "1.2.1 软件危机",
+   "id": "software-crisis",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 123,
+   "name": "1.2.2 软件工程",
+   "id": "software-engineering",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 143,
+   "name": "1.3 软件工程的目标",
+   "id": "software-engineering-goals",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 164,
+   "name": "1.4 软件生存期",
+   "id": "software-life-cycle",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 212,
+   "name": "1.5 软件工程方法概述",
+   "id": "software-engineering-methods-overview",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 224,
+   "name": "1.5.1 传统方法",
+   "id": "traditional-methods",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 232,
+   "name": "1.5.2 面向对象方法",
+   "id": "object-oriented-method",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 248,
+   "name": "1.5.3 面向服务方法",
+   "id": "service-oriented-method",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 322,
+   "name": "1.5.4 面向数据方法",
+   "id": "data-oriented-method",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 338,
+   "name": "1.5.5 形式化方法",
+   "id": "formal-methods",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 388,
+   "name": "1.6 软件工具概述",
+   "id": "software-tools-overview",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 392,
+   "name": "1.6.1 软件工具的概念",
+   "id": "software-tool-concepts",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 396,
+   "name": "1.6.2 软件工具的发展",
+   "id": "software-tool-development",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 406,
+   "name": "1.6.3 软件工具的分类",
+   "id": "software-tool-classification",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 420,
+   "name": "1.6.4 常用软件工具介绍",
+   "id": "common-software-tools",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "01_第1章_软件与软件工程的概念.md",
+   "line": 502,
+   "name": "1.7 软件工程知识体系及知识域",
+   "id": "software-engineering-knowledge-areas",
+   "chapter": 1,
+   "num_first": 1,
+   "num_mismatch": false
+  },
+  {
+   "file": "02_第2章_软件生存期模型.md",
+   "line": 5,
+   "name": "2.1 瀑布模型",
+   "id": "waterfall-model",
+   "chapter": 2,
+   "num_first": 2,
+   "num_mismatch": false
+  },
+  {
+   "file": "02_第2章_软件生存期模型.md",
+   "line": 121,
+   "name": "2.2 快速原型模型",
+   "id": "rapid-prototyping-model",
+   "chapter": 2,
+   "num_first": 2,
+   "num_mismatch": false
+  },
+  {
+   "file": "02_第2章_软件生存期模型.md",
+   "line": 158,
+   "name": "2.3 增量模型",
+   "id": "incremental-model",
+   "chapter": 2,
+   "num_first": 2,
+   "num_mismatch": false
+  },
+  {
+   "file": "02_第2章_软件生存期模型.md",
+   "line": 236,
+   "name": "2.4 螺旋模型",
+   "id": "spiral-model",
+   "chapter": 2,
+   "num_first": 2,
+   "num_mismatch": false
+  },
+  {
+   "file": "02_第2章_软件生存期模型.md",
+   "line": 297,
+   "name": "2.5 喷泉模型",
+   "id": "fountain-model",
+   "chapter": 2,
+   "num_first": 2,
+   "num_mismatch": false
+  },
+  {
+   "file": "02_第2章_软件生存期模型.md",
+   "line": 322,
+   "name": "2.6 统一过程",
+   "id": "unified-process",
+   "chapter": 2,
+   "num_first": 2,
+   "num_mismatch": false
+  },
+  {
+   "file": "02_第2章_软件生存期模型.md",
+   "line": 397,
+   "name": "2.7 基于构件的开发模型",
+   "id": "component-based-development-model",
+   "chapter": 2,
+   "num_first": 2,
+   "num_mismatch": false
+  },
+  {
+   "file": "02_第2章_软件生存期模型.md",
+   "line": 454,
+   "name": "2.8 敏捷过程",
+   "id": "agile-process",
+   "chapter": 2,
+   "num_first": 2,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 11,
+   "name": "3.1 需求获取与需求分析阶段的任务",
+   "id": "requirement-elicitation-analysis-tasks",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 13,
+   "name": "3.1.1 需求获取的任务和原则",
+   "id": "requirement-elicitation-tasks-principles",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 44,
+   "name": "3.1.2 需求获取的过程",
+   "id": "requirement-elicitation-process",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 143,
+   "name": "3.1.3 软件需求分析阶段的任务",
+   "id": "software-requirement-analysis-tasks",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 236,
+   "name": "3.2 结构化分析方法",
+   "id": "structured-analysis-method",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 264,
+   "name": "3.2.1 功能建模",
+   "id": "functional-modeling",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 546,
+   "name": "3.2.2 数据建模",
+   "id": "data-modeling",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 670,
+   "name": "3.2.3 行为建模",
+   "id": "behavioral-modeling",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 805,
+   "name": "3.2.4 数据字典",
+   "id": "data-dictionary",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 989,
+   "name": "3.2.5 加工规格说明",
+   "id": "process-specification",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 1079,
+   "name": "3.3 系统需求规格说明",
+   "id": "system-requirement-specification",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 1087,
+   "name": "3.3.1 软件需求规格说明模板",
+   "id": "requirement-specification-template",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 1254,
+   "name": "3.3.2 SRS 和 DRD 的质量要求",
+   "id": "srs-drd-quality-requirements",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 1312,
+   "name": "3.4 需求评审",
+   "id": "requirement-review",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 1322,
+   "name": "3.4.1 正式的需求评审",
+   "id": "formal-requirement-review",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 1374,
+   "name": "3.4.2 需求评审中的常见风险",
+   "id": "requirement-review-risks",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 1384,
+   "name": "3.5 需求管理",
+   "id": "requirement-management",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 1396,
+   "name": "3.5.1 需求跟踪",
+   "id": "requirement-tracing",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "03_第3章_软件需求获取与结构化分析方法.md",
+   "line": 1422,
+   "name": "3.5.2 需求变更管理",
+   "id": "requirement-change-management",
+   "chapter": 3,
+   "num_first": 3,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 9,
+   "name": "4.1 软件设计的概念及原则",
+   "id": "software-design-concepts-and-principles",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 11,
+   "name": "4.1.1 软件设计的概念",
+   "id": "software-design-concepts",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 21,
+   "name": "4.1.2 软件设计的原则",
+   "id": "software-design-principles",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 90,
+   "name": "4.2 结构化设计",
+   "id": "structured-design",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 92,
+   "name": "4.2.1 结构化软件设计的任务",
+   "id": "structured-design-tasks",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 127,
+   "name": "4.2.2 结构化设计与结构化分析的关系",
+   "id": "structured-design-analysis-relationship",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 167,
+   "name": "4.2.3 模块结构及表示",
+   "id": "module-structure-and-representation",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 339,
+   "name": "4.2.4 数据结构及表示",
+   "id": "data-structure-and-representation",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 375,
+   "name": "4.3 体系结构设计",
+   "id": "architecture-design",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 377,
+   "name": "4.3.1 基于数据流方法的设计过程",
+   "id": "data-flow-design-process",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 419,
+   "name": "4.3.2 典型的数据流类型和系统结构",
+   "id": "data-flow-types-and-structures",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 577,
+   "name": "4.3.3 变换型映射方法",
+   "id": "transform-mapping-method",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 669,
+   "name": "4.3.4 事务型映射方法",
+   "id": "transaction-mapping-method",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 776,
+   "name": "4.3.5 模块间的耦合与内聚",
+   "id": "coupling-and-cohesion",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 895,
+   "name": "4.3.6 软件模块结构的改进方法",
+   "id": "module-structure-improvement",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1364,
+   "name": "4.4 接口设计",
+   "id": "interface-design",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1366,
+   "name": "4.4.1 接口设计概述",
+   "id": "interface-design-overview",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1374,
+   "name": "4.4.2 人机交互界面",
+   "id": "human-computer-interface",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1434,
+   "name": "4.5 数据设计",
+   "id": "data-design",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1438,
+   "name": "4.5.1 文件设计",
+   "id": "file-design",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1461,
+   "name": "4.5.2 数据库设计",
+   "id": "database-design",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1477,
+   "name": "4.6 过程设计",
+   "id": "procedural-design",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1489,
+   "name": "4.6.1 结构化程序设计",
+   "id": "structured-programming",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1513,
+   "name": "4.6.2 程序流程图",
+   "id": "program-flowchart",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1742,
+   "name": "4.6.3 N-S 图",
+   "id": "n-s-diagram",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1847,
+   "name": "4.6.4 PAD图",
+   "id": "pad-diagram",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 1962,
+   "name": "4.6.5 伪代码",
+   "id": "pseudocode",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 2011,
+   "name": "4.6.6 自顶向下、逐步细化的设计过程",
+   "id": "top-down-stepwise-refinement",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 2095,
+   "name": "4.7 软件设计规格说明",
+   "id": "software-design-specification",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 2278,
+   "name": "4.8 软件设计评审",
+   "id": "software-design-review",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 2282,
+   "name": "4.8.1 概要设计评审的检查内容",
+   "id": "preliminary-design-review",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "04_第4章_结构化设计方法.md",
+   "line": 2315,
+   "name": "4.8.2 详细设计评审的检查内容",
+   "id": "detailed-design-review",
+   "chapter": 4,
+   "num_first": 4,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 9,
+   "name": "5.1 面向对象的概念与开发方法",
+   "id": "object-oriented-concepts-and-methods",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 23,
+   "name": "5.1.1 对象",
+   "id": "object",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 66,
+   "name": "5.1.2 类与封装",
+   "id": "class-and-encapsulation",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 108,
+   "name": "5.1.3 继承",
+   "id": "inheritance",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 128,
+   "name": "5.1.4 多态",
+   "id": "polymorphism",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 136,
+   "name": "5.1.5 消息通信",
+   "id": "message-communication",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 148,
+   "name": "5.1.6 面向对象的软件开发方法",
+   "id": "object-oriented-development-methods",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 208,
+   "name": "5.2 UML 简介",
+   "id": "uml-overview",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 212,
+   "name": "5.2.1 UML 的产生和发展",
+   "id": "uml-origin-and-development",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 256,
+   "name": "5.2.2 UML的特点",
+   "id": "uml-characteristics",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 267,
+   "name": "5.2.3 UML的基本模型",
+   "id": "uml-basic-model",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 294,
+   "name": "5.3 UML 的事物",
+   "id": "uml-things",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 319,
+   "name": "5.3.1 结构事物",
+   "id": "structural-things",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 333,
+   "name": "5.3.2 行为事物",
+   "id": "behavioral-things",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 357,
+   "name": "5.3.3 分组事物",
+   "id": "grouping-things",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 361,
+   "name": "5.3.4 注释事物",
+   "id": "annotation-things",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 365,
+   "name": "5.4 UML 的关系",
+   "id": "uml-relationship",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 390,
+   "name": "5.4.1 依赖关系",
+   "id": "dependency-relationship",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 436,
+   "name": "5.4.2 关联关系",
+   "id": "association-relationship",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 627,
+   "name": "5.4.3 泛化关系",
+   "id": "generalization-relationship",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 704,
+   "name": "5.4.4 实现关系",
+   "id": "realization-relationship",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 729,
+   "name": "5.5 UML 的图",
+   "id": "uml-diagrams",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 809,
+   "name": "5.5.1 用例图",
+   "id": "use-case-diagram",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 857,
+   "name": "5.5.2 类图",
+   "id": "class-diagram",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 966,
+   "name": "5.5.3 顺序图与通信图",
+   "id": "sequence-and-communication-diagram",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 1067,
+   "name": "5.5.4 状态图",
+   "id": "state-diagram",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 1106,
+   "name": "5.5.5 活动图",
+   "id": "activity-diagram",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "05_第5章_面向对象方法与UML.md",
+   "line": 1194,
+   "name": "5.5.6 构件图与部署图",
+   "id": "component-and-deployment-diagram",
+   "chapter": 5,
+   "num_first": 5,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 9,
+   "name": "6.1 面向对象分析概述",
+   "id": "object-oriented-analysis-overview",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 13,
+   "name": "6.1.1 确定系统边界",
+   "id": "system-boundary-determination",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 45,
+   "name": "6.1.2 面向对象分析的3种模型",
+   "id": "object-oriented-analysis-models",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 57,
+   "name": "6.2 建立用例模型",
+   "id": "use-case-model-construction",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 71,
+   "name": "6.2.1 确定业务参与者",
+   "id": "business-actor-identification",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 112,
+   "name": "6.2.2 确定业务需求用例",
+   "id": "business-use-case-identification",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 209,
+   "name": "6.2.3 创建用例图",
+   "id": "use-case-diagram-creation",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 220,
+   "name": "6.3 建立对象模型",
+   "id": "object-model-construction",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 224,
+   "name": "6.3.1 对象模型的5个层次",
+   "id": "object-model-layers",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 242,
+   "name": "6.3.2 划分主题",
+   "id": "subject-partitioning",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 252,
+   "name": "6.3.3 确定类与对象",
+   "id": "class-object-identification",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 315,
+   "name": "6.3.4 确定结构",
+   "id": "structure-identification",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 368,
+   "name": "6.3.5 确定属性",
+   "id": "attribute-identification",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 399,
+   "name": "6.3.6 确定服务",
+   "id": "service-identification",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 423,
+   "name": "6.3.7 建立类图",
+   "id": "class-diagram-construction",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 588,
+   "name": "6.4 建立动态模型",
+   "id": "dynamic-model-construction",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 592,
+   "name": "6.4.1 顺序图",
+   "id": "sequence-diagram",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 621,
+   "name": "6.4.2 通信图",
+   "id": "communication-diagram",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "06_第6章_面向对象分析.md",
+   "line": 625,
+   "name": "6.4.3 状态图",
+   "id": "dynamic-state-diagram",
+   "chapter": 6,
+   "num_first": 6,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 9,
+   "name": "7.1 软件体系结构的基本概念",
+   "id": "software-architecture-concepts",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 11,
+   "name": "7.1.1 什么是体系结构",
+   "id": "what-is-architecture",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 31,
+   "name": "7.1.2 体系结构模式、风格和框架的概念",
+   "id": "architecture-pattern-style-framework",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 70,
+   "name": "7.1.3 体系结构的重要作用",
+   "id": "architecture-importance",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 82,
+   "name": "7.2 典型的体系结构风格",
+   "id": "typical-architecture-styles",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 84,
+   "name": "7.2.1 数据流风格",
+   "id": "data-flow-style",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 114,
+   "name": "7.2.2 调用/返回风格",
+   "id": "call-return-style",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 208,
+   "name": "7.2.3 仓库风格",
+   "id": "repository-style",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 270,
+   "name": "7.3 特定领域的软件体系结构",
+   "id": "domain-specific-architecture",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 276,
+   "name": "7.3.1 类属模型",
+   "id": "generic-model",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 342,
+   "name": "7.3.2 参考模型",
+   "id": "reference-model",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 386,
+   "name": "7.4 分布式系统结构",
+   "id": "distributed-system-architecture",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 406,
+   "name": "7.4.1 多处理器体系结构",
+   "id": "multiprocessor-architecture",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 412,
+   "name": "7.4.2 客户机/服务器体系结构",
+   "id": "client-server-architecture",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 601,
+   "name": "7.4.3 分布式对象体系结构",
+   "id": "distributed-object-architecture",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 638,
+   "name": "7.4.4 代理",
+   "id": "broker-pattern",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 674,
+   "name": "7.5 体系结构框架",
+   "id": "architecture-frameworks",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 676,
+   "name": "7.5.1 模型-视图-控制器",
+   "id": "mvc-pattern",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 705,
+   "name": "7.5.2 J2EE体系结构框架",
+   "id": "j2ee-architecture-framework",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 738,
+   "name": "7.5.3 PCMEF 与 PCBMER 框架",
+   "id": "pcmef-pcbmer-frameworks",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 810,
+   "name": "7.6 设计模式",
+   "id": "design-patterns",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 834,
+   "name": "7.6.1 抽象工厂",
+   "id": "abstract-factory",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 937,
+   "name": "7.6.2 单件",
+   "id": "singleton-pattern",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 993,
+   "name": "7.6.3 外观",
+   "id": "facade-pattern",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 1142,
+   "name": "7.6.4 适配器",
+   "id": "adapter-pattern",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 1239,
+   "name": "7.6.5 职责链",
+   "id": "chain-of-responsibility",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 1334,
+   "name": "7.6.6 中介者",
+   "id": "mediator-pattern",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "07_第7章_软件体系结构与设计模式.md",
+   "line": 1470,
+   "name": "7.6.7 观察者",
+   "id": "observer-pattern",
+   "chapter": 7,
+   "num_first": 7,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 5,
+   "name": "8.1 面向对象设计过程与准则",
+   "id": "oo-design-process-principles",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 7,
+   "name": "8.1.1 面向对象设计过程",
+   "id": "object-oriented-design-process",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 55,
+   "name": "8.1.2 面向对象设计准则",
+   "id": "object-oriented-design-principles",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 91,
+   "name": "8.2 体系结构模块及依赖性",
+   "id": "architecture-modules-dependencies",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 108,
+   "name": "8.2.1 类及其依赖性",
+   "id": "class-dependencies",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 209,
+   "name": "8.2.2 接口及其依赖性",
+   "id": "interface-dependencies",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 270,
+   "name": "8.2.3 包及其依赖性",
+   "id": "package-dependencies",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 358,
+   "name": "8.2.4 构件及其依赖性",
+   "id": "component-dependencies",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 414,
+   "name": "8.3 系统分解",
+   "id": "system-decomposition",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 418,
+   "name": "8.3.1 子系统和类",
+   "id": "subsystems-and-classes",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 445,
+   "name": "8.3.2 服务和子系统接口",
+   "id": "service-subsystem-interface",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 451,
+   "name": "8.3.3 子系统分层和划分",
+   "id": "subsystem-layering-partitioning",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 519,
+   "name": "8.3.4 Coad & Yourdon 的面向对象设计模型",
+   "id": "coad-yourdon-design-model",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 545,
+   "name": "8.3.5 子系统之间的两种交互方式",
+   "id": "subsystem-interaction-modes",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 554,
+   "name": "8.3.6 组织系统的两种方案",
+   "id": "system-organization-schemes",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 563,
+   "name": "8.4 问题域部分的设计",
+   "id": "problem-domain-design",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 653,
+   "name": "8.5 人机交互部分的设计",
+   "id": "human-computer-interaction-design",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 659,
+   "name": "8.5.1 用户界面设计步骤",
+   "id": "user-interface-design-steps",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 674,
+   "name": "8.5.2 Web 应用系统的界面设计",
+   "id": "web-application-interface-design",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 715,
+   "name": "8.6 任务管理部分的设计",
+   "id": "task-management-design",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 758,
+   "name": "8.7 数据管理部分的设计",
+   "id": "data-management-design",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 778,
+   "name": "8.8 对象设计",
+   "id": "object-design",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 791,
+   "name": "8.8.1 使用模式设计对象",
+   "id": "object-design-with-patterns",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 916,
+   "name": "8.8.2 接口规格说明设计",
+   "id": "interface-specification-design",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 964,
+   "name": "8.8.3 重构对象设计模型",
+   "id": "refactoring-object-design-model",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "08_第8章_面向对象设计.md",
+   "line": 976,
+   "name": "8.9 优化对象设计模型",
+   "id": "object-design-model-optimization",
+   "chapter": 8,
+   "num_first": 8,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 5,
+   "name": "9.1 程序设计语言",
+   "id": "programming-language",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 9,
+   "name": "9.1.1 程序设计语言的性能",
+   "id": "programming-language-performance",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 93,
+   "name": "9.1.2 程序设计语言的分类",
+   "id": "programming-language-classification",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 159,
+   "name": "9.1.3 程序设计语言的选择",
+   "id": "programming-language-selection",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 172,
+   "name": "9.2 程序设计风格",
+   "id": "programming-style",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 178,
+   "name": "9.2.1 源程序文档化",
+   "id": "source-code-documentation",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 262,
+   "name": "9.2.2 数据说明标准化",
+   "id": "data-declaration-standards",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 286,
+   "name": "9.2.3 语句结构简单化",
+   "id": "statement-structure-simplicity",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 474,
+   "name": "9.2.4 输入/输出规范化",
+   "id": "input-output-standards",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 502,
+   "name": "9.3 编码规范",
+   "id": "coding-standards",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 745,
+   "name": "9.4 程序效率与性能分析",
+   "id": "efficiency-performance-analysis",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 755,
+   "name": "9.4.1 算法对效率的影响",
+   "id": "algorithm-efficiency-impact",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 772,
+   "name": "9.4.2 影响存储器效率的因素",
+   "id": "memory-efficiency-factors",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "09_第9章_软件实现.md",
+   "line": 778,
+   "name": "9.4.3 影响输入/输出的因素",
+   "id": "input-output-factors",
+   "chapter": 9,
+   "num_first": 9,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 17,
+   "name": "10.1 软件测试的基本概念",
+   "id": "software-testing-concepts",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 19,
+   "name": "10.1.1 什么是软件测试",
+   "id": "what-is-software-testing",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 27,
+   "name": "10.1.2 软件测试的目的和原则",
+   "id": "testing-objectives-principles",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 75,
+   "name": "10.1.3 软件测试的对象",
+   "id": "software-testing-objects",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 109,
+   "name": "10.1.4 测试信息流",
+   "id": "test-information-flow",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 145,
+   "name": "10.1.5 测试与软件开发各阶段的关系",
+   "id": "testing-development-relationship",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 184,
+   "name": "10.1.6 白盒测试与黑盒测试",
+   "id": "white-box-black-box-testing",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 408,
+   "name": "10.2 白盒测试的测试用例设计",
+   "id": "white-box-test-case-design",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 410,
+   "name": "10.2.1 逻辑覆盖",
+   "id": "logic-coverage",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 449,
+   "name": "10.2.2 语句覆盖",
+   "id": "statement-coverage",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 463,
+   "name": "10.2.3 判定覆盖",
+   "id": "decision-coverage",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 481,
+   "name": "10.2.4 条件覆盖",
+   "id": "condition-coverage",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 510,
+   "name": "10.2.5 判定-条件覆盖",
+   "id": "decision-condition-coverage",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 547,
+   "name": "10.2.6 条件组合覆盖",
+   "id": "multiple-condition-coverage",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 571,
+   "name": "10.2.7 路径覆盖",
+   "id": "path-coverage",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 582,
+   "name": "10.3 基本路径覆盖",
+   "id": "basic-path-coverage",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 864,
+   "name": "10.4 黑盒测试的测试用例设计",
+   "id": "black-box-test-case-design",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 866,
+   "name": "10.4.1 等价类划分",
+   "id": "equivalence-class-partitioning",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 970,
+   "name": "10.4.2 边界值分析",
+   "id": "boundary-value-analysis",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1069,
+   "name": "10.5 软件测试的策略",
+   "id": "software-testing-strategies",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1101,
+   "name": "10.5.1 单元测试",
+   "id": "unit-testing",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1191,
+   "name": "10.5.2 组装测试",
+   "id": "integration-testing",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1385,
+   "name": "10.5.3 确认测试",
+   "id": "validation-testing",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1455,
+   "name": "10.5.4 系统测试",
+   "id": "system-testing",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1461,
+   "name": "10.5.5 测试的类型",
+   "id": "types-of-testing",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1537,
+   "name": "10.6 人工测试",
+   "id": "manual-testing",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1541,
+   "name": "10.6.1 静态分析",
+   "id": "static-analysis",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1587,
+   "name": "10.6.2 人工测试方法",
+   "id": "manual-testing-methods",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1630,
+   "name": "10.7 自动化测试",
+   "id": "automated-testing",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1634,
+   "name": "10.7.1 自动化测试与手工测试",
+   "id": "automated-vs-manual-testing",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1652,
+   "name": "10.7.2 脚本技术",
+   "id": "scripting-techniques",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1661,
+   "name": "10.7.3 自动化测试框架及测试流程",
+   "id": "automated-testing-framework-workflow",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "10_第10章_软件测试方法.md",
+   "line": 1698,
+   "name": "10.8 调试",
+   "id": "debugging",
+   "chapter": 10,
+   "num_first": 10,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 5,
+   "name": "11.1 软件维护的概念",
+   "id": "software-maintenance-concepts",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 7,
+   "name": "11.1.1 软件维护的定义",
+   "id": "software-maintenance-definition",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 59,
+   "name": "11.1.2 影响维护工作量的因素",
+   "id": "maintenance-workload-factors",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 65,
+   "name": "11.1.3 软件维护的策略",
+   "id": "software-maintenance-strategies",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 101,
+   "name": "11.2 软件维护活动",
+   "id": "software-maintenance-activities",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 105,
+   "name": "11.2.1 软件维护申请报告",
+   "id": "maintenance-request-report",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 118,
+   "name": "11.2.2 软件维护工作流程",
+   "id": "maintenance-workflow",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 165,
+   "name": "11.2.3 维护档案记录",
+   "id": "maintenance-records",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 169,
+   "name": "11.2.4 维护评价",
+   "id": "maintenance-evaluation",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 183,
+   "name": "11.3 逆向工程",
+   "id": "reverse-engineering",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 193,
+   "name": "11.4 重构",
+   "id": "code-refactoring",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 231,
+   "name": "11.5 程序修改的步骤和修改的副作用",
+   "id": "program-modification-side-effects",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 235,
+   "name": "11.5.1 分析和理解程序",
+   "id": "program-analysis-understanding",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 277,
+   "name": "11.5.2 修改程序",
+   "id": "program-modification",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 330,
+   "name": "11.5.3 修改程序的副作用及其控制",
+   "id": "modification-side-effects-control",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 354,
+   "name": "11.5.4 重新验证程序",
+   "id": "program-revalidation",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 389,
+   "name": "11.6 软件的维护性",
+   "id": "software-maintainability",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 393,
+   "name": "11.6.1 软件维护性定义",
+   "id": "maintainability-definition",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 429,
+   "name": "11.6.2 软件维护性度量",
+   "id": "maintainability-metrics",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 473,
+   "name": "11.7 提高软件维护性的方法",
+   "id": "improving-software-maintainability",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 481,
+   "name": "11.7.1 使用提高软件维护性的开发技术和工具",
+   "id": "maintainability-techniques-tools",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 503,
+   "name": "11.7.2 实施开发阶段产品的维护性审查",
+   "id": "maintainability-review",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "11_第11章_软件维护.md",
+   "line": 564,
+   "name": "11.7.3 改进文档",
+   "id": "documentation-improvement",
+   "chapter": 11,
+   "num_first": 11,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 12,
+   "name": "12.1 软件过程概述",
+   "id": "software-process-overview",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 75,
+   "name": "12.2 软件生存期过程国际标准",
+   "id": "software-lifecycle-process-standard",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 319,
+   "name": "12.3 软件过程成熟度",
+   "id": "software-process-maturity",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 321,
+   "name": "12.3.1 什么是软件过程成熟度",
+   "id": "process-maturity-concepts",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 352,
+   "name": "12.3.2 过程制度化",
+   "id": "process-institutionalization",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 454,
+   "name": "12.4 软件能力成熟度模型",
+   "id": "software-capability-maturity-model",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 456,
+   "name": "12.4.1 CMM 与 SEI",
+   "id": "cmm-and-sei",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 490,
+   "name": "12.4.2 CMM 的演化",
+   "id": "cmm-evolution",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 506,
+   "name": "12.4.3 CMM族和CMMI",
+   "id": "cmm-family-and-cmmi",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 534,
+   "name": "12.4.4 CMMI 1.3 简介",
+   "id": "cmmi-13-introduction",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 864,
+   "name": "12.4.5 CMMI 评估",
+   "id": "cmmi-appraisal",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 896,
+   "name": "12.5 软件过程改进",
+   "id": "software-process-improvement",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 900,
+   "name": "12.5.1 软件过程改进的IDEAL模型",
+   "id": "ideal-process-improvement-model",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 985,
+   "name": "12.5.2 软件过程改进框架",
+   "id": "software-process-improvement-framework",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "12_第12章_软件过程与软件过程改进.md",
+   "line": 1057,
+   "name": "12.5.3 有效的软件过程",
+   "id": "effective-software-process",
+   "chapter": 12,
+   "num_first": 12,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 5,
+   "name": "13.1 软件项目管理概述",
+   "id": "software-project-management-overview",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 7,
+   "name": "13.1.1 软件项目管理的目标",
+   "id": "software-project-management-goals",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 18,
+   "name": "13.1.2 软件项目管理涉及的几个方面",
+   "id": "software-project-management-aspects",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 80,
+   "name": "13.2 项目估算",
+   "id": "project-estimation",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 84,
+   "name": "13.2.1 项目策划与项目估算",
+   "id": "project-planning-and-estimation",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 117,
+   "name": "13.2.2 软件规模估算的功能点方法",
+   "id": "function-point-method",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 382,
+   "name": "13.2.3 软件开发成本估算",
+   "id": "software-cost-estimation",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 649,
+   "name": "13.3 风险管理",
+   "id": "risk-management",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 657,
+   "name": "13.3.1 什么是软件风险",
+   "id": "software-risk-definition",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 716,
+   "name": "13.3.2 风险管理的任务",
+   "id": "risk-management-tasks",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 812,
+   "name": "13.3.3 风险评估",
+   "id": "risk-assessment",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 924,
+   "name": "13.3.4 风险控制",
+   "id": "risk-control",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 993,
+   "name": "13.3.5 做好风险管理的建议",
+   "id": "risk-management-recommendations",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1019,
+   "name": "13.4 进度管理",
+   "id": "schedule-management",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1021,
+   "name": "13.4.1 进度控制问题",
+   "id": "schedule-control-problems",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1116,
+   "name": "13.4.2 甘特图",
+   "id": "gantt-chart",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1150,
+   "name": "13.4.3 时标网状图",
+   "id": "time-scaled-network-diagram",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1178,
+   "name": "13.4.4 PERT图",
+   "id": "pert-chart",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1283,
+   "name": "13.5 需求管理",
+   "id": "requirements-management",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1291,
+   "name": "13.5.1 系统需求与软件需求",
+   "id": "system-and-software-requirements",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1398,
+   "name": "13.5.2 需求工程",
+   "id": "requirements-engineering",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1468,
+   "name": "13.5.3 需求变更",
+   "id": "requirements-change",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1585,
+   "name": "13.5.4 需求变更控制",
+   "id": "requirements-change-control",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1818,
+   "name": "13.5.5 可追溯性管理",
+   "id": "traceability-management",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1882,
+   "name": "13.6 配置管理",
+   "id": "configuration-management",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1886,
+   "name": "13.6.1 什么是软件配置管理",
+   "id": "software-configuration-management",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 1923,
+   "name": "13.6.2 软件配置标识",
+   "id": "software-configuration-identification",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 2013,
+   "name": "13.6.3 变更管理",
+   "id": "change-management",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 2199,
+   "name": "13.6.4 版本控制",
+   "id": "version-control",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 2284,
+   "name": "13.6.5 系统建立",
+   "id": "system-build",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 2304,
+   "name": "13.6.6 配置审核",
+   "id": "configuration-audit",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 2325,
+   "name": "13.6.7 配置状态报告",
+   "id": "configuration-status-reporting",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "13_第13章_软件项目管理.md",
+   "line": 2358,
+   "name": "13.7 质量管理",
+   "id": "quality-management",
+   "chapter": 13,
+   "num_first": 13,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 7,
+   "name": "14.1 软件工程标准",
+   "id": "software-engineering-standards",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 9,
+   "name": "14.1.1 标准的概念",
+   "id": "standards-concepts",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 23,
+   "name": "14.1.2 软件标准化的意义",
+   "id": "software-standardization-benefits",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 42,
+   "name": "14.1.3 标准的分类与分级",
+   "id": "standards-classification-levels",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 202,
+   "name": "14.1.4 软件工程标准的制定与实施",
+   "id": "standards-development-implementation",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 268,
+   "name": "14.1.5 软件组织内的标准化工作",
+   "id": "software-organization-standardization",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 288,
+   "name": "14.2 软件文档",
+   "id": "software-documents",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 290,
+   "name": "14.2.1 软件文档的作用和分类",
+   "id": "software-documents-roles-classification",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 353,
+   "name": "14.2.2 软件基本文档的内容要求",
+   "id": "software-basic-document-requirements",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 462,
+   "name": "14.2.3 对文档编制的质量要求",
+   "id": "document-quality-requirements",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "14_第14章_软件工程标准及软件文档.md",
+   "line": 547,
+   "name": "14.2.4 文档的管理和维护",
+   "id": "document-management-and-maintenance",
+   "chapter": 14,
+   "num_first": 14,
+   "num_mismatch": false
+  },
+  {
+   "file": "15_第15章_软件人员的职业道德和社会责任.md",
+   "line": 9,
+   "name": "15.1 当前软件产品和软件产业的社会地位",
+   "id": "software-industry-social-status",
+   "chapter": 15,
+   "num_first": 15,
+   "num_mismatch": false
+  },
+  {
+   "file": "15_第15章_软件人员的职业道德和社会责任.md",
+   "line": 25,
+   "name": "15.2 软件人员不良行为表现的实例",
+   "id": "software-personnel-misconduct-examples",
+   "chapter": 15,
+   "num_first": 15,
+   "num_mismatch": false
+  },
+  {
+   "file": "15_第15章_软件人员的职业道德和社会责任.md",
+   "line": 57,
+   "name": "15.3 软件工程人员的职业道德修养",
+   "id": "software-engineer-ethics-cultivation",
+   "chapter": 15,
+   "num_first": 15,
+   "num_mismatch": false
+  },
+  {
+   "file": "15_第15章_软件人员的职业道德和社会责任.md",
+   "line": 59,
+   "name": "15.3.1 职业道德和社会责任",
+   "id": "ethics-and-social-responsibility",
+   "chapter": 15,
+   "num_first": 15,
+   "num_mismatch": false
+  },
+  {
+   "file": "15_第15章_软件人员的职业道德和社会责任.md",
+   "line": 71,
+   "name": "15.3.2 软件工程人员职业道德修养的若干方面",
+   "id": "professional-ethics-cultivation-aspects",
+   "chapter": 15,
+   "num_first": 15,
+   "num_mismatch": false
+  },
+  {
+   "file": "15_第15章_软件人员的职业道德和社会责任.md",
+   "line": 116,
+   "name": "15.4 在软件业中组织职业道德规范的贯彻实施",
+   "id": "code-of-conduct-implementation",
+   "chapter": 15,
+   "num_first": 15,
+   "num_mismatch": false
+  }
+ ]
+}

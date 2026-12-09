@@ -1,0 +1,111 @@
+schema_version: 1
+file: animation/boonie-bears.md
+knowledge_points:
+- id: boonie-bears
+  name: 熊出没
+  range:
+    start:
+      snippet: '## 熊出没'
+      line_hint: 3
+    end:
+      snippet: 主要角色另见 [[熊出没角色]]；彩色看点见 [[熊出没看点]]。
+      line_hint: 8
+  tags:
+  - 动画
+  - 国产动画
+  - 熊出没
+- id: boonie-bears-series
+  name: 熊出没系列作品
+  range:
+    start:
+      snippet: '## 熊出没系列作品'
+      line_hint: 10
+    end:
+      snippet: <!-- ⚠ 来源待核实：衍生作品的具体片名、数量与年份未逐条核对，请以官方信息为准。 -->
+      line_hint: 13
+  tags:
+  - 动画
+  - 衍生作品
+  - 熊出没
+- id: boonie-bears-highlights
+  name: 熊出没看点
+  range:
+    start:
+      snippet: '## 熊出没看点'
+      line_hint: 15
+    end:
+      snippet: '[[\h:yellow|系列延伸]]：[[熊出没系列作品]]'
+      line_hint: 22
+  tags:
+  - 动画
+  - 熊出没
+  - 导航
+links:
+- anchor_text: 熊出没角色
+  occurrence: 0
+  targets:
+  - boonie-bears-characters
+  edge_type: reference
+  target_edges:
+    boonie-bears-characters:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 8
+    wrapped: true
+  - line: 19
+    wrapped: true
+  excluded: []
+  pool:
+  - boonie-bears-characters
+- anchor_text: 熊出没看点
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 8
+    wrapped: true
+  source_id: boonie-bears
+- anchor_text: 光头强
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 19
+    wrapped: true
+  source_id: boonie-bears-highlights
+- anchor_text: 熊出没系列作品
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 22
+    wrapped: true
+  source_id: boonie-bears-highlights
+- anchor_text: boonie-bears-movies
+  occurrence: 0
+  targets:
+  - boonie-bears-movies
+  edge_type: reference
+  instances:
+  - line: 20
+    wrapped: true
+  source_id: boonie-bears-highlights
+- anchor_text: boonie-bears-history
+  occurrence: 0
+  targets:
+  - boonie-bears-history
+  edge_type: reference
+  instances:
+  - line: 20
+    wrapped: true
+  source_id: boonie-bears-highlights
+- anchor_text: boonie-bears-parks
+  occurrence: 0
+  targets:
+  - boonie-bears-parks
+  edge_type: reference
+  instances:
+  - line: 20
+    wrapped: true
+  source_id: boonie-bears-highlights

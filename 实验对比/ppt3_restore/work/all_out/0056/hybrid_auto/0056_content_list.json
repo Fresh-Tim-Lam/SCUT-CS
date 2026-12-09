@@ -1,0 +1,65 @@
+[
+    {
+        "type": "text",
+        "text": "信号卷积积分的计算",
+        "text_level": 2,
+        "bbox": [
+            343,
+            45,
+            653,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "图形方法： \\(y(t) = x(t)\\*h(t) = \\int\\_{-\\infty}",
+        "bbox": [
+            119,
+            203,
+            725,
+            310
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "图形法计算卷积积分的步骤：",
+        "bbox": [
+            121,
+            350,
+            490,
+            418
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "(1)将 $x(t)$ 和 $h(t)$ 中的自变量由 $t$ 为 $t$ 的变量来取",
+            "(2)将其中一个信号翻转得 $h(-\\tau)$ ，再平移t得到h(t-1)",
+            "(3) 将 $x(t)$ 与 $h(t - \\tau)$ 相相乘, 对乘积后信号进行积分。",
+            "(4)不断改变平移量 $t$ ,分别计算 $x\\left( t\\{x_{1},x_{2}\\} \\}$ 分别计算"
+        ],
+        "bbox": [
+            119,
+            446,
+            817,
+            909
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\nh (\\tau) \\xrightarrow {\\text {翻转}} h (- \\tau) \\xrightarrow{\\text{翻转}} t \\xrightarrow{\\text{平移} t} h (- (\\tau - t)) = h (t - \\tau)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            177,
+            627,
+            642,
+            706
+        ],
+        "page_idx": 0
+    }
+]

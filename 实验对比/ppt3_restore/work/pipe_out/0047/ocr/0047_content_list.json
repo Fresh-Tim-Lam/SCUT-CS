@@ -1,0 +1,16 @@
+[
+    {
+        "type": "code",
+        "sub_type": "code",
+        "code_caption": [],
+        "code_footnote": [],
+        "code_body": "```latex\n若 $\\underbrace { y ^ { \\prime } ( t ) + 3 y ( t ) } _ { \\mathrm { ~ } } = 2 x ( t ) + \\underbrace { \\widehat { ( x ^ { \\prime } ( t ) ) } } _ { \\mathrm { ~ } }$ t>0 则冲激响应有何变化？\n$\\underline { { { h } } } ^ { * } ( t ) + 3 h ( t ) = 2 8 ( t ) + 8 ^ { \\prime } ( t )$\n特征根s = -3，如果仍设 $h ( t ) = \\underline { { A \\mathrm { e } } } ^ { - 3 \\ : t } \\mathrm { u } ( t )$\n代入 $h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota ) + \\delta ^ { \\prime } ( \\iota )$ 得到：\n$\\varXi _ { \\bullet } ( t ) = 2 8 ( t ) + 8 ^ { \\prime } ( t )$ 方程两端无法平衡！\n若使其平衡，h(t)需要加上u(t)的导数项，即δ(t)\n$h ( t ) = A \\mathrm { e } ^ { - 3 \\ t } \\mathsf { u } ( t ) + \\widehat { \\frac { B \\delta ( t ) ) } { \\mathrm { e } ^ { 2 } } }$\n```",
+        "bbox": [
+            152,
+            33,
+            897,
+            994
+        ],
+        "page_idx": 0
+    }
+]

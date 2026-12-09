@@ -1,0 +1,93 @@
+[
+    [
+        {
+            "type": "chart",
+            "content": {
+                "image_source": {
+                    "path": "images/8f6e7680e8dbfb1dcd48da4705fdba2ae8c81f9fe83300278c768a0671737210.jpg"
+                },
+                "content": "",
+                "chart_caption": [],
+                "chart_footnote": []
+            },
+            "bbox": [
+                562,
+                203,
+                886,
+                932
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 离散LTI系统的时域描述"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                299,
+                39,
+                698,
+                124
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/26090ed2e879316cb14f3a8752d14d57b83e531979a85bd57c8821ca8252bb9d.jpg"
+                },
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "3点滑动平均系统"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                144,
+                203,
+                495,
+                570
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array} { r } { y [ k ] = \\displaystyle \\frac { 1 } { 3 } \\{ x [ k ] + x [ k - 1 ] + x [ k - 2 ] \\} } \\\\ { ( \\sharp \\sharp x [ - 2 ] = 0 ~ , ~ x [ - 1 ] = 0 ) } \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/345bd112037ecc6aca4728ec54abb2a078b011b728443eadd87dba0219328b0c.jpg"
+                }
+            },
+            "bbox": [
+                132,
+                723,
+                479,
+                920
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "②②②⑥②…"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                943,
+                216,
+                1000
+            ]
+        }
+    ]
+]

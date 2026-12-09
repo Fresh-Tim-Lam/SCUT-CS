@@ -1,0 +1,48 @@
+schema_version: 1
+file: notes/ethernet-shared-vs-switched.md
+knowledge_points:
+- id: ethernet-shared-vs-switched
+  name: 共享式以太网 vs 交换式以太网：协议跟拓扑走吗？
+  range:
+    start:
+      snippet: '# 共享式以太网 vs 交换式以太网：协议跟拓扑走吗？'
+      line_hint: 1
+    end:
+      snippet: <!-- ⚠ 教材 OCR 缺字，本页引用时只截取通顺片段，未作修补：#L665（末句缺句号）、#L780 的「所有工享介质」、#L784
+        的「大大降低了争抢共
+      line_hint: 57
+  tags:
+  - 局域网
+  - 以太网
+  - 拓扑
+  - 介质访问控制
+links:
+- anchor_text: mac-decides-lan
+  occurrence: 0
+  targets:
+  - mac-decides-lan
+  edge_type: reference
+  instances:
+  - line: 50
+    wrapped: true
+  - line: 55
+    wrapped: true
+  source_id: ethernet-shared-vs-switched
+- anchor_text: received-vs-processed
+  occurrence: 0
+  targets:
+  - received-vs-processed
+  edge_type: reference
+  instances:
+  - line: 54
+    wrapped: true
+  source_id: ethernet-shared-vs-switched
+- anchor_text: mac-throughput-formulas
+  occurrence: 0
+  targets:
+  - mac-throughput-formulas
+  edge_type: reference
+  instances:
+  - line: 56
+    wrapped: true
+  source_id: ethernet-shared-vs-switched

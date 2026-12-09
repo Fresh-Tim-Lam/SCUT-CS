@@ -1,0 +1,474 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        102,
+                        8,
+                        258,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                102,
+                                8,
+                                258,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        102,
+                                        8,
+                                        258,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统响应的时域分析"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        53,
+                        53,
+                        290,
+                        87
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                53,
+                                53,
+                                290,
+                                87
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        53,
+                                        290,
+                                        87
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                53,
+                                                53,
+                                                290,
+                                                87
+                                            ],
+                                            "type": "image",
+                                            "content": "",
+                                            "image_path": "0d66c10a81d0d1fa70f3b059b6d217864c36fa099e0a84a0267d218525144ebe.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1
+                        }
+                    ],
+                    "index": 1,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        83,
+                        110,
+                        265,
+                        164
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 2,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                83,
+                                110,
+                                265,
+                                123
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        110,
+                                        265,
+                                        123
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                83,
+                                                110,
+                                                265,
+                                                123
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "\\spadesuit"
+                                        },
+                                        {
+                                            "bbox": [
+                                                83,
+                                                110,
+                                                265,
+                                                123
+                                            ],
+                                            "type": "text",
+                                            "content": " 基于求解线性常系数微分方程的方法"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                83,
+                                132,
+                                265,
+                                145
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        132,
+                                        265,
+                                        145
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                83,
+                                                132,
+                                                265,
+                                                145
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "\\spadesuit"
+                                        },
+                                        {
+                                            "bbox": [
+                                                83,
+                                                132,
+                                                265,
+                                                145
+                                            ],
+                                            "type": "text",
+                                            "content": " 基于零输入响应与零状态响应的方法"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                83,
+                                151,
+                                265,
+                                164
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        151,
+                                        265,
+                                        164
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                83,
+                                                151,
+                                                265,
+                                                164
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "\\diamond"
+                                        },
+                                        {
+                                            "bbox": [
+                                                83,
+                                                151,
+                                                265,
+                                                164
+                                            ],
+                                            "type": "text",
+                                            "content": " 连续LTI系统的时域特性—冲激响应"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5,
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        102,
+                        8,
+                        258,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                102,
+                                8,
+                                258,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        102,
+                                        8,
+                                        258,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统响应的时域分析"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        53,
+                        53,
+                        290,
+                        87
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                53,
+                                53,
+                                290,
+                                87
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        53,
+                                        290,
+                                        87
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                53,
+                                                53,
+                                                290,
+                                                87
+                                            ],
+                                            "type": "image",
+                                            "content": "",
+                                            "image_path": "0d66c10a81d0d1fa70f3b059b6d217864c36fa099e0a84a0267d218525144ebe.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 1
+                        }
+                    ],
+                    "index": 1,
+                    "sub_type": "flowchart"
+                },
+                {
+                    "bbox": [
+                        83,
+                        110,
+                        265,
+                        164
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 2,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                83,
+                                110,
+                                265,
+                                123
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        110,
+                                        265,
+                                        123
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                83,
+                                                110,
+                                                265,
+                                                123
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "\\spadesuit"
+                                        },
+                                        {
+                                            "bbox": [
+                                                83,
+                                                110,
+                                                265,
+                                                123
+                                            ],
+                                            "type": "text",
+                                            "content": " 基于求解线性常系数微分方程的方法"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                83,
+                                132,
+                                265,
+                                145
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        132,
+                                        265,
+                                        145
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                83,
+                                                132,
+                                                265,
+                                                145
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "\\spadesuit"
+                                        },
+                                        {
+                                            "bbox": [
+                                                83,
+                                                132,
+                                                265,
+                                                145
+                                            ],
+                                            "type": "text",
+                                            "content": " 基于零输入响应与零状态响应的方法"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                83,
+                                151,
+                                265,
+                                164
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        151,
+                                        265,
+                                        164
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                83,
+                                                151,
+                                                265,
+                                                164
+                                            ],
+                                            "type": "inline_equation",
+                                            "content": "\\diamond"
+                                        },
+                                        {
+                                            "bbox": [
+                                                83,
+                                                151,
+                                                265,
+                                                164
+                                            ],
+                                            "type": "text",
+                                            "content": " 连续LTI系统的时域特性—冲激响应"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5,
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

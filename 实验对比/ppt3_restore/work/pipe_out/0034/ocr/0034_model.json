@@ -1,0 +1,151 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.4524,
+                "bbox": [
+                    67,
+                    465,
+                    219,
+                    492
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9604,
+                "bbox": [
+                    299,
+                    22,
+                    702,
+                    62
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9841,
+                "bbox": [
+                    218,
+                    153,
+                    809,
+                    244
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9421,
+                "bbox": [
+                    696,
+                    205,
+                    759,
+                    242
+                ],
+                "index": 4,
+                "latex": "y _ { \\mathrm { z i } } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.943,
+                "bbox": [
+                    209,
+                    292,
+                    342,
+                    326
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9658,
+                "bbox": [
+                    221,
+                    354,
+                    844,
+                    398
+                ],
+                "index": 6,
+                "latex": "y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) = 0"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    65,
+                    465,
+                    218,
+                    492
+                ],
+                "score": 0.521,
+                "text": "②6②"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    299,
+                    21,
+                    700,
+                    62
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统的零输入响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    221,
+                    153,
+                    805,
+                    187
+                ],
+                "score": 1.0,
+                "text": "输入信号为零，仅由系统的初始状态单独作用"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    220,
+                    205,
+                    695,
+                    242
+                ],
+                "score": 1.0,
+                "text": "而产生的响应称为零输入响应，记为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    761,
+                    210,
+                    787,
+                    240
+                ],
+                "score": 0.969,
+                "text": "。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    207,
+                    289,
+                    342,
+                    327
+                ],
+                "score": 1.0,
+                "text": "数学模型:"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

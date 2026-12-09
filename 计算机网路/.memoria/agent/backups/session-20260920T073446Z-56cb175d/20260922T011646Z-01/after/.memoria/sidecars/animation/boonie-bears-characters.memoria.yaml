@@ -1,0 +1,109 @@
+schema_version: 1
+file: animation/boonie-bears-characters.md
+knowledge_points:
+- id: boonie-bears-characters
+  name: 熊出没角色
+  range:
+    start:
+      snippet: '## 熊出没角色'
+      line_hint: 3
+    end:
+      snippet: 所属作品为 [[熊出没]]；彩色看点见 [[熊出没看点]]。
+      line_hint: 8
+  tags:
+  - 动画
+  - 角色
+  - 熊出没
+- id: guangtou-qiang
+  name: 光头强
+  range:
+    start:
+      snippet: '## 光头强'
+      line_hint: 10
+    end:
+      snippet: <!-- ⚠ 来源[[\h:#ffe066:#000000|待核实：别名与人]][[\h:#1b5e20:#b9f6ca|物关系描述由助手]][[\h:#ffe
+      line_hint: 13
+  tags:
+  - 动画
+  - 角色
+  - 熊出没
+- id: character-quick-view
+  name: 角色速览
+  range:
+    start:
+      snippet: '## 角色速览'
+      line_hint: 15
+    end:
+      snippet: '[[\h:yellow|延伸看点]]：[[熊出没看点]]'
+      line_hint: 22
+  tags:
+  - 动画
+  - 角色
+  - 熊出没
+  - 导航
+links:
+- anchor_text: 熊出没
+  occurrence: 0
+  targets:
+  - boonie-bears
+  edge_type: reference
+  target_edges:
+    boonie-bears:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 8
+    wrapped: true
+  excluded: []
+  pool:
+  - boonie-bears
+- anchor_text: 熊出没看点
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 8
+    wrapped: true
+  - line: 22
+    wrapped: true
+  source_id: boonie-bears-characters
+- anchor_text: \c:red
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 17
+    wrapped: true
+  source_id: character-quick-view
+- anchor_text: 光头强
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 17
+    wrapped: true
+  source_id: character-quick-view
+- anchor_text: \c:orange
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 19
+    wrapped: true
+  source_id: character-quick-view
+- anchor_text: 熊出没角色
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 19
+    wrapped: true
+  source_id: character-quick-view
+- anchor_text: \h:yellow
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 22
+    wrapped: true
+  source_id: character-quick-view

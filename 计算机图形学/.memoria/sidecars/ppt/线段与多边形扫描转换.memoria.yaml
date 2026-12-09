@@ -1,0 +1,930 @@
+schema_version: 1
+file: ppt/线段与多边形扫描转换.md
+knowledge_points:
+- id: ppt-sc-01-计算机图形学与虚拟现实
+  name: 计算机图形学与虚拟现实
+  range:
+    start:
+      snippet: '## 计算机图形学与虚拟现实'
+      line_hint: 6
+    end:
+      snippet: 华南理工大学计算机科学与工程学院
+      line_hint: 12
+- id: ppt-sc-02-课程信息
+  name: 课程信息
+  range:
+    start:
+      snippet: '## 课程信息'
+      line_hint: 14
+    end:
+      snippet: 群名称：2025计算机图形学@SCUT 群号：134660465
+      line_hint: 27
+- id: ppt-sc-03-线段扫描转换
+  name: ⚫ 线段扫描转换
+  range:
+    start:
+      snippet: '## ⚫ 线段扫描转换'
+      line_hint: 31
+    end:
+      snippet: '- ⚫ Bresenham 算法(Version 7-Sect. 8.9)'
+      line_hint: 36
+- id: ppt-sc-04-多边形扫描转换
+  name: ⚫多边形扫描转换
+  range:
+    start:
+      snippet: '## ⚫多边形扫描转换'
+      line_hint: 38
+    end:
+      snippet: '- (Version 7: Sections 8.10)'
+      line_hint: 44
+- id: ppt-sc-05-线段扫描转换
+  name: ⚫ 线段扫描转换
+  range:
+    start:
+      snippet: '## ⚫ 线段扫描转换'
+      line_hint: 48
+    end:
+      snippet: '- ⚫ Bresenham algorithm (Section 8.9)'
+      line_hint: 51
+- id: ppt-sc-06-多边形扫描转换
+  name: ⚫多边形扫描转换
+  range:
+    start:
+      snippet: '## ⚫多边形扫描转换'
+      line_hint: 53
+    end:
+      snippet: '- (Version 7 Section 8.10)'
+      line_hint: 57
+- id: ppt-sc-07-几何图元的扫描转换
+  name: ⚫ 几何图元的扫描转换
+  range:
+    start:
+      snippet: '## ⚫ 几何图元的扫描转换'
+      line_hint: 61
+    end:
+      snippet: (Scan conversion A. K. A. Rasterization)
+      line_hint: 73
+- id: ppt-sc-08-最优点集
+  name: ⚫ 最优点集
+  range:
+    start:
+      snippet: '## ⚫ 最优点集'
+      line_hint: 77
+    end:
+      snippet: '- ⚫ 某一行(列)上的点中到直线距离最小的点'
+      line_hint: 80
+- id: ppt-sc-09-直线方程
+  name: 直线方程
+  range:
+    start:
+      snippet: '## 直线方程'
+      line_hint: 86
+    end:
+      snippet: 𝑚 是直线的斜率
+      line_hint: 96
+- id: ppt-sc-10-特殊情形-水平-竖直-45度
+  name: 特殊情形:水平,竖直,45度
+  range:
+    start:
+      snippet: '## 特殊情形:水平,竖直,45度'
+      line_hint: 100
+    end:
+      snippet: '- ⚫ 𝑦 = 𝑥, 1 ≤ 𝑥 ≤ 4'
+      line_hint: 104
+- id: ppt-sc-11-1-一个平凡的光栅化方法
+  name: 1 一个平凡的光栅化方法
+  range:
+    start:
+      snippet: '## 1 一个平凡的光栅化方法'
+      line_hint: 112
+    end:
+      snippet: where 𝑟𝑜𝑢𝑛𝑑 $( y _ { i } )$ is the integer nearest to $y _ { i }$ ⚫可以用取整数函数来计算最近的整数值 $\mathrm { F l o o r } ( y _ { i } + 0 . 5 )$
+      line_hint: 130
+- id: ppt-sc-12-线段方程
+  name: ⚫ 线段方程
+  range:
+    start:
+      snippet: '## ⚫ 线段方程'
+      line_hint: 136
+    end:
+      snippet: x _ {6} = 6, y _ {6} = 0. 6 \times 6 + 0. 4 = 4, \quad \text {draw (6,4)}
+      line_hint: 163
+- id: ppt-sc-13-2-DDA算法-Digital-differential-analyze
+  name: 2 DDA算法(Digital differential analyzer)
+  range:
+    start:
+      snippet: '## 2 DDA算法(Digital differential analyzer)'
+      line_hint: 168
+    end:
+      snippet: \begin{array}{l} y _ {i + 1} = m x _ {i + 1} + B \\ = m (x _ {i} + 1) + B \\ = m + (m x _ {i} + B) \\ = y _ {i} + m. \\ \end{array}
+      line_hint: 183
+- id: ppt-sc-14-DDA画线算法伪代码
+  name: DDA画线算法伪代码
+  range:
+    start:
+      snippet: '## DDA画线算法伪代码'
+      line_hint: 190
+    end:
+      snippet: '```'
+      line_hint: 209
+- id: ppt-sc-15-例-DDA算法画线段-1-1-6-4
+  name: 例：DDA算法画线段 1,1 − (6,4)
+  range:
+    start:
+      snippet: '## 例：DDA算法画线段 1,1 − (6,4)'
+      line_hint: 213
+    end:
+      snippet: x _ {6} = 6, y _ {6} = y _ {5} + 0. 6 = 4, \quad \text {draw (6,4)}
+      line_hint: 244
+- id: ppt-sc-16-一般情形处理
+  name: 一般情形处理
+  range:
+    start:
+      snippet: '## 一般情形处理'
+      line_hint: 249
+    end:
+      snippet: '- ⚫斜率绝对值大于1时, 每次y坐标增加1'
+      line_hint: 252
+- id: ppt-sc-17-3-Bresenham算法
+  name: 3 Bresenham算法
+  range:
+    start:
+      snippet: '## 3 Bresenham算法'
+      line_hint: 256
+    end:
+      snippet: ⚫ 用于绘图仪、显卡等硬件实现
+      line_hint: 272
+- id: ppt-sc-18-记号
+  name: 记号
+  range:
+    start:
+      snippet: '## 记号'
+      line_hint: 276
+    end:
+      snippet: '- ⚫ 线段上点 $( x _ { i } , y _ { i } )$ 对应的像素点为 $( \bar { x } _ { i } , \bar { y } _ { i } )$'
+      line_hint: 282
+- id: ppt-sc-19-Bresenham-算法
+  name: ⚫ Bresenham 算法
+  range:
+    start:
+      snippet: '## ⚫ Bresenham 算法'
+      line_hint: 290
+    end:
+      snippet: ⚫ 怎么选？
+      line_hint: 300
+- id: ppt-sc-20-选点判定准则-Criteria
+  name: 选点判定准则(Criteria)
+  range:
+    start:
+      snippet: '## 选点判定准则(Criteria)'
+      line_hint: 304
+    end:
+      snippet: \begin{array}{l} y _ {i + 1} = m x _ {i + 1} + B \\ = m x _ {i} + m + B \\ \end{array}
+      line_hint: 313
+- id: ppt-sc-21-判别准则计算
+  name: 判别准则计算
+  range:
+    start:
+      snippet: '## 判别准则计算'
+      line_hint: 318
+    end:
+      snippet: '- 3） $d _ { l o w e r } - d _ { u p p e r } = 0$ 可任取，如取右边点。'
+      line_hint: 335
+- id: ppt-sc-22-判别标准化简
+  name: 判别标准化简
+  range:
+    start:
+      snippet: '## 判别标准化简'
+      line_hint: 337
+    end:
+      snippet: \begin{array}{l} d _ {l o w e r} - d _ {u p p e r} = m (x _ {i} + 1) + B - \bar {y} _ {i} \\ - (\bar {y} _ {i} + 1 - m (x _ {i} + 1) - B) \\ = 2 m (x _ {i} + 1) - 2 \bar {y} _ {i} + 2 B - 1 \\ \end{array}
+      line_hint: 340
+- id: ppt-sc-23-重要
+  name: 重要
+  range:
+    start:
+      snippet: '## 重要'
+      line_hint: 345
+    end:
+      snippet: \mathbf {c} = (2 B - 1) \Delta x + 2 \Delta y
+      line_hint: 360
+- id: ppt-sc-24-𝑝_-𝑖-的迭代公式
+  name: 𝑝_{𝑖}的迭代公式
+  range:
+    start:
+      snippet: '## 𝑝_{𝑖}的迭代公式'
+      line_hint: 363
+    end:
+      snippet: 虽然 $p _ { i }$ 都是整数运算，但仍然需要2次乘积，2次加减
+      line_hint: 369
+- id: ppt-sc-25-判别式初始化-𝑝_-0-的计算
+  name: 判别式初始化： 𝑝_{0}的计算
+  range:
+    start:
+      snippet: '## 判别式初始化： 𝑝_{0}的计算'
+      line_hint: 373
+    end:
+      snippet: (x _ {0}, \bar {y} _ {0}) \colon \bar {y} _ {0} = \frac {\Delta \mathrm{y}}{\Delta x} x _ {0} + B
+      line_hint: 394
+- id: ppt-sc-26-𝑝_-𝑖-的迭代计算-𝑝_-𝑖-用以判断𝑦ǉ_-𝑖-1-的取值
+  name: 𝑝_{𝑖}的迭代计算(𝑝_{𝑖}用以判断𝑦ǉ_{𝑖+1}的取值)
+  range:
+    start:
+      snippet: '## 𝑝_{𝑖}的迭代计算(𝑝_{𝑖}用以判断𝑦ǉ_{𝑖+1}的取值)'
+      line_hint: 399
+    end:
+      snippet: \therefore p _ {i + 1} = p _ {i} + 2 \Delta y - 2 \Delta x
+      line_hint: 416
+- id: ppt-sc-27-Bresenham算法框架
+  name: Bresenham算法框架
+  range:
+    start:
+      snippet: '## Bresenham算法框架'
+      line_hint: 425
+    end:
+      snippet: 3)重复2)直到 $x _ { i }$ 等于右端点x坐标
+      line_hint: 443
+- id: ppt-sc-28-例-用Bresenham算法画线段-3-4-8-7
+  name: '例: 用Bresenham算法画线段(3,4)-(8,7)'
+  range:
+    start:
+      snippet: '## 例: 用Bresenham算法画线段(3,4)-(8,7)'
+      line_hint: 445
+    end:
+      snippet: '![](.memoria/images/72332d05c4e93d2a153e537ffaa9988f90f8177c7dcea9931a384065cf094734.jpg)'
+      line_hint: 447
+- id: ppt-sc-29-Continued
+  name: (Continued)
+  range:
+    start:
+      snippet: '## (Continued)'
+      line_hint: 449
+    end:
+      snippet: 注： $\mathrm { p } _ { 0 } = 2 \Delta \mathrm { y } - \Delta x$ p_{i+1} = p_{i} + 2Δ𝑦 p_{i+1} = p_{i} + 2Δ𝑦 − 2Δ𝑥
+      line_hint: 461
+- id: ppt-sc-30-Bresenham算法伪代码
+  name: Bresenham算法伪代码
+  range:
+    start:
+      snippet: '## Bresenham算法伪代码'
+      line_hint: 463
+    end:
+      snippet: '}'
+      line_hint: 494
+- id: ppt-sc-31-一般情形讨论
+  name: 一般情形讨论
+  range:
+    start:
+      snippet: '## 一般情形讨论'
+      line_hint: 497
+    end:
+      snippet: '⚫ 没有讨论斜率绝对值大于1: $( \ | m | > 1 )$'
+      line_hint: 512
+- id: ppt-sc-32-Other-problems
+  name: Other problems
+  range:
+    start:
+      snippet: '## Other problems'
+      line_hint: 516
+    end:
+      snippet: ⚫ Line pattern and thickness?
+      line_hint: 527
+- id: ppt-sc-33-Antialiasing-走样与反走样
+  name: Antialiasing(走样与反走样)
+  range:
+    start:
+      snippet: '## Antialiasing(走样与反走样)'
+      line_hint: 531
+    end:
+      snippet: '![](.memoria/images/e318d9256d46e8f56970ecfe3ce493975d8c4a57447bcbca7b65b09b5f945e9d.jpg)'
+      line_hint: 533
+- id: ppt-sc-34-Dr-Jack-Elton-Bresenham
+  name: Dr. Jack Elton Bresenham
+  range:
+    start:
+      snippet: '## Dr. Jack Elton Bresenham'
+      line_hint: 535
+    end:
+      snippet: '- (Chap 4, sections 4-10, 4-13)'
+      line_hint: 554
+- id: ppt-sc-35-光栅图形
+  name: 光栅图形
+  range:
+    start:
+      snippet: '## 光栅图形'
+      line_hint: 556
+    end:
+      snippet: 要扫描转换多边形
+      line_hint: 590
+- id: ppt-sc-36-Hair-Meshes
+  name: Hair Meshes
+  range:
+    start:
+      snippet: '## Hair Meshes'
+      line_hint: 594
+    end:
+      snippet: SIGGRAPH Asia 2009
+      line_hint: 608
+- id: ppt-sc-37-光栅图形的基本概念
+  name: 光栅图形的基本概念
+  range:
+    start:
+      snippet: '## 光栅图形的基本概念'
+      line_hint: 610
+    end:
+      snippet: '- ⚫ 点阵表示：多边形内部的像素集合'
+      line_hint: 621
+- id: ppt-sc-38-顶点表示-对象表示
+  name: 顶点表示(对象表示)
+  range:
+    start:
+      snippet: '## 顶点表示(对象表示)'
+      line_hint: 623
+    end:
+      snippet: 不能直接用于多边形着色
+      line_hint: 637
+- id: ppt-sc-39-点阵表示-图象表示
+  name: 点阵表示(图象表示)
+  range:
+    start:
+      snippet: '## 点阵表示(图象表示)'
+      line_hint: 639
+    end:
+      snippet: '- ⚫ 存储量大'
+      line_hint: 653
+- id: ppt-sc-40-多边形扫描转换
+  name: 多边形扫描转换
+  range:
+    start:
+      snippet: '## 多边形扫描转换'
+      line_hint: 655
+    end:
+      snippet: 多边形的顶点表示 多边形的点阵表示
+      line_hint: 664
+- id: ppt-sc-41-主要内容
+  name: 主要内容
+  range:
+    start:
+      snippet: '## 主要内容'
+      line_hint: 666
+    end:
+      snippet: ⚫多边形的扫描转换与区域填充的比较
+      line_hint: 676
+- id: ppt-sc-42-Agenda
+  name: Agenda
+  range:
+    start:
+      snippet: '## Agenda'
+      line_hint: 678
+    end:
+      snippet: '- Chap 4, sections 4-10)'
+      line_hint: 689
+- id: ppt-sc-43-多边形区域的点阵表示
+  name: 多边形区域的点阵表示
+  range:
+    start:
+      snippet: '## 多边形区域的点阵表示'
+      line_hint: 691
+    end:
+      snippet: ⚫ 边界表示
+      line_hint: 697
+- id: ppt-sc-44-邻接关系
+  name: 邻接关系
+  range:
+    start:
+      snippet: '## 邻接关系'
+      line_hint: 701
+    end:
+      snippet: _{一个象素有}四_{个相邻象素} 一个象素有八个相邻象素
+      line_hint: 711
+- id: ppt-sc-45-区域的连通类型-定义
+  name: 区域的连通类型-定义
+  range:
+    start:
+      snippet: '## 区域的连通类型-定义'
+      line_hint: 713
+    end:
+      snippet: ⚫ 区域内任两个像素，从一个出发，可以在区域内部通过水平、垂直、正对角线、反对角线八个方向移动到达另一个
+      line_hint: 723
+- id: ppt-sc-46-区域的连通类型-演示
+  name: 区域的连通类型----演示
+  range:
+    start:
+      snippet: '## 区域的连通类型----演示'
+      line_hint: 727
+    end:
+      snippet: 八连通区域
+      line_hint: 733
+- id: ppt-sc-47-区域的连通类型-例子
+  name: 区域的连通类型—例子
+  range:
+    start:
+      snippet: '## 区域的连通类型—例子'
+      line_hint: 735
+    end:
+      snippet: ⚫ 八连通区域实例
+      line_hint: 743
+- id: ppt-sc-48-四连通和八连通区域的关系
+  name: ⚫四连通和八连通区域的关系
+  range:
+    start:
+      snippet: '## ⚫四连通和八连通区域的关系'
+      line_hint: 747
+    end:
+      snippet: '- ⚫ 八连通区域的边界是四连通区域'
+      line_hint: 751
+- id: ppt-sc-49-内部表示区域-记为G
+  name: ⚫ 内部表示区域(记为G)，
+  range:
+    start:
+      snippet: '## ⚫ 内部表示区域(记为G)，'
+      line_hint: 757
+    end:
+      snippet: 'Paint brush: Fill with color'
+      line_hint: 765
+- id: ppt-sc-50-内部表示区域种子填充算法-四连通区域
+  name: 内部表示区域种子填充算法(四连通区域)
+  range:
+    start:
+      snippet: '## 内部表示区域种子填充算法(四连通区域)'
+      line_hint: 767
+    end:
+      snippet: void glReadPixels（GLint x, GLint y,GLsizei width, GLsizei height, GLenumformat, GLenum type, GLvoid \* data）;
+      line_hint: 782
+- id: ppt-sc-51-问题-边界表示区域为G
+  name: '⚫ 问题: 边界表示区域为G，'
+  range:
+    start:
+      snippet: '## ⚫ 问题: 边界表示区域为G，'
+      line_hint: 788
+    end:
+      snippet: '- ⚫ 需填充的区域内部颜色为G1'
+      line_hint: 792
+- id: ppt-sc-52-边界表示区域种子填充算法
+  name: 边界表示区域种子填充算法
+  range:
+    start:
+      snippet: '## 边界表示区域种子填充算法'
+      line_hint: 798
+    end:
+      snippet: Fill_Boundary_4Connected(x+1, y, G0, G1);
+      line_hint: 813
+- id: ppt-sc-53-Agenda
+  name: Agenda
+  range:
+    start:
+      snippet: '## Agenda'
+      line_hint: 818
+    end:
+      snippet: '- ⚫ Scan-line polygon-fill algorithm (多边形的扫描转换; Chap 8, section 8.11.3)'
+      line_hint: 828
+- id: ppt-sc-54-内容
+  name: 内容
+  range:
+    start:
+      snippet: '## 内容'
+      line_hint: 830
+    end:
+      snippet: '- ⚫ 多边形的扫描转换与区域填充的比较'
+      line_hint: 841
+- id: ppt-sc-55-应用背景
+  name: 应用背景
+  range:
+    start:
+      snippet: '## 应用背景'
+      line_hint: 843
+    end:
+      snippet: '![](.memoria/images/03def95b1ad42d898a90ae313de1ac1b330324216d0053b7856cbee378f7952e.jpg)'
+      line_hint: 845
+- id: ppt-sc-56-逐点判断算法-蛮力方法
+  name: 逐点判断算法(蛮力方法)
+  range:
+    start:
+      snippet: '## 逐点判断算法(蛮力方法)'
+      line_hint: 847
+    end:
+      snippet: '- ⚫ 外部：偶数个交点'
+      line_hint: 858
+- id: ppt-sc-57-逐点判断算法
+  name: 逐点判断算法
+  range:
+    start:
+      snippet: '## 逐点判断算法'
+      line_hint: 860
+    end:
+      snippet: 判断一点是否位于多边形内部？
+      line_hint: 864
+- id: ppt-sc-58-逐点判断-区域填充蛮力算法
+  name: 逐点判断-区域填充蛮力算法
+  range:
+    start:
+      snippet: '## 逐点判断-区域填充蛮力算法'
+      line_hint: 866
+    end:
+      snippet: '            setpixel(framebuffer, x, y, background_color)'
+      line_hint: 875
+- id: ppt-sc-59-逐点判断算法中的奇异情况
+  name: 逐点判断算法中的奇异情况
+  range:
+    start:
+      snippet: '## 逐点判断算法中的奇异情况'
+      line_hint: 879
+    end:
+      snippet: ⚫ 相邻像素有共同属性
+      line_hint: 895
+- id: ppt-sc-60-结论-逐点判断算法不可取
+  name: ⚫结论：逐点判断算法不可取！
+  range:
+    start:
+      snippet: '## ⚫结论：逐点判断算法不可取！'
+      line_hint: 897
+    end:
+      snippet: '![](.memoria/images/16dddc8a3460f70c7bd6e9524cde65bb88c0d8570365f78c245abb7425337b36.jpg)'
+      line_hint: 899
+- id: ppt-sc-61-多边形扫描转换算法
+  name: 多边形扫描转换算法
+  range:
+    start:
+      snippet: '## 多边形扫描转换算法'
+      line_hint: 901
+    end:
+      snippet: 扫描转换示意图
+      line_hint: 905
+- id: ppt-sc-62-Brute-force-scan-line算法
+  name: Brute-force scan-line算法
+  range:
+    start:
+      snippet: '## Brute-force scan-line算法'
+      line_hint: 907
+    end:
+      snippet: '- ⚫ 优化Brute-force scan-line算法➔活化 (性)边表扫描线算法'
+      line_hint: 919
+- id: ppt-sc-63-相邻的几何元素往往有共同的性质
+  name: ⚫ 相邻的几何元素往往有共同的性质
+  range:
+    start:
+      snippet: '## ⚫ 相邻的几何元素往往有共同的性质'
+      line_hint: 925
+    end:
+      snippet: '- ⚫ 边的连贯性'
+      line_hint: 933
+- id: ppt-sc-64-区域连贯性
+  name: 区域连贯性
+  range:
+    start:
+      snippet: '## 区域连贯性'
+      line_hint: 937
+    end:
+      snippet: ⚫ 按顺序逐条处理扫描线
+      line_hint: 954
+- id: ppt-sc-65-扫描线连贯性
+  name: 扫描线连贯性
+  range:
+    start:
+      snippet: '## 扫描线连贯性'
+      line_hint: 956
+    end:
+      snippet: '- ⚫ 两类区间相间排列'
+      line_hint: 976
+- id: ppt-sc-66-推论
+  name: ⚫ 推论
+  range:
+    start:
+      snippet: '## ⚫ 推论'
+      line_hint: 978
+    end:
+      snippet: ⚫ 如果上述交点区间属于多边形内(外)，那么该区间内所有点均属于多边形内(外)。
+      line_hint: 980
+- id: ppt-sc-67-效率提高的根源
+  name: ⚫效率提高的根源
+  range:
+    start:
+      snippet: '## ⚫效率提高的根源'
+      line_hint: 982
+    end:
+      snippet: ⚫ 逐点判断→区间判断
+      line_hint: 984
+- id: ppt-sc-68-边连贯性
+  name: ⚫ 边连贯性
+  range:
+    start:
+      snippet: '## ⚫ 边连贯性'
+      line_hint: 990
+    end:
+      snippet: 边的连贯性
+      line_hint: 1001
+- id: ppt-sc-69-边的连贯性
+  name: 边的连贯性
+  range:
+    start:
+      snippet: '## 边的连贯性'
+      line_hint: 1003
+    end:
+      snippet: ⚫ 从当前扫描线交点求下一条扫描线交点(增量算法)
+      line_hint: 1015
+- id: ppt-sc-70-推论
+  name: ⚫ 推论
+  range:
+    start:
+      snippet: '## ⚫ 推论'
+      line_hint: 1017
+    end:
+      snippet: 边的连贯性是连接区域连贯性和扫描线连贯性的纽带。
+      line_hint: 1019
+- id: ppt-sc-71-区域连贯性
+  name: ⚫区域连贯性
+  range:
+    start:
+      snippet: '## ⚫区域连贯性'
+      line_hint: 1021
+    end:
+      snippet: ⚫ 扫描线连贯性“＋”边连贯性
+      line_hint: 1023
+- id: ppt-sc-72-多边形顶点分类-极值点
+  name: 多边形顶点分类—极值点
+  range:
+    start:
+      snippet: '## 多边形顶点分类—极值点'
+      line_hint: 1027
+    end:
+      snippet: '### 奇异点的处理—交点计数规则'
+      line_hint: 1051
+- id: ppt-sc-73-奇异点处的交点计数
+  name: ⚫ 奇异点处的交点计数
+  range:
+    start:
+      snippet: '## ⚫ 奇异点处的交点计数'
+      line_hint: 1053
+    end:
+      snippet: '- ⚫ 在非极值点处，按1个交点计'
+      line_hint: 1056
+- id: ppt-sc-74-奇异点的处理-非极值点-预处理
+  name: 奇异点的处理—(非极值点)预处理
+  range:
+    start:
+      snippet: '## 奇异点的处理—(非极值点)预处理'
+      line_hint: 1060
+    end:
+      snippet: ⚫ 将扫描线上方的多边形边在𝑦轴方向截断一个单位，使其与当前扫描线无交点
+      line_hint: 1062
+- id: ppt-sc-75-多边形扫描转换算法-基本步骤
+  name: 多边形扫描转换算法—基本步骤
+  range:
+    start:
+      snippet: '## 多边形扫描转换算法—基本步骤'
+      line_hint: 1066
+    end:
+      snippet: '- ⚫ 对位于多边形内的直线段进行着色'
+      line_hint: 1071
+- id: ppt-sc-76-多边形扫描转换算法-数据结构
+  name: 多边形扫描转换算法—数据结构
+  range:
+    start:
+      snippet: '## 多边形扫描转换算法—数据结构'
+      line_hint: 1075
+    end:
+      snippet: EdgeS \*next; //指向下一条边
+      line_hint: 1092
+- id: ppt-sc-77-边的分类-ET
+  name: 边的分类 (ET)
+  range:
+    start:
+      snippet: '## 边的分类 (ET)'
+      line_hint: 1098
+    end:
+      snippet: ⚫ 按𝑥值(𝑥值相等时按𝑑𝑥值) 递增排序
+      line_hint: 1108
+- id: ppt-sc-78-分类的边表实例
+  name: 分类的边表实例
+  range:
+    start:
+      snippet: '## 分类的边表实例'
+      line_hint: 1112
+    end:
+      snippet: '![](.memoria/images/697444dc2d7f783ca7129933766bd77dbc78e9cc9aa0afe0e5835cf45dc671da.jpg)'
+      line_hint: 1114
+- id: ppt-sc-79-活化边链表-AEL
+  name: 活化边链表(AEL)
+  range:
+    start:
+      snippet: '## 活化边链表(AEL)'
+      line_hint: 1116
+    end:
+      snippet: 与分类边表的区别
+      line_hint: 1146
+- id: ppt-sc-80-多边形扫描转换算法-细化
+  name: 多边形扫描转换算法—细化
+  range:
+    start:
+      snippet: '## 多边形扫描转换算法—细化'
+      line_hint: 1148
+    end:
+      snippet: '- ⚫ 更新AEL'
+      line_hint: 1158
+- id: ppt-sc-81-多边形扫描转换算法
+  name: 多边形扫描转换算法
+  range:
+    start:
+      snippet: '## 多边形扫描转换算法'
+      line_hint: 1162
+    end:
+      snippet: 3.4 将当前扫描线的纵坐标值_{y}累加，即 $y = y + 1$ o
+      line_hint: 1180
+- id: ppt-sc-82-Pseudo-code
+  name: Pseudo code
+  range:
+    start:
+      snippet: '## Pseudo code'
+      line_hint: 1184
+    end:
+      snippet: '- 9. endfor'
+      line_hint: 1196
+- id: ppt-sc-83-多边形扫描转换实例
+  name: 多边形扫描转换实例
+  range:
+    start:
+      snippet: '## 多边形扫描转换实例'
+      line_hint: 1198
+    end:
+      snippet: 边表
+      line_hint: 1204
+- id: ppt-sc-84-第一条扫描线的活性表
+  name: 第一条扫描线的活性表
+  range:
+    start:
+      snippet: '## 第一条扫描线的活性表'
+      line_hint: 1206
+    end:
+      snippet: '![](.memoria/images/8b8d3877b722652f4108fce4c738099d71a5238a0986772ba3bb7061a69e251c.jpg)'
+      line_hint: 1208
+- id: ppt-sc-85-第二条扫描线的活性表
+  name: 第二条扫描线的活性表
+  range:
+    start:
+      snippet: '## 第二条扫描线的活性表'
+      line_hint: 1210
+    end:
+      snippet: '![](.memoria/images/7694758cfcc3b29666aa4d733f87a7089331826463da63d55fb8da5d085bfe87.jpg)'
+      line_hint: 1212
+- id: ppt-sc-86-第三条扫描线的活性表
+  name: 第三条扫描线的活性表
+  range:
+    start:
+      snippet: '## 第三条扫描线的活性表'
+      line_hint: 1214
+    end:
+      snippet: '![](.memoria/images/f92f01e9883cbceb63f4cbfb656da59e037d5ce5e50017bd7edaf81190986dbb.jpg)'
+      line_hint: 1216
+- id: ppt-sc-87-第四条扫描线的活性表
+  name: 第四条扫描线的活性表
+  range:
+    start:
+      snippet: '## 第四条扫描线的活性表'
+      line_hint: 1218
+    end:
+      snippet: '![](.memoria/images/967ac57b1b798812fe79d490d6734a6cf70cecb3042b6d80a61432a56c6e9f11.jpg)'
+      line_hint: 1220
+- id: ppt-sc-88-第五条扫描线的活性表
+  name: 第五条扫描线的活性表
+  range:
+    start:
+      snippet: '## 第五条扫描线的活性表'
+      line_hint: 1222
+    end:
+      snippet: '![](.memoria/images/5ac18787f3e3ace80e91d2c85c2c1a5db07df9c1d1bee8d477f05ba3baaa0c76.jpg)'
+      line_hint: 1224
+- id: ppt-sc-89-第六条扫描线的活性表
+  name: 第六条扫描线的活性表
+  range:
+    start:
+      snippet: '## 第六条扫描线的活性表'
+      line_hint: 1226
+    end:
+      snippet: '![](.memoria/images/a2d73575faee8573c217e84ec5531311d1599f53b210055ae6131433cb59b607.jpg)'
+      line_hint: 1228
+- id: ppt-sc-90-第七条扫描线的活性表
+  name: 第七条扫描线的活性表
+  range:
+    start:
+      snippet: '## 第七条扫描线的活性表'
+      line_hint: 1230
+    end:
+      snippet: '![](.memoria/images/ab4f96208434337c6cf17a782dc9f8b635839ef20252721f3b178d3e3fd451a1.jpg)'
+      line_hint: 1232
+- id: ppt-sc-91-第八条扫描线的活性表
+  name: 第八条扫描线的活性表
+  range:
+    start:
+      snippet: '## 第八条扫描线的活性表'
+      line_hint: 1234
+    end:
+      snippet: '![](.memoria/images/8489b5788c46e1a1d7fe29c6e8cda43fec1ccc25d44be28b004943a002432bc7.jpg)'
+      line_hint: 1236
+- id: ppt-sc-92-第九条扫描线的活性表
+  name: 第九条扫描线的活性表
+  range:
+    start:
+      snippet: '## 第九条扫描线的活性表'
+      line_hint: 1238
+    end:
+      snippet: '![](.memoria/images/b744d41132f71b754502bf84e35b6834f32abb6ab32662d1f5f96ef9f1c0163a.jpg)'
+      line_hint: 1240
+- id: ppt-sc-93-第十条扫描线的活性表
+  name: 第十条扫描线的活性表
+  range:
+    start:
+      snippet: '## 第十条扫描线的活性表'
+      line_hint: 1242
+    end:
+      snippet: '![](.memoria/images/a6053dd763ccd05f1a3993af07b33c991da03be67aebfcffaf95a774388561b1.jpg)'
+      line_hint: 1244
+- id: ppt-sc-94-优点
+  name: ⚫ 优点
+  range:
+    start:
+      snippet: '## ⚫ 优点'
+      line_hint: 1248
+    end:
+      snippet: ⚫ 充分利用多边形的区域、扫描线和边的连贯性，避免了反复求交的大量运算
+      line_hint: 1250
+- id: ppt-sc-95-不足
+  name: ⚫ 不足
+  range:
+    start:
+      snippet: '## ⚫ 不足'
+      line_hint: 1252
+    end:
+      snippet: '- 对各种表的维持和排序开销太大，适合软件实现而不适合硬件实现'
+      line_hint: 1255
+- id: ppt-sc-96-三角形网格模型最常用
+  name: ⚫ 三角形网格模型最常用
+  range:
+    start:
+      snippet: '## ⚫ 三角形网格模型最常用'
+      line_hint: 1259
+    end:
+      snippet: ⚫ 频繁涉及三角形扫描转换
+      line_hint: 1261
+- id: ppt-sc-97-扫描算法
+  name: ⚫ 扫描算法
+  range:
+    start:
+      snippet: '## ⚫ 扫描算法'
+      line_hint: 1263
+    end:
+      snippet: (2)
+      line_hint: 1276
+- id: ppt-sc-98-内容
+  name: 内容
+  range:
+    start:
+      snippet: '## 内容'
+      line_hint: 1278
+    end:
+      snippet: '- ⚫多边形扫描转换与区域填充的比较'
+      line_hint: 1283
+- id: ppt-sc-99-基本思想不同
+  name: ⚫ 基本思想不同
+  range:
+    start:
+      snippet: '## ⚫ 基本思想不同'
+      line_hint: 1287
+    end:
+      snippet: '- ⚫ 区域填充只改变区域的颜色，不改变区域的表示方法。填充过程利用了区域的连贯性'
+      line_hint: 1290
+- id: ppt-sc-100-对边界的要求不同
+  name: ⚫对边界的要求不同
+  range:
+    start:
+      snippet: '## ⚫对边界的要求不同'
+      line_hint: 1294
+    end:
+      snippet: '- ⚫ 八连通区域必须是封闭的四连通边界'
+      line_hint: 1300
+- id: ppt-sc-101-多边形扫描转换与区域填充比较
+  name: 多边形扫描转换与区域填充比较
+  range:
+    start:
+      snippet: '## 多边形扫描转换与区域填充比较'
+      line_hint: 1302
+    end:
+      snippet: 区域填充允许边界
+      line_hint: 1310
+- id: ppt-sc-102-出发点不同
+  name: ⚫出发点不同
+  range:
+    start:
+      snippet: '## ⚫出发点不同'
+      line_hint: 1312
+    end:
+      snippet: '- ⚫ 多边形扫描转换：没有要求'
+      line_hint: 1315
+- id: ppt-sc-103-总结
+  name: 总结
+  range:
+    start:
+      snippet: '## 总结'
+      line_hint: 1317
+    end:
+      snippet: ⚫ 多边形的扫描转换与区域填充的比较
+      line_hint: 1334

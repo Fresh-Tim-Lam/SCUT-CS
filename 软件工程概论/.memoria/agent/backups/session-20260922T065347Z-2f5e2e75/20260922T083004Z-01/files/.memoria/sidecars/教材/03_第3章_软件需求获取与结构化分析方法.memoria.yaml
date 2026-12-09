@@ -1,0 +1,358 @@
+schema_version: 1
+file: 教材/03_第3章_软件需求获取与结构化分析方法.md
+knowledge_points:
+- id: requirement-elicitation-analysis-tasks
+  name: 3.1 需求获取与需求分析阶段的任务
+  range:
+    start:
+      snippet: '## 3.1 需求获取与需求分析阶段的任务'
+      line_hint: 11
+    end:
+      snippet: '## 3.1 需求获取与需求分析阶段的任务'
+      line_hint: 11
+- id: requirement-elicitation-tasks-principles
+  name: 3.1.1 需求获取的任务和原则
+  range:
+    start:
+      snippet: '### 3.1.1 需求获取的任务和原则'
+      line_hint: 13
+    end:
+      snippet: 2）以流程为主线的原则。在与用户交流的过程中，应该用流程将所有的内容串起来，如信息、组织结构、处理规则等，这样便于交流沟通。流程的描述既有宏观描述，也有微观描述。
+      line_hint: 42
+- id: requirement-elicitation-process
+  name: 3.1.2 需求获取的过程
+  range:
+    start:
+      snippet: '### 3.1.2 需求获取的过程'
+      line_hint: 44
+    end:
+      snippet: 必须对上面步骤取得的需求资料进行整理和总结，确定对软件系统的综合要求，即软件的需求。并提出这些需求的实现条件，以及需求应达到的标准。这些需求包括功能需求、性能需求、环境需求、可靠性需求、安全保密要求、用户界面需求、资源使用需求、软件成本消耗与开发进度需求等。
+      line_hint: 141
+- id: software-requirement-analysis-tasks
+  name: 3.1.3 软件需求分析阶段的任务
+  range:
+    start:
+      snippet: '### 3.1.3 软件需求分析阶段的任务'
+      line_hint: 143
+    end:
+      snippet: 为了确保已定义的需求 $R_{2}$ （需求规格说明）准确无误，并能被客户（或用户）理解和接受，需要对其进行严格的评审。该评审一定要有客户（或用户）参加，并且充分听取他们的意见。只有经过评审的需求才是设计和实现所依据的验证了的需求
+        $R_{3}$ 。关于[[requirement-review|需求评审]]将在 3.4 节讨论。
+      line_hint: 234
+- id: structured-analysis-method
+  name: 3.2 结构化分析方法
+  range:
+    start:
+      snippet: '## 3.2 结构化分析方法'
+      line_hint: 236
+    end:
+      snippet: 图3-3 结构化分析模型
+      line_hint: 262
+- id: functional-modeling
+  name: 3.2.1 功能建模
+  range:
+    start:
+      snippet: '### 3.2.1 功能建模'
+      line_hint: 264
+    end:
+      snippet: 图 3-13 处理取款的数据流图
+      line_hint: 543
+- id: data-modeling
+  name: 3.2.2 数据建模
+  range:
+    start:
+      snippet: '### 3.2.2 数据建模'
+      line_hint: 545
+    end:
+      snippet: 图 3-18 银行储蓄系统的 ER 图
+      line_hint: 667
+- id: behavioral-modeling
+  name: 3.2.3 行为建模
+  range:
+    start:
+      snippet: '### 3.2.3 行为建模'
+      line_hint: 669
+    end:
+      snippet: 图 3-23 取款过程的状态图
+      line_hint: 802
+- id: data-dictionary
+  name: 3.2.4 数据字典
+  range:
+    start:
+      snippet: '### 3.2.4 数据字典'
+      line_hint: 804
+    end:
+      snippet: 图 3-25 用 Warnier 图表示存折的数据结构
+      line_hint: 986
+- id: process-specification
+  name: 3.2.5 加工规格说明
+  range:
+    start:
+      snippet: '### 3.2.5 加工规格说明'
+      line_hint: 988
+    end:
+      snippet: 首先，应从文档叙述中分清哪些是判定条件，哪些是判定结果。例如上面的例子中，判定条件是“金额＞5000元的订货单，欠款≤60天”，判定结果应是“发给批准书和发货单”。然后，从文档叙述中的一些连接词（如除非、然而、但、并且、和、或……）中，找出判定条件的从属关系、并列关系、选择关系，等等。
+      line_hint: 1076
+- id: system-requirement-specification
+  name: 3.3 系统需求规格说明
+  range:
+    start:
+      snippet: '## 3.3 系统需求规格说明'
+      line_hint: 1078
+    end:
+      snippet: '**系统需求规格说明**为一个系统或子系统指定需求和指定保证每个需求得到满足所使用的方法，描述一个基于计算机系统的功能和性能，以及那些将左右系统开发的约束。此文档的编制是为了使用户和软件开发者双方对该软件的初始规定有一个共同的理解，使之成为整个开发工作的基础。'
+      line_hint: 1084
+- id: requirement-specification-template
+  name: 3.3.1 软件需求规格说明模板
+  range:
+    start:
+      snippet: '### 3.3.1 软件需求规格说明模板'
+      line_hint: 1086
+    end:
+      snippet: 附录
+      line_hint: 1251
+- id: srs-drd-quality-requirements
+  name: 3.3.2 SRS 和 DRD 的质量要求
+  range:
+    start:
+      snippet: '### 3.3.2 SRS 和 DRD 的质量要求'
+      line_hint: 1253
+    end:
+      snippet: 在对设计和编码文档进行审查时，需要追踪每个程序模块与需求的对应，以查实是否每项设计都能对应到一项需求，或每项需求都得到设计和实现；同样在需求变更时可以知道哪些设计受到了影响。此外，当用户需求变更时，也可以立刻知道，哪些软件需求必须随之变更，这又会影响到哪些程序模块或数据结构。
+      line_hint: 1309
+- id: requirement-review
+  name: 3.4 需求评审
+  range:
+    start:
+      snippet: '## 3.4 需求评审'
+      line_hint: 1311
+    end:
+      snippet: 软件需求规格说明在通过了需求确认后，它们就成为基线配置项（或里程碑）被“冻结”起来，并成为客户与开发方的一种“约定”（当作合同的一部分）。
+      line_hint: 1319
+- id: formal-requirement-review
+  name: 3.4.1 正式的需求评审
+  range:
+    start:
+      snippet: '### 3.4.1 正式的需求评审'
+      line_hint: 1321
+    end:
+      snippet: 为保证软件需求定义的质量，评审应指定专人负责，并按规程严格进行。评审结束应有评审负责人的结论意见及签字。一般情况下，第一次评审的结果会包括一些修改意见，待修改完成后再经评审通过，才可进入设计阶段。
+      line_hint: 1371
+- id: requirement-review-risks
+  name: 3.4.2 需求评审中的常见风险
+  range:
+    start:
+      snippet: '### 3.4.2 需求评审中的常见风险'
+      line_hint: 1373
+    end:
+      snippet: 4）评审时间过长。评审会议的时间不能太长，评审组织者需要适当地控制评审时间和评审秩序，一个合理的评审会议时间应当控制在两小时以内。
+      line_hint: 1381
+- id: requirement-management
+  name: 3.5 需求管理
+  range:
+    start:
+      snippet: '## 3.5 需求管理'
+      line_hint: 1383
+    end:
+      snippet: '- 跟踪基线中需求的状态。'
+      line_hint: 1393
+- id: requirement-tracing
+  name: 3.5.1 需求跟踪
+  range:
+    start:
+      snippet: '### 3.5.1 需求跟踪'
+      line_hint: 1395
+    end:
+      snippet: '| Rmn | ✓ |  |  |  |  | ✓ |'
+      line_hint: 1419
+- id: requirement-change-management
+  name: 3.5.2 需求变更管理
+  range:
+    start:
+      snippet: '### 3.5.2 需求变更管理'
+      line_hint: 1421
+    end:
+      snippet: 针对上面的需求建立需求分析模型，包括数据流图、ER 图。针对为学生提供的功能，画出系统的状态图。
+      line_hint: 1458
+links:
+- anchor_text: software-life-cycle
+  occurrence: 0
+  targets:
+  - software-life-cycle
+  edge_type: reference
+  instances:
+  - line: 24
+    wrapped: true
+  source_id: requirement-elicitation-tasks-principles
+- anchor_text: \h
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 72
+    wrapped: true
+  - line: 94
+    wrapped: true
+  - line: 105
+    wrapped: true
+  - line: 287
+    wrapped: true
+  - line: 289
+    wrapped: true
+  - line: 628
+    wrapped: true
+  - line: 671
+    wrapped: true
+  - line: 870
+    wrapped: true
+  - line: 992
+    wrapped: true
+  - line: 994
+    wrapped: true
+  - line: 1080
+    wrapped: true
+  - line: 1177
+    wrapped: true
+  - line: 1269
+    wrapped: true
+  - line: 1275
+    wrapped: true
+  - line: 1298
+    wrapped: true
+  source_id: requirement-elicitation-process
+- anchor_text: \h:red
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 78
+    wrapped: true
+  - line: 103
+    wrapped: true
+  source_id: requirement-elicitation-process
+- anchor_text: system-requirement-specification
+  occurrence: 0
+  targets:
+  - system-requirement-specification
+  edge_type: reference
+  instances:
+  - line: 113
+    wrapped: true
+  - line: 1103
+    wrapped: true
+  source_id: requirement-elicitation-process
+- anchor_text: functional-modeling
+  occurrence: 0
+  targets:
+  - functional-modeling
+  edge_type: reference
+  instances:
+  - line: 207
+    wrapped: true
+  - line: 242
+    wrapped: true
+  - line: 756
+    wrapped: true
+  source_id: software-requirement-analysis-tasks
+- anchor_text: data-modeling
+  occurrence: 0
+  targets:
+  - data-modeling
+  edge_type: reference
+  instances:
+  - line: 207
+    wrapped: true
+  - line: 242
+    wrapped: true
+  source_id: software-requirement-analysis-tasks
+- anchor_text: behavioral-modeling
+  occurrence: 0
+  targets:
+  - behavioral-modeling
+  edge_type: reference
+  instances:
+  - line: 207
+    wrapped: true
+  - line: 244
+    wrapped: true
+  source_id: software-requirement-analysis-tasks
+- anchor_text: data-dictionary
+  occurrence: 0
+  targets:
+  - data-dictionary
+  edge_type: reference
+  instances:
+  - line: 207
+    wrapped: true
+  - line: 242
+    wrapped: true
+  source_id: software-requirement-analysis-tasks
+- anchor_text: requirement-review
+  occurrence: 0
+  targets:
+  - requirement-review
+  edge_type: reference
+  instances:
+  - line: 234
+    wrapped: true
+  source_id: software-requirement-analysis-tasks
+- anchor_text: process-specification
+  occurrence: 0
+  targets:
+  - process-specification
+  edge_type: reference
+  instances:
+  - line: 258
+    wrapped: true
+  - line: 441
+    wrapped: true
+  source_id: structured-analysis-method
+- anchor_text: structured-analysis-method
+  occurrence: 0
+  targets:
+  - structured-analysis-method
+  edge_type: reference
+  instances:
+  - line: 547
+    wrapped: true
+  source_id: data-modeling
+- anchor_text: object-oriented-method
+  occurrence: 0
+  targets:
+  - object-oriented-method
+  edge_type: reference
+  instances:
+  - line: 551
+    wrapped: true
+  source_id: data-modeling
+- anchor_text: programming-language
+  occurrence: 0
+  targets:
+  - programming-language
+  edge_type: reference
+  instances:
+  - line: 1003
+    wrapped: true
+  source_id: process-specification
+- anchor_text: \u
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 1082
+    wrapped: true
+  - line: 1088
+    wrapped: true
+  - line: 1259
+    wrapped: true
+  source_id: system-requirement-specification
+- anchor_text: requirement-management
+  occurrence: 0
+  targets:
+  - requirement-management
+  edge_type: reference
+  instances:
+  - line: 1397
+    wrapped: true
+  - line: 1427
+    wrapped: true
+  source_id: requirement-tracing

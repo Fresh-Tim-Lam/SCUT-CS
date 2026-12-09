@@ -1,0 +1,48 @@
+schema_version: 1
+file: 教材/14_附录与参考文献.md
+knowledge_points:
+- id: 附录D-采样与走样
+  name: 附录 D 采样与走样
+  range:
+    start:
+      snippet: '## 附录 D 采样与走样'
+      line_hint: 1
+    end:
+      snippet: 从一个连续的二维图像 $f(x, y)$ 开始讨论。图像的 $f$ 值要么表示单色图像的灰度级, 要么表示彩色图像的某个颜色分量值。在计算机中, 我们只能处理数字图像, 它是一个 $n$ 行 $m$ 列共 $nm$ 个像素组成的阵列, 每个像素占用 $k$ 位。将连续图像转换为离散图像需要经过两个处理步骤。第一步, 必须在 $nm$ 个网格点上对连续图像进行采样 (sample), 从而获得一组采样值 $\{f_{ij}\}$ , 其中的每一个采样值 $f$ 都是在连续图像上一个区域内测得的。然后通过量化 (quantization) 过程把每一个采样值转换成一个 $k$ 位的像素值。
+      line_hint: 5
+- id: D-1采样理论
+  name: D.1 采样理论
+  range:
+    start:
+      snippet: '## D.1 采样理论'
+      line_hint: 7
+    end:
+      snippet: 图 D.8 扫描图像。(a) 点采样法；(b) 区域平均法
+      line_hint: 174
+- id: D-2重构
+  name: D.2 重构
+  range:
+    start:
+      snippet: '## D.2 重构'
+      line_hint: 176
+    end:
+      snippet: 图 D.13 显示光点。(a) 理想的光点；(b) 矩形近似表示；(c) 逐段线性近似表示；(d) 高斯近似表示
+      line_hint: 268
+- id: D-3量化
+  name: D.3 量化
+  range:
+    start:
+      snippet: '## D.3 量化'
+      line_hint: 270
+    end:
+      snippet: 但是能够检测到两极变化产生的效果。对于视觉系统给定的阈值，为了检测亮度上的变化，通常需要为每个采样点分配至少7个或8个比特位(或128级或256级)。我们还需要考虑人眼对光强的响应呈对数分布这个特性。为此，通常要求量化级按指数分布，从而使得从一级变化到下一级时，会得到几乎相等的视觉误差。
+      line_hint: 308
+- id: 第八版的新特性
+  name: 第八版的新特性
+  range:
+    start:
+      snippet: '## 第八版的新特性'
+      line_hint: 544
+    end:
+      snippet: 定价：149.00 元
+      line_hint: 576

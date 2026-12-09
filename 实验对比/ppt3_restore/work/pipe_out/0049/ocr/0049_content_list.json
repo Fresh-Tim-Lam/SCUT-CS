@@ -1,0 +1,73 @@
+[
+    {
+        "type": "text",
+        "text": "连续LTI系统的冲激响应",
+        "text_level": 2,
+        "bbox": [
+            313,
+            39,
+            681,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "连续LTI系统的冲激响应h(t)满足微分方程",
+        "bbox": [
+            149,
+            203,
+            681,
+            271
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/48e33729bde1716af498e60f5caf9ec53e54b8b3ad05d9f3c6fc1d94cf3b30e9.jpg",
+        "text": "$$\n{ \\begin{array} { r l } & { \\qquad h ^ { ( n ) } ( t ) + a _ { n - 1 } h ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } h ^ { \\prime } ( t ) + a _ { 0 } h ( t ) } \\\\ & { = b _ { m } \\delta ^ { ( m ) } ( t ) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } \\delta ^ { * } ( t ) + b _ { 0 } \\delta ( t ) } \\end{array} }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            174,
+            276,
+            814,
+            440
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(1) 当 $\\scriptstyle n > m$ 时(假设特征根为不等实根)",
+        "bbox": [
+            149,
+            468,
+            645,
+            542
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5ab2f325554e5538d45946a8cec400efd72abc2eb2713dbbce9aa404c9df0ffc.jpg",
+        "text": "$$\nh ( t ) = ( \\sum _ { i = 1 } ^ { n } K _ { i } \\mathbf { e } ^ { s _ { i } t } ) \\mathsf { u } ( t )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            324,
+            553,
+            570,
+            700
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(2) 当 $\\pmb { n } \\leq \\pmb { m }$ 时,h(t)应含有冲激及其高阶导数",
+        "bbox": [
+            152,
+            711,
+            714,
+            790
+        ],
+        "page_idx": 0
+    }
+]

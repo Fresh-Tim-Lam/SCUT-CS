@@ -1,0 +1,193 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "系统的时域分析"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                379,
+                45,
+                620,
+                124
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "理工AI助教信号与系统"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                207,
+                220,
+                418,
+                271
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "系统时域分析的主要内容是什么？"
+                    }
+                ]
+            },
+            "bbox": [
+                523,
+                338,
+                753,
+                378
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/c1898bc6c122533d4e94774047bbde079b718dd2eba50e8276495ca6146e6771.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                761,
+                305,
+                795,
+                372
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "12/25 10:39"
+                    }
+                ]
+            },
+            "bbox": [
+                706,
+                423,
+                781,
+                457
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/7d92a7dcd860de67ab87043fd5483c58abca9b23ade7fed9e186613bf646ef83.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                213,
+                468,
+                249,
+                542
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "一、系统描述"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                249,
+                508,
+                346,
+                548
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "对于连续时间线性时不变系统，可通过常系数线性微分方程描述；离散时间线性时不变系统则通过差分方程描述。"
+                    }
+                ]
+            },
+            "bbox": [
+                246,
+                559,
+                747,
+                649
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "还可通过系统的冲激响应（连续系统）或单位脉冲响应（离散系统）来描述系统的时域特性。"
+                    }
+                ]
+            },
+            "bbox": [
+                246,
+                661,
+                747,
+                751
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "二、揭示相互作用机理"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                249,
+                768,
+                409,
+                813
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "揭示信号与系统在时域相互作用的机理，如连续系统输出的零状态响应等于输入信号和系统冲激响应的卷积；离散系统输出的零状态响应等于输入信号和系统单位脉冲响应的卷积和。"
+                    }
+                ]
+            },
+            "bbox": [
+                249,
+                824,
+                750,
+                966
+            ]
+        }
+    ]
+]

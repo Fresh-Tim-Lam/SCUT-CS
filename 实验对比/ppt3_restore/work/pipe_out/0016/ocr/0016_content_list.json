@@ -1,0 +1,52 @@
+[
+    {
+        "type": "text",
+        "text": "【例】利用M点的滑动平均系统滤除信号噪声。",
+        "bbox": [
+            196,
+            39,
+            792,
+            112
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "chart",
+        "img_path": "images/69e1d7f31bc7b6958d61d1f51a7efb13e85a7d078feb44c7dfb36eac3011bbc2.jpg",
+        "content": "",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "bbox": [
+            177,
+            192,
+            814,
+            559
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "chart",
+        "img_path": "images/6f73475835c29d8352398e335a463886ef9637cfc3adc16a4b930d2a6d7469b5.jpg",
+        "content": "",
+        "chart_caption": [],
+        "chart_footnote": [],
+        "bbox": [
+            177,
+            598,
+            814,
+            994
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "④②②⑥②",
+        "bbox": [
+            63,
+            943,
+            216,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

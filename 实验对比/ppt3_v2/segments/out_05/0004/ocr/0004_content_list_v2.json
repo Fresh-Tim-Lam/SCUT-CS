@@ -1,0 +1,84 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "连续LTI系统的冲激响应"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                313,
+                39,
+                681,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】描述某连续LTI系统的微分方程为 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y ^ { \\prime } ( \\iota ) + 3 y ( \\iota ) = 2 x ( \\iota )"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\iota > 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": "试求该系统的冲激响应h(t)。"
+                    }
+                ]
+            },
+            "bbox": [
+                102,
+                186,
+                889,
+                361
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "分析：当系统输入信号x(t)为δ(t)，输出信号y(t)则为h(t)描述系统的微分方程为h'(t) + 3h(t) = 2δ(t)当 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "t > 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": "时， "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\delta ( t ) = 0"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，描述系统的微分方程为h'(t) + 3 h(t) = 0."
+                    }
+                ]
+            },
+            "bbox": [
+                96,
+                395,
+                797,
+                881
+            ]
+        }
+    ]
+]

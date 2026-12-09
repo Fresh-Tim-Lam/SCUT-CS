@@ -1,0 +1,143 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 离散LTI系统的时域描述"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                296,
+                39,
+                698,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "离散LTI系统具有线性特性和非时变特性，因此有："
+                    }
+                ]
+            },
+            "bbox": [
+                141,
+                214,
+                786,
+                288
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "差分特性"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                367,
+                318,
+                435
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array} { r } { \\frac { \\# \\mathbb { R } } { \\# } ~ x [ k ] \\longrightarrow y [ k ] ~ \\# \\mathbb { I } \\mathbb { I } \\mathbb { I } \\mathbb { I } \\longrightarrow \\nabla x [ k ] \\longrightarrow \\nabla y [ k ] } \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/58d2f109b439ffae6fe9fbcdad23631ced57850b8d22974bb4982645f87d0476.jpg"
+                }
+            },
+            "bbox": [
+                149,
+                485,
+                811,
+                587
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "求和特性"
+                    }
+                ]
+            },
+            "bbox": [
+                146,
+                666,
+                318,
+                734
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x [ k ] { \\longrightarrow } y [ k ]"
+                    }
+                ]
+            },
+            "bbox": [
+                152,
+                779,
+                404,
+                870
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "则有"
+                    }
+                ]
+            },
+            "bbox": [
+                443,
+                790,
+                506,
+                864
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\sum _ { n = - \\infty } ^ { k } x [ n ] \\longrightarrow \\sum _ { n = - \\infty } ^ { k } y [ n ]",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/4ae1888a4af6a2abe5f59e6860e0c798f710f7b13d0e4a147d09ce5b07f37bd4.jpg"
+                }
+            },
+            "bbox": [
+                548,
+                734,
+                814,
+                909
+            ]
+        }
+    ]
+]

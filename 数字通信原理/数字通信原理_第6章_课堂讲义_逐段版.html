@@ -1,0 +1,1833 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>数字通信原理 第6章 · 课堂实录讲稿（逐段追加）</title>
+<style>
+:root{--ink:#1c2430;--soft:#465262;--paper:#fbf9f5;--card:#fff;--teal:#0d6e63;--rust:#a4471c;--gold:#8a6d1f;--line:#e2ddd2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:16px/1.78 -apple-system,"Noto Serif SC","Songti SC","Noto Sans SC","PingFang SC","Microsoft YaHei",serif}
+nav{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);padding:10px 0}
+nav .in{max-width:920px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:0 18px}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--soft);font-size:12.5px;padding:5px 10px;border-radius:6px;
+  border:1px solid transparent;font-family:-apple-system,"Noto Sans SC",sans-serif}
+nav a:hover{background:#fff;border-color:var(--line);color:var(--ink)}
+main{max-width:920px;margin:0 auto;padding:26px 20px 90px}
+.sec{margin:44px 0 0}
+.eyebrow{font-size:12px;letter-spacing:2px;color:var(--gold);font-family:-apple-system,"Noto Sans SC",sans-serif}
+h1{font-size:26px;line-height:1.35;margin:6px 0 10px;font-weight:700}
+h2{font-size:21px;margin:0 0 4px;font-weight:700;letter-spacing:.3px}
+h2 .no{color:var(--teal);margin-right:10px;font-family:-apple-system,"Noto Sans SC",sans-serif}
+h3{font-size:16px;margin:26px 0 8px;color:var(--teal);font-weight:700}
+p{margin:10px 0}
+.small{font-size:13.5px;color:var(--soft)}
+.chain{border-left:3px solid #d8d2c6;padding:2px 0 2px 12px;color:var(--soft);font-size:14px;margin:14px 0}
+.prob{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:14px 0}
+.prob b{color:var(--rust)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13.5px;font-family:-apple-system,"Noto Sans SC",sans-serif}
+th,td{border:1px solid var(--line);padding:6px 9px;vertical-align:top}
+th{background:#f4f0e7;font-weight:600;text-align:left;color:#3b4553}
+td:first-child{white-space:nowrap}
+.step{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0;background:var(--card)}
+.step .hd{background:#f4f0e7;padding:7px 12px;font-size:12.5px;letter-spacing:.6px;color:#6d5a1c;
+  font-family:-apple-system,"Noto Sans SC",sans-serif;font-weight:600}
+.step .row{display:grid;grid-template-columns:96px 1fr;border-top:1px solid var(--line)}
+.step .row:first-of-type{border-top:none}
+.step .k{padding:9px 10px;font-size:12px;font-weight:600;color:var(--teal);background:#fbfaf6;
+  font-family:-apple-system,"Noto Sans SC",sans-serif;letter-spacing:.5px}
+.step .v{padding:9px 14px;font-size:15px}
+.res{border-left:0;background:#f6fbf9}
+.step .v .katex-display{overflow-x:auto;overflow-y:hidden;margin:6px 0}
+.ms{border:1px solid #cfe3dd;border-left:4px solid var(--teal);background:#fff;border-radius:8px;
+  padding:12px 16px;margin:26px 0 6px;font-size:14px}
+.ms .t{font-size:12px;letter-spacing:2px;color:var(--teal);font-family:-apple-system,"Noto Sans SC",sans-serif;margin-bottom:6px}
+.ms ul{margin:6px 0 0 18px;padding:0}
+.formula{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 16px;margin:12px 0}
+canvas{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:10px}
+.fig{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;margin:14px 0}
+.fig .cap{font-size:12.5px;color:var(--soft);margin-top:6px;font-family:-apple-system,"Noto Sans SC",sans-serif}
+.ctl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0;font-family:-apple-system,"Noto Sans SC",sans-serif;font-size:13px;color:var(--soft)}
+.ctl input[type=range]{flex:1;min-width:220px;accent-color:var(--teal)}
+.ctl .val{color:var(--ink);font-variant-numeric:tabular-nums;min-width:44px;text-align:right}
+.toolrow{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0;font-family:-apple-system,"Noto Sans SC",sans-serif}
+.toolrow input{width:260px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;font:14px monospace}
+.toolrow select,.toolrow button{padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;font:13px -apple-system,"Noto Sans SC",sans-serif;cursor:pointer}
+.toolrow button{background:var(--teal);color:#fff;border-color:var(--teal)}
+code{font-family:ui-monospace,monospace;background:#f4f1e8;padding:1px 5px;border-radius:4px;font-size:13px}
+.q{border:1px solid #e8dcc6;background:#fffdf7;border-radius:10px;padding:10px 16px;margin:10px 0 18px;
+  font-family:-apple-system,"Noto Sans SC",sans-serif;font-size:14px}
+.q .qt{font-size:11.5px;letter-spacing:1.2px;color:var(--rust);margin-bottom:4px}
+.q .qt span{color:#8b8577;letter-spacing:0}
+.q p{margin:4px 0}
+.q details{margin-top:6px}
+.q summary{cursor:pointer;color:var(--teal);font-size:13px;outline:none;list-style:none}
+.q summary::before{content:"▸ "}
+.q details[open] summary::before{content:"▾ "}
+.q .ans{border-left:2px solid #cfe3dd;padding:2px 0 2px 10px;margin-top:6px;color:#2b3440;font-size:13.5px}
+  .q .src{display:block;margin-top:6px;font-size:12px;color:#7a8698;line-height:1.6}
+  .q .src a{color:#2b6cb0;text-decoration:none;border-bottom:1px dotted #2b6cb0}
+  .note{border:1px solid #d7dee8;border-left:4px solid #2b6cb0;background:#f7fafd;padding:12px 16px;margin:14px 0;border-radius:6px;font-size:14px;line-height:1.85}
+  .note b.t{display:block;margin-bottom:6px;color:#1f4e79;font-size:15px}
+  .katex-mathml{display:none!important}
+
+.top{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.95);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);padding:9px 0;margin:0 0 18px}
+.top .in{max-width:920px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:0 20px;
+  font-family:-apple-system,"Noto Sans SC",sans-serif}
+.top a{flex:0 0 auto;text-decoration:none;color:var(--soft);font-size:12.5px;padding:5px 10px;
+  border-radius:6px;border:1px solid transparent}
+.top a:hover{background:#fff;border-color:var(--line);color:var(--ink)}
+.top a.cur{background:#fff;border-color:var(--teal);color:var(--teal)}
+.v{line-height:1.95}
+</style>
+</head>
+<body>
+<nav class="top"><div class="in">
+  <a href="#s1" class="cur">6.1 引言</a>
+  <a href="#s2">6.2.1 调制原理</a>
+  <a href="#s3">6.2.2 功率谱</a>
+  <a href="#s4">6.2.3 相干解调</a>
+  <a href="#s5">6.3.1 2ASK</a>
+  <a href="#s6">6.3.2 2PSK</a>
+  <a href="#s7">6.3.3 2DPSK</a>
+      <a href="#s8">6.3.4 2FSK</a>
+      <a href="#s9">6.3.5 性能比较</a>
+      <a href="#s10">6.4.1 信号空间</a>
+</div></nav>
+<main>
+<header class="hero">
+  <div class="eyebrow">CHAPTER 6 · CARRIER MODULATION · 课堂实录</div>
+  <h1>数字载波调制：把“0/1”搬到载波上，再原样搬回来</h1>
+  <p class="sub">本节课按“讲一段 → 落一段”的方式写入这个文件：每一片都是当场讲过的内容，不再事后重写。第 5 章讲的是<b>基带</b>（谱在 0 附近、信道是低通）；第 6 章只做一件事——把整个基带系统搬到 \(\pm f_c\) 去。所以第 5 章的判据、噪声方差、误码率公式可以整体复用，本章真正新增的只有<b>“搬移”</b>和<b>“同步”</b>两件事。</p>
+</header>
+
+<section class="sec" id="s1">
+  <div class="eyebrow">6.1 · 引言</div>
+  <h2><span class="no">6.1</span>为什么非得把基带搬上去</h2>
+
+  <div class="prob">
+    <p><b>问题</b>：第 5 章已经把“基带怎么传 0/1”讲完了，谱从 0 开始、带宽 \(B\)、判决门限、误码率都齐了。为什么还要多付一块带宽去做调制？真的只是“为了无线”这一句吗？</p>
+  </div>
+
+  <div class="step">
+    <div class="hd">S1 · 两个硬约束 + 一个乘法 + 三件事</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 信道可用频段不在 0 附近（无线电在射频频段、光纤在光波段、同轴电缆在高频段）；② 天线/微波器件的有效尺寸与波长同量级（工程参考 \(\lambda/4\)）；③ 本章分析取 \(\omega_c=2\pi N/T\)（\(N\) 为整数，保证一码元整数个载波周期）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>① 辐射尺寸约束</b>：\(\lambda=c/f\)，\(c\approx3\times10^8\ \mathrm{m/s}\)。基带 1 kHz ⇒ \(\lambda=300\ \mathrm{km}\)、\(\lambda/4=75\ \mathrm{km}\)，天线不可实现；搬到 \(f_c=1\ \mathrm{GHz}\) ⇒ \(\lambda=0.3\ \mathrm{m}\)、\(\lambda/4=7.5\ \mathrm{cm}\)。频段越高，波长越短，器件越小。<br><b>② 频谱分配约束</b>：无线频段受管制，每条业务只占一个窗口；基带谱在 0 附近，与窗口不重合，必须在窗口内“就让”。同一窗口内把不同业务的载频错开，即<b>频分复用</b>——它成立的前提正是“每路谱被搬到专属位置”。<br><b>③ 搬移的数学</b>：只有一步，
+    \[ x(t)\cos\omega_ct\ \Longleftrightarrow\ \tfrac12\big[X(f-f_c)+X(f+f_c)\big] \]
+    乘法器即调制器：时域“幅度按 \(\cos\) 走”，频域“原来的谱整体搬到 \(\pm f_c\)”。<br><b>④ 搬的过程拆三件事</b>：<i>映射</i>——载波 \(A\cos(\omega_ct+\phi)\) 只有幅度 \(A\)、频偏、相位 \(\phi\) 三个可调参数，调哪一个就叫哪一种键控（ASK/FSK/PSK），信息藏在哪个参数就从哪里读；<i>搬移</i>——乘载波送进信道窗口；<i>同步</i>——接收端必须知道载波频率与相位，才能把谱搬回来（6.2.3 的乘法器依赖它，第 9 章讲）。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">调制不是“为了无线”一句话，而是被两个硬约束逼出来的：<b>波长要小到能造天线，谱要挪到能合法占用的窗口</b>。代价是带宽翻倍（6.2.2 会给出精确的“两倍”）。<br><b>意义·去向</b>：本章后续全部内容都能挂到这三件事上——6.2 讲“怎么搬、搬完什么样、怎么搬回来”，6.3 起逐个讲三种键控的映射、带宽与误码率。</div></div>
+  </div>
+
+  <div class="fig">
+    <svg viewBox="0 0 900 250" width="100%" role="img" aria-label="天线尺寸对比与谱搬移">
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+        <text x="20" y="28" font-weight="600" fill="#0d6e63">① 波长的约束</text>
+        <rect x="60" y="120" width="330" height="10" fill="#e0e7ef"/>
+        <rect x="60" y="120" width="330" height="10" fill="#a4471c" opacity=".35"/>
+        <text x="60" y="112" fill="#a4471c">1 kHz：λ/4 ≈ 75 km（不可实现）</text>
+        <rect x="60" y="175" width="6" height="30" fill="#0d6e63"/>
+        <text x="76" y="196" fill="#0d6e63">1 GHz：λ/4 ≈ 7.5 cm</text>
+        <line x1="440" y1="40" x2="440" y2="220" stroke="#e0e7ef"/>
+        <text x="470" y="28" font-weight="600" fill="#0d6e63">② 谱的搬移</text>
+        <line x1="480" y1="170" x2="870" y2="170" stroke="#c8cfd8"/>
+        <path d="M 640,170 L 660,80 L 700,80 L 720,170" fill="#e7f2ef" stroke="#0d6e63" stroke-width="1.5"/>
+        <text x="690" y="196" text-anchor="middle" fill="#0d6e63">0（基带）</text>
+        <path d="M 500,170 L 515,110 L 535,110 L 550,170" fill="#fdf6ec" stroke="#a4471c" stroke-width="1.3"/>
+        <path d="M 810,170 L 825,110 L 845,110 L 860,170" fill="#fdf6ec" stroke="#a4471c" stroke-width="1.3"/>
+        <text x="525" y="100" text-anchor="middle" fill="#a4471c">−f_c</text>
+        <text x="835" y="100" text-anchor="middle" fill="#a4471c">+f_c</text>
+        <path d="M 600,140 Q 690,120 780,140" stroke="#8aa0b8" stroke-width="1.1" fill="none" stroke-dasharray="4 4"/>
+        <text x="690" y="228" text-anchor="middle" fill="#7a8698">乘 cos ω_c t：两侧各一份镜像，形状不变</text>
+      </g>
+    </svg>
+    <div class="cap">图 6-6　6.1 的两件事一图说完：左边是“为什么必须提高频率”，右边是“提高频率在谱上到底做了什么”。</div>
+  </div>
+
+  <div class="note">
+    <b class="t">本节的验收口径</b>
+    能不看稿回答三问：① 不调制时 1 kHz 信号的天线要多大（算式给出来）；② \(\cos\) 乘法在频域做了什么，为什么是“两份镜像”；③ 载波有哪三个可调参数，各对应哪种键控。
+  </div>
+</section>
+<section class="sec" id="s2">
+  <div class="eyebrow">6.2.1 · 调制原理</div>
+  <h2><span class="no">6.2.1</span>一个余弦，其实藏了两个独立的格子</h2>
+
+  <div class="prob">
+    <p><b>问题</b>：\(s(t)=A\cos(\omega_ct+\phi)\) 只有一个幅度、一个相位。为什么工程上要把它拆成 \(I\)、\(Q\) 两路？拆了之后两路凭什么互不干扰、各自的能量怎么算、和误码率又怎么挂钩？</p>
+  </div>
+
+  <div class="step">
+    <div class="hd">S2 · 和角公式：把“幅度+相位”变成两个线性系数</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 载波频率 \(\omega_c\) 已知且在一码元内恒定；② \(A\)、\(\phi\) 在一码元 \(0\le t\le T\) 内为常数（这正是“一个符号一个参数”的前提）；③ 载波相位基准取 \(\cos\omega_ct\)，\(\phi\) 是相对它的偏移。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 和角公式：
+    \[ \cos(\omega_ct+\phi)=\cos\phi\cos\omega_ct-\sin\phi\sin\omega_ct \]
+    ② 两边乘 \(A\) 并<b>定义</b>两个新量（这是定义，不是推导结果）：
+    \[ I\triangleq A\cos\phi,\qquad Q\triangleq A\sin\phi \]
+    ③ 于是同一个余弦换写成两项之和：
+    \[ s(t)=I\cos\omega_ct-Q\sin\omega_ct \]
+    ④ 反向映射（给出 \((I,Q)\) 如何回到 \((A,\phi)\)，后面的星座图要用）：
+    \[ A=\sqrt{I^2+Q^2},\qquad \phi=\arctan\frac{Q}{I}\ (\text{按 }I,Q\text{ 的符号定象限}) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">任何载波信号 \(A\cos(\omega_ct+\phi)\) 都等价于“两路分别乘 \(\cos\omega_ct\) 与 \(-\sin\omega_ct\) 后相加”，系数就是 \(I,Q\)。<br><b>意义·去向</b>：①“幅度/相位的非线性组合”被换成“两个线性系数的叠加”，调制器从此可以做成两个乘法器（图 6-3 左）；② \(I,Q\) 各自独立编码 ⇒ 同一段载波可同时传两路信息，这是 QAM 速率翻倍的物理基础。<br><b>这一步没说的事</b>：“互不干扰”还没证明——两项叠在一起会不会串？必须靠 S3 的正交性，且正交性要求一个具体条件。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S3 · 正交性：两路叠加凭什么不串，条件是什么</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">一码元长度为 \(T\)；积分区间取 \([0,T]\)（即在此区间内比较两路的相关程度）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 直接算两路的“内积”：
+    \[ \int_0^T\cos\omega_ct\sin\omega_ct\,\mathrm dt=\int_0^T\frac{\sin2\omega_ct}{2}\,\mathrm dt=\frac{-\cos2\omega_ct}{4\omega_c}\Big|_0^T=\frac{1-\cos2\omega_cT}{4\omega_c} \]
+    ② 令它为零：
+    \[ 1-\cos2\omega_cT=0\ \Longleftrightarrow\ 2\omega_cT=2\pi N\ (N=1,2,\dots)\ \Longleftrightarrow\ \omega_c=\frac{2\pi N}{T} \]
+    ③ 同法可得自相关项 \(\int_0^T\cos^2=\int_0^T\sin^2=\frac T2\)（<b>注意这一步已用同一条件</b>：\(\cos^2=\frac{1+\cos2\omega_ct}{2}\) 的交变项积分为 \(\frac{\sin2\omega_cT}{4\omega_c}=\frac{\sin2\pi N}{4\omega_c}=0\)）。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">正交（\(\cos\) 与 \(\sin\) 在一个码元内不相关）<b>当且仅当</b> \(\omega_c=2\pi N/T\)，即一码元内恰好含整数个载波周期。<br><b>意义·去向</b>：这是本章<b>反复复用的前提</b>，后面算能量（S4）、算谱（6.2.2 的 \(\omega_c(t+T)=\omega_ct\)）、算解调（6.2.3 低通滤 \(2\omega_c\)）全都要引用它。反例：若 \(\omega_cT=3\pi/2\)，则 \(\int\cos\sin=\frac{1-0}{4\omega_c}\neq0\)，两路互相漏，星座会“斜着”被拉扯。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S4 · 一个符号的能量：把 \(s^2\) 逐项积出来</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① \(I=I_n,\ Q=Q_n\) 在该码元内为常数（S2 的条件②）；② \(\omega_cT=\pi N\)（<b>由 S3 的正交性条件给出</b>，所以 \(2\omega_cT=2\pi N\)、\(\sin2\omega_cT=0\)、\(\cos2\omega_cT=1\)）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 平方后展开成三项：
+    \[ s^2=I_n^2\cos^2\omega_ct+Q_n^2\sin^2\omega_ct-2I_nQ_n\cos\omega_ct\sin\omega_ct \]
+    ② 逐项积分，记 \(A_1,A_2,A_3\)：
+    \[ E_n=I_n^2A_1+Q_n^2A_2-2I_nQ_nA_3 \]
+    ③ \(A_1\)：用 \(\cos^2\theta=\frac{1+\cos2\theta}{2}\)，
+    \[ A_1=\frac T2+\frac{\sin2\omega_ct}{4\omega_c}\Big|_0^T=\frac T2+\frac{\sin2\pi N}{4\omega_c}=\frac T2 \]
+    ④ \(A_2\)：用 \(\sin^2\theta=\frac{1-\cos2\theta}{2}\)，
+    \[ A_2=\frac T2-\frac{\sin2\omega_ct}{4\omega_c}\Big|_0^T=\frac T2-\frac{\sin2\pi N}{4\omega_c}=\frac T2 \]
+    ⑤ \(A_3\)：用 \(\cos\theta\sin\theta=\frac{\sin2\theta}{2}\)，
+    \[ A_3=\frac{-\cos2\omega_ct}{4\omega_c}\Big|_0^T=\frac{1-\cos2\pi N}{4\omega_c}=0 \]
+    ⑥ 代回：
+    \[ E_n=\frac T2\big(I_n^2+Q_n^2\big) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">符号能量 \(E_n=\frac T2(I_n^2+Q_n^2)\)。<b>系数的来历</b>：\(\frac T2\) 不是“两项各占一半”猜出来的，而是 \(\cos^2\) 的平均值 \(1/2\) 乘区间长度 \(T\)；交变项之所以消失，<b>唯一依据是 S3 的条件 \(\omega_cT=\pi N\)</b>。<b>交叉项为零的物理含义</b>：若 \(A_3\neq0\)，\(I\) 的符号会改变 \(Q\) 那一路的贡献，两路能量相互“渗透”，判决门限也没法定。<br><b>自检</b>：单音 \(A\cos\omega_ct\) 的均方值应为 \(A^2/2\)，本式取 \(I=A,Q=0\) 得 \(E=\frac T2A^2\)，除 \(T\) 得 \(A^2/2\)，量纲与数值都对。</div></div>
+  </div>
+
+<div class="fig">
+  <svg viewBox="0 0 900 300" width="100%" role="img" aria-label="星座圆、弦长与Q尾面积">
+    <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+      <line x1="60" y1="160" x2="330" y2="160" stroke="#c8cfd8"/><line x1="195" y1="40" x2="195" y2="280" stroke="#c8cfd8"/>
+      <text x="332" y="172" fill="#7a8698">I</text><text x="203" y="42" fill="#7a8698">Q</text>
+      <circle cx="195" cy="160" r="90" fill="none" stroke="#cfe4de" stroke-dasharray="4 4"/>
+      <line x1="195" y1="160" x2="258" y2="96" stroke="#8aa0b8" stroke-width="1.2"/>
+      <line x1="195" y1="160" x2="132" y2="96" stroke="#8aa0b8" stroke-width="1.2"/>
+      <line x1="258" y1="96" x2="132" y2="96" stroke="#a4471c" stroke-width="1.8"/>
+      <circle cx="258" cy="96" r="4" fill="#0d6e63"/><circle cx="132" cy="96" r="4" fill="#0d6e63"/>
+      <text x="264" y="88" fill="#0d6e63">(I,Q)</text>
+      <text x="196" y="88" text-anchor="middle" fill="#a4471c">d_min</text>
+      <text x="228" y="150" fill="#7a8698">r</text>
+      <path d="M 195,160 m 28,0 a 28,28 0 0 0 -20,-20" fill="none" stroke="#8aa0b8"/>
+      <text x="212" y="132" font-size="10" fill="#7a8698">φ</text>
+      <text x="60" y="296" fill="#7a8698">左：一个符号 = 一点；r 由能量定，相邻弦长即 d_min（M 越大弦越短）</text>
+
+      <line x1="470" y1="230" x2="880" y2="230" stroke="#c8cfd8"/>
+      <line x1="470" y1="230" x2="470" y2="60" stroke="#c8cfd8"/>
+      <path d="M 470,230 C 560,230 590,150 680,150 C 760,150 800,225 880,229" fill="none" stroke="#1f4e79" stroke-width="1.6"/>
+      <line x1="655" y1="230" x2="655" y2="152" stroke="#a4471c" stroke-dasharray="4 4"/>
+      <path d="M 655,152 C 720,150 790,210 879,229 L 879,230 Z" fill="#fdf6ec" opacity=".95"/>
+      <path d="M 655,152 C 720,150 790,210 879,229" fill="none" stroke="#a4471c" stroke-width="1.2"/>
+      <text x="700" y="205" fill="#a4471c" font-size="10.5">尾面积 = P{E}</text>
+      <text x="650" y="248" text-anchor="middle" fill="#a4471c">x</text>
+      <text x="480" y="80" fill="#7a8698">标准正态密度</text>
+      <text x="470" y="296" fill="#7a8698">右：误差概率 = 密度曲线在门限之外的面积，这就是 Q(x) 的定义</text>
+    </g>
+  </svg>
+  <div class="cap">图 6-7　左：星座几何（\(r\) 由能量定、弦长即 \(d_{\min}\)、转角即相位 \(\phi\)）；右：误码率为什么一定写成 \(Q\)——它本来就是正态密度的尾面积。</div>
+</div>
+
+  <div class="step">
+    <div class="hd">S5 · 星座、\(d_{\min}\) 与误码率：从几何到 Q 函数</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 每符号携带 \(k=\log_2M\) 比特，星座点 \(M=2^k\) 个，坐标 \((I,Q)\)；② 接收端用“最近点判决”；③ 解调后每维噪声为零均值高斯、方差 \(\sigma_0^2\)（出处见 6.2.3；此处先引用）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>①点与能量</b>：由 S4，\(E_n=\frac T2r_n^2\ (r_n=\sqrt{I_n^2+Q_n^2})\)，即“离原点越远越费能量”。M-PSK 各点等幅，\(r=\sqrt{2E_s/T}\)（<i>这是 PSK 的特性，不是通用式</i>）。<br><b>②弦长（先直接求，再等价化简）</b>：相邻两点夹角 \(2\pi/M\)，由余弦定理
+    \[ d_{\min}^2=r^2+r^2-2r^2\cos\frac{2\pi}{M}=2r^2\Big(1-\cos\frac{2\pi}{M}\Big) \]
+    这个式子已经正确，但它含 \(\cos\)、且每换一个 \(M\) 都要重算，看不出 \(M\) 增大时 \(d_{\min}\) 缩得多快。用半角公式 \(\sqrt{2-2\cos\Delta}=2\sin\frac{\Delta}{2}\) 作<b>等价改写</strong>：
+    \[ d_{\min}=2r\sin\frac{\pi}{M} \]
+    改写后一眼能读趋势：\(M=2,4,8,16\) 时 \(\sin\frac{\pi}{M}=1,0.707,0.383,0.195\)，\(d_{\min}\) 随 \(M\) 迅速缩水。<br><b>③噪声为什么是高斯</b>：热噪声本身是大量独立扰动叠加（中心极限定理）；更关键的是第 5 章算 \(\sigma_0^2\) 时输出噪声是输入的线性泛函 \(n_o=\int h(\tau)n(t-\tau)\mathrm d\tau\)，<b>线性滤波保持高斯性</b>，只改方差而不改分布族。<br><b>④判决与 Q 的来历</b>：接收点 \(=(I_n+n_c,\ Q_n+n_s)\)。二元情形两点相距 \(d_{\min}\)，门限取中点，把接收量投影到两点连线上，误差事件是“噪声投影超过半距离”。标准化后
+    \[ P_E=P\Big\{\frac{z-a_1}{\sigma_0}\lt-\frac{d_{\min}}{2\sigma_0}\Big\}=Q\!\Big(\frac{d_{\min}}{2\sigma_0}\Big) \]
+    其中 \(Q(x)\triangleq\int_x^\infty\frac{1}{\sqrt{2\pi}}e^{-u^2/2}\mathrm du\) 就是<b>标准正态密度的尾面积</b>——它不是为好看挑的函数，而是“超门限”这个事件的概率本身。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(P_E=Q\big(d_{\min}/2\sigma_0\big)\)（二元；\(M\gt2\) 时门限变成折线边界，需分段积分，见 6.4）。<br><b>使用条件</b>：① 两符号等概（否则门限不在中点，见 5.19）；② 噪声确为高斯且方差 \(\sigma_0^2\)；③ 判决用最近点。<br><b>三个易错点</b>：① 分母是<b>标准差 \(\sigma_0\)</strong>不是方差；② 分子是<b>半距离</strong> \(d_{\min}/2\)，不是 \(d_{\min}\)；③ 查表时 \(Q(x)\) 与 \(\mathrm{erfc}\) 差一个 \(\sqrt2\)：\(Q(x)=\frac12\mathrm{erfc}(x/\sqrt2)\)。</div></div>
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 6.2.1</div>
+    <ul>
+      <li><b>拿到</b>：\(s=I\cos\omega_ct-Q\sin\omega_ct\)；正交条件 \(\omega_c=2\pi N/T\)；\(E_n=\frac T2(I^2+Q^2)\)；\(d_{\min}=r\sqrt{2-2\cos(2\pi/M)}=2r\sin(\pi/M)\)；\(P_E=Q(d_{\min}/2\sigma_0)\)。</li>
+      <li><b>能用</b>：给 \(M\) 与 \(E_s\)，能算出 \(r\)、\(d_{\min}\)、误码率；给一对 \((I,Q)\)，能反算 \(A,\phi\)。</li>
+      <li><b>未解决</b>：这些都是“一个符号内部”的事。信号连成一串之后，<b>谱在哪里、多宽</b>——6.2.2；<b>\(r_I=I+n_c\) 里的 \(\sigma_0^2\) 到底多少</b>——6.2.3。</li>
+    </ul>
+  </div>
+
+  <div class="note">
+    <b class="t">本节验收口径</b>
+    ① 不看稿写出 S4 的三项积分，并说清每一项归零依据的是哪条条件；② 说清 \(d_{\min}=2r\sin(\pi/M)\) 是怎么从余弦定理<b>化简</b>来的，以及为什么值得化简；③ 用一句话解释 \(P_E=Q(\cdot)\) 为什么是“高斯尾面积”而不是“随便找个函数”。
+  </div>
+</section>
+<section class="sec" id="s3">
+  <div class="eyebrow">6.2.2 · 功率谱</div>
+  <h2><span class="no">6.2.2</span>搬完之后的谱：形状、位置、高度</h2>
+
+  <div class="prob">
+    <p><b>问题</b>：6.1 只说了“乘余弦 = 谱平移”这句几何直觉。<b>现在求的是一个已调信号的功率谱</b> \(P_s(f)\)：形状抄谁、位置在哪、高度（系数）多少、带宽为什么正好翻倍。注意 \(I,Q\) 是同一个余弦的两个系数（\(I=A\cos\phi,\ Q=A\sin\phi\)），不是两个信号；对 2ASK/2PSK 只有 \(I\) 路（\(Q\equiv0\)），只有 QAM 才两路都装数据——所以下面先写带两路的通用式，单路时代入 \(P_b=0\) 即可退化。</p>
+  </div>
+
+  <div class="step">
+    <div class="hd">S5 · 化成“形状固定、系数变化”的脉冲串</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 基带信号 \(x(t)=\sum_na_ng_T(t-nT)\)，\(g_T\) 形状不随 \(n\) 变；② \(\omega_cT=2\pi N\)（由 S3 的正交性条件给出）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">由 ② 得 \(\omega_cnT=2\pi nN\) 为整周期，故 \(\cos\omega_ct=\cos\omega_c(t-nT)\)。于是可<b>定义</b> \(f_T(t)=g_T(t)\cos\omega_ct\)，并且
+    \[ s(t)=x(t)\cos\omega_ct=\sum_na_nf_T(t-nT) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">已调信号写成了“形状固定（\(f_T\)）、系数变化（\(a_n\)）”的脉冲串——第 5 章那套功率谱公式这才可以套用。<br><b>条件的作用</b>：若 \(\omega_cT\neq2\pi N\)，每个码元的载波相位不同，\(f_T\) 就不是同一个形状，这个改写不成立。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S6 · 单个脉冲的谱：一个 δ 对，两份镜像各半高</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">频移性质 \(x(t)e^{\mathrm j\omega_ct}\Longleftrightarrow X(f-f_c)\)（乘法等于谱平移）；\(\delta(f)\) 是<b>广义函数</b>（分布）意义下的冲激，不是普通函数，只在 \(f=0\) 处有“单位面积”，故 \(\delta\) 只在分布意义下成立（第 5 章 S6 引理同一性质）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 欧拉公式：
+    \[ \cos\omega_ct=\frac{e^{\mathrm j\omega_ct}+e^{-\mathrm j\omega_ct}}{2} \]
+    ② 常数 1 的谱是 \(\delta(f)\)，再用频移性质：
+    \[ e^{\mathrm j\omega_ct}\Longleftrightarrow\delta(f-f_c),\qquad e^{-\mathrm j\omega_ct}\Longleftrightarrow\delta(f+f_c) \]
+    ③ 合并：
+    \[ \cos\omega_ct\Longleftrightarrow\frac12\big[\delta(f-f_c)+\delta(f+f_c)\big] \]
+    ④ 与 δ 卷积等于平移（由卷积定义直接看出）：
+    \[ (G_T*\delta_{f_c})(f)=\int G_T(f')\delta(f-f'-f_c)\,\mathrm df'=G_T(f-f_c) \]
+    ⑤ 所以
+    \[ F_T(f)=\frac12\big[G_T(f-f_c)+G_T(f+f_c)\big] \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(F_T\) = 基带谱的两份镜像，位于 \(\pm f_c\)，各带 \(\frac12\)（\(\cos\) 的 \(\frac12\) 各分到一根线上）。<br><b>意义·去向</b>：这条“余弦谱 = 两个半高 δ”是后面所有带通谱的砖块；\(\frac12\) 取模方后就是 \(\frac14\)。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S7 · 代入序列谱公式，得到 \(\frac14\) 与交叉项</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">第 5 章结果（讲义 5.4 S5，教材式 5.4.29 的特殊情形）：
+    \[ P_s(f)=\frac{|G(f)|^2}{T}\sum_m\bar R(m)e^{-\mathrm j2\pi fmT}=\frac{1}{T}P_a(f)|G(f)|^2,\quad P_a(f)\triangleq\sum_m\bar R(m)e^{-\mathrm j2\pi fmT} \]
+    <b>适用范围（五条，缺一不可）</b>：① 符号序列平稳（此处更强：独立同分布）；② 脉冲形状不随 \(n\) 变；③ \(g_T\in L^1\)；④ 二阶矩有限；⑤ δ 等式仅在分布意义下成立。AMI/HDB3/差分码等<b>有记忆码型不能套</b>（第 5 章例 5.4.2 的教训）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 把 S6 的 \(F_T\) 代入（\(P_a\) 换成 \(P_a\)、\(G\) 换成 \(F_T\)）：
+    \[ P_s(f)=\frac{1}{T}P_a(f)\big|F_T(f)\big|^2=\frac{1}{4T}P_a(f)\big|G_T(f-f_c)+G_T(f+f_c)\big|^2 \]
+    ② 展开模方：
+    \[ |A+B|^2=|A|^2+|B|^2+AB^*+A^*B \]
+    交叉项为 \(G_T(f-f_c)G_T^*(f+f_c)\)。<br>③ <b>证明它为零（必须带条件）</b>：设 \(G_T\) 带限，\(G_T(f)=0\) 当 \(|f|\gt B_0\)，则两段的支撑为 \([f_c-B_0,f_c+B_0]\) 与 \([-f_c-B_0,-f_c+B_0]\)，不交当且仅当 \(-f_c+B_0\lt f_c-B_0\Longleftrightarrow B_0\lt f_c\)。此时乘积<b>逐点为零</b>。<br>④ <b>反例（诚实交代）</b>：矩形 \(g_T\) 并非带限，\(G_T(f)=T\mathrm{Sa}(\pi fT)\) 支撑整个实轴，交叉项严格不为零（量级约 \(1/(\pi f_cT)^2\)）；教材结论的前提是“带限成形且 \(B_0\lt f_c\)”，矩形情形按可忽略处理。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\[ P_s(f)=\frac{1}{4T}P_a(f)\Big(|G_T(f-f_c)|^2+|G_T(f+f_c)|^2\Big) \]
+    <b>\(\frac14\) 的来历</b>：\(\cos\) 的 \(\frac12\) 来自 \(F_T\)（S6），取模方后平方成 \(\frac14\)，不是凭空写的。</div></div>
+  </div>
+
+<div class="fig">
+<svg viewBox="0 0 900 400" width="100%">
+  <g font-size="12" fill="#465262">
+    <text x="16" y="22" font-size="12.5" font-weight="600" fill="#0d6e63">情形 A：B₀ &lt; f_c —— 两段谱不交（这才是“调制”）</text>
+    <line x1="40" y1="128" x2="860" y2="128" stroke="#c8cfd8"/>
+    <line x1="450" y1="46" x2="450" y2="140" stroke="#eef1f5"/>
+    <path d="M 170,128 L 200,64 L 320,64 L 350,128" fill="#e7f2ef" stroke="#0d6e63" stroke-width="1.6"/>
+    <path d="M 550,128 L 580,64 L 700,64 L 730,128" fill="#e7f2ef" stroke="#0d6e63" stroke-width="1.6"/>
+    <text x="260" y="56" text-anchor="middle" fill="#0d6e63">G_T(f+f_c)</text>
+    <text x="640" y="56" text-anchor="middle" fill="#0d6e63">G_T(f−f_c)</text>
+    <text x="450" y="148" text-anchor="middle" fill="#7a8698">0</text>
+    <text x="260" y="148" text-anchor="middle" fill="#a4471c">−f_c</text>
+    <text x="640" y="148" text-anchor="middle" fill="#a4471c">+f_c</text>
+    <path d="M 350,146 L 350,162 L 550,162 L 550,146" fill="none" stroke="#8a6d1f" stroke-dasharray="4 3"/>
+    <text x="450" y="184" text-anchor="middle" fill="#8a6d1f">0 附近是空的（空档宽 2(f_c−B₀)）⇒ 交叉项处处为零</text>
+    <text x="200" y="104" font-size="10.5" fill="#0d6e63">宽 2B₀</text>
+
+    <text x="16" y="226" font-size="12.5" font-weight="600" fill="#a4471c">情形 B：B₀ &gt; f_c —— 上边带压过 0，与下边带重叠</text>
+    <line x1="40" y1="332" x2="860" y2="332" stroke="#c8cfd8"/>
+    <line x1="450" y1="250" x2="450" y2="344" stroke="#eef1f5"/>
+    <path d="M 70,332 L 110,264 L 390,264 L 430,332" fill="#fdf6ec" stroke="#a4471c" stroke-width="1.6" opacity=".5"/>
+    <path d="M 470,332 L 510,264 L 790,264 L 830,332" fill="#fdf6ec" stroke="#a4471c" stroke-width="1.6" opacity=".5"/>
+    <path d="M 390,332 L 390,264 L 470,264 L 470,332" fill="#a4471c" opacity=".28"/>
+    <text x="430" y="286" text-anchor="middle" font-size="11" fill="#5c2a0c">重叠区</text>
+    <text x="450" y="352" text-anchor="middle" fill="#7a8698">0</text>
+    <text x="230" y="352" text-anchor="middle" fill="#a4471c">−f_c</text>
+    <text x="670" y="352" text-anchor="middle" fill="#a4471c">+f_c</text>
+    <text x="450" y="388" text-anchor="middle" fill="#7a8698">上边带在 0 右侧的部分被“折叠”到下边带位置上 ⇒ 解调后两瓣互相污染，无法分开</text>
+  </g>
+</svg>
+  <div class="cap">图 6-8　\(B_0\lt f_c\) 到底是什么意思：上边带的最低点 \(f_c-B_0\) 还在 0 的右边，下边带的最高点 \(-f_c+B_0\) 还在 0 的左边，两段谱之间空出一段；一旦 \(B_0\gt f_c\)，上边带越过 0，被折叠压在下边带上，解调后两瓣互相污染（这就是“频谱倒置”，也是交叉项从“为零”变“不为零”的物理版本）。</div>
+</div>
+
+  <div class="step">
+    <div class="hd">S8 · 结论、三条读法、以及“两路为什么相加”</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① S7 的条件（带限 \(B_0\lt f_c\) + 序列 iid）；② 若写两路，还需 \(\ E[a_nb_m]=E[a_n]E[b_m]\)（I/Q 电平互不相关）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>①两路相加的机制（三层）</b>：<i>能加</i>——互不相关 ⇒ 自相关里两个交叉项 \(E[x_1y_2]\)、\(E[y_1x_2]\) 为零 ⇒ \(R_s\) 拆成两项之和 ⇒ 谱（自相关的傅里叶变换）也拆成两项相加，即“不相关 \(\Rightarrow\) 功率相加”；<i>形状相同</i>——乘 \(\cos\) 与乘 \(\sin\) 的谱包络都是 \(\frac14[|G_T(f-f_c)|^2+|G_T(f+f_c)|^2]\)（\(\sin\) 谱是 \(\frac{1}{2\mathrm j}[\delta(f-f_c)-\delta(f+f_c)]\)，取模方后 \(\frac{1}{2\mathrm j}\) 的绝对值仍是 \(\frac12\)）；<i>提公因子</i>——公共括号提出，权重相加：
+    \[ P_s(f)=\frac{1}{4T}\big[P_a(f)+P_b(f)\big]\Big(|G_T(f-f_c)|^2+|G_T(f+f_c)|^2\Big) \]
+    <b>②三条读法</b>：<i>形状不变</i>——调制只搬位置不改谱形；<i>带宽翻倍</i>——每侧仍是 \(B_0\)，合起来 \(2B_0\)（矩形 \(g_T\) 时 \(B_0=R_B=1/T\)，故 \(B=2R_B\)）；<i>线谱一起搬</i>——若 \(P_a\) 含 δ 线谱（单极性码的直流），搬到 \(\pm f_c\) 成为载频处的离散分量 = “载波泄漏”。<br><b>③线谱的一个细节</b>：矩形 \(g_T\) 宽 \(T\) 时 \(|G_T|^2=\mathrm{Sa}^2(\pi fT)\) 在 \(f=k/T\) 处全为零，故<b>除 \(k=0\) 之外的线谱齿都被零点吃掉</b>，单极性 ASK 只剩 \(\pm f_c\) 那一对线。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">通用式 \(P_s(f)\) 已得；单路只需 \(P_b\equiv0\)。带宽 \(B=2B_0\)，容量翻倍靠“同一段带宽里两路正交复用”（不靠频率区分，靠 \(\cos/\sin\) 正交）。<br><b>失效边界</b>：两路相关（连续相位调制、差分编码使 \(b_n\) 依赖 \(a_n\)）时交叉项非零，上式必须回原始四项逐项算——6.5 恒包络调制另立公式的原因。</div></div>
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 6.2.2</div>
+    <ul>
+      <li><b>拿到</b>：\(P_s(f)=\frac{1}{4T}[P_a+P_b](|G_T(f-f_c)|^2+|G_T(f+f_c)|^2)\)；三条读法；交叉项为零的<b>条件</b> \(B_0\lt f_c\)（以及矩形脉冲下的反例）。</li>
+      <li><b>能用</b>：给 \(g_T\)、\(M\)、\(P_a\) 能写出谱并标出线谱位置；能判断“这个成形脉冲能不能套本式”。</li>
+      <li><b>未解决</b>：\(r_I=I+n_c\) 里的 \(\sigma_0^2\) 到底是多少？相位没对准会怎样？——6.2.3。</li>
+    </ul>
+  </div>
+</section>
+<section class="sec" id="s4">
+  <div class="eyebrow">6.2.3 · 相干解调</div>
+  <h2><span class="no">6.2.3</span>把谱搬回来：两次乘法 + 两次低通</h2>
+
+  <div class="prob">
+    <p><b>问题</b>：收到的是 \(r(t)=s(t)+n(t)\)，一个 \(f_c\) 附近的高频波形。凭什么“乘本地余弦、过低通”就能把 \(I,Q\) 取出来？噪声在这一步变成什么？相位对不准会怎样？</p>
+  </div>
+
+  <div class="step">
+    <div class="hd">S9 · 先分解噪声，再逐项化开两个乘法</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 带通滤波已把噪声压成窄带（带宽 \(2B_0\)，中心 \(f_c\)），故可写成 \(n_w(t)=n_c(t)\cos\omega_ct-n_s(t)\sin\omega_ct\)，其中 \(n_c,n_s\) 零均值高斯、功率相同（<b>这是窄带表示的定义，不是推导</b>）；② 低通截止取在 \(B_0\) 与 \(2f_c-2B_0\) 之间——该区间存在的前提是 \(B_0\lt f_c\)（<b>S7 的条件，此处第三次引用</b>）；③ \(h(\tau)\) 为低通冲激响应，\(H(0)=1\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 合成输入：
+    \[ r(t)=(I+n_c)\cos\omega_ct-(Q+n_s)\sin\omega_ct \]
+    ② 乘 \(\cos\omega_ct\)，用降幂公式 \(\cos^2=\frac{1+\cos2\omega_ct}{2}\)、\(\sin\cos=\frac{\sin2\omega_ct}{2}\)：
+    \[ r\cos\omega_ct=\frac{I+n_c}{2}+\frac{I+n_c}{2}\cos2\omega_ct-\frac{Q+n_s}{2}\sin2\omega_ct \]
+    ③ 乘 \(-\sin\omega_ct\)，用 \(\sin^2=\frac{1-\cos2\omega_ct}{2}\)：
+    \[ -r\sin\omega_ct=\frac{Q+n_s}{2}-\frac{Q+n_s}{2}\cos2\omega_ct-\frac{I+n_c}{2}\sin2\omega_ct \]
+    ④ <b>低通为什么能“去掉”高频项</b>：低通是 LTI，正弦输入过它仍是同频正弦，幅度乘 \(|H|\)、
+    \[ \int h(\tau)\cos\big(2\omega_c(t-\tau)+\varphi\big)\mathrm d\tau=\big|H(2\omega_c)\big|\cos\big(2\omega_ct+\varphi+\arg H(2\omega_c)\big) \]
+    理想低通在 \(2f_c\) 处 \(H=0\)（严格为零），实际滤波器阻带衰减 40–60 dB，\(|H(2\omega_c)|\approx10^{-2}\!\sim\!10^{-3}\)。所以是<b>被衰减掉</b>，不是“两个正弦相减相消”。直流项 \(H(0)=1\) 原样通过。<br>⑤ 归一（人为补 2，抵消 \(\cos^2\) 的 \(1/2\)）：
+    \[ r_I(t)=I(t)+n_c(t),\qquad r_Q(t)=Q(t)+n_s(t) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">解调输出就是“基带波形 + 低通后的噪声”，与第 5 章的 \(r=s+n\) 同形，因此匹配滤波、\(\sigma_0^2\)、最佳门限、\(P_E=Q(d_{\min}/2\sigma_0)\) 全部照搬，只是噪声带宽换成 \(B_0\)。<br><b>条件的作用</b>：无“\(B_0\lt f_c\)”则低通无法把基带与二倍频分开；无“窄带”则噪声不能拆成 \(n_c,n_s\) 两路。两条都不是装饰。</div></div>
+  </div>
+
+<div class="fig">
+  <svg viewBox="0 0 900 210" width="100%" role="img" aria-label="相干解调框图">
+    <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8aa0b8"/></marker></defs>
+    <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#1f4e79">
+      <text x="14" y="104" font-size="11">r(t)</text>
+      <g stroke="#9db8d6" stroke-width="1.3" fill="#eef4fb">
+        <rect x="52" y="88" width="56" height="28" rx="4"/>
+        <rect x="236" y="44" width="64" height="28" rx="4"/><rect x="236" y="132" width="64" height="28" rx="4"/>
+        <rect x="330" y="44" width="70" height="28" rx="4"/><rect x="330" y="132" width="70" height="28" rx="4"/>
+        <rect x="440" y="44" width="96" height="28" rx="4"/><rect x="440" y="132" width="96" height="28" rx="4"/>
+        <rect x="570" y="74" width="66" height="46" rx="4"/>
+      </g>
+      <g text-anchor="middle" font-size="10.5">
+        <text x="80" y="106">带通</text>
+        <text x="268" y="62">× cos ω_c t</text><text x="268" y="150">× −sin ω_c t</text>
+        <text x="365" y="62">低通</text><text x="365" y="150">低通</text>
+        <text x="488" y="62">I + n_c → 判决</text><text x="488" y="150">Q + n_s → 判决</text>
+        <text x="603" y="94">抽样判决</text><text x="603" y="110">（第5章）</text>
+      </g>
+      <g stroke="#8aa0b8" stroke-width="1.3" marker-end="url(#ar)">
+        <line x1="36" y1="102" x2="50" y2="102"/><line x1="110" y1="102" x2="232" y2="60"/><line x1="110" y1="102" x2="232" y2="144"/>
+        <line x1="302" y1="58" x2="328" y2="58"/><line x1="302" y1="146" x2="328" y2="146"/>
+        <line x1="402" y1="58" x2="438" y2="58"/><line x1="402" y1="146" x2="438" y2="146"/>
+        <line x1="538" y1="58" x2="568" y2="82"/><line x1="538" y1="146" x2="568" y2="122"/>
+        <line x1="638" y1="97" x2="668" y2="97"/>
+      </g>
+      <g stroke="#333" stroke-width="1.1">
+        <circle cx="170" cy="62" r="10" fill="#fff"/><path d="M162,54 L178,70 M178,54 L162,70"/>
+        <circle cx="170" cy="142" r="10" fill="#fff"/><path d="M162,134 L178,150 M178,134 L162,150"/>
+      </g>
+      <line x1="110" y1="102" x2="160" y2="68" stroke="#8aa0b8" stroke-width="1.1"/>
+      <line x1="110" y1="102" x2="160" y2="136" stroke="#8aa0b8" stroke-width="1.1"/>
+      <path d="M176,190 L176,154" stroke="#a4471c" stroke-width="1.1" marker-end="url(#ar)"/>
+      <text x="183" y="200" font-size="10.5" fill="#a4471c">本地载波（频率靠约定、相位靠估计）</text>
+    </g>
+  </svg>
+  <div class="cap">图 6-9　相干解调：两次乘法 + 两次低通。左边那个“带通”把噪声压成窄带，才有 \(n_w=n_c\cos-n_s\sin\) 这种两路分解；右边输出已经是第 5 章的基带问题。</div>
+</div>
+
+  <div class="step">
+    <div class="hd">S10 · 本地载波为什么必须是 \(\cos\omega_ct\)：频率靠约定、相位靠估计</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 载频 \(f_c\) 是发端选定、收端已知的系统参数（协议规定）；② 传播时延 \(\tau\) 未知且随机，故到达收端的载波带一个未知相位 \(\theta=\omega_c\tau\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① <b>频域对齐</b>：收端乘 \(\cos\omega_ct\) 等于把谱再卷一对 δ（\(\pm f_c\)）。位于 \(+f_c\) 的那份被卷回 0 附近（\(f_c-f_c=0\)）成为基带，位于 \(-f_c\) 的那份被卷到 \(-2f_c\) 后由低通滤除。<br>② <b>频偏的后果</b>：设本振频率偏 \(\Delta f\)，则 \(+f_c\) 那份被卷到 \(-\Delta f\) 而非 0，基带整体平移，一部分被推出低通通带；同时出现慢变包络 \(\cos2\pi\Delta ft\)，相当于 \(I\) 被时变因子乘上。所以频率不能“差不多”，必须是同一个数。<br>③ <b>相位为什么估不出来</b>：\(\tau\) 未知 ⇒ \(\theta\) 未知。S9 的推导假定了 \(\theta=0\)，真实情形要带 \(\phi_e=\theta\)，这就是 S11 的内容。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">“同频同相”里的两件事分工不同：<b>同频是约定</b>（本振按协议设，不允许偏）、<b>同相是估计</b>（必须靠同步电路或差分编码解决）。混为一谈是常见误解。</div></div>
+  </div>
+
+ <div class="fig">
+  <svg viewBox="0 0 900 250" width="100%" role="img" aria-label="相位误差使星座旋转">
+    <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+      <g>
+        <line x1="40" y1="140" x2="280" y2="140" stroke="#c8cfd8"/><line x1="160" y1="40" x2="160" y2="230" stroke="#c8cfd8"/>
+        <circle cx="160" cy="140" r="70" fill="none" stroke="#e7f2ef"/>
+        <line x1="230" y1="140" x2="90" y2="140" stroke="#0d6e63" stroke-width="1.6"/>
+        <circle cx="230" cy="140" r="4" fill="#0d6e63"/><circle cx="90" cy="140" r="4" fill="#0d6e63"/>
+        <circle cx="160" cy="70" r="3.6" fill="#a4471c"/><circle cx="160" cy="210" r="3.6" fill="#a4471c"/>
+        <line x1="160" y1="70" x2="160" y2="210" stroke="#a4471c" stroke-width="1.4" stroke-dasharray="5 3"/>
+        <text x="238" y="132" fill="#0d6e63" font-size="10.5">+A</text>
+        <path d="M 190,140 a 30,30 0 0 0 -30,-22" fill="none" stroke="#8a6d1f"/>
+        <text x="196" y="133" font-size="10" fill="#8a6d1f">φ_e</text>
+        <text x="40" y="248" fill="#7a8698">φ_e = 0：两点在 I 轴上，判决正常</text>
+      </g>
+      <g>
+        <line x1="360" y1="140" x2="600" y2="140" stroke="#c8cfd8"/><line x1="480" y1="40" x2="480" y2="230" stroke="#c8cfd8"/>
+        <circle cx="480" cy="140" r="70" fill="none" stroke="#fdf6ec"/>
+        <circle cx="480" cy="70" r="4" fill="#a4471c"/><circle cx="480" cy="210" r="4" fill="#a4471c"/>
+        <circle cx="410" cy="140" r="3.4" fill="#c8cfd8"/><circle cx="550" cy="140" r="3.4" fill="#c8cfd8"/>
+        <text x="484" y="64" font-size="10.5" fill="#a4471c">判错区</text>
+        <path d="M 480,140 L 480,70" stroke="#a4471c" stroke-width="1.2"/>
+        <text x="360" y="248" fill="#7a8698">φ_e = π/2：信号全跑到 Q 轴，I 路输出 0</text>
+      </g>
+      <g>
+        <line x1="680" y1="140" x2="890" y2="140" stroke="#c8cfd8"/><line x1="785" y1="40" x2="785" y2="230" stroke="#c8cfd8"/>
+        <circle cx="855" cy="140" r="4" fill="#a4471c"/><circle cx="715" cy="140" r="4" fill="#a4471c"/>
+        <text x="860" y="132" font-size="10.5" fill="#a4471c">判成 −A</text>
+        <text x="690" y="132" font-size="10.5" fill="#a4471c">判成 +A</text>
+        <text x="676" y="248" fill="#7a8698">φ_e &gt; π/2：cos φ_e &lt; 0，符号整体翻转</text>
+      </g>
+    </g>
+  </svg>
+  <div class="cap">图 6-10　相位误差的三种面貌：小误差只是“星座被转了一点、缩了一圈”（误码率略升）；\(\pi/2\) 时信号彻底落进另一根轴；超过 \(\pi/2\) 后 \(I\) 路符号反号，收到的比特全反——这就是相位模糊。</div>
+</div>
+
+  <div class="step">
+    <div class="hd">S11 · 相位误差：星座被转了一圈、又缩了一圈</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">本地载波取 \(\cos(\omega_ct+\phi_e)\) 与 \(-\sin(\omega_ct+\phi_e)\)，\(\phi_e\) 为未知相位差；其余同 S9。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 用积化和差：
+    \[ \cos\omega_ct\cos(\omega_ct+\phi_e)=\frac{\cos\phi_e}{2}+\frac{\cos(2\omega_ct+\phi_e)}{2} \]
+    \[ \sin\omega_ct\cos(\omega_ct+\phi_e)=\frac{-\sin\phi_e}{2}+\frac{\sin(2\omega_ct+\phi_e)}{2} \]
+    ② 低通滤掉 \(2\omega_c\) 项（依据 \(|H(2\omega_c)|\approx0\)），乘 2 归一：
+    \[ r_I=(I+n_c)\cos\phi_e+(Q+n_s)\sin\phi_e,\qquad r_Q=-(I+n_c)\sin\phi_e+(Q+n_s)\cos\phi_e \]
+    ③ 读法：这是<b>旋转</b>（矩阵 \(\begin{bmatrix}\cos\phi_e&\sin\phi_e\\-\sin\phi_e&\cos\phi_e\end{bmatrix}\)）而不是“加了一项误差”，噪声点也随之旋转、随 \(|\cos\phi_e|\) 缩短。<br>④ 2PSK 特例（\(I=\pm A,\ Q=0\)）：\(\phi_e=\pi/2\) ⇒ \(r_I\to0\)，信号整体落到 Q 轴上，判决器无信号可判；\(\phi_e\gt\pi/2\) ⇒ \(\cos\phi_e\lt0\)，\(r_I\) 符号整体翻转，<b>比特全部判反</b>（相位模糊）。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">相位误差的作用是“旋转 + 收缩”，等效使 \(E_b/N_0\) 乘上 \(\cos^2\phi_e\)；2PSK 对它最敏感。<br><b>两种出路</b>：① 付同步代价（第 9 章：平方环、Costas 环，把 \(\phi_e\) 压到很小）；② 用差分编码把信息装进“相位差”而非“绝对相位”，绕开模糊（6.3 的 2DPSK）。<br><b>不想付代价的另一条路</b>：非相干（包络检波）不要相位，但只适用于 ASK/FSK，同 \(E_b/N_0\) 下多花约 1–3 dB。</div></div>
+  </div>
+
+  <div class="note">
+    <b class="t">6.2 三节闭环（考试最易混的三件事）</b>
+    ① <b>映射</b>（6.2.1）：符号 → \((I,Q)\) 两个数 → 乘正交载波相加。② <b>谱</b>（6.2.2）：结果的定量形态是 \(|G_T(f\mp f_c)|^2\) 两份镜像、系数 \(1/4\)、带宽 \(2B_0\)，交叉项为零要 \(B_0\lt f_c\)。③ <b>解调</b>（6.2.3）：两次乘法 + 两次低通，问题退回第 5 章；唯一的遗留负担是相位。
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 6.2</div>
+    <ul>
+      <li><b>拿到</b>：\(s=I\cos-Q\sin\)；正交条件 \(\omega_c=2\pi N/T\)；\(E_n=\frac T2(I^2+Q^2)\)；\(d_{\min}=2r\sin(\pi/M)\)；\(P_s(f)=\frac{1}{4T}[P_a+P_b](|G_T(f-f_c)|^2+|G_T(f+f_c)|^2)\)；\(r_I=I+n_c\)、\(r_Q=Q+n_s\)；相位误差旋转式。</li>
+      <li><b>能用</b>：任何“已调谱/带宽”题代 6.2.2；任何“解调后信噪比”题先算低通后的 \(\sigma_0^2\)；任何“相位偏了”题用 S11 的旋转矩阵。</li>
+      <li><b>未解决</b>：三种键控各自的误码率、带宽、非相干差几 dB —— 6.3 逐个算。</li>
+    </ul>
+  </div>
+</section>
+<section class="sec" id="s5">
+  <div class="eyebrow">6.3 · 二进制数字调制</div>
+  <h2><span class="no">6.3.1</span>2ASK：把“有/没有”变成“载波有/没有”</h2>
+
+  <div class="prob">
+    <p><b>问题</b>：2ASK 与 6.2 的统一式是什么关系？谱要不要重推？带宽多少？<b>同一个 2ASK 信号，接收端有三种结构都能解调，它们的误码率各是多少、差距有多大、差距从哪来？</b></p>
+  </div>
+
+  <div class="step">
+    <div class="hd">S12 · 2ASK 不是新东西，是 6.2 的一个特例</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 电平 \(a_n\in\{0,A\}\)（<b>单极性</b>，教材取 0 与 \(A\)）；② \(g_T\) 宽 \(T\) 的矩形；③ 码元独立同分布、等概；④ \(B_0\lt f_c\)（6.2.2 交叉项为零的条件）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 直接乘载波：
+    \[ s_{2ASK}(t)=s_b(t)\cos\omega_ct=\Big[\sum_na_ng_T(t-nT)\Big]\cos\omega_ct \]
+    ② 与 6.2 统一式 \(s=I\cos\omega_ct-Q\sin\omega_ct\) 对照：取 \(Q\equiv0\)、\(I(t)=s_b(t)\) 即得——<b>是特例，不是新调制</b>。<br>③ 谱：代 6.2.2 结论（\(P_b=0\)）：
+    \[ P_{2ASK}(f)=\frac{1}{4T}P_a(f)\Big(|G_T(f-f_c)|^2+|G_T(f+f_c)|^2\Big) \]
+    ④ 均值 \(m_a=A/2\neq0\) ⇒ \(P_a\) 含 \(\delta(f)\) ⇒ 搬到 \(\pm f_c\) 后出现<b>载频线谱</b>；又因矩形 \(|G_T|^2=\mathrm{Sa}^2(\pi fT)\) 在 \(f=k/T\) 处全零，故除 \(k=0\) 外的齿都被吃掉，<b>只剩 \(\pm f_c\) 一对线</b>。<br>⑤ 带宽：每侧 \(B_0=R_B=1/T\)，合计 \(B_{2ASK}=2R_B=2/T\)（双边），谱效 \(\eta=0.5\) bit/s/Hz。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">2ASK = 单极性基带 × 余弦；谱是 6.2.2 的特例；带宽 \(2R_B\)。<br><b>代价的具体数目</b>：等概时平均功率里有一半落在载波线（\(m_a\) 那部分），不带信息；反过来这对线也是载波恢复的抓手（第 9 章）。<br><b>失效边界</b>：若 \(g_T\) 换成升余弦、或有记忆码型，线谱位置与强度都变，须回第 5 章逐项算 \(\bar R(m)\)。</div></div>
+  </div>
+
+<div class="step">
+  <div class="hd">定义卡 · 三个新名词：带通、窄带噪声、包络（首次出现即定义）</div>
+  <div class="row"><div class="k">为什么要卡</div><div class="v">6.3.1 的三条误码率公式全建立在“带通 → 窄带噪声 → 包络”这条链上。这三个词若只按字面理解，后面的 \(\sigma_n^2=\frac{2N_0}{T}\)、\(R=\sqrt{n_c^2+n_s^2}\)、门限 \(A/2\) 都成了“天上掉的”。此卡把三者的<b>对象、定义域、量纲、由来</b>一次交代完，后面只引用，不再解释。</div></div>
+</div>
+
+<div class="step">
+  <div class="hd">定义卡 1 · 带通（band-pass）</div>
+  <div class="row"><div class="k">定义</div><div class="v"><b>对象</b>：只让载频附近一段频率通过的滤波器。理想频响
+  \[ H(f)=\begin{cases}1,& f_c-\frac{B}{2}\le|f|\le f_c+\frac{B}{2}\\ 0,& \text{其他}\end{cases} \]
+  <b>参数</b>：中心频率 \(f_c\)（本节即载频 \(f_c=\omega_c/2\pi\)）、带宽 \(B\)（通带总宽）、通带增益（取 1 表示不放大不衰减）。<br><b>定义域</b>：自变量 \(f\) 为频率，单位 Hz；<b>量纲</b>：\(H(f)\) 是无量纲复增益（幅度比），可用 dB 表示。<br><b>为什么带绝对值</b>：实信号的谱关于 \(f=0\) 对称，“正频率那段”与“负频率那段”是一对镜像，必须同时通过，否则输出不是实信号。</div></div>
+  <div class="row"><div class="k">分类</div><div class="v"><b>低通</b>：只放 \(|f|\le B/2\)（基带信号用）；<b>高通</b>：只放 \(|f|\ge f_1\)；<b>带通</b>：只放 \(f_c\) 附近一段（载波调制信号用）；<b>带阻</b>：只挡 \(f_c\) 附近一段（抑制某干扰）。</div></div>
+  <div class="row"><div class="k">为什么必须有</div><div class="v">① <b>限噪</b>：白噪声谱密度铺满全频率轴，若不加带通，进入判决的噪声功率随带宽无限增长（功率无穷，不可用）；带通把噪声限制在 \(B\) 内，才使
+  \[ \sigma_n^2=N_0B \]
+  有限——这就是所有误码率公式里 \(\sigma_n^2\) 的来源。<br>② <b>选频</b>：同一根线上跑多个频道，带通决定“只收 \(f_c\) 这一路”。<br>③ <b>让窄带表示成立</b>：只有 \(B\ll f_c\) 时，输出才能写成“慢包络 × 快载波”（见定义卡 3）；否则 \(n_c,n_s\) 不再是慢变量，后面的极坐标推导失效。</div></div>
+  <div class="row res"><div class="k">落到本节</div><div class="v">2ASK 每侧占 \(2/T\)，故取 \(W_c=\frac{2}{T}=2R_B\)，代上式得
+  \[ \sigma_n^2=W_cN_0=\frac{2N_0}{T} \]
+  <b>一句话</b>：S13–S16 反复出现的 \(\frac{2N_0}{T}\)，来源就是这只带通的带宽；带宽换值，三条误码率公式全部重算。</div></div>
+</div>
+
+<div class="step">
+  <div class="hd">定义卡 2 · 窄带噪声：从 \(n_w(t)\) 到 \(n_c\cos-n_s\sin\)</div>
+  <div class="row"><div class="k">第 1 层</div><div class="v"><b>带通输入</b>：发“1”时 \(s(t)=A\cos\omega_ct\)，信道叠加白噪声 \(n_w(t)\)，故
+  \[ r_{\text{in}}(t)=s(t)+n_w(t) \]
+  白噪声只有一条性质：功率谱在全频率轴上是常数，等价写法是自相关
+  \[ E[n_w(t_1)n_w(t_2)]=\frac{N_0}{2}\delta(t_2-t_1) \]
+  <b>问题</b>：这样的噪声功率无穷大（常数铺到无穷宽积分），不能直接进判决器，必须先滤。</div></div>
+  <div class="row"><div class="k">第 2 层</div><div class="v"><b>带通之后</b>：只留 \(f_c\) 附近 \(W_c\) 宽（<b>限噪</b>），且只收本频道（<b>选频</b>）。滤完记作 \(n(t)\)，频率全挤在 \(f_c\) 周围一小圈，称<b>窄带噪声</b>。用“包络 + 相位”写最直观：
+  \[ n(t)=\rho(t)\cos\big(\omega_ct+\varphi(t)\big) \]
+  “慢”的判据：\(\rho,\varphi\) 的变化率远小于 \(f_c\)。</div></div>
+  <div class="row"><div class="k">第 3 层</div><div class="v"><b>和角展开</b>（\(\cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta\)）：
+  \[ \rho\cos(\omega_ct+\varphi)=\underbrace{\rho\cos\varphi}_{\triangleq n_c(t)}\cos\omega_ct-\underbrace{\rho\sin\varphi}_{\triangleq n_s(t)}\sin\omega_ct \]
+  <b>两个符号的由来就在这里</b>：\(n_c(t)\triangleq\rho\cos\varphi\) 与载波同相（in-phase），\(n_s(t)\triangleq\rho\sin\varphi\) 与载波正交（quadrature）；单位均与 \(\rho\) 相同（V），可正可负。<b>负号</b>来自和角公式 sin 项自带的那一个，不是人为规定。于是
+  \[ n(t)=n_c(t)\cos\omega_ct-n_s(t)\sin\omega_ct,\qquad \rho=\sqrt{n_c^2+n_s^2} \]
+  最后这个等式正是定义卡 3 的“包络”。</div></div>
+  <div class="row"><div class="k">第 4 层</div><div class="v"><b>有用信号并进去</b>：\(s=A\cos\omega_ct\) 本身就是“同相分量 \(I=A\)、正交分量 \(Q=0\)”的特例（6.2.1 的写法），两路分别相加（互不干扰）：
+  \[ r(t)=s+n=\big(A+n_c\big)\cos\omega_ct-n_s\sin\omega_ct\quad(\text{发1}) \]
+  \[ r(t)=n_c\cos\omega_ct-n_s\sin\omega_ct\quad(\text{发0}) \]
+  <b>读法</b>：收到的信号 = “cos 那一路的系数是 \(A+n_c\)、sin 那一路的系数是 \(-n_s\)”。信息 \(A\) 只落在 cos 一路，噪声在 cos 与 sin 两路都出现——<b>信号占一维、噪声占两维</b>。</div></div>
+</div>
+
+<div class="step">
+  <div class="hd">定义卡 3 · 包络（envelope）</div>
+  <div class="row"><div class="k">定义</div><div class="v">设窄带实信号写成 \(r(t)=x(t)\cos\omega_ct-y(t)\sin\omega_ct\)（\(x,y\) 慢变），则其<b>包络</b>为
+  \[ R(t)\triangleq\sqrt{x^2(t)+y^2(t)}\ \ge0 \]
+  <b>定义域</b>：每个时刻 \(t\) 均有定义（是 \(t\) 的函数；随机性来自 \(x,y\) 为随机过程）。<b>量纲</b>：\(x,y\) 若为 V，则 \(R\) 亦为 V（平方再开方，量纲不变）。<b>取值</b>：\(R\ge0\)（取平方根的非负支）。</div></div>
+  <div class="row"><div class="k">为什么这样定义</div><div class="v">三角合成：要写成 \(x\cos\omega_ct-y\sin\omega_ct=R\cos(\omega_ct+\theta)\)，展开右边
+  \[ R\cos\omega_ct\cos\theta-R\sin\omega_ct\sin\theta \]
+  与左边逐项相等需 \(R\cos\theta=x\)、\(R\sin\theta=y\)；两式平方相加（\(\cos^2+\sin^2=1\)）得 \(R^2=x^2+y^2\Rightarrow R=\sqrt{x^2+y^2}\)（取非负支），相除得 \(\tan\theta=y/x\)。<b>物理含义</b>：载波在 \(f_c\) 上快速振荡，“外壳”缓慢起伏的那条曲线就是 \(R(t)\)。</div></div>
+  <div class="row res"><div class="k">落到本节</div><div class="v">带通后 \(x=A+n_c\)、\(y=n_s\)，故
+  \[ R=\sqrt{(A+n_c)^2+n_s^2} \]
+  发“1”时 \(x\) 中心在 \(A\)（Rice），发“0”时在 0（Rayleigh）——S16 算“\(R\) 越过 \(A/2\) 的概率”即由此来。<br><b>附带结论（后面要用）</b>：包络丢掉相位 \(\theta\)。这既是包络法“不要本地载波”的原因，也是它<b>读不出相位信息</b>（不能解 2PSK）的原因。</div></div>
+</div>
+
+<div class="step">
+  <div class="hd">定义卡 4 · 两路是怎么从 \(n(t)\) 里“取”出来的</div>
+  <div class="row"><div class="k">动机</div><div class="v">\(n_c,n_s\) 是纸上定义的（\(\rho\cos\varphi,\rho\sin\varphi\)），接收机拿不到 \(\rho,\varphi\)（非线性量），只能做<b>线性运算</b>：乘已知的 \(\cos\)/\(\sin\) 再低通。问：线性运算能否把 cos 系数与 sin 系数<b>分开</b>？靠正交性可以。</div></div>
+  <div class="row"><div class="k">工具</div><div class="v">\[ \cos^2\theta=\frac{1+\cos2\theta}{2},\quad \sin^2\theta=\frac{1-\cos2\theta}{2},\quad \sin\theta\cos\theta=\frac{\sin2\theta}{2} \]
+  \(\mathrm{LPF}[\cdot]\)：只保留 \(B/2\) 以内，把中心在 \(2f_c\) 的成分压掉（依据 \(B\ll f_c\)）。</div></div>
+  <div class="row"><div class="k">cos 支路</div><div class="v">① 代入：\(n\cos\omega_ct=n_c\cos^2\omega_ct-n_s\sin\omega_ct\cos\omega_ct\)。<br>② 逐项：\(n_c\cos^2\omega_ct=\frac{n_c}{2}+\frac{n_c}{2}\cos2\omega_ct\)；\(n_s\sin\cos=\frac{n_s}{2}\sin2\omega_ct\)。<br>③ 合并：\(n\cos\omega_ct=\underbrace{\frac{n_c}{2}}_{\text{中心 }0}+\underbrace{\frac{n_c}{2}\cos2\omega_ct-\frac{n_s}{2}\sin2\omega_ct}_{\text{中心 }2f_c}\)。<br>④ 低通：第二组被压掉 ⇒ \(\mathrm{LPF}[n\cos]=\frac{n_c}{2}\)。<br>⑤ 乘 2（乘法把幅度折半，不归一则门限全错）：
+  \[ \boxed{n_c=2\,\mathrm{LPF}[n\cos\omega_ct]} \]</div></div>
+  <div class="row"><div class="k">sin 支路</div><div class="v">① \(n\sin\omega_ct=n_c\cos\omega_ct\sin\omega_ct-n_s\sin^2\omega_ct\)。<br>② \(n_c\cos\sin=\frac{n_c}{2}\sin2\omega_ct\)；\(n_s\sin^2=n_s\cdot\frac{1-\cos2\omega_ct}{2}=\frac{n_s}{2}-\frac{n_s}{2}\cos2\omega_ct\)。<br>③ <b>注意负号（来自表示式里的 \(-n_s\sin\)）</b>：\(n\sin\omega_ct=\frac{n_c}{2}\sin2\omega_ct-\frac{n_s}{2}+\frac{n_s}{2}\cos2\omega_ct\)。<br>④ 低通：\(\mathrm{LPF}[n\sin]=-\frac{n_s}{2}\)。<br>⑤ 要把 \(-\frac12\) 归成 1，须乘 \(-2\)：
+  \[ \boxed{n_s=-2\,\mathrm{LPF}[n\sin\omega_ct]} \]
+  <b>为什么一正一负</b>：cos 支路展开得 \(+\frac{n_c}{2}\)，sin 支路展开得 \(-\frac{n_s}{2}\)（\(\sin^2\) 展开后是 \(+\frac12\)，但表示式里 \(n_s\) 前带负号，整体变负）。</div></div>
+  <div class="row res"><div class="k">校验</div><div class="v">代回：\(2\mathrm{LPF}[n\cos]\cos\omega_ct+2\mathrm{LPF}[n\sin]\sin\omega_ct=n_c\cos\omega_ct-n_s\sin\omega_ct=n(t)\)，<b>恒等还原</b>——说明在“窄带”前提下，cos 系数与 sin 系数被两条支路唯一取出。<br><b>工程含义</b>：这就是 6.2.3 相干解调器的 I/Q 形式：<b>乘已知载波 + 低通 = 挑出某一维的系数</b>；两支路正交，互不打扰。</div></div>
+</div>
+
+<div class="fig">
+  <svg viewBox="0 0 900 300" width="100%" role="img" aria-label="2ASK波形与谱">
+    <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+      <text x="16" y="20" font-weight="600" fill="#0d6e63">① 时域：比特 1 0 1（发 1 有正弦、发 0 零电平）</text>
+      <line x1="40" y1="70" x2="560" y2="70" stroke="#c8cfd8"/>
+      <g fill="none" stroke="#0d6e63" stroke-width="1.5">
+        <path d="M 60,70 q 5,-34 10,0 q 5,34 10,0 q 5,-34 10,0 q 5,34 10,0 q 5,-34 10,0 q 5,34 10,0 q 5,-34 10,0 q 5,34 10,0"/>
+        <path d="M 260,70 q 5,-34 10,0 q 5,34 10,0 q 5,-34 10,0 q 5,34 10,0 q 5,-34 10,0 q 5,34 10,0 q 5,-34 10,0 q 5,34 10,0"/>
+      </g>
+      <line x1="140" y1="70" x2="260" y2="70" stroke="#c8cfd8" stroke-width="1.4"/>
+      <g stroke="#a6b4c4" stroke-dasharray="3 4">
+        <line x1="60" y1="88" x2="140" y2="88"/><line x1="140" y1="88" x2="260" y2="88"/><line x1="260" y1="88" x2="360" y2="88"/>
+      </g>
+      <text x="100" y="104" font-size="10" fill="#7a8698">1</text><text x="200" y="104" font-size="10" fill="#7a8698">0</text><text x="310" y="104" font-size="10" fill="#7a8698">1</text>
+      <text x="60" y="40" font-size="10.5" fill="#a4471c">A</text>
+      <text x="360" y="104" font-size="10.5" fill="#7a8698">0 就是“零电平”，不是 −cos</text>
+
+      <line x1="600" y1="70" x2="880" y2="70" stroke="#c8cfd8"/>
+      <path d="M 620,70 L 640,20 L 700,20 L 720,70" fill="#e7f2ef" stroke="#0d6e63" stroke-width="1.4" opacity=".9"/>
+      <path d="M 760,70 L 780,20 L 840,20 L 860,70" fill="#e7f2ef" stroke="#0d6e63" stroke-width="1.4" opacity=".9"/>
+      <g stroke="#a4471c" stroke-width="1.6">
+        <line x1="645" y1="70" x2="645" y2="40"/><line x1="835" y1="70" x2="835" y2="40"/>
+      </g>
+      <text x="645" y="88" text-anchor="middle" fill="#a4471c" font-size="10.5">±f_c 线谱</text>
+      <text x="660" y="40" font-size="10" fill="#7a8698">宽 2B₀</text>
+
+      <text x="16" y="150" font-weight="600" fill="#0d6e63">② 三种解调结构：同一信号，三条接收路</text>
+      <g stroke="#9db8d6" stroke-width="1.3" fill="#eef4fb" font-size="10.5">
+        <rect x="40" y="170" width="64" height="24" rx="4"/><rect x="134" y="170" width="92" height="24" rx="4"/>
+        <rect x="256" y="170" width="64" height="24" rx="4"/><rect x="350" y="170" width="56" height="24" rx="4"/>
+        <rect x="40" y="204" width="64" height="24" rx="4"/><rect x="134" y="204" width="92" height="24" rx="4"/>
+        <rect x="256" y="204" width="64" height="24" rx="4"/><rect x="350" y="204" width="56" height="24" rx="4"/>
+        <rect x="40" y="238" width="64" height="24" rx="4"/><rect x="134" y="238" width="92" height="24" rx="4"/>
+        <rect x="256" y="238" width="56" height="24" rx="4"/>
+      </g>
+      <g text-anchor="middle" font-size="10" fill="#1f4e79">
+        <text x="72" y="186">带通</text><text x="180" y="182">× s₁(t) 后积分 T</text><text x="288" y="186">抽样判决</text>
+        <text x="72" y="220">带通</text><text x="180" y="216">× cos ω_c t + 低通</text><text x="288" y="220">抽样判决</text>
+        <text x="72" y="254">带通</text><text x="180" y="250">包络检波</text><text x="284" y="254">判决</text>
+      </g>
+      <g stroke="#8aa0b8" stroke-width="1.2" marker-end="url(#ar)">
+        <line x1="106" y1="182" x2="132" y2="182"/><line x1="228" y1="182" x2="254" y2="182"/>
+        <line x1="322" y1="182" x2="348" y2="182"/>
+        <line x1="106" y1="216" x2="132" y2="216"/><line x1="228" y1="216" x2="254" y2="216"/>
+        <line x1="322" y1="216" x2="348" y2="216"/>
+        <line x1="106" y1="250" x2="132" y2="250"/>
+      </g>
+      <text x="410" y="182" font-size="10" fill="#0d6e63">相关法（匹配滤波）：Q(√(E_b/N₀))</text>
+      <text x="410" y="216" font-size="10" fill="#0d6e63">相干法（LPF）：Q(√(E_b/2N₀))</text>
+      <text x="410" y="250" font-size="10" fill="#a4471c">包络法：½e^(−E_b/4N₀)</text>
+      <text x="40" y="286" font-size="10.5" fill="#7a8698">同一 A、T、N₀ 下，10⁻⁴ 处：11.4 dB / 14.4 dB / 15.3 dB</text>
+    </g>
+  </svg>
+  <div class="cap">图 6-11　2ASK 的波形与谱（左：零电平而非负载波；中：两份镜像 + \(\pm f_c\) 线谱），以及三种解调结构（右）。</div>
+</div>
+
+  <div class="step">
+    <div class="hd">S13 · 三种解调要回答的问题、以及必须先统一的噪声口径</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 等概、矩形脉冲、接收端有带宽 \(W_c=2/T\) 的带通（2ASK 信号占 \(2R_B\)，故对齐取 \(W_c=2/T\)）；② 白噪声单边谱密度 \(N_0\)（教材口径）；③ 教材式号：噪声功率 (6.3.86)、相关法 (6.3.39)、包络法 (6.3.61)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>问题（一句话）</b>：三条路都解同一个信号，误码率各是多少？差距多大？差距的物理来源是什么？<br><b>必须先钉住的一件工具：窄带噪声功率</b>
+    \[ \sigma_n^2=W_cN_0=\frac{2N_0}{T}\qquad(W_c=\tfrac2T) \]
+    含义：带通把 \(f_c\) 两侧共 \(2/T\) 宽的噪声全放进来，乘以单边谱密度 \(N_0\)。后面所有 \(n_c,n_s\) 的方差都用这个数。<br><b>三件工具（一次列全）</b>：① \(E_b=\frac14A^2T\)（等概、“0”不发光能量时每比特平均能量）；② \(Q(x)\) 及“两同方差高斯、门限居中”的 \(P_E=Q\!\big(\frac{d}{2\sigma}\big)\)；③ 匹配滤波噪声方差 \(\sigma_N^2=\frac{N_0}{2}E_{s1}\)（由白噪声自相关 \(\frac{N_0}{2}\delta(\tau)\) 加权得到，下面 S14 逐步算）。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">口径统一后，三条路的结果分别是
+    \[ P_{E,\text{相关}}=Q\!\Big(\sqrt{\tfrac{E_b}{N_0}}\Big),\quad P_{E,\text{相干}}=Q\!\Big(\sqrt{\tfrac{E_b}{2N_0}}\Big),\quad P_{E,\text{包络}}\approx\tfrac12e^{-E_b/4N_0} \]
+    三者不是“同一公式的三种写法”，而是<b>三个不同结构带来的三个不同噪声带宽</b>。下面逐个推，最后用一张表把差距算成 dB。<br><b>提醒</b>：此前口述里出现过 \(\frac12e^{-E_b/2N_0}\)，那是把 \(\sigma_n^2\) 错取成 \(N_0/T\) 造成的 2 倍指数误差；按教材 (6.3.86) 的 \(\frac{2N_0}{T}\)，正确指数是 \(E_b/4N_0\)。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S14 · 相关法（匹配滤波）：把噪声只从 \(s_1\) 的方向放进来</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 1 码元波形 \(s_1(t)=A\cos\omega_ct,\ 0\le t\le T\)；② \(E_{s1}=\int_0^Ts_1^2\mathrm dt=\frac{A^2T}{2}\)（推导：\(\int_0^T\cos^2\omega_ct\,\mathrm dt=\frac T2+\frac{\sin2\omega_cT}{4\omega_c}=\frac T2\)，因 \(\omega_cT=2\pi N\Rightarrow\sin4\pi N=0\)；\(A\) 与 \(t\) 无关可提出积分）；③ 白噪声自相关 \(E[n_w(t_1)n_w(t_2)]=\frac{N_0}{2}\delta(t_2-t_1)\)；④ 线性加权保高斯。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>步 1（怎么收）</b>：不乘载波、不做带通后再检波，直接把 \(r(t)\) 与本地存的一份 \(s_1(t)\) 作内积
+    \[ z(T)=\int_0^Tr(t)s_1(t)\mathrm dt \]
+    <b>为什么这么走</b>：内积把“\(r\) 中与 \(s_1\) 同形的成分全部累加、正交成分自动抵消”，正是“信号全进、噪声少进”的运算。<br><b>步 2（抽样值长什么样）</b>：发“1”时
+    \[ z_1(T)=\int_0^T\big(s_1+n_w\big)s_1\mathrm dt=E_{s1}+N_1,\qquad N_1=\int_0^Tn_ws_1\mathrm dt \]
+    发“0”时（“0”不发波形）
+    \[ z_0(T)=\int_0^Tn_ws_1\mathrm dt=N_1 \]
+    两式的噪声项是<b>同一个</b> \(N_1\)，所以两种情况的分布只差一个平移 \(E_{s1}\)。<br><b>步 3（噪声有多散）</b>：\(E[N_1]=\int_0^TE[n_w]s_1\mathrm dt=0\)；方差
+    \[ \sigma_N^2=E[N_1^2]=E\!\Big[\int_0^Tn_w(t_1)s_1(t_1)\mathrm dt_1\int_0^Tn_w(t_2)s_1(t_2)\mathrm dt_2\Big] \]
+    期望与积分交换（\(s_1\) 确定），再代入自相关：
+    \[ =\int_0^T\!\!\int_0^T\frac{N_0}{2}\delta(t_2-t_1)s_1(t_1)s_1(t_2)\mathrm dt_1\mathrm dt_2 \]
+    δ 抽样（对 \(t_2\) 积分，只在 \(t_2=t_1\) 留值）：
+    \[ =\frac{N_0}{2}\int_0^Ts_1^2(t_1)\mathrm dt_1=\frac{N_0}{2}E_{s1}=\frac{N_0A^2T}{4} \]
+    <b>步 4（门限）</b>：等概、两分布同方差 ⇒ 门限取两均值中点（第 5 章“等概最小平均错误率门限”的结论，不是新推导）
+    \[ \gamma_0=\frac{0+E_{s1}}{2}=\frac{E_{s1}}{2} \]
+    <b>步 5（误码率）</b>：发“0”被判成“1” ⇔ \(N_1\gt\gamma_0\)
+    \[ P_E=Q\!\Big(\frac{\gamma_0}{\sigma_N}\Big)=Q\!\Big(\frac{E_{s1}/2}{\sqrt{(N_0/2)E_{s1}}}\Big)=Q\!\Big(\sqrt{\frac{E_{s1}}{2N_0}}\Big) \]
+    <b>步 6（换成 \(E_b\)）</b>：OOK 等概，“1”带能量 \(E_{s1}\)、“0”不带，故
+    \[ E_b=\tfrac12E_{s1}+\tfrac12\cdot0=\frac{E_{s1}}{2}=\frac{A^2T}{4}\ \Rightarrow\ \frac{E_{s1}}{2N_0}=\frac{E_b}{N_0} \]
+    \[ \boxed{P_{E,\text{相关}}=Q\!\Big(\sqrt{\frac{E_b}{N_0}}\Big)}\qquad(\text{教材 6.3.39}) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">相关法给出 \(Q(\sqrt{E_b/N_0})\)。<b>机制（这句要记住，S15 靠它）</b>：噪声方差里只有 \(E_{s1}\) 这个“信号能量”出现在分母位置——匹配滤波把噪声限制在 \(s_1\) 占据的那一维上，信号能量越大，噪声相对越不重要。<br><b>失效边界</b>：需本地 \(s_1(t)\) 与发端同频同相（相干要求），且积分区间严格为 \(T\)、码元定时准确；相位误差 \(\phi_e\) 使信号分量按 \(\cos\phi_e\) 缩水（6.2.3 已算过旋转）。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S15 · 相干法（带通＋乘 \(\cos\)＋低通）：3 dB 从“带宽宽一倍”来</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 带通带宽 \(W_c=2/T\)，噪声方差 \(\sigma_n^2=2N_0/T\)；② 本地载波同频同相；③ 低通保留基带、滤掉 \(2\omega_c\)（依据 \(B_0\lt f_c\)，6.2.3 已证）；④ 门限取 \(A/2\)（等概两均值中点）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>问题（一句话）</b>：同样“把载波乘回来再低通”，为什么它达不到相关法的 \(Q(\sqrt{E_b/N_0})\)？差的那 3 dB 落在哪个物理量上？<br><b>步 1（带通后）</b>：每码元
+    \[ r_n(t)=\big(\pm A+n_c(t)\big)\cos\omega_ct-n_s(t)\sin\omega_ct \]
+    <b>步 2（乘本地载波，逐项化开）</b>：用 \(\cos^2=\frac{1+\cos2\omega_ct}{2}\)、\(\sin\cos=\frac{\sin2\omega_ct}{2}\)
+    \[ r_n\cos\omega_ct=\tfrac12\big(\pm A+n_c\big)\big(1+\cos2\omega_ct\big)-\tfrac12n_s\sin2\omega_ct \]
+    <b>步 3（低通）</b>：\(2\omega_c\) 两项被压掉 ⇒ \(\frac12(\pm A+n_c)\)。这一步是“压掉”不是“相消”：低通在 \(2\omega_c\) 处衰减（6.2.3 的 LTI 证明）。<br><b>步 4（归一）</b>：把 \(\frac12\) 乘掉（信号与噪声同倍缩放，信噪比不变）⇒ 判决量 \(z=\pm A+n_c\)，噪声方差仍为 \(\sigma_n^2=2N_0/T\)，<b>判决距离 \(d=A\)</b>。<br><b>步 5（误码率）</b>：
+    \[ P_E=Q\!\Big(\frac{d/2}{\sigma_n}\Big)=Q\!\Big(\frac{A}{2\sqrt{2N_0/T}}\Big) \]
+    平方根里
+    \[ \frac{A^2/4}{2N_0/T}=\frac{A^2T}{8N_0}=\frac{E_b}{2N_0}\qquad(E_b=\tfrac14A^2T) \]
+    \[ \boxed{P_{E,\text{相干}}=Q\!\Big(\sqrt{\frac{E_b}{2N_0}}\Big)} \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v"><b>3 dB 的定位</b>：两条路都写成 \(Q(d/2\sigma)\)，差别全在 \(\sigma\)。<br>① 相关法：\(\sigma_N^2=\frac{N_0}{2}E_{s1}\)，只按 \(s_1\) 的能量加权，相当于等效噪声带宽 ≈ \(1/(2T)\)；<br>② 相干法：\(\sigma_n^2=\frac{2N_0}{T}\)，带通整条 \(2/T\) 的噪声全进来，低通再按 \(1/T\) 截一次，等效噪声带宽 ≈ \(1/T\)——<b>正好宽一倍</b>；<br>③ 噪声功率宽一倍 ⇒ 同信噪比下需要多一倍 \(E_b\) ⇒ <b>3 dB</b>。<br>这就是教材把相干法排在相关法之后的原因；也说明“相干”二字只解决相位，不解决最优滤波。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S16 · 包络法：不要相位，代价是纳入了非线性检波</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 带通输出 \(\sigma_n^2=2N_0/T\)；② 包络检波取包络 \(R=\sqrt{n_c^2+n_s^2}\)；③ 门限 \(\gamma^*=A/2\)（先验等概时两包络分布的交点，教材 p229）；④ 高信噪比（Rice 侧误判项可忽略，须给数量级）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>问题（一句话）</b>：能不能连本地载波都不要？代价是多少？<br><b>发“0”</b>：\(r=n_c\cos\omega_ct-n_s\sin\omega_ct\)，包络 \(R=\sqrt{n_c^2+n_s^2}\)，\(n_c,n_s\) iid \(N(0,\sigma_n^2)\)，联合密度
+    \[ f(x,y)=\frac{1}{2\pi\sigma_n^2}e^{-(x^2+y^2)/2\sigma_n^2} \]
+    极坐标 \(x=R\cos\theta,\ y=R\sin\theta\)，雅可比 \(J=R\)（面积元 \(\mathrm dx\,\mathrm dy=R\,\mathrm dR\,\mathrm d\theta\)），对 \(\theta\) 从 0 到 \(2\pi\) 积出 \(2\pi R\)：
+    \[ f_R(R)=\frac{R}{\sigma_n^2}e^{-R^2/2\sigma_n^2}\quad(\text{Rayleigh}) \]
+    越门限概率（\(\sigma_n^2=2N_0/T\)）：
+    \[ P\{R\gt A/2\}=\int_{A/2}^{\infty}\frac{R}{\sigma_n^2}e^{-R^2/2\sigma_n^2}\mathrm dR=\exp\!\Big(-\frac{(A/2)^2}{2\sigma_n^2}\Big)=\exp\!\Big(-\frac{A^2T}{16N_0}\Big) \]
+    <b>发“1”</b>：均值移到 \((A,0)\)，同法换极坐标
+    \[ f_R(R)=\frac{R}{\sigma_n^2}e^{-(R^2+A^2)/2\sigma_n^2}I_0\!\Big(\frac{RA}{\sigma_n^2}\Big)\quad(\text{Rice}) \]
+    高信噪比下 \(R\approx A\) 附近近似高斯（方差 \(\sigma_n^2\)），误判 \(\approx Q(A/2\sigma_n)\)。<b>“可忽略”的数量级</b>：用 \(Q(x)\approx e^{-x^2/2}/(\sqrt{2\pi}x)\)，取 \(x=\sqrt{E_b/2N_0}\) 的同阶量，Rice 侧与 Rayleigh 侧之比约 \(1/\sqrt{2\pi r}\ll1\)，故总误码由“发 0”项主导（再除以 2 取平均）：
+    \[ P_{E,\text{包络}}\approx\frac12\exp\!\Big(-\frac{A^2T}{16N_0}\Big) \]
+    用 \(E_b=\frac14A^2T\) ⇒ \(\frac{A^2T}{16N_0}=\frac{E_b}{4N_0}\)：
+    \[ \boxed{P_{E,\text{包络}}\approx\frac12e^{-E_b/4N_0}}\qquad(\text{教材 6.3.61}) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">包络法：<b>不要本地载波</b>（省掉载波恢复），代价是两条：① 检波是非线性、次优；② 指数量里 \(E_b\) 带系数 \(\frac14\) 而非 1。<br><b>使用条件复核</b>：① 门限 \(\gamma^*=A/2\) 只对等概成立，不等概须重算（第 5 章 5.19 那套做法）；② 高信噪比近似，\(P_E\gt10^{-2}\) 时不准；③ 带通带宽不是 \(2/T\) 时 \(\sigma_n^2\) 要重算，公式随口径变。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S17 · 三条路并列：算成 dB 看差距</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 三式同口径（\(\sigma_n^2=2N_0/T\)、\(E_b=A^2T/4\)）；② \(P_E=10^{-4}\) 作为比较工作点；③ \(Q(x)=10^{-4}\Rightarrow x\approx3.72\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>相关法</b>：\(\sqrt{E_b/N_0}=3.72\Rightarrow E_b/N_0=13.8\) ⇒ \(10\lg13.8=11.4\) dB。<br><b>相干法</b>：\(\sqrt{E_b/2N_0}=3.72\Rightarrow E_b/N_0=27.7\) ⇒ \(14.4\) dB（比相关法高 3.0 dB）。<br><b>包络法</b>：\(\frac12e^{-E_b/4N_0}=10^{-4}\Rightarrow e^{-r/4}=2\times10^{-4}\Rightarrow r/4=8.52\Rightarrow r=34.1\) ⇒ \(15.3\) dB（比相干法高 0.9 dB，比相关法高 3.9 dB）。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v"><b>差距表</b>（同一 \(A,T,N_0\)，\(P_E=10^{-4}\)）
+    <table><tr><th>结构</th><th>误码率公式</th><th>所需 \(E_b/N_0\)</th><th>相对最好</th></tr>
+    <tr><td>相关法（匹配滤波）</td><td>\(Q(\sqrt{E_b/N_0})\)</td><td>11.4 dB</td><td>0</td></tr>
+    <tr><td>相干法（带通+LPF）</td><td>\(Q(\sqrt{E_b/2N_0})\)</td><td>14.4 dB</td><td>+3.0 dB</td></tr>
+    <tr><td>包络法</td><td>\(\frac12e^{-E_b/4N_0}\)</td><td>15.3 dB</td><td>+3.9 dB（对相干 +0.9）</td></tr></table>
+    <b>一句话总结</b>：<b>相关法最优（噪声带宽最窄）；相干法次之（带宽宽一倍，3 dB）；包络法最省事（不要载波），差 0.9 dB。</b>此前“包络差约 1 dB”只在“对相干法”这个配对里成立，不能拿去和最优的相关法比。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S18 · 例 6.3.1：给定 \(R_B,a,N_0\)，三种解调各算一遍</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 题目：\(R_B=4.8\times10^{6}\) 波特，\(a=1\) mV \(=10^{-3}\) V，単边谱密度 \(N_0=2\times10^{-15}\) W/Hz；② 三式同口径（\(\sigma_n^2=2N_0/T\)、\(E_b=\frac14a^2T\)）；③ \(Q(x)\approx e^{-x^2/2}/(x\sqrt{2\pi})\) 用于 \(x\gt3\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>第 1 步：码元宽 T</b>（\(R_B=1/T\)）
+    \[ T=\frac{1}{4.8\times10^{6}}=2.083\times10^{-7}\ \mathrm{s} \]
+    <b>第 2 步：每比特能量</b>（OOK 用 \(E_b=\frac14a^2T\)，“0”不发光能量）
+    \[ E_b=\frac14(10^{-3})^2\cdot\frac{1}{4.8\times10^{6}}=\frac{1}{4\times4.8}\times10^{-12}=5.21\times10^{-14}\ \mathrm{J} \]
+    量纲核对：V²·s = 单位电阻上的能量（J）。<br><b>第 3 步：无量纲比值</b>（所有公式只需这一个数）
+    \[ \frac{E_b}{N_0}=\frac{5.21\times10^{-14}}{2\times10^{-15}}=26.04\quad(\hat{=}\ 14.2\ \mathrm{dB}) \]
+    <b>第 4 步：相关法</b> \(Q(\sqrt{E_b/N_0})\)：\(\sqrt{26.04}=5.10\)
+    \[ e^{-5.10^2/2}=e^{-13.0}=2.24\times10^{-6},\qquad 5.10\sqrt{2\pi}=12.8 \]
+    \[ P_{E,\text{相关}}=\frac{2.24\times10^{-6}}{12.8}=1.7\times10^{-7} \]
+    <b>第 5 步：相干法</b>，先取教材口径的噪声方差
+    \[ \sigma_n^2=\frac{2N_0}{T}=\frac{2\times2\times10^{-15}}{2.083\times10^{-7}}=1.92\times10^{-8} \]
+    判决距离 \(d=a=10^{-3}\) V（S15 归一后 \(z=\pm a+n_c\)，OOK 门限在 \(a/2\)，等价距离 \(a\)）：
+    \[ \frac{d}{2\sigma_n}=\frac{10^{-3}}{2\sqrt{1.92\times10^{-8}}}=\frac{10^{-3}}{2.77\times10^{-4}}=3.61 \]
+    \[ P_{E,\text{相干}}=Q(3.61)=\frac{e^{-6.52}}{3.61\times2.507}=\frac{1.47\times10^{-3}}{9.05}=1.6\times10^{-4} \]
+    交叉校验：\(\sqrt{E_b/2N_0}=\sqrt{13.02}=3.61\)，与上式同值——说明“距离+方差”与“\(E_b/N_0\)”两条路径给出同一个数。<br><b>第 6 步：包络法</b>
+    \[ P_{E,\text{包络}}=\frac12e^{-E_b/4N_0}=\frac12e^{-26.04/4}=\frac12e^{-6.51}=7.4\times10^{-4} \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v"><table><tr><th>结构</th><th>公式</th><th>本例数值</th></tr>
+    <tr><td>相关法</td><td>\(Q(\sqrt{E_b/N_0})\)</td><td>\(1.7\times10^{-7}\)</td></tr>
+    <tr><td>相干法</td><td>\(Q(\sqrt{E_b/2N_0})\)</td><td>\(1.6\times10^{-4}\)</td></tr>
+    <tr><td>包络法</td><td>\(\frac12e^{-E_b/4N_0}\)</td><td>\(7.4\times10^{-4}\)</td></tr></table>
+    顺序与教材 p230 排序一致（教材包络给 \(7.5\times10^{-4}\)、相关给 \(1.77\times10^{-7}\)，只差末位舍入）。<br><b>数量感觉</b>：包络比相干差约 4.6 倍；相关比相干好近三个数量级——所谓“3 dB”落在 \(10^{-7}\) 与 \(10^{-4}\) 的差别上，是指数级的差别。<br><b>口径复核</b>：本例相干用的是 \(\sigma_n^2=2N_0/T\)。若误取 \(N_0/T\)，会算成 \(Q(5.1)\)、错误地与相关法同值——这正是此前 \(e^{-E_b/2N_0}\) 写错的同源错误。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S19 · 2ASK 的工程特点：一份取舍清单</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 谱公式（6.2.2）；② 频效 \(\eta_{2ASK}=\frac12\eta_B\)（教材 6.3.10）；③ OOK 与 2PSK 的 \(E_b\) 口径（\(\frac14a^2T\) 与 \(\frac12a^2T\)）；④ 门限 \(a/2\)（S16 已推）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>特点是取舍清单，要能说出“哪项占优、哪项吃亏、所以用在哪”</b>：<br><b>① 谱形状没有自由度</b>：\(P_s(f)\) 完全由基带码型与 \(g_T\) 决定，公式里没有“调制度”这类可调参数；要改谱只能换码型或换脉冲形状。FSK 能靠频差、PSK 能靠相位数改谱，ASK 没有这个旋钮。<br><b>② 频效只有基带一半</b>：\(\eta_{2ASK}=\frac{R_s}{2W_B}=\frac12\eta_B\)——双边谱是两份镜像，带宽翻倍，符号率不变。<br><b>③ 同 \(E_b\) 下抗噪最差</b>：同幅度时 \(E_{b,2ASK}=\frac14a^2T\)、\(E_{b,2PSK}=\frac12a^2T\)，差 3 dB；再叠单极性距离只有 \(a\)。它的最好成绩（相关法 \(Q(\sqrt{E_b/N_0})\)）恰好等于 2PSK 用普通相干接收机的水平——<b>2ASK 用上最优接收机才追平 2PSK 用普通接收机</b>。<br><b>④ 门限依赖幅度</b>：门限在 \(a/2\)，\(a\) 一变（衰落、增益漂移）门限就偏，误码率迅速上升 ⇒ 必须配 AGC。这也是包络法“省了载波却不省心”的原因。<br><b>⑤ 设备最简单</b>：可完全不要本地载波（带通+二极管检波+比较器）。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v"><b>适用场合</b>：低速、低成本、短距、对频效不敏感——遥控、无线寻呼、RFID、光纤里的 OOK（“有光/无光”天然就是 OOK）。<br><b>一句话</b>：2ASK 用最简单器件换最低性能：省载波、省频效、省抗噪、也省判决余量。<br><b>失效边界</b>：任何“幅度会变”的信道（衰落、非线性光纤、LED 老化）都会同时打击门限与判决距离，此时要么上 AGC，要么换恒包络调制。</div></div>
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 6.3.1</div>
+    <ul>
+      <li><b>拿到</b>：\(s_{2ASK}=s_b\cos\omega_ct\)；谱（两份镜像 + \(\pm f_c\) 线谱）；\(B=2R_B\)；三式 \(Q(\sqrt{E_b/N_0})\)、\(Q(\sqrt{E_b/2N_0})\)、\(\frac12e^{-E_b/4N_0}\)；三者在 \(10^{-4}\) 处 11.4 / 14.4 / 15.3 dB，差距来自<b>等效噪声带宽</b>（\(1/(2T)\) vs \(1/T\) vs 包络非线性）。例 6.3.1 的具体数值 \(1.7\times10^{-7}\) / \(1.6\times10^{-4}\) / \(7.4\times10^{-4}\)。</li>
+      <li><b>能用</b>：给 \(A,T,N_0\) 一路算到 \(P_E\)；能说清门限取 \(A/2\) 的依据（等概）；能说清 3 dB 落在“带宽”而非“相位”；能说出 2ASK 的五条工程取舍。</li>
+      <li><b>未解决</b>：2ASK 一半功率落在载波线上、且始终是单极性——下一个换参数：<b>把“幅度有无”改成“相位正反”（2PSK）</b>，能否同时去掉线谱并拉大判决距离？</li>
+    </ul>
+  </div>
+</section>
+<section class="sec" id="s6">
+  <div class="eyebrow">6.3 · 二进制数字调制</div>
+  <h2><span class="no">6.3.2</span>2PSK：把“有/无幅度”换成“正/反相位”</h2>
+
+  <div class="prob">
+    <p><b>问题</b>：2ASK 有两笔账——一半功率落在载波线（\(m_a=A/2\neq0\)）、判决距离只有 \(A\)。有没有一种调制，<b>既不留载波线、判决距离又更大</b>？代价是什么？</p>
+  </div>
+
+  <div class="step">
+    <div class="hd">S18 · 动机与表达式：信息装进“相位是 0 还是 \(\pi\)”</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 载波 \(A\cos\omega_ct\)，\(\omega_c=2\pi N/T\)（正交条件）；② 每码元只发 \(0\) 或 \(\pi\) 两种相位；③ 码元独立、等概；④ 矩形 \(g_T\)，宽 \(T\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>这块要回答什么</b>：把“幅度有无”改成“相位正反”，波形写成什么？星座长什么样？判决距离变多少？<br><b>步 1（为什么“相位正反”能写成“乘 ±1”）</b>：\(\cos(\omega_ct+\pi)=-\cos\omega_ct\)，所以“相位加 \(\pi\)”等价于“整段波形取负”。于是两种发送波形只差一个符号：
+    \[ s_1(t)=+A\cos\omega_ct,\qquad s_0(t)=-A\cos\omega_ct \]
+    把符号交给基带码元，就得到统一式（教材 6.3.65–6.3.67）
+    \[ s(t)=x(t)\cos\omega_ct=\Big[\sum_na_ng_T(t-nT)\Big]\cos\omega_ct,\qquad a_n=\begin{cases}+A,&P\\-A,&1-P\end{cases} \]
+    <b>步 2（与 2ASK 的唯一结构差别）</b>：2ASK 的 \(a_n\in\{0,A\}\) 是<b>单极性</b>，此处 \(\{+A,-A\}\) 是<b>双极性</b>；均值 \(m_a=(+A)P+(-A)(1-P)=0\)（等概）。<br><b>步 3（星座与判决距离）</b>：\(Q\equiv0\)、\(I=\pm A\)，两点落在 \(I\) 轴的 \(\pm A\)：
+    \[ d_{\min}=A-(-A)=2A \]
+    这就是“同幅度下更抗噪”的几何来源：判决距离是 2ASK 的两倍。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(s_{2PSK}=x(t)\cos\omega_ct\)，\(x\) 双极性；星座两点 \(\pm A\)，\(d_{\min}=2A\)（2ASK 只有 \(A\)）。<br><b>为什么值得改</b>：① 双极性 ⇒ \(m_a=0\) ⇒ 无线谱（S19 验）；② 距离翻倍 ⇒ 同幅度下抗噪更好（S21 算）。</div></div>
+  </div>
+
+<div class="fig">
+  <svg viewBox="0 0 900 250" width="100%" role="img" aria-label="2PSK波形与星座">
+    <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+      <text x="16" y="20" font-weight="600" fill="#0d6e63">① 基带 \(x(t)\)：双极性 \(\pm A\)（对比 2ASK 的 \(0/A\)）</text>
+      <line x1="40" y1="80" x2="470" y2="80" stroke="#c8cfd8"/>
+      <g fill="none" stroke="#0d6e63" stroke-width="1.6">
+        <path d="M 60,80 L 60,42 L 130,42 L 130,80"/>
+        <path d="M 130,80 L 130,118 L 200,118 L 200,42"/>
+        <path d="M 200,42 L 270,42 L 270,118"/>
+        <path d="M 270,118 L 340,118 L 340,42"/>
+      </g>
+      <g stroke="#a6b4c4" stroke-dasharray="3 4">
+        <line x1="60" y1="132" x2="130" y2="132"/><line x1="130" y1="132" x2="200" y2="132"/>
+        <line x1="200" y1="132" x2="270" y2="132"/><line x1="270" y1="132" x2="340" y2="132"/>
+      </g>
+      <text x="95" y="150" font-size="10" fill="#7a8698">1</text><text x="165" y="150" font-size="10" fill="#7a8698">0</text>
+      <text x="235" y="150" font-size="10" fill="#7a8698">0</text><text x="305" y="150" font-size="10" fill="#7a8698">1</text>
+      <text x="30" y="46" font-size="10" fill="#a4471c">+A</text><text x="30" y="122" font-size="10" fill="#a4471c">−A</text>
+      <text x="380" y="60" font-size="10.5" fill="#7a8698">发“0”不是零电平，</text>
+      <text x="380" y="78" font-size="10.5" fill="#7a8698">而是“反相载波”</text>
+
+      <text x="520" y="20" font-weight="600" fill="#0d6e63">② 星座：一维两点</text>
+      <line x1="560" y1="110" x2="860" y2="110" stroke="#8aa0b8" stroke-width="1.2" marker-end="url(#ar)"/>
+      <line x1="710" y1="150" x2="710" y2="40" stroke="#8aa0b8" stroke-width="1.2" marker-end="url(#ar)"/>
+      <text x="852" y="126" font-size="10.5" fill="#7a8698">I</text><text x="718" y="48" font-size="10.5" fill="#7a8698">Q</text>
+      <circle cx="640" cy="110" r="5" fill="#0d6e63"/><circle cx="780" cy="110" r="5" fill="#0d6e63"/>
+      <text x="640" y="132" text-anchor="middle" font-size="10.5" fill="#1f4e79">−A（发 0）</text>
+      <text x="780" y="132" text-anchor="middle" font-size="10.5" fill="#1f4e79">+A（发 1）</text>
+      <g stroke="#a4471c" stroke-width="1.4" marker-end="url(#ar)">
+        <line x1="652" y1="90" x2="768" y2="90"/>
+      </g>
+      <text x="710" y="82" text-anchor="middle" font-size="10.5" fill="#a4471c">\(d_{\min}=2A\)（2ASK 只有 A）</text>
+      <text x="560" y="190" font-size="10.5" fill="#7a8698">门限在 0：恰好是两点的中点，也恰好是“没有信号”的水平。</text>
+      <text x="560" y="212" font-size="10.5" fill="#a4471c">代价：判决完全依赖“相位基准”，基准一错全反 S22。</text>
+    </g>
+  </svg>
+  <div class="cap">图 6-12　2PSK 的基带（双极性）、星座（一维两点、距离 \(2A\)）与判决门限（0）。</div>
+</div>
+
+  <div class="step">
+    <div class="hd">S19 · 谱与带宽：为什么线谱会消失</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 代 6.2.2 的谱公式（交叉项零需 \(B_0\lt f_c\)）；② 序列 \(\{a_n\}\) 的均值 \(m_a=0\)、方差 \(\sigma_a^2=A^2\)；③ 矩形 \(g_T\) 的谱 \(G_T(f)=AT\mathrm{Sa}(\pi fT)\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>这块要回答什么</b>：谱里那对 \(\pm f_c\) 线还在不在？带宽变不变？<br><b>步 1</b>：套 6.2.2 的结论
+    \[ P_s(f)=\frac{1}{4T}P_a(f)\Big(|G_T(f-f_c)|^2+|G_T(f+f_c)|^2\Big),\quad P_a(f)=\sigma_a^2+\frac{m_a^2}{T}\sum_m\delta(f-m/T) \]
+    <b>步 2（把线谱项判死）</b>：\(m_a=0\) ⇒ \(\frac{m_a^2}{T}\sum\delta\equiv0\)，第二项整体为零。这不是“近似”，是恒等式：
+    \[ P_s(f)=\frac{T}{4}\sigma_a^2\Big(\mathrm{sinc}^2((f+f_c)T)+\mathrm{sinc}^2((f-f_c)T)\Big)\qquad(\text{教材 6.3.70}) \]
+    <b>为什么 \(m_a=0\) 就够</b>：线谱强度正比于 \(m_a^2\)（第 5 章：离散谱来自均值），均值一零，线谱无论搬到哪里都为零。<br><b>步 3（带宽）</b>：仍是两份镜像，每份主瓣 \(2/T\)，故
+    \[ W_{2PSK}=2W_B=2R_B,\qquad \eta_{2PSK}=\frac{R_s}{2W_B}=\frac12\eta_B \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v"><b>只剩连续谱，没有载波线</b>——功率全部带信息（2ASK 有一半在线谱上）。带宽与 2ASK 相同（\(2R_B\)），谱效 \(0.5\eta_B\)。<br><b>易错点</b>：无线谱不等于“没有载波成分”以外的差别；<b>相位信息本身在功率谱里看不出来</b>，因为功率谱只记幅度、丢相位——这是“2ASK 与 2PSK 谱形状相同”的根源。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S20 · 相干解调：从 \(r(t)\) 一路算到 \(z=\pm A+n_c\)</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 带通带宽 \(W_c=2/T\)，\(\sigma_n^2=2N_0/T\)；② 本地载波与发端同频同相；③ 低通滤掉 \(2\omega_c\)（依据 \(B_0\lt f_c\)）；④ \(\cos^2=\frac{1+\cos2\omega_ct}{2}\)、\(\sin\cos=\frac{\sin2\omega_ct}{2}\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>这块要回答什么</b>：接收端如何把“相位”变回“符号”，得到什么判决量？<br><b>步 1（带通后）</b>
+    \[ r_n(t)=\big(\pm A+n_c(t)\big)\cos\omega_ct-n_s(t)\sin\omega_ct\qquad(\text{教材 6.3.77}) \]
+    <b>步 2（乘本地载波，逐项化开）</b>
+    \[ r_n\cos\omega_ct=\tfrac12\big(\pm A+n_c\big)\big(1+\cos2\omega_ct\big)-\tfrac12n_s\sin2\omega_ct \]
+    <b>步 3（低通）</b>：\(2\omega_c\) 两项被压掉，得 \(\frac12(\pm A+n_c)\)——依据低通在 \(f_c\) 量级前已衰减（6.2.3 的 LTI 论证）。<br><b>步 4（归一）</b>：\(\frac12\) 乘掉（信号与噪声同倍缩放，信噪比不变）：
+    \[ z_n=\pm A+n_c\qquad(\text{教材 6.3.79}) \]
+    <b>步 5（相位误差会怎样）</b>：若本地相位差 \(\phi_e\)，则 \(z=A\cos\phi_e+n_c\)（6.2.3 的旋转矩阵在 \(Q\equiv0\) 时的特例）。\(\phi_e=\pi/2\) 时信号分量为零——整段数据白丢。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">判决量 \(z=\pm A+n_c\)，噪声方差 \(\sigma_n^2=2N_0/T\)，判决距离 \(d=2A\)。<br><b>与 2ASK 的结构差别只有一处</b>：那边是 \(0/A\)（门槛在 \(A/2\)），这边是 \(-A/+A\)（门槛在 0）。门槛在 0 这件事，正是它“一错全反”的根源（S22）。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S21 · 门限与误码率：\(Q(\sqrt{E_b/N_0})\)，以及和 2ASK 差多少</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 等概 ⇒ 两似然对称 ⇒ 最佳门限是两均值中点；② 每码元能量 \(E_{s1}=E_{s0}=\int_0^T(A\cos\omega_ct)^2\mathrm dt=\frac{A^2T}{2}\)；③ 平均比特能量 \(E_b=\frac12E_{s1}+\frac12E_{s0}=\frac{A^2T}{2}\)（两态都有能量，这是与 OOK 的关键差别）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>步 1（门限）</b>：两均值 \(-A\)、\(+A\)，同方差 ⇒
+    \[ \gamma_0=\frac{(-A)+(+A)}{2}=0\qquad(\text{教材 6.3.83}) \]
+    <b>步 2（误码率）</b>：判错 ⇔ 噪声把 \(z\) 推过 0，距离为 \(A\)
+    \[ P_E=Q\!\Big(\frac{A}{\sqrt{\sigma_n^2}}\Big)\qquad(\text{教材 6.3.85 取 }d=2A\text{ 后同式}) \]
+    <b>步 3（换成 \(E_b\)）</b>：\(\sigma_n^2=\frac{2N_0}{T}\)，故
+    \[ \frac{A^2}{\sigma_n^2}=\frac{A^2T}{2N_0}=\frac{E_b}{N_0} \]
+    \[ \boxed{P_{E,2PSK}=Q\!\Big(\sqrt{\frac{E_b}{N_0}}\Big)}\qquad(\text{教材 6.3.90}) \]
+    <b>步 4（与 2ASK 比：一律换到“同 \(E_b\)”口径，不许拿“同幅度”混比）</b>：两种调制共用 \(\sigma_n^2=\frac{2N_0}{T}\)，判决距离分别是 \(A\)（2PSK）与 \(A/2\)（OOK），于是
+    \[ \frac{(A)^2}{\sigma_n^2}=\frac{A^2T}{2N_0}=\frac{E_{b,2PSK}}{N_0},\qquad \frac{(A/2)^2}{\sigma_n^2}=\frac{A^2T}{8N_0}=\frac{E_{b,OOK}}{2N_0} \]
+    因为 \(E_{b,OOK}=\frac{A^2T}{4}\)，最后一个等号成立。<b>结论</b>：同 \(E_b/N_0\) 下 OOK 的 \(Q\) 自变量是 2PSK 的 \(1/\sqrt2\)，即白付 3 dB。<br><b>这 3 dB 从哪来（一句话，不要拆成“距离 6 dB 减能量 3 dB”）</b>：OOK 有一半功率落在载波线谱上（\(m_a\neq0\)），那部分功率不参与“判决距离”的拉开；2PSK 的 \(m_a=0\)，功率全部用于“两点之间”。<br><b>步 5（若用匹配滤波还能再好 3 dB）</b>：令 \(h(t)=s_1(T-t)\)，输出在 \(T\) 取样为 \(\int_0^Tr s_1\mathrm dt\)。信号分量 \(E_{s1}\)，噪声方差 \(\sigma_N^2=\frac{N_0}{2}\int_0^Ts_1^2\mathrm dt=\frac{N_0}{2}E_{s1}\)，所以
+    \[ \mathrm{SNR}=\frac{E_{s1}^2}{N_0E_{s1}/2}=\frac{2E_{s1}}{N_0}=\frac{2E_b}{N_0},\qquad P_{E,\text{相关}}=Q\!\Big(\sqrt{\frac{2E_b}{N_0}}\Big) \]
+    <b>这 3 dB 的物理来源（必须点名，否则像白送）</b>：相干解调的低通带宽是 \(1/T\)（为了把 \(\cos\) 整流出来），匹配滤波的等效噪声带宽是 \(\frac{1}{2T}\)；<b>带宽宽一倍，噪声功率就多一倍，正好 3 dB</b>。所以“相干”比“匹配”差的 3 dB，是低通开得太宽付的账，不是信号能量的差异。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">相干 2PSK：\(Q(\sqrt{E_b/N_0})\)；匹配滤波版：\(Q(\sqrt{2E_b/N_0})\)。<b>同一 \(E_b\) 下 2PSK 优于 2ASK</b>——与基带里“双极性优于单极性”完全同构（第 5 章已证）。<br><b>失效边界</b>：① 只对等概成立，不等概要按 5.19 重定门限；② 需要严格相位基准，否则 S20 步 5 的 \(\cos\phi_e\) 缩水；③ 若把码元波形换成升余弦，\(E_{s1}\) 与带宽都要重算。</div></div>
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 6.3.2</div>
+    <ul>
+      <li><b>拿到</b>：\(s=x(t)\cos\omega_ct\)（\(x\) 双极性）；\(d_{\min}=2A\)；谱无线谱、带宽 \(2R_B\)、\(\eta=0.5\eta_B\)；\(P_E=Q(\sqrt{E_b/N_0})\)（相干）/\(Q(\sqrt{2E_b/N_0})\)（匹配）。</li>
+      <li><b>能用</b>：能说清“双极性 ⇒ 无线谱 + 距离翻倍”这条因果链；能用同 \(E_b\) 口径比较 2ASK 与 2PSK，而不是拿“同幅度”混比。</li>
+      <li><b>未解决</b>：判决门槛在 0，完全依赖“相位基准”。若载波恢复给出的是 \(-\cos\omega_ct\)（相位模糊 \(\pi\)），全部比特反转。下一个：<b>2DPSK——把信息装进“相邻码元的相位差”</b>，让 \(\pi\) 的模糊自动抵消。</li>
+    </ul>
+  </div>
+</section>
+<section class="sec" id="s7">
+  <div class="eyebrow">6.3 · 二进制数字调制</div>
+  <h2><span class="no">6.3.3</span>2DPSK：把“绝对相位”换成“相位差”</h2>
+
+  <div class="prob">
+    <p><b>问题</b>：6.3.2 的判决完全落在一个数字上——门限 \(0\)，即“本地载波与收到载波同相还是反相”。而载波恢复只能给出“模 \(\pi\)”的基准：它无法分辨 \(\theta\) 与 \(\theta+\pi\)。基准错 \(\pi\)，判决量整体变号，<b>每位都判反、且成串出现</b>。有没有一种调制，让这个 \(\pi\) 变成无害？</p>
+  </div>
+
+  <div class="step">
+    <div class="hd">S22 · 动机：\(\pi\) 模糊的出处与后果（为什么必须解决它）</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 收到信号 \(r(t)=\pm A\cos(\omega_ct+\theta)+n(t)\)，\(\theta=2\pi f_c\tau+\varphi_{\mathrm{osc}}\) 未知（\(\tau\) 传播延迟、\(\varphi_{\mathrm{osc}}\) 发端初相）；② 载波基准的三条来源：发端约定（插导频/训练序列）、收端自提取（平方环、Costas 环）、或干脆不用；③ 三角恒等式 \(\cos^2\alpha=\frac{1+\cos2\alpha}{2}\)；④ 分频器的性质：把 \(2\omega_c\) 二分频回 \(\omega_c\)，初相位无法确定；⑤ \(\cos(\alpha+\pi)=-\cos\alpha\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>这块要回答什么</b>：为什么“从信号里提载波”只能提到“模 \(\pi\)”？这个 \(\pi\) 会造成什么后果？<br>
+    <b>步 1（为什么必须现场取相位，而不能事先约定）</b>：\(\theta=2\pi f_c\tau+\varphi_{\mathrm{osc}}\)。取 \(f_c=1\,\mathrm{GHz}\)、传播路径变化 \(1\,\mathrm{cm}\)：
+    \[ \Delta\theta=2\pi\cdot10^9\cdot\frac{0.01}{3\times10^8}\approx0.21\ \mathrm{rad} \]
+    一厘米的路径变化就带来 \(0.21\) 弧度的相位差 ⇒ 相位无法“约定死”。<br>
+    <b>步 2（平方环的两解，逐项代数）</b>：
+    \[ \big[\pm A\cos(\omega_ct+\theta)\big]^2=\frac{A^2}{2}\Big[1+\cos\big(2\omega_ct+2\theta\big)\Big] \]
+    平方做了两件事：<b>抹掉 \(\pm\)</b>（极性信息被销毁，不可逆）、<b>频率翻倍</b>。滤出 \(2\omega_c\) 后二分频，相位有两个原像：
+    \[ \theta=\frac{2\theta}{2}\quad\text{或}\quad\frac{2\theta+2\pi}{2}=\theta+\pi \]
+    具体数字：设 \(\theta=0.3\)，则 \(2\theta=0.6\)；而 \(0.6+2\pi=6.883\) 给出同一个余弦值 ⇒ 除 2 得 \(0.3\) 与 \(3.442=0.3+\pi\)。<b>两支都满足“平方后等于 0.6”，物理上不可分辨。</b><br>
+    <b>步 3（Costas 环为什么也两解）</b>：设本地相位比收到多 \(\phi_e\)，两路低通输出 \(I=\frac{A}{2}\cos\phi_e\)、\(Q=\frac{A}{2}\sin\phi_e\)，相乘得误差
+    \[ e=I\cdot Q=\frac{A^2}{8}\sin2\phi_e \]
+    零点在 \(\phi_e=0,\ \pi/2,\ \pi,\ 3\pi/2\)。看斜率：\(\phi_e=0\) 与 \(\pi\) 处斜率同号（\(+\)）⇒ 偏离被推回，<b>稳定</b>；\(\phi_e=\pi/2\) 处斜率为负 ⇒ 不稳定。所以稳定锁定点恰好两个，相差 \(\pi\)。<br>
+    <b>步 4（更根本的一层：这是信息销毁，不是算法不够好）</b>：\(s(t)\) 与 \(-s(t)\) 的功率谱逐点相同（只差整体符号）。而“不看数据的载波估计”只能利用功率谱/相关函数这类<b>二阶统计量</b>，二阶统计量里没有“极性”这一项 ⇒ 模 \(\pi\) 是这类方法的天花板。<br>
+    <b>步 5（后果）</b>：本地载波取成 \(-\cos(\omega_ct+\theta)\)，则
+    \[ z=\frac{2}{T}\int_0^Tr(t)\big[-\cos(\omega_ct+\theta)\big]\mathrm dt=\mp A+n_c \]
+    发“1”判成“0”、发“0”判成“1”，<b>每位都反</b>；且环路失锁/重捕时表现为<b>成串（burst）错误</b>，不是均匀分布。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">绝对相位基准天生带 \(\pi\) 的二值不定；用错基准的代价不是“性能略降”，而是<b>误码率趋近 1、极性整体反转</b>。所以需要把信息从“绝对相位”挪到“相位差”。<br><b>去向</b>：S23 给出差分编码，S24 给出两种接收结构，S25 量化误码率。</div></div>
+  </div>
+
+  <div class="fig">
+    <a href="https://aka.doubaocdn.com/s/FgVXHyFtUX" target="_blank" rel="noopener"><img src="https://aka.doubaocdn.com/s/FgVXHyFtUX" alt="平方环与 Costas 环的相位模糊来源" style="width:100%;display:block;border-radius:8px"></a>
+    <div class="cap">图 6-13　载波恢复的两条实现与“模 \(\pi\)”的来源。(a) 平方环：平方抹掉 \(\pm\)、频率翻倍、分频回 \(\omega_c\) 得两支；(b) Costas 环：同相/正交两路相乘得误差 \(\propto\sin2\phi_e\)，稳定锁定点 \(\phi_e=0\) 与 \(\pi\)。两者结论一致：只能到模 \(\pi\)。</div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S23 · 差分编码：把“相位是多少”换成“相位动没动”</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 二进制比特序列 \(\{b_n\}\)，等概独立；② 模 2 加法（异或）：\(0\oplus0=0,\ 0\oplus1=1,\ 1\oplus0=1,\ 1\oplus1=0\)；③ 相位映射约定 \(a_n'=0\Rightarrow\varphi_n=0^\circ\)、\(a_n'=1\Rightarrow\varphi_n=180^\circ\)；④ 初值 \(a_0'=0\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>这块要回答什么</b>：用什么规则把比特变成“相位动不动”，才能让 \(\pi\) 抵消？<br>
+    <b>定义卡 · 差分编码</b><br>
+    <b>对象</b>：输入比特 \(b_n\) 与编码输出 \(a_n'\)（与教材同符号；此前口语里曾用 \(a_n\) 指差分码，自本节起统一为 \(a_n'\)）。<br>
+    <b>规则</b>：\(a_n'=b_n\oplus a_{n-1}'\)（教材 6.3.98）。<br>
+    <b>定义域</b>：\(b_n,a_n'\in\{0,1\}\)，需要约定初值 \(a_0'\)。<br>
+    <b>量纲</b>：无量纲（纯比特，不带能量、不带时间）。<br>
+    <b>由来</b>：把“绝对相位”换成“相邻码元的相位差”，使载波基准的 \(\pi\) 不确定性落在“差值”上时自动抵消。<br>
+    <b>反变换</b>：\(b_n=a_n'\oplus a_{n-1}'\)（接收端做同一次模 2 加）。
+    <br><b>步 1（规则翻译成“相位怎么动”）</b>：由 \(a_n'=b_n\oplus a_{n-1}'\) 得表
+    <table><tr><th>\(b_n\)</th><th>\(a_n'\) 相对 \(a_{n-1}'\)</th><th>相位 \(\varphi_n\) 相对 \(\varphi_{n-1}\)</th></tr>
+    <tr><td>0</td><td>不变</td><td>相同（\(0^\circ\)）</td></tr>
+    <tr><td>1</td><td>翻转</td><td>相反（\(180^\circ\)）</td></tr></table>
+    <b>一句话</b>：\(b_n=0\) 载波相位不动，\(b_n=1\) 载波相位掉头 \(180^\circ\)。信息不在“相位是多少”，而在“比上一码元转没转”。<br>
+    <b>步 2（\(\pi\) 免疫的代数，写全）</b>：设本地基准多转 \(\pi\)，则测得相位 \(\hat\varphi_n=\varphi_n+\pi\)、\(\hat\varphi_{n-1}=\varphi_{n-1}+\pi\)，判决要的是差：
+    \[ \hat\varphi_n-\hat\varphi_{n-1}=(\varphi_n+\pi)-(\varphi_{n-1}+\pi)=\varphi_n-\varphi_{n-1} \]
+    两个 \(\pi\) 相减抵消。<b>等价地，用模 2 加表示</b>：
+    \[ \hat a_n'\oplus\hat a_{n-1}'=(a_n'\oplus1)\oplus(a_{n-1}'\oplus1)=a_n'\oplus a_{n-1}'=b_n \]
+    两处 \(1\) 在异或里抵消（同一恒等式，两种写法）。<br>
+    <b>步 3（这条免疫的边界，现在就要声明）</b>：\(\pi\) 是“全体同改”的<b>系统性</b>错误，差分会把它消成常数 0；而噪声造成的<b>单点</b>错误会被差分放大成 2 个（S25 量化）。<b>同一机制，两种错误两种结果。</b></div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(a_n'=b_n\oplus a_{n-1}'\)；\(b_n=0\) 相位不变、\(b_n=1\) 相位反相；\(\pi\) 模糊在“差”上恒等抵消。代价：随机误码被放大成 2 位（S25 算）。</div></div>
+  </div>
+
+  <div class="fig">
+    <a href="https://aka.doubaocdn.com/s/Z1ImEo3Fzr" target="_blank" rel="noopener"><img src="https://aka.doubaocdn.com/s/Z1ImEo3Fzr" alt="信息码、差分码与 2DPSK 波形" style="width:100%;display:block;border-radius:8px"></a>
+    <div class="cap">图 6-14　发送端三步：信息码 \(b_n\to\) 差分码 \(a_n'\to\) 载波相位。示例 \(b=11010010\)、\(a_0'=0\)，故 \(a'=10011100\)；每一码元画 4 个载波周期（\(f_cT=4\)，满足 \(\omega_cT=2\pi N\)）。注意 \(a'\) 只决定“本码元相位”，波形的“正/反”仍要靠与相邻码元比较才读出比特。</div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S24 · 两种接收结构：相干检测法 vs 相位比较法</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 2PSK 相干解调结果 \(z_n=\pm A+n_c\)，\(\sigma_n^2=\frac{2N_0}{T}\)（S20）；② 延迟相乘结构：\(r(t)\cdot r(t-T)\)；③ 三角恒等式 \(\cos\alpha\cos\beta=\frac12[\cos(\alpha-\beta)+\cos(\alpha+\beta)]\)；④ 正交条件 \(\omega_cT=k\pi\)（即 \(f_cT=k/2\)）；⑤ 低通只留 \(|f|\lt 1/T\)，\(2\omega_c\) 项被压掉（依据 \(B_0\lt f_c\)）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>这块要回答什么</b>：判“同相/反相”有两条电路实现，各自的代数是什么？谁需要参考相位、谁需要差分解码？<br>
+    <b>A. 相干检测法（解调 + 码变换）</b><br>
+    <b>结构</b>：\(r(t)\to\) 2PSK 相干解调 \(\to\) 判出 \(a_n'\to b_n=a_n'\oplus a_{n-1}'\)。<br>
+    <b>步 A1（基准错 \(\pi\) 时）</b>：\(\hat a_n'=a_n'\oplus1\)（每个差分码都翻）。<br>
+    <b>步 A2（差分解码后）</b>：\(\hat b_n=(a_n'\oplus1)\oplus(a_{n-1}'\oplus1)=b_n\)，<b>整体翻转对 \(b\) 无影响</b>（教材 6.3.100）。<br>
+    <b>步 A3（噪声经过几次）</b>：每码元做一次 \(T\) 内积分，噪声只“过一遍”；误差是“单次判决误差的传播放大”。<br>
+    <b>B. 相位比较法（延迟相乘、差分相干检测）</b><br>
+    <b>步 B1（写出相邻两码元的信号）</b>：\(s(t)=A\cos(\omega_ct+\varphi_n)\)，\(s(t-T)=A\cos(\omega_c(t-T)+\varphi_{n-1})\)。<br>
+    <b>步 B2（相乘并展开）</b>：
+    \[ s(t)s(t-T)=\frac{A^2}{2}\Big[\cos(\omega_cT+\varphi_n-\varphi_{n-1})+\cos(2\omega_ct-\omega_cT+\varphi_n+\varphi_{n-1})\Big] \]
+    <b>步 B3（频率归属：由辐角对 \(t\) 求导得出，不是“看出来”）</b>：第一项辐角 \(\omega_cT+\varphi_n-\varphi_{n-1}\) 不含 \(t\) ⇒ \(f=\frac{1}{2\pi}\frac{\mathrm d}{\mathrm dt}(\cdot)=0\)，是<b>直流</b>；第二项辐角对 \(t\) 求导得 \(2\omega_c\) ⇒ \(f=2f_c\)。<br>
+    <b>步 B4（低通与化简）</b>：低通保留第一项，且 \(\cos(\omega_cT+\Delta\varphi)=\cos(k\pi+\Delta\varphi)=(-1)^k\cos\Delta\varphi\)；\(\Delta\varphi=0\) 或 \(\pi\)：
+    \[ y=\frac{A^2}{2}\cos\Delta\varphi=\begin{cases}+\frac{A^2}{2},&b_n=0\\-\frac{A^2}{2},&b_n=1\end{cases} \]
+    量纲 \(\mathrm{V^2}\)（与相干解调的 \(\pm A\) 刻度不同，但“符号”信息相同）。<br>
+    <b>步 B5（为什么它天然免疫 \(\pi\)）</b>：\(y\) 只含 \(\Delta\varphi=\varphi_n-\varphi_{n-1}\)，<b>绝对相位根本没进公式</b>；整体多 \(\pi\) 则两个 \(\varphi\) 都加 \(\pi\)，差值不变 ⇒ <b>不需要参考相位，也不需要差分解码</b>。<br>
+    <b>步 B6（成立条件）</b>：\(\cos(\omega_cT+\Delta\varphi)=\pm1\) 依赖 \(\omega_cT=k\pi\)。若 \(f_cT\) 不是半整数（例如 \(1.3\)），输出会依赖绝对相位，免疫失效。<br>
+    <b>步 B7（噪声经过两次）</b>：代入 \(r=s+n\)：
+    \[ r(t)r(t-T)=s(t)s(t-T)+\underbrace{s(t)n(t-T)+n(t)s(t-T)}_{\text{信号}\times\text{噪声}}+\underbrace{n(t)n(t-T)}_{\text{噪声}\times\text{噪声}} \]
+    第一类交叉项使噪声被幅度 \(A\) 放大；第二类 \(n\cdot n\) 低通后仍有残留（相邻码元噪声相关）。<b>两项都不能像相干解调那样“只过一次”，这就是它性能差一档的来源。</b></div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">两条路都判“同相/反相”，但：相干检测法<b>需要基准</b>（靠差分解码抵消 \(\pi\)）、噪声只过一遍；相位比较法<b>不要基准、不要差分解码</b>、但噪声过两遍且要求 \(f_cT=k/2\)。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S25 · 误码率：\(2P_e(1-P_e)\) 与差分相干的 \(\frac12e^{-E_b/2N_0}\)</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 2PSK 相干 \(P_e=Q(\sqrt{E_b/N_0})\)（教材 6.3.90）、匹配滤波版 \(Q(\sqrt{2E_b/N_0})\)（教材 6.3.97）；② 相邻码元判决错误相互独立；③ 求和 \(\sum_{k\ge1}P_e^k=\frac{P_e}{1-P_e}\)（\(0\lt P_e\lt1\)）；④ 差分相干结论式 \(P_E=\frac12\exp\left(-\frac{a^2}{2\sigma_n^2}\right)=\frac12\exp\left(-\frac{E_b}{2N_0}\right)\)（教材 6.3.128）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v"><b>这块要回答什么</b>：“翻倍”与“差一档”落成公式与 dB；两条路各差多少？<br>
+    <b>步 1（错的形状）</b>：设差分码判决错误图案 \(e_n\in\{0,1\}\)。由于 \(b_n=a_n'\oplus a_{n-1}'\)，<b>\(b\) 的错误是 \(a'\) 错误的“差分”</b>，每段连续错误只留两个端点错误。<br>
+    <b>步 2（恰好一段长度 \(k\) 的孤立错误概率）</b>：段内 \(k\) 位全错、段前后各一位全对：
+    \[ P_k=(1-P_e)P_e^k(1-P_e)=(1-P_e)^2P_e^k \]
+    <b>步 3（每段固定贡献 2 个输出错，与段长无关）</b>：
+    \[ P_E=2\sum_{k=1}^{\infty}P_k=2(1-P_e)^2\frac{P_e}{1-P_e}=2P_e(1-P_e) \]
+    与教材式 (6.3.104) 一致。<b>两个极端</b>：\(P_e\ll1\Rightarrow P_E\approx2P_e\)（随机错误翻倍）；\(P_e\to1\Rightarrow P_E\to0\)（全体翻转被差分成常数、自动抵消）。<b>同一个公式同时给出“翻倍”与“\(\pi\) 免疫”。</b><br>
+    <b>步 4（两个解调器版本）</b>：把 \(P_e\) 换成对应式即得
+    \[ P_{E}^{(\text{相干})}=2Q\!\left(\sqrt{\tfrac{E_b}{N_0}}\right)\Big[1-Q\!\left(\sqrt{\tfrac{E_b}{N_0}}\right)\Big] \]
+    \[ P_{E}^{(\text{相关})}=2Q\!\left(\sqrt{\tfrac{2E_b}{N_0}}\right)\Big[1-Q\!\left(\sqrt{\tfrac{2E_b}{N_0}}\right)\Big] \]
+    <b>两式只差第一环节的 3 dB，差分解码的“翻倍”因子两式都有。</b><br>
+    <b>步 5（差分相干的推导路线，四步）</b>：① 相乘后低通，判定量为
+    \[ v_n(t)=(a_n+n_{c,n})(a_{n-1}+n_{c,n-1})+n_{s,n}n_{s,n-1} \]
+    ② 用恒等式 \(x_1x_2+y_1y_2=\frac14[(x_1+x_2)^2+(y_1+y_2)^2-(x_1-x_2)^2-(y_1-y_2)^2]\) 把它化成“两个二维矢量长度平方之差”：一个含信号（莱斯，式 6.3.119）、一个纯噪声（瑞利，式 6.3.118）；③ 判错 ⇔ 莱斯矢量长度小于瑞利矢量长度，对两者密度做二重积分（6.3.120）；④ 用马肯函数在 \(\beta=0\) 的性质整理得 \(P_E=\frac12e^{-a^2/2\sigma_n^2}\)，再代 \(\sigma_n^2=W N_0=\frac{2N_0}{T}\)、\(E_b=\frac{a^2T}{2}\) 得 \(\frac12e^{-E_b/2N_0}\)。<b>为什么更差（机制一句）</b>：判决变成“比较两个矢量长度”，纯噪声那个矢量是二维的（瑞利），有一个随机长度去和信号比——与 2ASK 包络法“噪声多占一维”的损失同类。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">相干检测法：\(P_E=2P_e(1-P_e)\)（\(P_e\ll1\) 时约翻倍）；差分相干：\(P_E=\frac12e^{-E_b/2N_0}\)。<br><b>\(P_E=10^{-4}\) 处的 \(E_b/N_0\)（本讲义口径）</b>：2PSK 相关 \(8.40\) dB、2PSK 相干 \(11.41\) dB、2DPSK 相干检测 \(11.80\) dB、2DPSK 差分相干 \(12.31\) dB。<b>三条读法</b>：① 2DPSK 相干检测比 2PSK 相干只差 \(0.39\) dB；② 差分相干比 2DPSK 相干差 \(0.51\) dB、比 2PSK 相干差 \(0.90\) dB；③ 3 dB 是“相干 vs 匹配”的差（\(11.41\) vs \(8.40\)），<b>与“差分”无关，两笔账不能相加</b>。<br><b>口径声明</b>：全表按 \(P_e=Q(\sqrt{E_b/N_0})\)（教材 6.3.90）。若某教材把 2PSK 写成 \(Q(\sqrt{2E_b/N_0})\)，整表平移 3 dB，<b>方案间相对差不变</b>。</div></div>
+  </div>
+
+  <h3 id="s26">S26 · 差分相干（上）：把判决量化成“两个长度之差”</h3>
+
+  <div class="chain">本段固定一种写法：<b>先给“依据清单”（编号 A1–A10），再给符号表，然后按编号步骤推导，每个等号后面注明它依据哪一条</b>。编号在 6.3.3 的后续块中继续沿用，不重复编号。</div>
+
+  <h3>一、依据清单（先列全，后文只引用编号）</h3>
+  <table>
+    <tr><th>编号</th><th>内容</th><th>用在哪</th></tr>
+    <tr><td>A1</td><td>带通输出模型（教材 6.3.109–110）：\(u_n'(t)=\big(a_n+n_{c,n}(t)\big)\cos\omega_ct-n_{s,n}(t)\sin\omega_ct\)，\(u_{n-1}'(t)\) 同形</td><td>第 3 步</td></tr>
+    <tr><td>A2</td><td>调制符号与相位：\(a_n=a\cos\varphi_n\)，且 \(\varphi_n\in\{0,\pi\}\) ⇒ \(a_n\in\{+a,-a\}\)</td><td>第 1、5 步</td></tr>
+    <tr><td>A3</td><td>\(\cos^2\theta=\frac12+\frac12\cos2\theta\)；\(\sin^2\theta=\frac12-\frac12\cos2\theta\)；\(\sin\theta\cos\theta=\frac12\sin2\theta\)</td><td>第 1、3 步</td></tr>
+    <tr><td>A4</td><td>低通的作用：只保留 \(\vert f\vert\lt 1/T\) 的成分，\(2\omega_c\) 项剔除（依据 6.1 的 \(B_0\lt f_c\)）。等价说法：<b>常数项保留、\(2f_c\) 项归零</b></td><td>第 1、3 步</td></tr>
+    <tr><td>A5</td><td>正因子不改变不等号：\(c\gt0\) 时 \(x\lt a\iff cx\lt ca\)</td><td>第 1、3 步</td></tr>
+    <tr><td>A6</td><td>平方根非负且 \(t\mapsto t^2\) 在 \([0,\infty)\) 严格增：\(X,Y\ge0\) 时 \(X^2\ge Y^2\iff X\ge Y\)</td><td>第 5 步</td></tr>
+    <tr><td>A7</td><td>恒等式 \(x_1x_2+y_1y_2=\frac14\big[(x_1+x_2)^2+(y_1+y_2)^2-(x_1-x_2)^2-(y_1-y_2)^2\big]\)（第 4 步给证明）</td><td>第 5 步</td></tr>
+    <tr><td>A8</td><td>判据约定（教材 6.3.108，传号差分码）：\(w_n=a^2\ge0\) 判“0”；\(w_n=-a^2\lt0\) 判“1”</td><td>第 2 步</td></tr>
+    <tr><td>A9</td><td><b>模型假设</b>（不是推导结论）：\(n_{c,n},n_{s,n}\) 零均值、方差 \(\sigma_n^2\)；同一码元内 c 与 s 独立；不同码元噪声独立</td><td>下块</td></tr>
+    <tr><td>A10</td><td>独立高斯的线性组合仍高斯：\(aX+bY\) 的均值 \(a\mu_X+b\mu_Y\)、方差 \(a^2\sigma_X^2+b^2\sigma_Y^2\)（交叉项在独立时为零）</td><td>下块</td></tr>
+  </table>
+
+  <h3>二、符号表（本段内一字不改）</h3>
+  <table>
+    <tr><th>符号</th><th>精确定义</th><th>取值域</th><th>量纲</th><th>随机？</th><th>对接收端已知？</th></tr>
+    <tr><td>\(a\)</td><td>载波幅度，常数</td><td>\(a\gt0\)</td><td>V</td><td>否</td><td>是</td></tr>
+    <tr><td>\(\varphi_n\)</td><td>第 \(n\) 码元的绝对相位</td><td>\(\{0,\pi\}\)</td><td>rad</td><td>由比特决定</td><td><b>否</b>（含未知基准 \(\theta\)）</td></tr>
+    <tr><td>\(\Delta\varphi_n\)</td><td>相位差 \(\varphi_n-\varphi_{n-1}\)</td><td>\(\{0,\pi\}\)</td><td>rad</td><td>由比特决定</td><td>否（可按差值判）</td></tr>
+    <tr><td>\(a_n\)</td><td>第 \(n\) 码元的<b>调制符号</b>（\(=a\cos\varphi_n\)）</td><td>\(\{+a,-a\}\)</td><td>V</td><td>否（二值参数）</td><td><b>否</b></td></tr>
+    <tr><td>\(a_n'\)</td><td><b>差分码</b>（比特）</td><td>\(\{0,1\}\)</td><td>无量纲</td><td>否</td><td>否（待判）</td></tr>
+    <tr><td>\(b_n\)</td><td>信息比特</td><td>\(\{0,1\}\)</td><td>无量纲</td><td>是</td><td><b>待判对象</b></td></tr>
+    <tr><td>\(n_{c,n}(t),n_{s,n}(t)\)</td><td>第 \(n\) 码元内同相/正交噪声分量</td><td>连续</td><td>V</td><td>是（零均值高斯、慢变）</td><td>否</td></tr>
+    <tr><td>\(w_n(t)\)</td><td>延迟相乘并低通后的<b>波形</b>（去 \(\frac12\) 后）</td><td>连续</td><td>\(\mathrm{V^2}\)</td><td>是</td><td>—</td></tr>
+    <tr><td>\(w_n\)</td><td>取样值 \(w_n(nT^-)\)</td><td>实数</td><td>\(\mathrm{V^2}\)</td><td>是</td><td>—</td></tr>
+    <tr><td>\(V_1,V_0\)</td><td>第 5 步定义的两个矢量长度</td><td>非负</td><td>V</td><td>是</td><td>—</td></tr>
+  </table>
+
+  <div class="note">
+    <b class="t">两处必须点明的区分</b>
+    <p>① <b>\(a_n\)（V）与 \(a_n'\)（无量纲）不是同一个东西</b>：前者是“符号 \(\pm a\)”，后者是“比特”。教材用 \(a_n\) 表示前者、\(a_n'\) 表示后者；本讲义此前口语曾用 \(a_n\) 指差分码，S23 起已统一为 \(a_n'\)，本段继续沿用该约定。</p>
+    <p>② <b>\(w_n(t)\) 是波形、\(w_n\) 是取样值</b>：判决只用后者；前者只在推导“低通输出是什么”时出现。</p>
+  </div>
+
+  <h3>三、第 1 步：无噪声时的判决量（五个小步，每步一条依据）</h3>
+
+  <p><b>1.1 写出两个相邻码元的波形</b>（无噪声即 \(n_c=n_s=0\)，由 A1）：</p>
+  <div class="formula">\[ u_n(t)=a_n\cos\omega_ct,\qquad u_{n-1}(t)=a_{n-1}\cos\omega_ct \]</div>
+  <p>依据 A1 中把噪声项置零。\(u_{n-1}\) 是同一波形延时 \(T\) 得到，故载波与 \(u_n\) 同频同相，只有 \(a\) 的符号可能不同。</p>
+
+  <p><b>1.2 相乘</b>：</p>
+  <div class="formula">\[ u_n(t)u_{n-1}(t)=a_na_{n-1}\cos^2\omega_ct \]</div>
+  <p>依据：乘法分配律（\(a_na_{n-1}\) 在码元内是常数）。</p>
+
+  <p><b>1.3 用 A3 拆成“常数 + \(2\omega_c\)”</b>：</p>
+  <div class="formula">\[ u_nu_{n-1}=a_na_{n-1}\cdot\tfrac12+a_na_{n-1}\cdot\tfrac12\cos2\omega_ct \]</div>
+
+  <p><b>1.4 过低通（A4）</b>：第一项频率 0 ⇒ 保留；第二项频率 \(2f_c\) ⇒ 剔除：</p>
+  <div class="formula">\[ \text{低通输出}=\tfrac12a_na_{n-1} \]</div>
+
+  <p><b>1.5 去掉 \(\frac12\)（A5，不是随手丢）</b>：记 \(w_n\triangleq a_na_{n-1}\)，则输出 \(=\frac12w_n\)，且 \(\frac12\gt0\)，由 A5 得 \(\frac12w_n\lt0\iff w_n\lt0\)、\(\frac12w_n\ge0\iff w_n\ge0\)。<b>判决只看不等号方向，故整体去掉 \(\frac12\)——这是等价改写，不是近似。</b></p>
+
+  <p><b>1.6 化成 \(a^2\cos\Delta\varphi_n\)（A2，且逐行验条件）</b>：</p>
+  <div class="formula">\[ w_n=a^2\cos\varphi_n\cos\varphi_{n-1},\qquad \cos\varphi_n\cos\varphi_{n-1}=\tfrac12\big[\cos(\varphi_n-\varphi_{n-1})+\cos(\varphi_n+\varphi_{n-1})\big] \]</div>
+  <p><b>条件必须验</b>：只有 \(\cos(\varphi_n+\varphi_{n-1})=\cos(\varphi_n-\varphi_{n-1})\) 时才可写 \(=\cos\Delta\varphi_n\)。逐格：</p>
+  <table>
+    <tr><th>\((\varphi_n,\varphi_{n-1})\)</th><th>\(\cos\Delta\varphi_n\)</th><th>\(\cos(\varphi_n+\varphi_{n-1})\)</th><th>相等？</th></tr>
+    <tr><td>\((0,0)\)</td><td>\(1\)</td><td>\(\cos0=1\)</td><td>是</td></tr>
+    <tr><td>\((0,\pi)\)</td><td>\(-1\)</td><td>\(\cos\pi=-1\)</td><td>是</td></tr>
+    <tr><td>\((\pi,0)\)</td><td>\(-1\)</td><td>\(\cos\pi=-1\)</td><td>是</td></tr>
+    <tr><td>\((\pi,\pi)\)</td><td>\(1\)</td><td>\(\cos2\pi=1\)</td><td>是</td></tr>
+  </table>
+  <p><b>结论带条件</b>：在 2DPSK 的二值相位下，</p>
+  <div class="formula">\[ w_n=a^2\cos\Delta\varphi_n=\begin{cases}+a^2,&\Delta\varphi_n=0\\-a^2,&\Delta\varphi_n=\pi\end{cases} \]</div>
+  <p>若相位取四值（QPSK），此式立即失效——<b>所以条件必须写在结论里。</b></p>
+
+  <h3>四、第 2 步：判据（只转述约定）</h3>
+  <p>由 A8：\(w_n\ge0\) 判 \(b_n=0\)；\(w_n\lt0\) 判 \(b_n=1\)。结合 1.6：</p>
+  <div class="formula">\[ \Delta\varphi_n=0\ (\text{同相})\iff w_n=+a^2\iff b_n=0;\qquad \Delta\varphi_n=\pi\ (\text{反相})\iff w_n=-a^2\iff b_n=1 \]</div>
+
+  <h3>五、第 3 步：有噪声时逐项乘开（四项，每项给低通结果）</h3>
+  <p><b>3.1 模型（A1）</b>：</p>
+  <div class="formula">\[ u_n'=\big(a_n+n_{c,n}\big)\cos\omega_ct-n_{s,n}\sin\omega_ct,\qquad u_{n-1}'=\big(a_{n-1}+n_{c,n-1}\big)\cos\omega_ct-n_{s,n-1}\sin\omega_ct \]</div>
+  <p><b>3.2 相乘：2 项 × 2 项 = 4 个乘积</b></p>
+  <table>
+    <tr><th>编号</th><th>乘积</th><th>用 A3 拆开</th><th>过低通（A4）</th></tr>
+    <tr><td>①</td><td>\((a_n+n_{c,n})(a_{n-1}+n_{c,n-1})\cos^2\omega_ct\)</td><td>\(\frac12(\cdot)+\frac12(\cdot)\cos2\omega_ct\)</td><td>\(\frac12(a_n+n_{c,n})(a_{n-1}+n_{c,n-1})\)</td></tr>
+    <tr><td>②</td><td>\(-(a_n+n_{c,n})n_{s,n-1}\sin\omega_ct\cos\omega_ct\)</td><td>\(-\frac12(a_n+n_{c,n})n_{s,n-1}\sin2\omega_ct\)</td><td>\(0\)</td></tr>
+    <tr><td>③</td><td>\(-n_{s,n}(a_{n-1}+n_{c,n-1})\sin\omega_ct\cos\omega_ct\)</td><td>\(-\frac12n_{s,n}(a_{n-1}+n_{c,n-1})\sin2\omega_ct\)</td><td>\(0\)</td></tr>
+    <tr><td>④</td><td>\(n_{s,n}n_{s,n-1}\sin^2\omega_ct\)</td><td>\(\frac12(\cdot)-\frac12(\cdot)\cos2\omega_ct\)</td><td>\(\frac12n_{s,n}n_{s,n-1}\)</td></tr>
+  </table>
+  <p><b>②③ 归零要两个理由同时成立</b>：① 它们只剩 \(\sin2\omega_ct\)，<b>均值本身为零</b>（无直流）；② 频率在 \(2f_c\)，被低通剔除（A4）。只说“高频被滤”不够——若含直流，滤波后仍留直流。</p>
+
+  <p><b>3.3 合并</b>：</p>
+  <div class="formula">\[ \text{低通输出}=\tfrac12\Big[(a_n+n_{c,n})(a_{n-1}+n_{c,n-1})+n_{s,n}n_{s,n-1}\Big] \]</div>
+
+  <p><b>3.4 去 \(\frac12\)（A5），得判决量</b>（教材 6.3.112）：</p>
+  <div class="formula">\[ w_n=(a_n+n_{c,n})(a_{n-1}+n_{c,n-1})+n_{s,n}n_{s,n-1} \]</div>
+
+  <p><b>3.5 量纲核对</b>：第一项 \(\mathrm{V}\cdot\mathrm{V}=\mathrm{V^2}\)；第二项同样；<b>同量纲才能相加</b>。</p>
+
+  <h3>六、第 4 步：恒等式（A7）的证明（逐项写）</h3>
+  <p>待证 \(x_1x_2+y_1y_2=\frac14\big[(x_1+x_2)^2+(y_1+y_2)^2-(x_1-x_2)^2-(y_1-y_2)^2\big]\)。</p>
+  <p><b>① \(x\) 那一对</b>：</p>
+  <div class="formula">\[ (x_1+x_2)^2=x_1^2+2x_1x_2+x_2^2,\qquad (x_1-x_2)^2=x_1^2-2x_1x_2+x_2^2 \]</div>
+  <p>相减，逐项：\(x_1^2-x_1^2=0\)；\(2x_1x_2-(-2x_1x_2)=4x_1x_2\)；\(x_2^2-x_2^2=0\) ⇒ \((x_1+x_2)^2-(x_1-x_2)^2=4x_1x_2\)。</p>
+  <p><b>② \(y\) 那一对</b>：同理逐项展开</p>
+  <div class="formula">\[ (y_1+y_2)^2-(y_1-y_2)^2=4y_1y_2 \]</div>
+  <p><b>③ 相加并乘 \(\frac14\)</b>：\(\frac14(4x_1x_2+4y_1y_2)=x_1x_2+y_1y_2\)。<b>证毕。该式对任意实数成立，与随机性无关。</b></p>
+
+  <h3>七、第 5 步：代入，得 \(V_1,V_0\)</h3>
+  <p><b>5.1 定义四个量</b>（就是 3.3 步括号里的四个量，一一对应）：</p>
+  <div class="formula">\[ x_1\triangleq a_n+n_{c,n},\quad x_2\triangleq a_{n-1}+n_{c,n-1},\quad y_1\triangleq n_{s,n},\quad y_2\triangleq n_{s,n-1} \]</div>
+  <p><b>5.2 算和与差</b>（以 \(b_n=0\) 为例：此时 \(a_n=a_{n-1}\)，若都为 \(+a\) 则和 \(+2a\)，都为 \(-a\) 则和 \(-2a\)；差恒为 0）：</p>
+  <div class="formula">\[ x_1+x_2=\pm2a+\Sigma n_c,\quad x_1-x_2=\Delta n_c,\quad y_1+y_2=\Sigma n_s,\quad y_1-y_2=\Delta n_s \]</div>
+  <div class="formula">\[ \Sigma n_c\triangleq n_{c,n}+n_{c,n-1},\quad \Delta n_c\triangleq n_{c,n}-n_{c,n-1},\quad \Sigma n_s\triangleq n_{s,n}+n_{s,n-1},\quad \Delta n_s\triangleq n_{s,n}-n_{s,n-1} \]</div>
+  <p><b>5.3 代入 A7</b>：</p>
+  <div class="formula">\[ w_n=\tfrac14\Big[\big(\pm2a+\Sigma n_c\big)^2+\big(\Sigma n_s\big)^2-\big(\Delta n_c\big)^2-\big(\Delta n_s\big)^2\Big] \]</div>
+  <p><b>5.4 定义两个长度（含量纲与非负性）</b>：</p>
+  <div class="formula">\[ V_1\triangleq\sqrt{(\pm2a+\Sigma n_c)^2+(\Sigma n_s)^2}\ge0,\qquad V_0\triangleq\sqrt{(\Delta n_c)^2+(\Delta n_s)^2}\ge0 \]</div>
+  <table>
+    <tr><th>矢量</th><th>坐标</th><th>均值矢量</th><th>定性</th></tr>
+    <tr><td>\(V_1\)</td><td>\((\pm2a+\Sigma n_c,\ \Sigma n_s)\)</td><td>\((\pm2a,\ 0)\)</td><td>含信号（均值非零）</td></tr>
+    <tr><td>\(V_0\)</td><td>\((\Delta n_c,\ \Delta n_s)\)</td><td>\((0,\ 0)\)</td><td>纯噪声（均值为零）</td></tr>
+  </table>
+  <p><b>5.5 换判据（A6，两步）</b>：① \(w_n=\frac14(V_1^2-V_0^2)\)，\(\frac14\gt0\)（A5）⇒ \(w_n\ge0\iff V_1^2\ge V_0^2\)；② \(V_1,V_0\ge0\)，平方在 \([0,\infty)\) 严格增（A6）⇒ \(V_1^2\ge V_0^2\iff V_1\ge V_0\)。于是（\(b_n=0\) 情形）</p>
+  <div class="formula">\[ b_n=0\ (\text{判对})\iff V_1\ge V_0;\qquad b_n=1\ (\text{判错})\iff V_1\lt V_0 \]</div>
+
+  <h3>八、第 6 步：发“1”的情形（教材 6.3.124–126 的取负技巧）</h3>
+  <p>此时 \(a_n=-a_{n-1}\) ⇒ \(a_n+a_{n-1}=0\)、\(a_n-a_{n-1}=\pm2a\)。代入 A7 后，<b>含信号的那一项从 \(V_1\) 挪到 \(V_0\)</b>：</p>
+  <div class="formula">\[ w_n=\tfrac14\Big[(\Sigma n_c)^2+(\Sigma n_s)^2-\big((\pm2a+\Delta n_c)^2+(\Delta n_s)^2\big)\Big] \]</div>
+  <p>教材定义 \(w_n'\triangleq-w_n\)：</p>
+  <div class="formula">\[ w_n'=\tfrac14\Big[\big((\pm2a+\Delta n_c)^2+(\Delta n_s)^2\big)-\big((\Sigma n_c)^2+(\Sigma n_s)^2\big)\Big] \]</div>
+  <p><b>形状与 5.3 完全一致</b>（“含均值 \(\pm2a\) 的平方和”减“纯噪声平方和”）。所以两种码元判决量代数同形，算概率时只说明“谁含信号”。</p>
+
+  <h3>九、第 7 步：本段的边界、假设与未做项</h3>
+  <table>
+    <tr><th>项</th><th>说明</th></tr>
+    <tr><td>A9 是假设</td><td>跨码元噪声独立、c 与 s 独立，来自“窄带滤波后相关时间 \(\sim T\)”的工程近似；下游积分全建立在这条上</td></tr>
+    <tr><td>取样</td><td>只用 \(t=nT^-\) 一点，\(T\) 内 \(w_n(t)\) 的波动不参与判决</td></tr>
+    <tr><td>首码元</td><td>需 \(n-1\) 存在，起始码元无法独立判决</td></tr>
+    <tr><td>无近似</td><td>一阶项与二阶项都保留：二阶项正是 \(V_0\) 的全部内容，丢掉它 \(V_0\) 归零，结构崩掉</td></tr>
+    <tr><td>未做四项</td><td>\(\Sigma n_c,\Sigma n_s,\Delta n_c,\Delta n_s\) 的方差；四者独立性；\(V_1,V_0\) 密度；误码积分——<b>下块才做</b></td></tr>
+  </table>
+
+  <div class="ms">
+    <div class="t">本段结论（只有三行）</div>
+    <ul>
+      <li>\(w_n=\frac14(V_1^2-V_0^2)\)；</li>
+      <li>判 \(b_n\)：\(V_1\ge V_0\Rightarrow0\)，\(V_1\lt V_0\Rightarrow1\)（发 0 情形）；</li>
+      <li>\(V_1\) 含信号（均值 \((\pm2a,0)\)）、\(V_0\) 纯噪声（均值 \((0,0)\)）；发 1 时两者互换，判决量同形。</li>
+    </ul>
+  </div>
+
+  <h3 id="s27">S27 · 差分相干（中）：方差、独立性、瑞利与莱斯</h3>
+
+  <div class="chain">承接 S26。依据编号续 A11–A13，符号表只列新增项；每个等号后注明依据。</div>
+
+  <h3>一、依据清单（本段新增）</h3>
+  <table>
+    <tr><th>编号</th><th>内容</th><th>用在哪</th></tr>
+    <tr><td>A9</td><td>模型假设：同一码元内 \(n_c,n_s\) 独立、零均值、方差 \(\sigma_n^2\)；不同码元之间独立（<b>是假设，不是推导</b>）</td><td>全段</td></tr>
+    <tr><td>A10</td><td>独立变量的线性组合：方差 \(a^2\sigma_X^2+b^2\sigma_Y^2+2ab\,\mathrm{Cov}(X,Y)\)</td><td>步 1、2</td></tr>
+    <tr><td>A11</td><td><b>联合高斯 + 协方差为零 ⇒ 独立</b>（联合密度可写成乘积）。缺“联合高斯”前提时只能得“不相关”</td><td>步 4、7</td></tr>
+    <tr><td>A12</td><td>极坐标换元 \(x=v\cos\theta,\ y=v\sin\theta\)，\(v\in[0,\infty)\)、\(\theta\in[0,2\pi)\)，雅可比行列式 \(\vert J\vert=v\)，<b>必须乘 \(v\)</b></td><td>步 5、6</td></tr>
+    <tr><td>A13</td><td>\(I_0(z)\triangleq\frac1{2\pi}\int_0^{2\pi}e^{z\cos\theta}d\theta\)，\(z\in\mathbb R\)，值域 \((0,\infty)\)，\(I_0(0)=1\)，偶函数</td><td>步 6</td></tr>
+  </table>
+
+  <h3>二、符号表（只列新增）</h3>
+  <table>
+    <tr><th>符号</th><th>定义</th><th>取值域</th><th>量纲</th><th>随机？</th></tr>
+    <tr><td>\(\Sigma n_c,\Sigma n_s\)</td><td>两码元之和 \(n_{\cdot,n}+n_{\cdot,n-1}\)</td><td>实数</td><td>V</td><td>是</td></tr>
+    <tr><td>\(\Delta n_c,\Delta n_s\)</td><td>两码元之差 \(n_{\cdot,n}-n_{\cdot,n-1}\)</td><td>实数</td><td>V</td><td>是</td></tr>
+    <tr><td>\(\sigma_v^2\)</td><td>上述四量的共同方差，\(\sigma_v^2=2\sigma_n^2\)</td><td>\(\gt 0\)</td><td>\(\mathrm{V^2}\)</td><td>否（参数）</td></tr>
+    <tr><td>\(A\)</td><td>莱斯分布的非中心参数 \(A=2a\ (\gt 0)\)</td><td>\(\gt 0\)</td><td>V</td><td>否</td></tr>
+  </table>
+
+  <h3>三、步 1：\(\Sigma\) 的方差（逐项展开）</h3>
+  <p><b>先决</b>：\(n_1\triangleq n_{c,n}\)、\(n_2\triangleq n_{c,n-1}\)，各零均值、方差 \(\sigma_n^2\)、相互独立（A9）。</p>
+  <div class="formula">\[ \mathrm{Var}(\Sigma n_c)=E\big[(n_1+n_2)^2\big]-\underbrace{(E[n_1+n_2])^2}_{=0}=E[n_1^2]+2E[n_1n_2]+E[n_2^2] \]</div>
+  <p>逐项：\(E[n_1^2]=\sigma_n^2\)；\(E[n_1n_2]=E[n_1]E[n_2]=0\)（独立性拆乘积期望，且两均值皆 0）；\(E[n_2^2]=\sigma_n^2\)。</p>
+  <p><b>结果</b>：\(\mathrm{Var}(\Sigma n_c)=2\sigma_n^2\)；\(\Sigma n_s\) 同理。<b>依据</b>：A9、A10。</p>
+
+  <h3>四、步 2：\(\Delta\) 的方差与“和差协方差为零”</h3>
+  <div class="formula">\[ \mathrm{Var}(\Delta n_c)=E\big[(n_1-n_2)^2\big]=E[n_1^2]-2E[n_1n_2]+E[n_2^2]=\sigma_n^2-0+\sigma_n^2=2\sigma_n^2 \]</div>
+  <div class="formula">\[ \mathrm{Cov}(\Sigma n_c,\Delta n_c)=E\big[(n_1+n_2)(n_1-n_2)\big]=E[n_1^2]-E[n_1n_2]+E[n_2n_1]-E[n_2^2] \]</div>
+  <p>中间两项是同一个数 \(n_2n_1=n_1n_2\)，一负一正，逐项相消；剩下 \(E[n_1^2]-E[n_2^2]=\sigma_n^2-\sigma_n^2=0\)。</p>
+  <p><b>结果</b>：\(\mathrm{Var}(\Sigma)=\mathrm{Var}(\Delta)=2\sigma_n^2\)，且 \(\mathrm{Cov}(\Sigma,\Delta)=0\)。<b>几何读法</b>：\((n_1,n_2)\mapsto(\Sigma,\Delta)/\sqrt2\) 是旋转 45°，两新轴正交 ⇒ 和与差互不提供信息。</p>
+
+  <h3>五、步 3：四量六对协方差全表</h3>
+  <table>
+    <tr><th>配对</th><th>协方差</th><th>理由</th></tr>
+    <tr><td>\(\Sigma n_c\) 与 \(\Delta n_c\)</td><td>\(0\)</td><td>步 2 逐项相消</td></tr>
+    <tr><td>\(\Sigma n_s\) 与 \(\Delta n_s\)</td><td>\(0\)</td><td>同法（s 分量）</td></tr>
+    <tr><td>\(\Sigma n_c\) 与 \(\Sigma n_s\)</td><td>\(0\)</td><td>四分量来自不同组件或不同码元，A9 独立 ⇒ 乘积期望为 0</td></tr>
+    <tr><td>\(\Delta n_c\) 与 \(\Delta n_s\)</td><td>\(0\)</td><td>同上</td></tr>
+    <tr><td>\(\Sigma n_c\) 与 \(\Delta n_s\)</td><td>\(0\)</td><td>同上</td></tr>
+    <tr><td>\(\Sigma n_s\) 与 \(\Delta n_c\)</td><td>\(0\)</td><td>同上</td></tr>
+  </table>
+  <p><b>提醒</b>：此处只得到“不相关”。升级为独立要靠下一步的联合高斯。</p>
+
+  <h3>六、步 4：把“不相关”升级为“独立”（不可省）</h3>
+  <p><b>先决</b>：每个 \(n\) 为高斯；独立高斯的线性组合仍高斯（A10 的分布版本）。四量各为两个高斯的线性组合，故联合高斯。</p>
+  <p><b>推理</b>：联合高斯 + 六对协方差全零（步 3）+ A11 ⇒ 四量两两独立，联合密度 \(=f_{\Sigma c}f_{\Sigma s}f_{\Delta c}f_{\Delta s}\)。</p>
+  <p><b>结果</b>：这是“密度可拆成乘积”的唯一合法依据；若无联合高斯前提，写 \(=\) 乘积即为跳步。</p>
+
+  <h3>七、步 5：\(V_0\) 的密度（瑞利，逐步换元）</h3>
+  <p><b>先决</b>：\(V_0=\sqrt{(\Delta n_c)^2+(\Delta n_s)^2}\)；由步 4，两分量独立、\(\mathcal N(0,\sigma_v^2)\)，\(\sigma_v^2=2\sigma_n^2\)。</p>
+  <div class="formula">\[ f(x,y)=\frac{1}{\sqrt{2\pi\sigma_v^2}}e^{-\frac{x^2}{2\sigma_v^2}}\cdot\frac{1}{\sqrt{2\pi\sigma_v^2}}e^{-\frac{y^2}{2\sigma_v^2}}=\frac{1}{2\pi\sigma_v^2}e^{-\frac{x^2+y^2}{2\sigma_v^2}} \]</div>
+  <div class="formula">\[ x=v\cos\theta,\ y=v\sin\theta\ \Rightarrow\ x^2+y^2=v^2,\quad dx\,dy=v\,dv\,d\theta\ \ (\text{A12}) \]</div>
+  <div class="formula">\[ f(v,\theta)=\frac{v}{2\pi\sigma_v^2}e^{-\frac{v^2}{2\sigma_v^2}} \]</div>
+  <div class="formula">\[ \int_0^{2\pi}d\theta=2\pi\ \Rightarrow\ f_{V_0}(v)=\frac{v}{\sigma_v^2}e^{-\frac{v^2}{2\sigma_v^2}},\quad v\ge0 \]</div>
+  <p><b>结果</b>：瑞利分布，参数只有 \(\sigma_v^2\)（教材 6.3.118 的形式）。<b>依据</b>：A12、A9/A11。<b>雅可比不能漏</b>：漏了 \(v\) 会得到常数密度，与非负、单峰、积分为 1 的形状矛盾。</p>
+
+  <h3>八、步 6：\(V_1\) 的密度（莱斯，多出的那一项从哪来）</h3>
+  <p><b>先决</b>：\(V_1=\sqrt{(\pm2a+\Sigma n_c)^2+(\Sigma n_s)^2}\)；两分量独立、方差 \(\sigma_v^2\)，均值 \((\pm2a,0)\)。取 \(+2a\)（取 \(-2a\) 的推导逐字相同，\(A\) 换号而 \(I_0\) 为偶，结果不变）。</p>
+  <div class="formula">\[ f(x,y)=\frac{1}{2\pi\sigma_v^2}\exp\Big(-\frac{(x-2a)^2+y^2}{2\sigma_v^2}\Big) \]</div>
+  <p><b>换元前先把平方展开</b>（易错处，逐项写）：</p>
+  <div class="formula">\[ (x-2a)^2+y^2=x^2-4ax+4a^2+y^2=v^2-4av\cos\theta+4a^2 \]</div>
+  <div class="formula">\[ f(v,\theta)=\frac{v}{2\pi\sigma_v^2}\exp\Big(-\frac{v^2+4a^2}{2\sigma_v^2}\Big)\exp\Big(\frac{2av\cos\theta}{\sigma_v^2}\Big) \]</div>
+  <div class="formula">\[ \int_0^{2\pi}e^{\frac{2av}{\sigma_v^2}\cos\theta}d\theta=2\pi I_0\Big(\frac{2av}{\sigma_v^2}\Big)\ \ (\text{A13，令 }z=\tfrac{2av}{\sigma_v^2}) \]</div>
+  <div class="formula">\[ f_{V_1}(v)=\frac{v}{\sigma_v^2}\exp\Big(-\frac{v^2+4a^2}{2\sigma_v^2}\Big)I_0\Big(\frac{2av}{\sigma_v^2}\Big),\quad v\ge0 \]</div>
+  <p><b>对照教材 6.3.119</b>：\(A=2a\) ⇒ \(\frac{v^2+A^2}{2\sigma_v^2}\)、\(\frac{vA}{\sigma_v^2}\) 逐项对上。<b>物理读法</b>：\(I_0\) 项是“有信号时噪声把矢量推往各角度的权重不均匀”的补偿；\(A\to0\) 时 \(I_0(0)=1\)，莱斯退化为瑞利。</p>
+
+  <h3>九、步 7：\(V_1\) 与 \(V_0\) 独立</h3>
+  <p><b>推理</b>：\(V_1\) 只依赖 \((\Sigma n_c,\Sigma n_s)\)，\(V_0\) 只依赖 \((\Delta n_c,\Delta n_s)\)；由步 3、4 四量两两独立 ⇒ 两组独立 ⇒ 其函数独立（A11）。</p>
+  <div class="formula">\[ f_{V_1,V_0}(v_1,v_0)=f_{V_1}(v_1)f_{V_0}(v_0) \]</div>
+  <p><b>若此步不成立</b>，把二重积分拆成“内层 + 外层”即为错误。</p>
+
+  <h3>十、步 8：判错概率写成二重积分（教材 6.3.120 的形状）</h3>
+  <p><b>先决</b>：发 0 时判错条件是 \(V_1\lt V_0\)（S26 步 5.5）。</p>
+  <div class="formula">\[ P_{E0}=\int_0^\infty\!\!\int_0^{v_0}f_{V_1}(v_1)f_{V_0}(v_0)\,dv_1\,dv_0=\int_0^\infty f_{V_0}(v_0)\Big[\int_0^{v_0}f_{V_1}(v_1)dv_1\Big]dv_0 \]</div>
+  <p><b>积分限的来历</b>：外程 \(v_0\in[0,\infty)\)（瑞利支撑非负）；内层 \(v_1\in[0,v_0)\)（条件 \(v_1\lt v_0\) 与 \(v_1\ge0\) 合并）。<b>不写成 \(v_1\) 从 \(-\infty\) 起</b>——两个长度非负，\(-\infty\) 会多算一段本不存在的区域。</p>
+
+  <h3>十一、本段边界</h3>
+  <table>
+    <tr><th>项</th><th>说明</th></tr>
+    <tr><td>\(\sigma_v^2=2\sigma_n^2\)</td><td>是“两码元相加”的结果，不是单码元方差；写错会让后续 \(E_b/N_0\) 差一倍</td></tr>
+    <tr><td>A11 的前提</td><td>必须联合高斯才能由协方差为零推独立；非高斯只得不相关</td></tr>
+    <tr><td>雅可比 \(v\)</td><td>\(dx\,dy=v\,dv\,d\theta\)，漏掉则密度形状错误</td></tr>
+    <tr><td>本段未做近似</td><td>\(I_0\) 未作大 \(z\) 渐近；内层积分的闭式化简（马肯函数）留到下段</td></tr>
+  </table>
+
+  <div class="ms">
+    <div class="t">本段结论（只有三行）</div>
+    <ul>
+      <li>\(\mathrm{Var}(\Sigma)=\mathrm{Var}(\Delta)=2\sigma_n^2\)，\(\mathrm{Cov}(\Sigma,\Delta)=0\)；四量联合高斯 ⇒ 两两独立。</li>
+      <li>\(V_0\) 瑞利（\(\sigma_v^2=2\sigma_n^2\)）、\(V_1\) 莱斯（\(A=2a\)，同方差），且 \(V_1\) 与 \(V_0\) 独立。</li>
+      <li>\(P_{E0}=\int_0^\infty f_{V_0}(v_0)\big[\int_0^{v_0}f_{V_1}(v_1)dv_1\big]dv_0\)；发 0 与发 1 数值相同。</li>
+    </ul>
+  </div>
+
+  <h3 id="s28">S28 · 差分相干（中下）：发“1”情形的展开</h3>
+
+  <div class="chain">承接 S27。依据续 A14–A15。本段只做一件事：证明 \(P_{E1}=P_{E0}\)，并列出“不该怎样算”。</div>
+
+  <h3>一、依据清单（本段新增）</h3>
+  <table>
+    <tr><th>编号</th><th>内容</th><th>用在哪</th></tr>
+    <tr><td>A5</td><td>正因子不改变不等号；<b>乘负数使不等号反向</b>（后者须显式声明）</td><td>步 3</td></tr>
+    <tr><td>A6</td><td>\(X,Y\ge0\) 时 \(X^2\ge Y^2\iff X\ge Y\)</td><td>步 3</td></tr>
+    <tr><td>A8</td><td>判据约定 \(w_n\ge0\Rightarrow\) 判 0、\(w_n\lt0\Rightarrow\) 判 1（教材 6.3.108）</td><td>步 1</td></tr>
+    <tr><td>A14</td><td>定积分值不依赖积分变量名（哑变量）：\(\int_a^b g(u)du=\int_a^b g(s)ds\)</td><td>步 6</td></tr>
+    <tr><td>A15</td><td>\(I_0\) 偶函数，且 \(A\) 只以 \(A^2\)、\(vA\) 出现 ⇒ 莱斯密度对 \(A\mapsto-A\) 不变</td><td>步 5</td></tr>
+  </table>
+
+  <h3>二、步 1：分开“真实发送的”与“接收端要判的”</h3>
+  <p><b>发 1 的物理内容</b>：\(b_n=1\Rightarrow a_n'=\bar a_{n-1}'\Rightarrow\) 绝对相位翻 \(\pi\Rightarrow\) 两个调制符号异号：</p>
+  <div class="formula">\[ b_n=1\ \Rightarrow\ a_n=-a_{n-1} \]</div>
+  <p><b>定义</b>：\(P_{E1}\triangleq P(\text{判决给 }0\mid \text{真实为 }1)=P(w_n\ge0\mid a_n=-a_{n-1})\)。<b>判错方向在这一侧是“把 1 判成 0”</b>，与发 0 时相反；方向写反则后续全反。<b>依据</b>：A8。</p>
+
+  <h3>三、步 2：把 \(w_n\) 改写成 \(w_n'\)（只是乘 \(-1\)）</h3>
+  <p>由 S26 步 6（\(a_n=-a_{n-1}\) 时 \(a_n+a_{n-1}=0\)、\(a_n-a_{n-1}=\pm2a\)）：</p>
+  <div class="formula">\[ w_n=\tfrac14\Big[(\Sigma n_c)^2+(\Sigma n_s)^2-\big((\pm2a+\Delta n_c)^2+(\Delta n_s)^2\big)\Big] \]</div>
+  <div class="formula">\[ w_n'\triangleq-w_n=\tfrac14\Big[\big((\pm2a+\Delta n_c)^2+(\Delta n_s)^2\big)-\big((\Sigma n_c)^2+(\Sigma n_s)^2\big)\Big] \]</div>
+  <p><b>结果</b>：形状与 S26 步 5.3 逐项同构，只是“含 \(\pm2a\) 的平方和”与“纯噪声平方和”换了位置。<b>依据</b>：S26 步 6、分配律。</p>
+
+  <h3>四、步 3：把判错条件翻译成两个长度的大小关系</h3>
+  <p><b>3.1</b> \(w_n\ge0\iff w_n'\le0\)：乘 \(-1\) 使不等号反向（负数特例，须声明）。</p>
+  <p><b>3.2</b> 于是“发 1 判错”\(\iff w_n'\le0\)。</p>
+  <p><b>3.3</b> 定义 \(V_0'\triangleq\sqrt{(\pm2a+\Delta n_c)^2+(\Delta n_s)^2}\ge0\)、\(V_1'\triangleq\sqrt{(\Sigma n_c)^2+(\Sigma n_s)^2}\ge0\)，则 \(w_n'=\frac14(V_0'^2-V_1'^2)\)；\(\frac14\gt0\)（A5）⇒ \(\iff V_0'^2\le V_1'^2\)；两长度非负、平方严格增（A6）⇒ \(\iff V_0'\le V_1'\)。</p>
+  <div class="formula">\[ P_{E1}=P\big(V_0'\lt V_1'\big) \]</div>
+  <p>取 \(\lt\) 或 \(\le\) 对连续分布无影响：等号成立的概率为零。</p>
+
+  <h3>五、步 4：谁含信号、谁纯噪声（左右互换）</h3>
+  <table>
+    <tr><th></th><th>发 0（S26）</th><th>发 1（本段）</th></tr>
+    <tr><td>\(a_n+a_{n-1}\)</td><td>\(\pm2a\)（同号）</td><td>\(0\)（异号）</td></tr>
+    <tr><td>\(a_n-a_{n-1}\)</td><td>\(0\)</td><td>\(\pm2a\)</td></tr>
+    <tr><td>含信号长度</td><td>\(V_1=\sqrt{(\pm2a+\Sigma n_c)^2+(\Sigma n_s)^2}\)</td><td>\(V_0'=\sqrt{(\pm2a+\Delta n_c)^2+(\Delta n_s)^2}\)</td></tr>
+    <tr><td>纯噪声长度</td><td>\(V_0=\sqrt{(\Delta n_c)^2+(\Delta n_s)^2}\)</td><td>\(V_1'=\sqrt{(\Sigma n_c)^2+(\Sigma n_s)^2}\)</td></tr>
+    <tr><td>判错条件</td><td>\(V_1\lt V_0\)</td><td>\(V_0'\lt V_1'\)</td></tr>
+  </table>
+  <p><b>关键</b>：同一台机器、两个标签互换；“含信号者”永远是莱斯（\(A=2a\)）、“纯噪声者”永远是瑞利（\(\\sigma_v^2=2\sigma_n^2\)），身份换了，类型不变。</p>
+
+  <h3>六、步 5：为什么含信号者的密度在两情形下逐点相同</h3>
+  <p><b>5.1 均值</b>：发 0 的坐标是 \((\pm2a+\Sigma n_c,\ \Sigma n_s)\)，发 1 的是 \((\pm2a+\Delta n_c,\ \Delta n_s)\)——<b>均值都是 \((\pm2a,0)\)</b>。</p>
+  <p><b>5.2 方差</b>：由 S27 步 1、2，\(\mathrm{Var}(\Sigma)=\mathrm{Var}(\Delta)=2\sigma_n^2=\sigma_v^2\)。</p>
+  <p><b>5.3 唯一“看起来不同”的是 \(A\) 的正负</b>，而由 A15：</p>
+  <div class="formula">\[ I_0\Big(\frac{v(-2a)}{\sigma_v^2}\Big)=I_0\Big(\frac{2av}{\sigma_v^2}\Big),\qquad (-2a)^2=(2a)^2 \]</div>
+  <p><b>结果</b>：两情形的含信号长度同分布；纯噪声长度也都同分布（瑞利，变量叫 \(\Delta\) 或 \(\Sigma\) 无关，因方差不分和差）。<b>依据</b>：A15、S27 步 1–4。</p>
+
+  <h3>七、步 6：两个积分逐字对齐</h3>
+  <p><b>发 0</b>（S27 步 8）：</p>
+  <div class="formula">\[ P_{E0}=\int_0^\infty f_R(v_0)\Big[\int_0^{v_0}f_L(v_1)dv_1\Big]dv_0 \]</div>
+  <p><b>发 1</b>（外层换成含信号者，因为条件里 \(V_1'\) 是上界）：</p>
+  <div class="formula">\[ P_{E1}=\int_0^\infty\!\!\int_0^{v_1'}f_L(v_0')f_R(v_1')\,dv_0'\,dv_1'=\int_0^\infty f_R(v_1')\Big[\int_0^{v_1'}f_L(v_0')dv_0'\Big]dv_1' \]</div>
+  <p><b>逐项核对限</b>：外层 \(v_1'\in[0,\infty)\)（瑞利支撑非负）；内层 \(v_0'\in[0,v_1')\)（条件 \(v_0'\lt v_1'\) 与 \(v_0'\ge0\) 合并）——与发 0 的限形式一致，只是变量名不同。</p>
+  <p><b>由 A14 换名</b>（\(v_1'\to v_0\)、\(v_0'\to v_1\)）：</p>
+  <div class="formula">\[ P_{E1}=\int_0^\infty f_R(v_0)\Big[\int_0^{v_0}f_L(v_1)dv_1\Big]dv_0=P_{E0} \]</div>
+  <p><b>这个等号需要三件事齐备</b>：① 两长度各自同分布（步 5）；② \(V\) 与 \(V_0\) 独立（S27 步 7）；③ 限结构相同、变量名只是哑标（A14）。缺一条，等号不成立。</p>
+
+  <h3>八、步 7：条件概率到无条件误码率</h3>
+  <p><b>先决</b>：等概 \(P(b_n=0)=P(b_n=1)=\frac12\)（2DPSK 标准设定，与 S25 的 \(P_k\) 起点一致）。全概率公式：</p>
+  <div class="formula">\[ P_E=P(b_n=0)P_{E0}+P(b_n=1)P_{E1}=\tfrac12P_{E0}+\tfrac12P_{E1}=P_{E0} \]</div>
+  <p><b>结果</b>：只算发 0 一侧即可；另一侧不是“懒得算”，而是由对称性严格相等。</p>
+
+  <h3>九、步 8：不要怎样算（错法表）</h3>
+  <table>
+    <tr><th>常见错法</th><th>为什么错</th></tr>
+    <tr><td>发 1 时照抄“判错 \(\iff V_1\lt V_0\)”</td><td>方向反了：发 1 判错是“判成 0”，对应 \(w_n\ge0\) 即 \(V_0'\le V_1'\)。数值巧合相同、逻辑错；一旦两码元幅度不等（如 2FSK 两频率幅度不同）就不对称，照抄必错</td></tr>
+    <tr><td>认为 \(A\) 的正负会改变莱斯密度</td><td>A15：\(I_0\) 偶、\(A^2\) 相同 ⇒ 密度对 \(A\) 换号不变</td></tr>
+    <tr><td>认为 \(\Sigma\) 与 \(\Delta\) 方差不同</td><td>S27 步 1、2：两者都是 \(2\sigma_n^2\)，交叉项对 \(\Sigma\) 为 \(+2E[n_1n_2]=0\)、对 \(\Delta\) 为 \(-2E[n_1n_2]=0\)，都为零</td></tr>
+    <tr><td>认为两长度不独立也能拆二重积分</td><td>独立性来自“四量两两独立”（S27 步 7），不自动成立</td></tr>
+  </table>
+
+  <div class="ms">
+    <div class="t">本段结论（只有三行）</div>
+    <ul>
+      <li>发 1 时 \(a_n=-a_{n-1}\)，含信号项从“和”挪到“差”；定义 \(w_n'=-w_n\) 后判错条件为 \(V_0'\lt V_1'\)。</li>
+      <li>含信号长度在两情形同分布（\(A=2a\) 莱斯，A15 消除符号差异），纯噪声长度同为瑞利 ⇒ \(P_{E1}=P_{E0}\)。</li>
+      <li>等概时 \(P_E=\frac12P_{E0}+\frac12P_{E1}=P_{E0}\)，只需算一侧。</li>
+    </ul>
+  </div>
+
+  <h3 id="s29">S29 · 差分相干（下）：二重积分到闭式</h3>
+
+  <div class="chain">承接 S27（瑞利/莱斯与二重积分）、S28（发 1 对称）。依据编号续 A16–A20。本段只做一件事：把 \(P_{E0}\) 算成 \(\frac12e^{-E_b/2N_0}\)，全过程不含任何近似。</div>
+
+  <h3>一、依据清单（本段新增）</h3>
+  <table>
+    <tr><th>编号</th><th>内容</th><th>用在哪</th></tr>
+    <tr><td>A16</td><td>被积函数非负时二重积分可交换次序（Fubini；非负时无条件成立）</td><td>步 1</td></tr>
+    <tr><td>A17</td><td>瑞利尾：\(P(R\gt v)=\int_v^\infty\frac{r}{\sigma^2}e^{-\frac{r^2}{2\sigma^2}}dr=e^{-\frac{v^2}{2\sigma^2}}\)（步 2 逐项算）</td><td>步 2</td></tr>
+    <tr><td>A18</td><td>\(I_0(z)=\sum_{k=0}^{\infty}\dfrac{(z/2)^{2k}}{(k!)^2}\)，整级数一致收敛 ⇒ 可逐项积分、逐项求和</td><td>步 5</td></tr>
+    <tr><td>A19</td><td>整数 \(k\ge0\)、\(p\gt0\)：\(\int_0^\infty s^k e^{-ps}ds=\dfrac{k!}{p^{k+1}}\)（Gamma：\(\Gamma(k+1)=k!\)）</td><td>步 5</td></tr>
+    <tr><td>A20</td><td>\(\sum_{k=0}^\infty\dfrac{c^{2k}}{(4p)^k k!}=e^{\frac{c^2}{4p}}\)（指数级数，收敛半径 \(\infty\)）</td><td>步 5</td></tr>
+  </table>
+
+  <h3>二、步 1：交换积分次序（把“内层积不出的”挪走）</h3>
+  <p><b>先决</b>（S27 步 8）：本段把 \(\sigma_v^2\) 简写为 \(\sigma^2\)（即 \(\sigma^2=2\sigma_n^2\)，量纲 \(\mathrm{V^2}\)）。</p>
+  <div class="formula">\[ P_{E0}=\int_0^\infty dv_0\,f_R(v_0)\int_0^{v_0}dv_1\,f_L(v_1) \]</div>
+  <p><b>区域改写</b>：原区域 \(0\le v_1\lt v_0\lt\infty\)；改为先固定 \(v_1\in[0,\infty)\)，则 \(v_0\in(v_1,\infty)\)。两组限描述<b>同一个三角形区域</b>，逐点对应，不多算也不少算。</p>
+  <div class="formula">\[ P_{E0}=\int_0^\infty dv_1\,f_L(v_1)\int_{v_1}^\infty dv_0\,f_R(v_0) \]</div>
+  <p><b>依据</b>：A16（\(f_Rf_L\ge0\)）。</p>
+
+  <h3>三、步 2：内层积成指数（瑞利尾概率）</h3>
+  <div class="formula">\[ \int_{v_1}^\infty\frac{v_0}{\sigma^2}e^{-\frac{v_0^2}{2\sigma^2}}dv_0 \]</div>
+  <p>换元 \(s=\dfrac{v_0^2}{2\sigma^2}\) ⇒ \(ds=\dfrac{v_0}{\sigma^2}dv_0\)（恰为被积的“外搭”）；限：\(v_0=v_1\Rightarrow s=\frac{v_1^2}{2\sigma^2}\)，\(v_0\to\infty\Rightarrow s\to\infty\)：</p>
+  <div class="formula">\[ =\int_{\frac{v_1^2}{2\sigma^2}}^\infty e^{-s}ds=\Big[-e^{-s}\Big]_{\frac{v_1^2}{2\sigma^2}}^\infty=0+e^{-\frac{v_1^2}{2\sigma^2}} \]</div>
+  <p><b>意义</b>：瑞利的“尾巴”恰好是一个指数——<b>这是整条推导能得闭式的唯一原因</b>。 <b>依据</b>：A17。</p>
+
+  <h3>四、步 3：两个指数相乘、合并同类项</h3>
+  <div class="formula">\[ P_{E0}=\int_0^\infty\frac{v_1}{\sigma^2}e^{-\frac{v_1^2+A^2}{2\sigma^2}}I_0\Big(\frac{Av_1}{\sigma^2}\Big)e^{-\frac{v_1^2}{2\sigma^2}}dv_1 \]</div>
+  <p><b>逐项</b>：指数相加 \(-\dfrac{v_1^2+A^2}{2\sigma^2}-\dfrac{v_1^2}{2\sigma^2}=-\dfrac{2v_1^2+A^2}{2\sigma^2}=-\dfrac{v_1^2}{\sigma^2}-\dfrac{A^2}{2\sigma^2}\)；\(A^2\) 项与 \(v_1\) 无关，提出积分号：</p>
+  <div class="formula">\[ P_{E0}=e^{-\frac{A^2}{2\sigma^2}}\int_0^\infty\frac{v_1}{\sigma^2}e^{-\frac{v_1^2}{\sigma^2}}I_0\Big(\frac{Av_1}{\sigma^2}\Big)dv_1 \]</div>
+  <p><b>依据</b>：指数律 \(e^ae^b=e^{a+b}\)；常数因子可提出。</p>
+
+  <h3>五、步 4：无量纲化</h3>
+  <p>令 \(u=\dfrac{v_1}{\sigma}\) ⇒ \(v_1=\sigma u\)、\(dv_1=\sigma du\)、\(\dfrac{v_1}{\sigma^2}=\dfrac{u}{\sigma}\)、\(\dfrac{v_1^2}{\sigma^2}=u^2\)、\(\dfrac{Av_1}{\sigma^2}=\dfrac{Au}{\sigma}\)：</p>
+  <div class="formula">\[ \frac{v_1}{\sigma^2}e^{-\frac{v_1^2}{\sigma^2}}dv_1=\frac{u}{\sigma}e^{-u^2}\sigma\,du=u\,e^{-u^2}du \]</div>
+  <div class="formula">\[ P_{E0}=e^{-\frac{A^2}{2\sigma^2}}\int_0^\infty u\,e^{-u^2}I_0\Big(\frac{A}{\sigma}u\Big)du \]</div>
+  <p><b>量纲核对</b>：\(u\) 无量纲 ⇒ 被积无量纲 ⇒ 结果无量纲，与 \(P_{E0}\) 一致。<b>依据</b>：换元法则（\(dv_1=\sigma du\) 不能漏）。</p>
+
+  <h3>六、步 5：证明标准积分（不引用现成公式）</h3>
+  <p><b>5.1 级数替换</b>（A18），记 \(c\triangleq A/\sigma\)：</p>
+  <div class="formula">\[ I_0(cu)=\sum_{k=0}^{\infty}\frac{(cu/2)^{2k}}{(k!)^2}=\sum_{k=0}^{\infty}\frac{c^{2k}}{4^k(k!)^2}u^{2k} \]</div>
+  <p><b>5.2 逐项积分</b>（A18 保证可交换求和与积分）：</p>
+  <div class="formula">\[ \int_0^\infty u\,e^{-u^2}I_0(cu)du=\sum_{k=0}^{\infty}\frac{c^{2k}}{4^k(k!)^2}I_k,\qquad I_k\triangleq\int_0^\infty u^{2k+1}e^{-u^2}du \]</div>
+  <p><b>5.3 算 \(I_k\)</b>：换元 \(s=u^2\) ⇒ \(ds=2u\,du\) ⇒ \(u\,du=\frac12ds\)，\(u^{2k}=s^k\)：</p>
+  <div class="formula">\[ I_k=\frac12\int_0^\infty s^ke^{-s}ds=\frac12\cdot\frac{k!}{1^{k+1}}=\frac{k!}{2}\quad(\text{A19，}p=1) \]</div>
+  <p><b>5.4 求和</b>：</p>
+  <div class="formula">\[ \sum_{k=0}^{\infty}\frac{c^{2k}}{4^k(k!)^2}\cdot\frac{k!}{2}=\frac12\sum_{k=0}^{\infty}\frac{c^{2k}}{4^k k!}=\frac12e^{c^2/4}\quad(\text{A20}) \]</div>
+  <p><b>关键一步</b>：\(\dfrac{k!}{(k!)^2}=\dfrac1{k!}\)——级数能收成指数全靠它。<b>依据</b>：A18、A19、A20。</p>
+
+  <h3>七、步 6：代回，得 \(V\) 侧闭式</h3>
+  <div class="formula">\[ P_{E0}=e^{-\frac{A^2}{2\sigma^2}}\cdot\frac12e^{\frac{A^2}{4\sigma^2}}=\frac12\exp\Big(-\frac{A^2}{2\sigma^2}+\frac{A^2}{4\sigma^2}\Big)=\frac12e^{-\frac{A^2}{4\sigma^2}} \]</div>
+  <p><b>指数合并逐项</b>：\(-\frac{A^2}{2\sigma^2}+\frac{A^2}{4\sigma^2}=\frac{-2A^2+A^2}{4\sigma^2}=-\frac{A^2}{4\sigma^2}\)。</p>
+
+  <h3>八、步 7：换回 \(a\) 与 \(\sigma_n\)（两次代入）</h3>
+  <div class="formula">\[ \frac{A^2}{4\sigma^2}=\frac{(2a)^2}{4\cdot 2\sigma_n^2}=\frac{4a^2}{8\sigma_n^2}=\frac{a^2}{2\sigma_n^2}\ \Rightarrow\ P_{E0}=\frac12e^{-\frac{a^2}{2\sigma_n^2}} \]</div>
+  <p><b>对照教材 6.3.123</b>：\(\frac12\exp(-\frac{a^2}{2\sigma_n^2})\)，逐字相同。教材走马肯函数（6.3.121–122），本讲义走级数，<b>落点同一</b>。</p>
+
+  <h3>九、步 8：换成 \(E_b/N_0\)（口径逐项核对）</h3>
+  <p><b>8.1</b> \(\sigma_n^2=W_cN_0=\dfrac{2N_0}{T}\)（教材 6.3.86，\(W_c=2/T\)）。</p>
+  <p><b>8.2</b> \(E_b=\frac12a^2T\)（教材 6.3.87–89；2DPSK 与 2PSK 同谱同能量）。</p>
+  <div class="formula">\[ \frac{a^2}{2\sigma_n^2}=\frac{a^2}{2\cdot\frac{2N_0}{T}}=\frac{a^2T}{4N_0}=\frac{\frac12a^2T}{2N_0}=\frac{E_b}{2N_0} \]</div>
+  <p><b>因子核对</b>：\(a^2T\) 与 \(\frac12a^2T\) 差 2，\(4N_0\) 与 \(2N_0\) 也差 2，两 2 相消——<b>不能顺手写成 \(E_b/N_0\)</b>。</p>
+  <div class="formula">\[ P_E=\tfrac12P_{E0}+\tfrac12P_{E1}=P_{E0}=\frac12e^{-\frac{E_b}{2N_0}} \]</div>
+  <p>（教材 6.3.128；\(P_{E1}=P_{E0}\) 见 S28 步 7。）</p>
+
+  <h3>十、与教材马肯函数路线的关系</h3>
+  <table>
+    <tr><th></th><th>教材路线</th><th>本讲义路线</th></tr>
+    <tr><td>工具</td><td>马肯函数 \(Q(\alpha,\beta)=\int_\beta^\infty v e^{-\frac{v^2+\alpha^2}{2}}I_0(\alpha v)dv\) 及其恒等式（6.3.121–122）</td><td>交换积分次序（A16）→ 瑞利尾（A17）→ \(I_0\) 级数（A18–A20）</td></tr>
+    <tr><td>关键一步</td><td>把二重积分凑成 \(Q\) 的标准形，再用 \(Q\) 的性质化到闭式</td><td>把“内层积不出”的莱斯挪去外层，使内层变成瑞利的尾（恰好是指数）</td></tr>
+    <tr><td>落点</td><td>\(\frac12e^{-a^2/2\sigma_n^2}\)</td><td>同</td></tr>
+    <tr><td>可验性</td><td>依赖 \(Q\) 的性质表</td><td>只含初等换元与级数，可逐项验</td></tr>
+  </table>
+  <p><b>结论</b>：两条路线<b>代数等价</b>，不是两套答案。</p>
+
+  <h3>十一、本段边界</h3>
+  <table>
+    <tr><th>项</th><th>说明</th></tr>
+    <tr><td>\(A\gt0\)</td><td>\(I_0\) 与 \(A\) 的符号无关（A15），\(A=2a\)、\(a\gt0\)；若 \(a=0\) 则退化为瑞利对瑞利，\(P_{E0}=\frac12\)，公式自洽</td></tr>
+    <tr><td>两长度同 \(\sigma\)</td><td>步 6 的合并要求两密度共用一个 \(\sigma^2\)；S27 步 1、2 已证和差方差相等</td></tr>
+    <tr><td>等概</td><td>\(P_E=P_{E0}\) 用 \(P(b=0)=P(b=1)=\frac12\)</td></tr>
+    <tr><td>\(E_b\) 口径</td><td>\(E_b=\frac12a^2T\) 为每比特能量；误用 2ASK 的 \(A^2T/4\) 会差 3 dB</td></tr>
+    <tr><td>无近似</td><td>无大 \(z\) 渐近、无高斯近似；差分相干的两阶噪声项（S26 步 3）已精确保留</td></tr>
+  </table>
+
+  <div class="ms">
+    <div class="t">本段结论（只有三行）</div>
+    <ul>
+      <li>内层积分的闭式：\(P_{E0}=\frac12e^{-A^2/4\sigma^2}\)（交换次序 + 瑞利尾 = 指数 + \(I_0\) 级数）。</li>
+      <li>代回 \(A=2a,\ \sigma^2=2\sigma_n^2\) 得 \(\frac12e^{-a^2/2\sigma_n^2}\)（=6.3.123）。</li>
+      <li>再换 \(\sigma_n^2=2N_0/T\)、\(E_b=\frac12a^2T\) 得 \(P_E=\frac12e^{-E_b/2N_0}\)（=6.3.128）；\(E_b/N_0=17.03\)（12.31 dB）⇒ \(P_E=1.0\times10^{-4}\)。</li>
+    </ul>
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 6.3.3</div>
+    <ul>
+      <li><b>拿到</b>：\(\pi\) 模糊的出处（平方抹 \(\pm\)、分频两解、二阶统计上限）；差分编码 \(a_n'=b_n\oplus a_{n-1}'\) 与 \(\pi\) 免疫的两条恒等式；两种接收结构的电路与代数；\(P_E=2P_e(1-P_e)\)、\(P_E=\frac12e^{-E_b/2N_0}\) 及 \(10^{-4}\) 处四个 dB 值。</li>
+      <li><b>能用</b>：能说清“为什么必须差分”（绝对相位不可测死）、“为什么相位比较法不要载波也不差分解码”、“为什么随机错误翻倍而系统性翻转免疫”。</li>
+      <li><b>待补</b>：差分相干 \(\frac12e^{-E_b/2N_0}\) 的<b>后半段</b>——\(\Sigma n_c,\Delta n_c\) 的方差与独立性（S26 已列）、瑞利/莱斯密度（S27 已补）、发 1 情形对称性（S28 已补），<b>已闭环</b>：S29 完成内层积分与 \(E_b/N_0\) 替换（教材 6.3.121–128），全节 6.3.3 讲完。下一步：2FSK。</li>
+    </ul>
+  </div>
+</section>
+<section class="sec" id="s8">
+  <div class="eyebrow">6.3 · 二进制数字调制</div>
+  <h2><span class="no">6.3.4</span>2FSK：用频率承载信息</h2>
+
+  <h3 id="s30">S30 · 2FSK（上）：表达式、正交条件、带宽与谱</h3>
+
+  <div class="chain">进入 6.3.4。依据编号 F1–F8；本段只讲“信号长什么样”和“两个频率必须隔多远”，解调与误码率留 S31。</div>
+
+  <h3>一、符号表</h3>
+  <table>
+    <tr><th>符号</th><th>定义</th><th>取值域</th><th>量纲</th><th>随机？</th></tr>
+    <tr><td>\(a\)</td><td>两路载波幅度（<b>同一个 \(a\)</b>）</td><td>\(\gt0\)</td><td>V</td><td>否</td></tr>
+    <tr><td>\(g_T(t)\)</td><td>门函数：\([0,T)\) 上为 1，其余 0</td><td>\(\{0,1\}\)</td><td>无量纲</td><td>否</td></tr>
+    <tr><td>\(a_n\)</td><td>第 \(n\) 码元信息比特</td><td>\(\{0,1\}\)</td><td>无量纲</td><td>是</td></tr>
+    <tr><td>\(\bar a_n\)</td><td>\(1-a_n\)（互补）</td><td>\(\{0,1\}\)</td><td>无量纲</td><td>是</td></tr>
+    <tr><td>\(\omega_{c1},\omega_{c2}\)</td><td>两载波角频率（设 \(\omega_{c1}\gt\omega_{c2}\)）</td><td>\(\gt0\)</td><td>rad/s</td><td>否</td></tr>
+    <tr><td>\(\phi\)</td><td>两路载波的起始相位差</td><td>\([0,2\pi)\)</td><td>rad</td><td>是</td></tr>
+    <tr><td>\(T\)</td><td>码元宽 \(=1/R_s\)</td><td>\(\gt0\)</td><td>s</td><td>否</td></tr>
+  </table>
+
+  <h3>二、依据清单</h3>
+  <table>
+    <tr><th>编号</th><th>内容</th><th>用在哪</th></tr>
+    <tr><td>F1</td><td>2FSK 表达式（教材 6.3.129）：\(s(t)=\sum_n\bar a_n a g_T(t-nT)\cos\omega_{c1}t+\sum_n a_n a g_T(t-nT)\cos\omega_{c2}t\)</td><td>步 1</td></tr>
+    <tr><td>F2</td><td>单码元形式（6.3.131–132）：\(a_n=1\) 发 \(\omega_{c1}\)；\(a_n=0\) 发 \(\omega_{c2}\)</td><td>步 1</td></tr>
+    <tr><td>F3</td><td>积化和差 \(\cos A\cos B=\frac12[\cos(A-B)+\cos(A+B)]\)；\(\sin A\cos B=\frac12[\sin(A+B)+\sin(A-B)]\)</td><td>步 2</td></tr>
+    <tr><td>F4</td><td>\(\int_0^T\cos(at)dt=\frac{\sin aT}{a}\)；\(\int_0^T\sin(at)dt=\frac{1-\cos aT}{a}\)（\(a\ne0\)）</td><td>步 2</td></tr>
+    <tr><td>F5</td><td>\(\vert\sin x\vert\le1\)、\(\vert\cos x-1\vert\le2\) ⇒ 含 \(\omega_{c1}+\omega_{c2}\) 的项 \(\le\frac{2}{\omega_{c1}+\omega_{c2}}\)</td><td>步 3</td></tr>
+    <tr><td>F6</td><td>\(\frac{1}{\omega_{c1}+\omega_{c2}}\ll T\)（载频远高于码率）⇒ 该项相对主项可略（<b>近似，须标明</b>）</td><td>步 3</td></tr>
+    <tr><td>F7</td><td>两路谱为平移 sinc²（教材 6.3.141）</td><td>步 5</td></tr>
+    <tr><td>F8</td><td>主瓣宽 \(2/T\)；\(W_{2FSK}=\vert f_{c1}-f_{c2}\vert+2/T\)（6.3.142）</td><td>步 6</td></tr>
+  </table>
+
+  <h3>三、步 1：两路相加，不是“挑选”</h3>
+  <div class="formula">\[ s(t)=\sum_n \bar a_n\,a\,g_T(t-nT)\cos\omega_{c1}t+\sum_n a_n\,a\,g_T(t-nT)\cos\omega_{c2}t \]</div>
+  <p><b>两点必须点明</b>：① \(\bar a_n\) 与 \(a_n\) 互补 ⇒ 任一码元<b>总有一路在发、另一路为零</b>（这是与 2ASK 的结构差别：2ASK 是“幅度 0 或 \(a\)”，2FSK 是“频率 \(\omega_{c1}\) 或 \(\omega_{c2}\)”）；② 写成两项相加（而非“二选一”）是为了让功率谱能按“两路 OOK 之和”直接算（步 5）。</p>
+  <div class="formula">\[ u_n(t)=\begin{cases}a\cos\omega_{c1}t,&a_n=1\ (P)\\ a\cos\omega_{c2}t,&a_n=0\ (1-P)\end{cases},\quad (n-1)T\le t\lt nT \]</div>
+
+  <h3>四、步 2：正交条件的积分逐项算</h3>
+  <p><b>命题</b>：\(\int_0^T\cos(\omega_{c1}t+\phi)\cos\omega_{c2}t\,dt=0\)。</p>
+  <p><b>为什么需要</b>：解调时“哪一路发”要让两路互不干扰；正交 ⇒ 串扰积分恰为 0。</p>
+  <p><b>第一步：拆相位</b>（\(\cos(A+\phi)=\cos A\cos\phi-\sin A\sin\phi\)）：</p>
+  <div class="formula">\[ \int_0^T\cos(\omega_{c1}t+\phi)\cos\omega_{c2}t\,dt=\cos\phi\,J_1-\sin\phi\,J_2 \]</div>
+  <div class="formula">\[ J_1=\frac12\int_0^T\Big[\cos(\omega_{c1}-\omega_{c2})t+\cos(\omega_{c1}+\omega_{c2})t\Big]dt=\frac12\Big[\frac{\sin(\Delta\omega T)}{\Delta\omega}+\frac{\sin((\omega_{c1}+\omega_{c2})T)}{\omega_{c1}+\omega_{c2}}\Big] \]</div>
+  <div class="formula">\[ J_2=\frac12\int_0^T\Big[\sin(\omega_{c1}+\omega_{c2})t+\sin(\Delta\omega)\,t\Big]dt=\frac12\Big[\frac{1-\cos((\omega_{c1}+\omega_{c2})T)}{\omega_{c1}+\omega_{c2}}+\frac{1-\cos(\Delta\omega T)}{\Delta\omega}\Big] \]</div>
+  <p>（\(\Delta\omega\triangleq\omega_{c1}-\omega_{c2}\)。）合起来即教材 6.3.133 的展开。<b>依据</b>：F3、F4。</p>
+
+  <h3>五、步 3：抹掉大分母项（近似，须标明）</h3>
+  <p><b>量级</b>：由 F5，含 \(\omega_{c1}+\omega_{c2}\) 的项 \(\le\frac{2}{\omega_{c1}+\omega_{c2}}\)；由 F6，\(\frac{1}{\omega_{c1}+\omega_{c2}}\ll T\)。主项量级为 \(T\) ⇒ 比值 \(\sim\frac{1}{(\omega_{c1}+\omega_{c2})T}\ll1\)。</p>
+  <p>保留主项、乘 \(\frac{2\Delta\omega}{1}\)（\(\Delta\omega\ne0\)）：</p>
+  <div class="formula">\[ \cos\phi\,\sin(\Delta\omega T)+\sin\phi\big(\cos(\Delta\omega T)-1\big)=0 \]</div>
+  <p><b>两点</b>：① 用了“\(\omega_{c1}+\omega_{c2}\gg1/T\)”（载频远高于码率，与 6.1 的 \(B_0\lt f_c\) 同源）；② \(\Delta\omega\ne0\) 才能乘。</p>
+
+  <h3>六、步 4：\(\phi\) 任意 ⇒ 两条同时成立</h3>
+  <p>\(\cos\phi\)、\(\sin\phi\) 不能同时为零 ⇒ 两个系数分别为零：</p>
+  <div class="formula">\[ \sin(\Delta\omega T)=0\quad\text{且}\quad\cos(\Delta\omega T)=1\ \Rightarrow\ \Delta\omega T=2\pi k\ \Rightarrow\ \min\Delta\omega=\frac{2\pi}{T}\ (\Delta f=\tfrac1T) \]</div>
+  <p><b>若 \(\phi=0\)</b>：只剩 \(\sin(\Delta\omega T)=0\) ⇒ \(\min\Delta\omega=\frac{\pi}{T}\)（\(\Delta f=\frac{1}{2T}\)）。</p>
+  <p><b>教材取舍</b>：实际无法保证 \(\phi=0\)，按最严条件取 \(\Delta f=1/T\)（6.3.138）。<b>数值例</b>（图 6.3.21）：\(f_{c1}=3/T\Rightarrow f_{c2}=2/T\)。</p>
+
+  <h3>七、步 5：谱＝两路 OOK 平移相加</h3>
+  <div class="formula">\[ P_s(f)=\frac{1}{4T}P_a(f)\Big[\vert G_T(f+f_{c1})\vert^2+\vert G_T(f-f_{c1})\vert^2\Big]+\frac{1}{4T}P_{\bar a}(f)\Big[\vert G_T(f+f_{c2})\vert^2+\vert G_T(f-f_{c2})\vert^2\Big] \]</div>
+  <p><b>线谱要点</b>：\(\bar a_n=1-a_n\) ⇒ 两路都是单极性、均值非零（\(m_a=P\)、\(m_{\bar a}=1-P\)）⇒ <b>两路都有线谱</b>。这与 2PSK（\(m_a=0\)、无线谱）是谱上的根本差别：2FSK 不能靠“抑制载波”省功率。</p>
+  <p><b>依据</b>：F1、F7。图 6.3.22 即 \(\Delta f=1/T\) 时两对 sinc² 并排相接的图样。</p>
+
+  <h3>八、步 6：带宽与频谱利用率</h3>
+  <div class="formula">\[ W_{2FSK}=\vert f_{c1}-f_{c2}\vert+\frac{2}{T}\ \xrightarrow{\Delta f=1/T}\ \frac3T\ \ (\text{6.3.142–143}) \]</div>
+  <div class="formula">\[ \eta_{2FSK}=\frac{R_s}{W}=\frac{1/T}{3/T}=\frac13\eta_B\ \ (\text{6.3.144}) \]</div>
+  <p><b>这笔账要摆明</b>：带宽是 2ASK/2PSK 的 3 倍，频谱效率只剩 1/3；它的优势在别处（抗非线性、可包络检波、低信噪比更稳，见 S31）。</p>
+
+  <h3>九、本段边界</h3>
+  <table>
+    <tr><th>项</th><th>说明</th></tr>
+    <tr><td>正交性用了近似</td><td>抹掉 \(\omega_{c1}+\omega_{c2}\) 项是近似（量级 \(\frac{1}{(\omega_{c1}+\omega_{c2})T}\)），不是恒等式；写答案须标“近似”</td></tr>
+    <tr><td>\(1/T\) 与 \(1/(2T)\)</td><td>前者保证任意 \(\phi\) 都正交；后者只在 \(\phi=0\) 成立；工程取前者</td></tr>
+    <tr><td>2FSK 有线谱</td><td>两路单极性、均值非零 ⇒ 有线谱，不能靠“抑制载波”省功率</td></tr>
+    <tr><td>两路等幅</td><td>共用 \(a\)；若不等，判决不再是“比大小”的中点</td></tr>
+    <tr><td>本段未做</td><td>三种解调与误码率 ⇒ S31（教材 6.3.145 起）</td></tr>
+  </table>
+
+  <div class="ms">
+    <div class="t">本段结论（只有三行）</div>
+    <ul>
+      <li>2FSK＝两路 OOK <b>相加</b>，任一码元只有一路在发，两路共用幅度 \(a\)。</li>
+      <li>正交条件对任意 \(\phi\) 成立 \(\iff \Delta\omega T=2\pi k\) ⇒ \(\min\Delta f=1/T\)（\(\phi=0\) 时可放宽到 \(1/(2T)\)）。</li>
+      <li>\(W=\vert f_{c1}-f_{c2}\vert+2/T\)，最小时 \(3/T\)；\(\eta=\frac13\eta_B\)——用 3 倍带宽换“频率承载信息”。</li>
+    </ul>
+  </div>
+
+  <h3 id="s31">S31 · 2FSK（中）：三种解调与误码率</h3>
+
+  <div class="chain">承接 S30。依据编号续 F9–F17。本段把相干、相关、包络三条链各自的判决量算到闭式，并在结尾给出“口径警告”。</div>
+
+  <h3>一、依据清单（本段新增）</h3>
+  <table>
+    <tr><th>编号</th><th>内容</th><th>用在哪</th></tr>
+    <tr><td>F9</td><td>相干解调结构（图 6.3.25）：两路带通（中心 \(f_{c1},f_{c2}\)）+ 两路相干乘法 + 两路低通</td><td>步 1</td></tr>
+    <tr><td>F10</td><td>两路输出（6.3.148–152）：发 1 ⇒ \((a+n_{c1},\ n_{c2})\)；发 0 ⇒ \((n_{c1},\ a+n_{c2})\)</td><td>步 1</td></tr>
+    <tr><td>F11</td><td>择大判决（6.3.153）：\(z_1\ge z_2\Rightarrow\) 判 1</td><td>步 1</td></tr>
+    <tr><td>F12</td><td>独立高斯之差：均值 0、方差 \(=\sigma^2+\sigma^2=2\sigma^2\)（交叉项因独立为零）</td><td>步 2</td></tr>
+    <tr><td>F13</td><td>标准化：\(X\sim\mathcal N(0,\sigma_X^2)\) ⇒ \(P(X\gt a)=Q(a/\sigma_X)\)</td><td>步 3</td></tr>
+    <tr><td>F14</td><td>\(\sigma_n^2=N_0W\approx N_0(2/T)\)（带通带宽 \(W=2/T\)）</td><td>步 4</td></tr>
+    <tr><td>F15</td><td>相关解调（图 6.3.26）：\(z_i=\int_0^T r(t)s_i(t)dt\)；\(E_s=a^2T/2\)；\(\sigma_{N_1}^2=N_0E_s/2\)（6.3.160–164）</td><td>步 5</td></tr>
+    <tr><td>F16</td><td>包络检波（图 6.3.27）：\(V_1\) 莱斯（\(A=a\)、\(\sigma^2=\sigma_n^2\)）、\(V_2\) 瑞利（同 \(\sigma^2\)）（6.3.169–172）</td><td>步 7</td></tr>
+    <tr><td>F17</td><td>\(E_b=E_{s1}=E_{s2}=\frac12a^2T\)</td><td>步 4、6、8</td></tr>
+  </table>
+
+  <h3>二、步 1：相干解调——两路并行、择大</h3>
+  <table>
+    <tr><th>发送</th><th>第 1 路（以 \(\cos\omega_{c1}t\) 相干）</th><th>第 2 路（以 \(\cos\omega_{c2}t\) 相干）</th></tr>
+    <tr><td>\(a_n=1\)（发 \(\omega_{c1}\)）</td><td>\(a+n_{c1}\)</td><td>\(n_{c2}\)</td></tr>
+    <tr><td>\(a_n=0\)（发 \(\omega_{c2}\)）</td><td>\(n_{c1}\)</td><td>\(a+n_{c2}\)</td></tr>
+  </table>
+  <p><b>“错的那一路”为什么是 \(n\) 不是 0</b>：两路已由带通隔开（中心频率不同），正交性（S30 步 2–4）保证<b>信号部分</b>不漏到另一路，但<b>噪声在每一路都存在</b>，正交性管不到它。</p>
+  <p><b>判据</b>（F11）：\(z_1\ge z_2\) 判 1。<b>注意这不是“单门限 0”而是“两路择大”</b> ⇒ 门限不需要知道 \(a\) 的大小。</p>
+
+  <h3>三、步 2：只看判决量之差</h3>
+  <p>发 1 时：</p>
+  <div class="formula">\[ z_1-z_2=(a+n_{c1})-n_{c2}=a-N,\qquad N\triangleq n_{c2}-n_{c1} \]</div>
+  <div class="formula">\[ E[N]=0,\qquad \mathrm{Var}(N)=\sigma_n^2+\sigma_n^2=2\sigma_n^2\ \ (\text{F12}) \]</div>
+  <p><b>独立性是假设</b>：两路带通的通带不重叠 ⇒ 噪声分量近似不相关；联合高斯后相关为零即独立（与 S27 的 A9 同性质）。</p>
+
+  <h3>四、步 3：误码 = 差噪声越过 \(a\)</h3>
+  <div class="formula">\[ \text{发 1 判错}\iff z_1\lt z_2\iff a-N\lt0\iff N\gt a \]</div>
+  <div class="formula">\[ P_{E1}=P(N\gt a)=Q\Big(\frac{a}{\sqrt{2\sigma_n^2}}\Big) \]</div>
+  <p><b>标准化逐项</b>：令 \(\sigma_N=\sqrt{2}\sigma_n\)、\(U=N/\sigma_N\)（标准正态）；\(N\gt a\iff U\gt a/\sigma_N\)；由 F13 得 \(Q(a/\sigma_N)\)。发 0 情形对称（\(a-(n_{c1}-n_{c2})\) 同分布）⇒ \(P_{E0}=P_{E1}\)。</p>
+
+  <h3>五、步 4：换 \(E_b/N_0\)（教材 6.3.158）</h3>
+  <div class="formula">\[ \sigma_n^2=N_0\frac{2}{T},\qquad E_b=\frac12a^2T \]</div>
+  <div class="formula">\[ \frac{a^2}{2\sigma_n^2}=\frac{a^2}{2\cdot\frac{2N_0}{T}}=\frac{a^2T}{4N_0}=\frac{\frac12a^2T}{2N_0}=\frac{E_b}{2N_0}\ \Rightarrow\ P_E=Q\Big(\sqrt{\frac{E_b}{2N_0}}\Big) \]</div>
+  <p><b>因子核对</b>：\(a^2T\) 与 \(\frac12a^2T\) 差 2、\(4N_0\) 与 \(2N_0\) 差 2，相消。</p>
+
+  <h3>六、步 5：相关解调（匹配滤波）</h3>
+  <p><b>结构</b>（F15）：两路分别与 \(s_1=a\cos\omega_{c1}t\)、\(s_2=a\cos\omega_{c2}t\) 做<b>整码元积分</b>。发 \(s_1\) 时：</p>
+  <div class="formula">\[ z_1=\int_0^T s_1^2+\int_0^T n_{w1}s_1=E_s+N_1,\qquad z_2=\int_0^T n_{w2}s_2=N_1' \]</div>
+  <div class="formula">\[ E_s=\int_0^T a^2\cos^2\omega_{c1}t\,dt=a^2\Big(\frac{T}{2}+\frac{\sin2\omega_{c1}T}{4\omega_{c1}}\Big)\approx\frac{a^2T}{2} \]</div>
+  <p><b>这个“≈”必须交代</b>：\(\frac{\sin2\omega_{c1}T}{4\omega_{c1}}\) 的量级 \(\le\frac{1}{4\omega_{c1}}\ll T\)（与 S30 步 3 同一近似）；<b>严格式就是括号里那个</b>。</p>
+  <p><b>噪声</b>：\(\sigma_{N_1}^2=N_0E_s/2\)；判错 \(\iff N_1'-N_1\gt E_s\)，差方差 \(2\sigma_{N_1}^2=N_0E_s\)：</p>
+  <div class="formula">\[ P_E=Q\Big(\frac{E_s}{\sqrt{N_0E_s}}\Big)=Q\Big(\sqrt{\frac{E_s}{N_0}}\Big)=Q\Big(\sqrt{\frac{E_b}{N_0}}\Big)\ \ (\text{6.3.168}) \]</div>
+
+  <h3>七、步 6：为什么相关比相干好 3 dB（算参数）</h3>
+  <table>
+    <tr><th>结构</th><th>判决差方差</th><th>等效噪声带宽</th><th>\(Q\) 的参数</th></tr>
+    <tr><td>相干（带通 \(2/T\) + 低通）</td><td>\(2\sigma_n^2=\frac{4N_0}{T}\)</td><td>\(\approx 2/T\)</td><td>\(\frac{a^2}{4N_0/T}=\frac{E_b}{2N_0}\)</td></tr>
+    <tr><td>相关（整码元积分）</td><td>\(2\sigma_{N_1}^2=N_0E_s=\frac{N_0a^2T}{2}\)</td><td>\(\frac{1}{2T}\)</td><td>\(\frac{E_s}{N_0}=\frac{E_b}{N_0}\)</td></tr>
+  </table>
+  <p><b>参数翻一倍 ⇒ 3 dB</b>（\(Q(\sqrt{x})\) 自变量翻倍对应幅度 \(20\lg\sqrt2\approx3\) dB）。<b>根源</b>：相干解调噪声带宽约 \(2/T\)，匹配滤波为 \(1/(2T)\)，<b>窄一倍 ⇒ 噪声功率少一半</b>；与 S21 中 2PSK 的 3 dB 同机制。</p>
+
+  <h3>八、步 7：包络检波——比两个包络</h3>
+  <p><b>结构</b>（F16）：两路带通 + 两路包络检波（<b>无本地载波</b>）+ 择大判决。发 \(s_1\) 时：</p>
+  <div class="formula">\[ V_1=\sqrt{(a+n_{c1})^2+n_{s1}^2}\ (\text{莱斯，}A=a),\qquad V_2=\sqrt{n_{c2}^2+n_{s2}^2}\ (\text{瑞利}) \]</div>
+  <p><b>参数与差分相干的差别</b>：这里 \(A=a\)、每路噪声方差 \(\sigma_n^2\)（<b>只过一次带通</b>）；差分相干是 \(A=2a\)、\(\sigma^2=2\sigma_n^2\)（<b>两码元相加</b>）。<b>结构不同，参数不同，不能照抄。</b></p>
+  <div class="formula">\[ P_{E1}=P(V_1\lt V_2)=\frac12\exp\Big(-\frac{a^2}{4\sigma_n^2}\Big)\ \ (\text{6.3.173}) \]</div>
+  <p>与 S29 的 \(\frac12e^{-A^2/4\sigma^2}\) <b>同一个式子</b>，只是 \(A=a\)、\(\sigma^2=\sigma_n^2\)。发 0 对称 ⇒ \(P_E=P_{E1}\)。</p>
+
+  <h3>九、步 8：换 \(E_b/N_0\)（教材 6.3.178）</h3>
+  <div class="formula">\[ \frac{a^2}{4\sigma_n^2}=\frac{a^2}{4\cdot\frac{2N_0}{T}}=\frac{a^2T}{8N_0}=\frac{\frac12a^2T}{4N_0}=\frac{E_b}{4N_0}\ \Rightarrow\ P_E=\frac12\exp\Big(-\frac{E_b}{4N_0}\Big) \]</div>
+
+  <h3>十、步 9：三种解调并列 + 口径警告</h3>
+  <table>
+    <tr><th>解调</th><th>误码率（本书口径）</th><th>\(P_E=10^{-4}\) 的 \(E_b/N_0\)</th><th>需要载波</th></tr>
+    <tr><td>相干</td><td>\(Q\big(\sqrt{E_b/2N_0}\big)\)</td><td>\(27.66\)（14.42 dB）</td><td>要（两路，皆模 \(\pi\)）</td></tr>
+    <tr><td>相关（匹配滤波）</td><td>\(Q\big(\sqrt{E_b/N_0}\big)\)</td><td>\(13.83\)（11.41 dB）</td><td>要</td></tr>
+    <tr><td>包络检波</td><td>\(\frac12e^{-E_b/4N_0}\)</td><td>\(34.07\)（15.32 dB）</td><td><b>不要</b></td></tr>
+  </table>
+  <p><b>与 2ASK 的三个数字完全相同（11.41 / 14.42 / 15.32 dB）</b>——不是巧合：本书对 2ASK 与 2FSK 取同一带宽口径 \(W=2/T\)，于是同一套噪声方差。</p>
+  <p><b>口径警告</b>：经典教科书“正交 2FSK 非相干”常写 \(\frac12e^{-E_b/2N_0}\)（12.31 dB），与本书 \(\frac12e^{-E_b/4N_0}\)（15.32 dB）<b>差 3 dB</b>。差别在<b>带宽/噪声方差口径</b>（\(1/T\) 对 \(2/T\)），不在物理。<b>写答案必须声明口径。</b></p>
+
+  <h3>十一、本段边界</h3>
+  <table>
+    <tr><th>项</th><th>说明</th></tr>
+    <tr><td>两路噪声独立</td><td>假设（通带不重叠 ⇒ 近似独立），与 S27 A9 同性质</td></tr>
+    <tr><td>\(E_s\approx a^2T/2\)</td><td>用了 \(\frac{\sin2\omega_cT}{4\omega_c}\ll T\)，严格式已给出</td></tr>
+    <tr><td>包络与差分参数不同</td><td>包络：\(A=a,\sigma^2=\sigma_n^2\)；差分相干：\(A=2a,\sigma^2=2\sigma_n^2\)</td></tr>
+    <tr><td>择大判决</td><td>不需知道 \(a\)；两路增益不等时仍可择大，但误码率不再对称</td></tr>
+    <tr><td>3 dB 来源</td><td>相干噪声带宽 \(2/T\) vs 匹配 \(1/(2T)\)；2PSK 同一机制（S21）</td></tr>
+  </table>
+
+  <div class="ms">
+    <div class="t">本段结论（只有三行）</div>
+    <ul>
+      <li>相干：两路择大，差噪声方差 \(2\sigma_n^2\) ⇒ \(Q(\sqrt{E_b/2N_0})\)。</li>
+      <li>相关：噪声带宽 \(1/(2T)\) ⇒ 参数翻倍 ⇒ \(Q(\sqrt{E_b/N_0})\)，好 3 dB。</li>
+      <li>包络：\(V_1\) 莱斯（\(A=a\)）、\(V_2\) 瑞利 ⇒ \(\frac12e^{-E_b/4N_0}\)；与 \(1/T\) 口径差 3 dB，属口径非物理。</li>
+    </ul>
+  </div>
+
+</section>
+<section class="sec" id="s9">
+  <div class="eyebrow">6.3 · 二进制数字调制</div>
+  <h2><span class="no">6.3.5</span>四类方式三种解调的收口</h2>
+
+  <h3 id="s32">S32 · 6.3.5 收口：四类方式 × 三种解调的总账</h3>
+
+  <div class="chain">依据编号续 G1–G7。本段把带宽、误码率、三条 3 dB 规律与选型逻辑并排放好；数字全部带条件。</div>
+
+  <h3>一、步 1：带宽账</h3>
+  <table>
+    <tr><th>方式</th><th>信号带宽</th><th>相对基带 \(W_B\)</th><th>频谱利用率</th></tr>
+    <tr><td>2ASK</td><td>\(2W_B\)</td><td>2 倍</td><td>\(\frac12\eta_B\)</td></tr>
+    <tr><td>2PSK</td><td>\(2W_B\)</td><td>2 倍</td><td>\(\frac12\eta_B\)</td></tr>
+    <tr><td>2DPSK</td><td>\(2W_B\)</td><td>2 倍</td><td>\(\frac12\eta_B\)</td></tr>
+    <tr><td>2FSK</td><td>\(3W_B\)</td><td>3 倍</td><td>\(\frac13\eta_B\)</td></tr>
+  </table>
+  <p><b>前三种都是 \(2W_B\)</b>：调幅类信号，主瓣对称落在 \(f_c\) 两侧各 \(W_B\)。<b>2FSK 是 \(3W_B\)</b>：两个主瓣并排、间隔 \(W_B\) ⇒ \(W_B+2W_B=3W_B\)（S30 步 6）。</p>
+  <p><b>\(\eta_c=\frac12\eta_B\) 的来源</b>（教材 6.4.3）：载波调制双边带，噪声带宽按 \(W_c=2W_B\) 计 ⇒ 基带利用率被“对折”一次。</p>
+  <p><b>依据</b>：G1。</p>
+
+  <h3>二、步 2：误码率全表（带条件）</h3>
+  <table>
+    <tr><th>方式</th><th>解调</th><th>误码率</th><th>\(P_E=10^{-4}\) 的 \(E_b/N_0\)</th></tr>
+    <tr><td>2ASK</td><td>相关</td><td>\(Q(\sqrt{E_b/N_0})\)</td><td>11.41 dB</td></tr>
+    <tr><td>2ASK</td><td>相干</td><td>\(Q(\sqrt{E_b/2N_0})\)</td><td>14.42 dB</td></tr>
+    <tr><td>2ASK</td><td>包络</td><td>\(\frac12e^{-E_b/4N_0}\)</td><td>15.32 dB</td></tr>
+    <tr><td>2PSK</td><td>相关</td><td>\(Q(\sqrt{2E_b/N_0})\)</td><td><b>8.40 dB</b></td></tr>
+    <tr><td>2PSK</td><td>相干</td><td>\(Q(\sqrt{E_b/N_0})\)</td><td>11.41 dB</td></tr>
+    <tr><td>2DPSK</td><td>相关 / 相干</td><td>\(2P_e(1-P_e)\)</td><td>8.79 / 11.80 dB</td></tr>
+    <tr><td>2DPSK</td><td>差分相干</td><td>\(\frac12e^{-E_b/2N_0}\)</td><td>12.31 dB</td></tr>
+    <tr><td>2FSK</td><td>相关</td><td>\(Q(\sqrt{E_b/N_0})\)</td><td>11.41 dB</td></tr>
+    <tr><td>2FSK</td><td>相干</td><td>\(Q(\sqrt{E_b/2N_0})\)</td><td>14.42 dB</td></tr>
+    <tr><td>2FSK</td><td>包络</td><td>\(\frac12e^{-E_b/4N_0}\)</td><td>15.32 dB</td></tr>
+  </table>
+  <p><b>数值算法固定</b>：解 \(Q(\sqrt{x})=10^{-4}\) ⇒ \(\sqrt{x}=3.719\) ⇒ \(x=13.83\)；解 \(\frac12e^{-x}=10^{-4}\) ⇒ \(x=\ln5000=8.52\)；再按各式的倍数关系换回 \(E_b/N_0\)。</p>
+
+  <h3>三、步 3：三条 3 dB 规律（每条点明机制）</h3>
+  <table>
+    <tr><th>规律</th><th>机制</th><th>表里的证据</th></tr>
+    <tr><td>① 双极性优于单极性 3 dB</td><td>2PSK 的 \(d=2A\)、2ASK 的 \(d=A\)；同 \(E_b\) 下判决距离差一倍</td><td>2PSK 相关 8.40 vs 2ASK 相关 11.41</td></tr>
+    <tr><td>② 相关优于相干 3 dB</td><td>噪声带宽 \(1/(2T)\) vs 约 \(2/T\)</td><td>2PSK 8.40 vs 11.41；2ASK 11.41 vs 14.42</td></tr>
+    <tr><td>③ 两笔会抵消</td><td>2ASK 相关 =（单极性 −3）+（相关 +3）</td><td>2ASK 相关与 2PSK 相干同为 11.41 dB</td></tr>
+  </table>
+  <p><b>规律 ③ 最易看漏</b>：一处吃亏、一处占便宜，正好抹平。</p>
+  <p><b>依据</b>：G2、G3。</p>
+
+  <h3>四、步 4：差分的票价（0.39 与 0.51 两笔）</h3>
+  <table>
+    <tr><th>从</th><th>到</th><th>代价</th><th>原因</th></tr>
+    <tr><td>2PSK 相关 8.40</td><td>2DPSK 相关 8.79</td><td>\(+0.39\) dB</td><td>差分译码把 \(P_e\) 放大成 \(2P_e(1-P_e)\)</td></tr>
+    <tr><td>2PSK 相干 11.41</td><td>2DPSK 相干 11.80</td><td>\(+0.39\) dB</td><td>同上</td></tr>
+    <tr><td>2DPSK 相干 11.80</td><td>2DPSK 差分相干 12.31</td><td>\(+0.51\) dB</td><td>去掉载波恢复，但引入噪声×噪声（\(A=2a,\sigma^2=2\sigma_n^2\)）</td></tr>
+  </table>
+  <p><b>“0.39 而不是 3”</b>：概率翻倍在 \(Q\) 曲线尾部只对应很小的幅度差；工程上因此愿意付这笔钱换 π 免疫。</p>
+  <p><b>依据</b>：G4。</p>
+
+  <h3>五、步 5：非相干 vs 相干（约 0.9 dB，不是 3 dB）</h3>
+  <p>在 \(P_E=10^{-4}\)：相干 \(Q(\sqrt{E_b/2N_0})\) 要 14.42 dB；包络 \(\frac12e^{-E_b/4N_0}\) 要 15.32 dB ⇒ <b>差 0.90 dB</b>。</p>
+  <p><b>为什么不是 3 dB</b>：非相干同样只过一次带通（没有带宽变宽问题），损失来自“包络丢失相位信息 + 噪声×噪声的修正”。<b>写答案须写“约 1 dB 量级”，并给 \(P_E\) 与口径。</b></p>
+  <p><b>依据</b>：G5。</p>
+
+  <h3>六、步 6：图 6.3.28 的排序（数字对曲线）</h3>
+  <table>
+    <tr><th>位置（左→右，性能好→差）</th><th>曲线</th><th>\(10^{-4}\) 处的 \(E_b/N_0\)</th></tr>
+    <tr><td>1</td><td>2PSK 相关</td><td>8.40</td></tr>
+    <tr><td>2</td><td>2DPSK 相关</td><td>8.79</td></tr>
+    <tr><td>3（三条重合）</td><td>2PSK 相干 / 2ASK 相关 / 2FSK 相关</td><td>11.41</td></tr>
+    <tr><td>4</td><td>2DPSK 相干</td><td>11.80</td></tr>
+    <tr><td>5</td><td>2DPSK 差分相干</td><td>12.31</td></tr>
+    <tr><td>6（两条重合）</td><td>2ASK 相干 / 2FSK 相干</td><td>14.42</td></tr>
+    <tr><td>7（两条重合）</td><td>2ASK 包络 / 2FSK 包络</td><td>15.32</td></tr>
+  </table>
+  <p><b>成对重合不是印刷问题</b>，是“同一口径下 2ASK 与 2FSK 逐项同数”的必然结果。<b>依据</b>：G6。</p>
+
+  <h3>七、步 7：选型逻辑</h3>
+  <table>
+    <tr><th>约束</th><th>选谁</th><th>理由</th></tr>
+    <tr><td>带宽最紧、能做精确相干</td><td>2PSK 相关（8.40）</td><td>双极性 + 匹配滤波，两笔便宜都占</td></tr>
+    <tr><td>带宽紧、相位基准不可靠</td><td>2DPSK 相干（11.80）</td><td>只付 0.39 dB 换 π 免疫</td></tr>
+    <tr><td>完全不能载波恢复</td><td>2DPSK 差分相干（12.31）</td><td>比 2PSK 相干差 0.9 dB，省整条环路</td></tr>
+    <tr><td>功放饱和/非线性</td><td>2FSK（恒包络）</td><td>恒包络不被扭曲；代价 3 倍带宽、15.32 dB</td></tr>
+    <tr><td>低 SNR、强衰落</td><td>2FSK 非相干</td><td>包络不需相位</td></tr>
+  </table>
+  <p><b>2DPSK 不是恒包络</b>：幅度随比特变，饱和功放会扭曲它 ⇒ 不能拿“恒包络”当它与 2FSK 的共同优点。<b>依据</b>：G7。</p>
+
+  <h3>八、本段边界</h3>
+  <table>
+    <tr><th>项</th><th>说明</th></tr>
+    <tr><td>带宽口径</td><td>2FSK 的 \(3W_B\) 以 \(\Delta f=W_B=1/T\) 为前提；取 \(1/(2T)\) 时为 \(2.5W_B\)，但不保证任意 \(\phi\) 正交</td></tr>
+    <tr><td>误码率口径</td><td>全表按本书 \(W=2/T\) 的噪声方差；换 \(1/T\) 口径，非相干类统好 3 dB</td></tr>
+    <tr><td>点值</td><td>所有 dB 是 \(P_E=10^{-4}\) 处的值，不是恒定差值</td></tr>
+    <tr><td>2DPSK 合并行</td><td>\(2P_e(1-P_e)\) 对相关/相干两种前端都成立，只是 \(P_e\) 取值不同</td></tr>
+  </table>
+
+  <div class="ms">
+    <div class="t">本段结论（只有三行）</div>
+    <ul>
+      <li>带宽：2ASK/2PSK/2DPSK 皆 \(2W_B\)、\(\eta_c=\frac12\eta_B\)；2FSK \(3W_B\)、\(\eta_c=\frac13\eta_B\)。</li>
+      <li>三条 3 dB：双极性优于单极性、相关优于相干，且在 2ASK 相关处互相抵消（与 2PSK 相干同分 11.41 dB）。</li>
+      <li>差分 0.39 dB、差分相干再加 0.51 dB；非相干比相干约 0.9 dB——数字必须带条件。</li>
+    </ul>
+  </div>
+</section>
+<section class="sec" id="s10">
+  <div class="eyebrow">6.4 · 多进制数字调制</div>
+  <h2><span class="no">6.4.1</span>信号空间：把波形换成矢量</h2>
+
+  <div class="chain">依据编号 H1–H9。本段只做两件事：把“多进制的账”算清，把“波形”换成“矢量”，为后面 MASK/MPSK/MQAM/MFSK 提供同一套判决语言。</div>
+
+  <h3>一、符号表</h3>
+  <table>
+    <tr><th>符号</th><th>定义</th><th>取值域</th><th>量纲</th><th>随机？</th></tr>
+    <tr><td>\(M\)</td><td>进制数，\(M=2^k\)</td><td>\(\{2,4,8,\dots\}\)</td><td>无量纲</td><td>否</td></tr>
+    <tr><td>\(k\)</td><td>\(\lg M\)，每码元比特数</td><td>正整数</td><td>bit/码元</td><td>否</td></tr>
+    <tr><td>\(R_b,\ R_s\)</td><td>比特率、码元率</td><td>\(\gt0\)</td><td>bit/s、Baud</td><td>否</td></tr>
+    <tr><td>\(T_b,\ T_s\)</td><td>比特周期、码元周期</td><td>\(\gt0\)</td><td>s</td><td>否</td></tr>
+    <tr><td>\(W_B\)</td><td>基带带宽</td><td>\(\gt0\)</td><td>Hz</td><td>否</td></tr>
+    <tr><td>\(\alpha\)</td><td>滚降系数</td><td>\([0,1]\)</td><td>无量纲</td><td>否</td></tr>
+    <tr><td>\(\Psi_i(t)\)</td><td>归一化正交基函数</td><td>实数</td><td>\(1/\sqrt{\mathrm s}\)</td><td>否</td></tr>
+    <tr><td>\(S_m\)</td><td>第 \(m\) 信号的系数矢量</td><td>\(\mathbb R^N\)</td><td>\(\sqrt{\mathrm J}\)</td><td>否</td></tr>
+    <tr><td>\(E_m\)</td><td>第 \(m\) 码元能量</td><td>\(\gt0\)</td><td>J</td><td>否</td></tr>
+    <tr><td>\(\rho_{mk}\)</td><td>相关系数</td><td>\([-1,1]\)</td><td>无量纲</td><td>否</td></tr>
+    <tr><td>\(d_{mk}\)</td><td>欧氏距离</td><td>\(\ge0\)</td><td>\(\sqrt{\mathrm J}\)</td><td>否</td></tr>
+  </table>
+
+  <h3>二、依据清单</h3>
+  <table>
+    <tr><th>编号</th><th>内容</th><th>用在哪</th></tr>
+    <tr><td>H1</td><td>\(R_b=R_s\lg M\)（6.4.1）</td><td>步 1</td></tr>
+    <tr><td>H2</td><td>\(W_B=\dfrac{(1+\alpha)R_s}{2}\)（无串扰、升余弦）</td><td>步 2</td></tr>
+    <tr><td>H3</td><td>正交归一 \(\int_0^{T_s}\Psi_i\Psi_jdt=\delta_{ij}\)（6.4.4）</td><td>步 3–5</td></tr>
+    <tr><td>H4</td><td>展开 \(s_m=\sum_i s_{mi}\Psi_i\)（6.4.5）；系数 \(s_{mi}=\int s_m\Psi_idt\)（6.4.6）</td><td>步 3</td></tr>
+    <tr><td>H5</td><td>\(E_m=\sum_i s_{mi}^2=\Vert S_m\Vert^2\)（6.4.8）</td><td>步 4</td></tr>
+    <tr><td>H6</td><td>\(\rho_{mk}=\dfrac{S_m\cdot S_k}{\sqrt{E_mE_k}}\)（6.4.9）</td><td>步 5</td></tr>
+    <tr><td>H7</td><td>\(d_{mk}=\sqrt{E_m+E_k-2\sqrt{E_mE_k}\rho_{mk}}\)（6.4.10–11）</td><td>步 6</td></tr>
+    <tr><td>H8</td><td>\(\Vert r-S_m\Vert^2=\Vert r\Vert^2-2\,r\cdot S_m+\Vert S_m\Vert^2\)</td><td>步 7</td></tr>
+    <tr><td>H9</td><td>MPSK：\(d_{\min}=2\sqrt{E_s}\sin\frac{\pi}{M}\)，\(V_n=\sqrt{E_s}\sin\frac{\pi}{M}\)（图 6.4.2 讨论）</td><td>步 8</td></tr>
+  </table>
+
+  <h3>三、步 1：多进制的账（先算收益，再标代价）</h3>
+  <p>同一比特率下（H1）：</p>
+  \[ R_s=\frac{R_b}{\lg M}=\frac{R_b}{k},\qquad T_s=k\,T_b \]
+  <p><b>收益</b>：码元率被 \(k\) 除 ⇒ 带宽随之减半（步 2）。<b>代价</b>：同一功率下 \(M\) 个星座点挤在同一空间 ⇒ 点间距变小 ⇒ 抗噪变差（步 8 量化）。</p>
+  <p><b>一句话</b>：多进制是“用 SNR 换带宽”的交易。</p>
+
+  <h3>四、步 2：频带利用率的两级</h3>
+  <p>基带（H2）：</p>
+  \[ \eta_B=\frac{R_b}{W_B}=\frac{R_s\lg M}{\frac{(1+\alpha)R_s}{2}}=\frac{2\lg M}{1+\alpha}\quad(\text{bit/s/Hz}) \]
+  <p>频带（载波调制，双边带 \(W_c=2W_B\)）：</p>
+  \[ \eta_c=\frac{R_b}{W_c}=\frac{R_s\lg M}{2\cdot\frac{(1+\alpha)R_s}{2}}=\frac{\lg M}{1+\alpha}=\frac12\eta_B\quad(\text{6.4.3}) \]
+  <p><b>两条必须点明</b>：① \(\eta_c=\frac12\eta_B\) 来自双边带，不是“多进制特有”；② 与 \(M\) 是 \(\lg M\) 关系——<b>\(M\) 翻倍只多 1 bit/符号</b>，即带宽收益递减。</p>
+
+  <h3>五、步 3：基函数、系数、矢量</h3>
+  <p>基（H3）：\(\int_0^{T_s}\Psi_i\Psi_jdt=\delta_{ij}\)。展开与系数（H4）：</p>
+  \[ s_m(t)=\sum_{i=1}^{N}s_{mi}\Psi_i(t),\qquad s_{mi}=\int_0^{T_s}s_m(t)\Psi_i(t)dt \]
+  <p><b>系数的来历（写全）</b>：两边乘 \(\Psi_k\) 并在 \([0,T_s]\) 积分</p>
+  \[ \int_0^{T_s}s_m\Psi_kdt=\sum_i s_{mi}\underbrace{\int_0^{T_s}\Psi_i\Psi_kdt}_{=\delta_{ik}}=s_{mk} \]
+  <p><b>正交性把求和里除 \(i=k\) 之外的项全抹掉</b>，所以系数就是那一个内积；没有正交性这条不成立。</p>
+  <p>矢量（6.4.7）：\(S_m=[s_{m1},\dots,s_{mN}]^T\)。<b>基固定后“信号 ⇔ 矢量”一一对应</b>，波形问题变成几何问题。</p>
+
+  <h3>六、步 4：能量 = 矢量长度的平方</h3>
+  \[ E_m=\int_0^{T_s}s_m^2dt=\int\Big(\sum_i s_{mi}\Psi_i\Big)\Big(\sum_j s_{mj}\Psi_j\Big)dt=\sum_i\sum_j s_{mi}s_{mj}\underbrace{\int\Psi_i\Psi_jdt}_{=\delta_{ij}}=\sum_i s_{mi}^2=\Vert S_m\Vert^2 \]
+  <p><b>关键</b>：二重和里只有 \(i=j\) 存活 ⇒ <b>无交叉项</b>。“正交基下能量可加”是算出来的，不是约定。</p>
+
+  <h3>七、步 5：相关系数 = 归一化点积</h3>
+  \[ \rho_{mk}=\frac{1}{\sqrt{E_mE_k}}\int_0^{T_s}s_ms_kdt=\frac{1}{\sqrt{E_mE_k}}\sum_i s_{mi}s_{ki}=\frac{S_m\cdot S_k}{\sqrt{E_mE_k}} \]
+  <p>顺序：展开两信号（H4）→ 相乘 → 用 H3 把二重和塌成单重和 → 得点积。量纲：分子分母同为 J ⇒ 无量纲；值域 \([-1,1]\)（柯西–施瓦茨）。</p>
+  <table>
+    <tr><th>二进制特例</th><th>\(\rho\)</th><th>读法</th></tr>
+    <tr><td>2PSK：\(s_1=\sqrt{E_s}\Psi_1,\ s_2=-\sqrt{E_s}\Psi_1\)</td><td>\(-1\)</td><td>完全反相</td></tr>
+    <tr><td>2FSK：\(s_1=\sqrt{E_s}\Psi_1,\ s_2=\sqrt{E_s}\Psi_2\)</td><td>\(0\)</td><td>正交</td></tr>
+  </table>
+  <p>“反相”与“正交”用同一个量统一描述。</p>
+
+  <h3>八、步 6：距离（展开三项）</h3>
+  \[ d_{mk}^2=\int(s_m-s_k)^2dt=\int s_m^2+\int s_k^2-2\int s_ms_k=E_m+E_k-2\sqrt{E_mE_k}\,\rho_{mk} \]
+  <table>
+    <tr><th>情形</th><th>\(\rho\)</th><th>\(d^2\)</th><th>\(d\)</th></tr>
+    <tr><td>2PSK（反相、等能量）</td><td>\(-1\)</td><td>\(E+E+2E=4E\)</td><td>\(2\sqrt E\)</td></tr>
+    <tr><td>2FSK（正交、等能量）</td><td>\(0\)</td><td>\(E+E=2E\)</td><td>\(\sqrt2\sqrt E\)</td></tr>
+  </table>
+  <p>2PSK 间距为 2FSK 的 \(\sqrt2\) 倍 ⇒ 参数大 2 倍 ⇒ <b>3 dB</b>：这就是“双极性优于正交”的几何根源。</p>
+
+  <h3>九、步 7：判决的几何化（最近点 ⇔ 相关最大）</h3>
+  <p>接收矢量 \(r=S_m+n\)。最近点判决：选使 \(\Vert r-S_i\Vert\) 最小者。展开（H8）：</p>
+  \[ \Vert r-S_i\Vert^2=\underbrace{\Vert r\Vert^2}_{\text{与 }i\text{ 无关}}-2\,r\cdot S_i+\Vert S_i\Vert^2 \]
+  <p>⇒ 最小化 \(\iff\) 最大化</p>
+  \[ 2\,r\cdot S_i-\Vert S_i\Vert^2=2\,r\cdot S_i-E_i \]
+  <p><b>读法</b>：第一项是“接收矢量与第 \(i\) 个模板的相关”（相关器/匹配滤波实现），第二项是“能量偏置”（等能量时偏置相同，可整体省）。</p>
+  <p><b>二进制核对</b>：2PSK 等能量 ⇒ 比较 \(r\cdot S_1\) 与 \(r\cdot S_2\)，因 \(S_2=-S_1\) 等价于“看投影符号” ⇒ 即 \(z=\pm A+n_c\) 与门限 0。二进制的整套判决是这条式子的特例。</p>
+
+  <h3>十、步 8：MPSK 的间距与噪声容限</h3>
+  <p>\(M\) 点等间隔在半径 \(\sqrt{E_s}\) 圆上，第 \(m\) 点相位 \(2\pi m/M\)。相邻弦长：</p>
+  \[ d_{\min}=2\sqrt{E_s}\sin\frac{\pi}{M} \]
+  <p><b>弦长公式</b>：夹角 \(2\pi/M\)，弦 \(=2R\sin(\text{夹角}/2)=2\sqrt{E_s}\sin\frac{\pi}{M}\)。判决边界在中垂线上 ⇒ 容限（图 6.4.2 的 \(V_n\)）：</p>
+  \[ V_n=\frac{d_{\min}}{2}=\sqrt{E_s}\sin\frac{\pi}{M} \]
+  <table>
+    <tr><th>\(M\)</th><th>\(d_{\min}/\sqrt{E_s}\)</th><th>\(V_n/\sqrt{E_s}\)</th><th>相对 \(M=2\)</th></tr>
+    <tr><td>2</td><td>\(2\)</td><td>\(1\)</td><td>0 dB</td></tr>
+    <tr><td>4</td><td>\(\sqrt2\approx1.414\)</td><td>\(0.707\)</td><td>\(-3\) dB</td></tr>
+    <tr><td>8</td><td>\(0.765\)</td><td>\(0.383\)</td><td>\(-8.3\) dB</td></tr>
+    <tr><td>16</td><td>\(0.390\)</td><td>\(0.195\)</td><td>\(-14.2\) dB</td></tr>
+  </table>
+  <p>同功率下 \(M\) 每翻倍容限降 3 dB 以上 ⇒ <b>省带宽的代价是“同功率下更怕噪声”</b>；要保误码率必须提功率。</p>
+
+  <h3>十一、本段边界</h3>
+  <table>
+    <tr><th>项</th><th>说明</th></tr>
+    <tr><td>\(N\) 的维数</td><td>由基函数个数决定（MPSK \(N=2\)；MFSK \(N=M\)），且 \(N\le M\)</td></tr>
+    <tr><td>正交性的作用</td><td>步 3–5 的塌缩全靠 H3；基不正交则系数、能量、相关系数全要重算</td></tr>
+    <tr><td>\(\eta_c=\frac12\eta_B\)</td><td>来自双边带，与多进制无关；单边带/残留边带会改写</td></tr>
+    <tr><td>等能量假设</td><td>步 7“偏置可省”需等能量；非等能量（星型 QAM）必须保留 \(E_i\)</td></tr>
+    <tr><td>MPSK \(d_{\min}\)</td><td>步 8 只给几何；MPSK 误码率闭式与 \(E_b/N_0\) 关系留到 6.4.2</td></tr>
+  </table>
+
+  <div class="ms">
+    <div class="t">本段结论（只有三行）</div>
+    <ul>
+      <li>\(R_b=R_s\lg M\)：\(M\) 翻倍 ⇒ 码元率减半 ⇒ 带宽减半，但每符号只多 1 bit（收益递减）。</li>
+      <li>正交基把波形变矢量：\(E_m=\Vert S_m\Vert^2\)、\(\rho_{mk}=\frac{S_m\cdot S_k}{\sqrt{E_mE_k}}\)、\(d_{mk}=\sqrt{E_m+E_k-2\sqrt{E_mE_k}\rho}\)，全部靠“交叉项为零”。</li>
+      <li>判决 = 最近点 = 最大化 \(2r\cdot S_i-E_i\)；MPSK \(d_{\min}=2\sqrt{E_s}\sin\frac{\pi}{M}\)、\(V_n=\sqrt{E_s}\sin\frac{\pi}{M}\)。</li>
+    </ul>
+  </div>
+</section>
+</main>
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://fastly.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://fastly.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+</body>
+</html>
+<!-- （注：内容由AI生成） -->

@@ -1,0 +1,80 @@
+{
+  "file": "12_第12章_软件过程与软件过程改进.md",
+  "kps": [
+    {
+      "line": 12,
+      "name": "12.1 软件过程概述",
+      "id": "software-process-overview"
+    },
+    {
+      "line": 75,
+      "name": "12.2 软件生存期过程国际标准",
+      "id": "software-lifecycle-process-standard"
+    },
+    {
+      "line": 319,
+      "name": "12.3 软件过程成熟度",
+      "id": "software-process-maturity"
+    },
+    {
+      "line": 321,
+      "name": "12.3.1 什么是软件过程成熟度",
+      "id": "process-maturity-concepts"
+    },
+    {
+      "line": 352,
+      "name": "12.3.2 过程制度化",
+      "id": "process-institutionalization"
+    },
+    {
+      "line": 454,
+      "name": "12.4 软件能力成熟度模型",
+      "id": "software-capability-maturity-model"
+    },
+    {
+      "line": 456,
+      "name": "12.4.1 CMM 与 SEI",
+      "id": "cmm-and-sei"
+    },
+    {
+      "line": 490,
+      "name": "12.4.2 CMM 的演化",
+      "id": "cmm-evolution"
+    },
+    {
+      "line": 506,
+      "name": "12.4.3 CMM族和CMMI",
+      "id": "cmm-family-and-cmmi"
+    },
+    {
+      "line": 534,
+      "name": "12.4.4 CMMI 1.3 简介",
+      "id": "cmmi-13-introduction"
+    },
+    {
+      "line": 864,
+      "name": "12.4.5 CMMI 评估",
+      "id": "cmmi-appraisal"
+    },
+    {
+      "line": 896,
+      "name": "12.5 软件过程改进",
+      "id": "software-process-improvement"
+    },
+    {
+      "line": 900,
+      "name": "12.5.1 软件过程改进的IDEAL模型",
+      "id": "ideal-process-improvement-model"
+    },
+    {
+      "line": 985,
+      "name": "12.5.2 软件过程改进框架",
+      "id": "software-process-improvement-framework"
+    },
+    {
+      "line": 1057,
+      "name": "12.5.3 有效的软件过程",
+      "id": "effective-software-process"
+    }
+  ]
+}

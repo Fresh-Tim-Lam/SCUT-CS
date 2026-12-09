@@ -1,0 +1,107 @@
+[
+    {
+        "type": "table",
+        "img_path": "images/2cd2cd1edf79569bbb875b85f3101e2497af031dd416e9123fc3ad9634b2c6fc.jpg",
+        "table_caption": [
+            "(续表)"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>符号</td><td rowspan=1 colspan=1>说明</td><td rowspan=1 colspan=1>出现节号</td></tr><tr><td rowspan=1 colspan=1> $\\xi$ </td><td rowspan=1 colspan=1>锁相环的环路阻尼系数</td><td rowspan=1 colspan=1>9.2.2</td></tr><tr><td rowspan=1 colspan=1> $\\phi _ { \\mathrm { M L } }$ </td><td rowspan=1 colspan=1>载波相位的最大似然值</td><td rowspan=1 colspan=1>9.3.3</td></tr><tr><td rowspan=1 colspan=1> $A ( \\phi _ { \\mathrm { c } } )$ </td><td rowspan=1 colspan=1>载波相位的等效似然函数</td><td rowspan=1 colspan=1>9.3.3</td></tr><tr><td rowspan=1 colspan=1> $A _ { \\mathrm { L } } ( \\phi , \\tau )$ </td><td rowspan=1 colspan=1>参数φ和τ的联合等效似然函数</td><td rowspan=1 colspan=1>9.4.4</td></tr><tr><td rowspan=1 colspan=1> $\\mu _ { x }$ </td><td rowspan=1 colspan=1>x(t) 幅度取值的均值</td><td rowspan=1 colspan=1>5.4.1</td></tr><tr><td rowspan=1 colspan=1> $\\mu _ { T _ { \\mathrm { m } } }$ </td><td rowspan=1 colspan=1>平均时延扩展</td><td rowspan=1 colspan=1>7.4.3</td></tr><tr><td rowspan=1 colspan=1> $\\sigma ^ { 2 }$ </td><td rowspan=1 colspan=1>接收信号噪声功率</td><td rowspan=1 colspan=1>12.2</td></tr><tr><td rowspan=1 colspan=1> $\\sigma _ { i }$ </td><td rowspan=1 colspan=1>MIMO信道矩阵H奇异值分解的第i个奇异值</td><td rowspan=1 colspan=1>12.3.2</td></tr><tr><td rowspan=1 colspan=1> $\\sigma _ { x } ^ { 2 }$ </td><td rowspan=1 colspan=1>信号 x(t) 幅度取值的方差</td><td rowspan=1 colspan=1>3.4.3</td></tr><tr><td rowspan=1 colspan=1> $\\sigma _ { \\circ } ^ { 2 }$ </td><td rowspan=1 colspan=1>过载量化误差均方值</td><td rowspan=1 colspan=1>3.3.1</td></tr><tr><td rowspan=1 colspan=1> $\\sigma _ { \\mathrm { q } } ^ { 2 }$ </td><td rowspan=1 colspan=1>量化误差均方值</td><td rowspan=1 colspan=1>3.3.1</td></tr><tr><td rowspan=1 colspan=1> $\\sigma _ { 0 } ^ { 2 }$ </td><td rowspan=1 colspan=1>总量化噪声</td><td rowspan=1 colspan=1>3.3.1</td></tr><tr><td rowspan=1 colspan=1> $\\sigma _ { T _ { \\mathrm { m } } }$ </td><td rowspan=1 colspan=1>均方根时延扩展</td><td rowspan=1 colspan=1>7.4.3</td></tr><tr><td rowspan=1 colspan=1>∑</td><td rowspan=1 colspan=1>MIMO信道矩阵H的奇异值分解对角矩阵</td><td rowspan=1 colspan=1>12.3.2</td></tr><tr><td rowspan=1 colspan=1> $\\mathcal { A }$ </td><td rowspan=1 colspan=1>MIMO信道矩阵共轭积 $H H ^ { \\mathrm { H } }$ 的特征值分解对角矩阵</td><td rowspan=1 colspan=1>12.3.2</td></tr><tr><td rowspan=1 colspan=1> $\\gamma _ { 0 }$ </td><td rowspan=1 colspan=1>判决门限</td><td rowspan=1 colspan=1>5.8.1</td></tr><tr><td rowspan=1 colspan=1> $\\gamma _ { i } ^ { \\circ p t }$ </td><td rowspan=1 colspan=1>MIMO系统第i个信道的最佳功率分配系数</td><td rowspan=1 colspan=1>12.3.2</td></tr><tr><td rowspan=1 colspan=1> $\\rho$ </td><td rowspan=1 colspan=1>信噪比</td><td rowspan=1 colspan=1>12.3.3</td></tr><tr><td rowspan=1 colspan=1> $\\rho _ { m k }$ </td><td rowspan=1 colspan=1>信号 $s _ { m } ( t )$ 与 $s _ { k } ( t )$ 的互相关系数</td><td rowspan=1 colspan=1>5.5.2</td></tr><tr><td rowspan=1 colspan=1> $\\Delta _ { k }$ </td><td rowspan=1 colspan=1>量化阶距</td><td rowspan=1 colspan=1>3.3.1</td></tr><tr><td rowspan=1 colspan=1> $\\psi _ { _ { k } } ( t ) , k = 1 , 2 , \\cdots , K$ </td><td rowspan=1 colspan=1>正交基函数</td><td rowspan=1 colspan=1>2.3</td></tr><tr><td rowspan=1 colspan=1>ΔM</td><td rowspan=1 colspan=1>△调制（增量调制）</td><td rowspan=1 colspan=1>3.6</td></tr><tr><td rowspan=1 colspan=1> $T _ { \\chi } ( t _ { 1 } , t _ { 2 } )$ </td><td rowspan=1 colspan=1>X(t) 的自协方差函数</td><td rowspan=1 colspan=1>2.6</td></tr><tr><td rowspan=1 colspan=1> $T _ { X Y } ( t _ { 1 } , t _ { 2 } )$ </td><td rowspan=1 colspan=1>X(t) 与 Y(t) 的互协方差函数</td><td rowspan=1 colspan=1>2.6</td></tr><tr><td rowspan=1 colspan=1> $[ \\boldsymbol { T } _ { \\boldsymbol { X } } ]$ </td><td rowspan=1 colspan=1>X(t) 的协方差矩阵</td><td rowspan=1 colspan=1>2.10</td></tr><tr><td rowspan=1 colspan=1>〈x(t)}</td><td rowspan=1 colspan=1>X(t) 的时间平均值</td><td rowspan=1 colspan=1>2.8</td></tr><tr><td rowspan=1 colspan=1> $\\left. s _ { i } ( t ) , s _ { j } ( t ) \\right.$ </td><td rowspan=1 colspan=1>信号 $s _ { i } ( t )$ 141与sj(t) 的内积</td><td rowspan=1 colspan=1>2.3</td></tr><tr><td rowspan=1 colspan=1>[p(X/Y)]([p(xi/yj)])</td><td rowspan=1 colspan=1>信道后验概率矩阵</td><td rowspan=1 colspan=1>4.3.1</td></tr><tr><td rowspan=1 colspan=1> $[ p ( Y / X ) ] ( [ p ( y _ { j } / x _ { i } ) ] )$ </td><td rowspan=1 colspan=1>信道转移概率矩阵</td><td rowspan=1 colspan=1>4.3.1</td></tr><tr><td rowspan=1 colspan=1>3[x(t)]</td><td rowspan=1 colspan=1>对信号 x(t)取傅里叶变换</td><td rowspan=1 colspan=1>2.4</td></tr><tr><td rowspan=1 colspan=1>51[]</td><td rowspan=1 colspan=1>傅里叶反变换</td><td rowspan=1 colspan=1>2.4</td></tr><tr><td rowspan=1 colspan=1>{S}({S:S,,i =1,2,…,L})</td><td rowspan=1 colspan=1>有限元素的符号集（包含L个元素的有限元素符号集）</td><td rowspan=1 colspan=1>8.4</td></tr><tr><td rowspan=1 colspan=1> $\\begin{array} { r l } { \\left\\{ \\psi _ { k } ( t ) \\right\\} } & { { } ( \\left\\{ \\psi _ { k } ( t ) , k = 1 , 2 , \\cdots , N \\right\\} ) } \\end{array}$ </td><td rowspan=1 colspan=1>有限函数集（包含N个函数的有限函数集）</td><td rowspan=1 colspan=1>2.3</td></tr><tr><td rowspan=1 colspan=1> $\\tau _ { \\mathrm { G } } ( f )$ </td><td rowspan=1 colspan=1>群时延</td><td rowspan=1 colspan=1>2.11</td></tr><tr><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>SIMO信道向量 h 的 F-范数</td><td rowspan=1 colspan=1>12.5.2</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>MIMO信道矩阵H的F-范数</td><td rowspan=1 colspan=1>12.3.2</td></tr><tr><td rowspan=1 colspan=1>*</td><td rowspan=1 colspan=1>卷积运算符</td><td rowspan=1 colspan=1>2.2</td></tr><tr><td rowspan=1 colspan=1>□</td><td rowspan=1 colspan=1>定理证明的结束或例题的结束</td><td rowspan=1 colspan=1>1.6</td></tr><tr><td rowspan=1 colspan=1>⇔</td><td rowspan=1 colspan=1>该符号两侧的函数构成一个傅里叶变换对</td><td rowspan=1 colspan=1>2.2</td></tr><tr><td rowspan=1 colspan=1>⇔</td><td rowspan=1 colspan=1>该符号两侧的函数构成一个Z变换对</td><td rowspan=1 colspan=1>3.4.2</td></tr><tr><td rowspan=1 colspan=1>⇔</td><td rowspan=1 colspan=1>该符号两侧的函数构成一个拉普拉斯变换对</td><td rowspan=1 colspan=1>9.2.2</td></tr><tr><td rowspan=1 colspan=1>↔</td><td rowspan=1 colspan=1>表示等价关系</td><td rowspan=1 colspan=1>4.6</td></tr><tr><td rowspan=1 colspan=1>U</td><td rowspan=1 colspan=1>两个集合的并</td><td rowspan=1 colspan=1>4.5.2</td></tr><tr><td rowspan=1 colspan=1>∩</td><td rowspan=1 colspan=1>两个集合的交</td><td rowspan=1 colspan=1>4.5.2</td></tr></table>",
+        "bbox": [
+            62,
+            89,
+            936,
+            941
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "page_number",
+        "text": "X",
+        "bbox": [
+            64,
+            39,
+            81,
+            52
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "header",
+        "text": "数字通信原理（第3版）",
+        "bbox": [
+            91,
+            38,
+            264,
+            53
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "目 录",
+        "text_level": 2,
+        "bbox": [
+            431,
+            79,
+            558,
+            110
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "第1章绪论……………………………………1  \n1.1 近代与现代通信技术的发展历史和现状………1  \n1.2 数字通信系统的基本组成………………………3  \n1.3数字通信的特点……… …4  \n1.4 数字通信系统的基本性能指标及其度量参数………………6  \n15 本书的内容安排…………………………………………………………………………………7  \n习题8  \n主要参考文献………………………………………………9  \n第2章 信号分析基础……………………………………………………10  \n2.1 引言………………………………………………………………………………………………10  \n2.2 确定信号分析方法回顾……………………………………………………………………………10  \n2.3 信号的向量表示…………………………………………………………………14  \n2.4 希尔伯特变换及应用………………………………………………………………………………………16  \n2.5 随机信号的基本概念和特点…………………………21  \n2.6 随机过程的主要统计特性………………………………………………………………………24  \n2.7 随机变量函数的分布及数字特征…………………………………25  \n2.8 平稳随机信号…………………………………………………………………………26  \n2.9 信号功率谱密度……28  \n2.10 通信系统中几种常用的随机过程…………30  \n2.11 平稳随机过程与时不变线性系统……………………………………………………35  \n2.12 循环平稳随机过程…………………………………………………………………………………38  \n2.13 匹配滤波器…………………41  \n2.14 信号的带宽………………………………………………………………………45  \n2.15 常用的几种特殊函数…………………………………………………………………………49  \n2.16 本章小结49  \n习题…50  \n主要参考文献…………………………………………………………………51  \n第3章 模拟信号的数字编码……………………………52  \n3.1 引言… 52  \n3.2 低通和带通信号抽样定理………………………………………………………52  \n3.2.1 低通信号理想抽样…………………………………………………………………………52  \n3.2.2 低通信号自然抽样……………………………………………………………………………53  \n3.2.3 混叠现象与低通抽样定理………………………54  \n3.2.4 带通抽样定理…56  \n3.3 模拟信号的量化………………………………………………………………………………58  \n3.3.1 标量量化………………………………………………………………………………………………59  \n3.3.2 向量量化……………………………………61  \n3.3.3 均匀量化………………………………………………………………………………61  \n3.3.4 非均匀量化……………………64  \n3.3.5 对数量化…………………………………………………………………………………69  \n3.4 脉冲编码调制…………………………………………………………………………………………74  \n3.4.1 常用的PCM 编码方式…………………………………………………………………………………75  \n3.4.2 A律与μ律PCM编码………………………………………………75  \n3.4.3 对数 PCM 与线性PCM间的变换…………………………………………79  \n3.5 差分脉冲编码调制（DPCM)…………………………………………………………………81  \n3.5.1 预测编码的基本概念…………………………………………………81  \n3.5.2 信号预测的基本方法…………………………………………………………………82  \n3.5.3 自适应差分脉冲编码调制………………………………………………………………………86  \n3.6 增量调制（AM 调制)………………………………………………………………………………89  \n3.6.1 简单增量调制…………………………89  \n3.6.2 增量总和调制Δ-Σ 调制……………………………………………………………92  \n3.6.3 数字压扩自适应增量调制………………………………………………………………94  \n3.7 不同编码方式的误码性能分析………………………………………………………96  \n3.7.1 增量调制编码的误码性能分析………………………96  \n3.7.2 线性 PCM 编码的误码性能分析……………………………………………………………98  \n3.73 两种编码的抗误码性能比较……………………………99  \n3.8 本章小结…… ………………………………… 100  \n习题…… ………………… 100  \n主要参考文献………………………………………101  \n4章信息论基础………………………………102  \n4.1 引言…………………………………………………………………………………………… 102  \n4.2 信息的度量…………………………………………………………………102  \n4.2.1 离散信源信息的度量………………………………………………………………………………103  \n4.2.2 离散信源的平均信息量信源的熵……104  \n4.2.3 熵的最大化………………………………………104  \n4.2.4 离散信源的联合熵与条件熵…………………………………………………………108  \n43 离散信道及容量…………………………………………109  \n4.3.1 信道的模型………109  \n4.3.2 互信息量………………………109  \n4.3.3 熵函数与平均互信息量之间的关系…………………………………11  \n4.3.4离散信道的容量…………… …112  \n4.3.5 离散无记忆对称信道及特性……………………………………………………116  \n44 连续信源、信道及容量…………………………117  \n4.4.1 连续信源的相对熵……………………………………………………………………………117  \n4.4.2 连续信源的相对条件熵和互信息量……………………119  \n4.4.3 连续信源的相对熵的最大化…………………………121  \n4.4.4 加性高斯噪声干扰信道的容量……………123  \n4.4.5 信道容量和信道带宽的归一化分析………………………………………126  \n4.5 信源编码的基本概念与方法………………128  \n45.1 离散无记忆信源………………………………………………………………………………………………129  \n4.5.2 离散无记忆信源的等长编码………………………………………………………130  \n4.5.3 离散无记忆信源的不等长编码…………138  \n4.5.4 霍夫曼编码……… 4  \n4.6 信道编码的基本概念与方法………………148  \n4.6.1 离散无记忆信道的转移矩阵与后验概率矩阵……………148  \n4.6.2 最大后验概率译码准则………………………………………………………………………………150",
+        "bbox": [
+            56,
+            129,
+            930,
+            961
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "page_number",
+        "text": "XI",
+        "bbox": [
+            882,
+            965,
+            913,
+            980
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            83,
+            70,
+            926,
+            963
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "page_number",
+        "text": "XII",
+        "bbox": [
+            54,
+            41,
+            78,
+            54
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "header",
+        "text": "数字通信原理（第3版）",
+        "bbox": [
+            89,
+            41,
+            261,
+            56
+        ],
+        "page_idx": 2
+    }
+]

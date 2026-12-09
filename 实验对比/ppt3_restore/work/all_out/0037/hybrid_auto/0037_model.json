@@ -1,0 +1,228 @@
+[
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.184,
+                0.052,
+                0.743,
+                0.12
+            ],
+            "angle": 0,
+            "content": "【例】已知描述某连续LTI系统的微分方程为"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.263,
+                0.128,
+                0.672,
+                0.19
+            ],
+            "angle": 0,
+            "content": "\\[\ny ^ {\\prime \\prime} (t) + 6 y ^ {\\prime} (t) + 8\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.218,
+                0.206,
+                0.834,
+                0.28
+            ],
+            "angle": 0,
+            "content": "初始状态 \\( y(0^{-})=1, y'(0^{-})=2 \\) ，求零输入响应 \\( y_{xi}(t) \\) 。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.09,
+                0.344,
+                0.495,
+                0.414
+            ],
+            "angle": 0,
+            "content": "解：特征方程为 \\(s^2 + 6s + 8 = 0\\)",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.145,
+                0.428,
+                0.268,
+                0.498
+            ],
+            "angle": 0,
+            "content": "特征根为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.339,
+                0.431,
+                0.54,
+                0.501
+            ],
+            "angle": 0,
+            "content": "\\[\ns _ {1} = - 2, s _ {2} = - 4\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.656,
+                0.426,
+                0.788,
+                0.48
+            ],
+            "angle": 0,
+            "content": "(两不等实根)",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.334,
+                0.53,
+                0.581,
+                0.606
+            ],
+            "angle": 0,
+            "content": "\\[\ny _ {z i} (t) = K _ {1} \\mathrm{e} ^ - 2\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.15,
+                0.654,
+                0.452,
+                0.739
+            ],
+            "angle": 0,
+            "content": "\\[\ny (0 ^ {-}) = y _ {\\mathrm{zi}} (0 ^ {-}) = K _ 1 = 1\n\\]"
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.15,
+                0.762,
+                0.524,
+                0.832
+            ],
+            "angle": 0,
+            "content": "\\[\ny ^ {\\prime} (0 ^ {-}) = y _ {\\mathrm{zi}} ^ {\\prime} (0 = - 2 K _ {1} - 4 K _ {2} = 2\n\\]"
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.064,
+                0.943,
+                0.218,
+                0.996
+            ],
+            "angle": 0,
+            "content": "◀ ▶ ▶ ▶ ▶ ▶"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.342,
+                0.205,
+                0.547,
+                0.274
+            ],
+            "latex": "",
+            "score": 0.8977
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.75,
+                0.211,
+                0.817,
+                0.278
+            ],
+            "latex": "",
+            "score": 0.9331
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.183,
+                0.049,
+                0.743,
+                0.12
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.213,
+                0.195,
+                0.341,
+                0.286
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.548,
+                0.203,
+                0.749,
+                0.28
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.818,
+                0.201,
+                0.834,
+                0.284
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.09,
+                0.341,
+                0.302,
+                0.414
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.144,
+                0.422,
+                0.268,
+                0.499
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.653,
+                0.42,
+                0.789,
+                0.483
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

@@ -1,0 +1,60 @@
+schema_version: 1
+file: notes/fs-file-access.md
+knowledge_points:
+- id: file-access-sequential-random
+  name: 顺序访问与随机访问
+  range:
+    start:
+      snippet: '## 顺序访问与随机访问'
+      line_hint: 7
+    end:
+      snippet: UNIX 与 Windows 使用的都是后一种方法（`教材/04_第4章.md:164`）。[[\h:#DFF0D8:#1E5B2A|seek
+        把「读到哪儿」从
+      line_hint: 24
+  tags:
+  - 文件系统
+  - 文件访问
+  - 随机访问
+  - seek
+- id: file-attribute
+  name: 文件属性
+  range:
+    start:
+      snippet: '## 文件属性'
+      line_hint: 28
+    end:
+      snippet: '**大小与最大长度是一对。** 当前大小字段指出当前的文件大小；老式大型机操作系统在创建文件时就要给出最大长度，以便事先按最大长度留出存储空间，工作站与个人计算'
+      line_hint: 61
+  tags:
+  - 文件系统
+  - 文件属性
+  - 元数据
+  - 标志位
+- id: file-operations
+  name: 文件系统调用
+  range:
+    start:
+      snippet: '## 文件系统调用'
+      line_hint: 65
+    end:
+      snippet: '**rename 与 append 都属「可以不有」的那一类。** rename 可以用「复制到新文件 + 删除原文件」等价替代（`教材/04_第4章.md:2'
+      line_hint: 87
+  tags:
+  - 文件系统
+  - 系统调用
+  - open
+  - write
+- id: file-copyfile-example
+  name: copyfile 示例程序
+  range:
+    start:
+      snippet: '## copyfile 示例程序'
+      line_hint: 89
+    end:
+      snippet: Windows 的系统调用与 UNIX 不同，但复制文件的命令行结构相当类似（`教材/04_第4章.md:313`）；Windows
+        8 的系统调用在第 11
+      line_hint: 109
+  tags:
+  - 文件系统
+  - 示例程序
+  - 文件描述符

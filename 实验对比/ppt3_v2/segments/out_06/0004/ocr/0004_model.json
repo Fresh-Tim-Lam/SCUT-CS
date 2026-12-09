@@ -1,0 +1,150 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9092,
+                "bbox": [
+                    299,
+                    22,
+                    703,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9809,
+                "bbox": [
+                    145,
+                    126,
+                    867,
+                    209
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8458,
+                "bbox": [
+                    416,
+                    174,
+                    469,
+                    207
+                ],
+                "index": 3,
+                "latex": "\\gamma _ { \\mathrm { z s } } ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.5183,
+                "bbox": [
+                    216,
+                    231,
+                    830,
+                    320
+                ],
+                "index": 4,
+                "latex": "y _ { z s } ( t ) = \\overbrace { \\sum ( \\underbrace { x ( t ) * h ( t ) } } ^ { = } ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( t - \\overbrace { \\tau ) \\mathrm { d } \\tau } ^ { = } \\quad \\overbrace { ( \\frac { \\mathrm { d } \\mathrm { d } } { \\mathrm { d } \\tau } \\mathrm { d } \\tau ) } ^ { = \\infty }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9864,
+                "bbox": [
+                    146,
+                    340,
+                    842,
+                    457
+                ],
+                "index": 5
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    299,
+                    21,
+                    702,
+                    62
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统的零状态响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    148,
+                    127,
+                    861,
+                    159
+                ],
+                "score": 0.992,
+                "text": "若输入信号为x(t)，连续时间LTI系统的冲激响应为h(t)，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    149,
+                    173,
+                    415,
+                    206
+                ],
+                "score": 1.0,
+                "text": "则系统的零状态响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    470,
+                    169,
+                    518,
+                    209
+                ],
+                "score": 0.985,
+                "text": "为："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    209,
+                    342,
+                    836,
+                    371
+                ],
+                "score": 1.0,
+                "text": "由此可见，连续LTI系统的零状态响应是输入信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    155,
+                    384,
+                    836,
+                    410
+                ],
+                "score": 1.0,
+                "text": "与系统冲激响应的卷积积分，此揭示了信号与LTI系统"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    153,
+                    423,
+                    455,
+                    452
+                ],
+                "score": 1.0,
+                "text": "在时域的内在作用机理。"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

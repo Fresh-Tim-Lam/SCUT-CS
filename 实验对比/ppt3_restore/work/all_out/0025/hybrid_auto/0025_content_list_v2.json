@@ -1,0 +1,74 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 基于零输入响应与零状态响应的方法"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                204,
+                45,
+                789,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "根据LTI系统的线性特性，将系统响应看作是由系统的初始状态与输入信号分别作用于系统而产生的响应之叠加。"
+                    }
+                ]
+            },
+            "bbox": [
+                96,
+                237,
+                844,
+                395
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/42a10490411914152f07bbbb126b0f4a3ed4ac02bffd84ecd0af1e6dd0333760.jpg"
+                },
+                "content": "```mermaid\ngraph LR\n  A[\"&quot;初始状态: y(0-)\"] --> B[\"输入信号: x(t)\"]\n  B --> C[\"连续LTI系统\"]\n  C --> D[\"零输入响应: y_i(t)\"]\n  D --> E[\"零状态响应: y_zs(t)\"]\n```",
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "sub_type": "flowchart",
+            "bbox": [
+                157,
+                514,
+                833,
+                706
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "完全响应 \\( y(t) = \\) 零输入响应 \\( y_{\\mathrm{zi}}(t) + \\) 零状态响应 \\( y_{\\mathrm{zs}}"
+                    }
+                ]
+            },
+            "bbox": [
+                163,
+                813,
+                814,
+                887
+            ]
+        }
+    ]
+]

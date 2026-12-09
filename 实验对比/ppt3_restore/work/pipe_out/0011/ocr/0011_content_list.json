@@ -1,0 +1,60 @@
+[
+    {
+        "type": "text",
+        "text": "2. 离散LTI系统的时域描述",
+        "text_level": 2,
+        "bbox": [
+            296,
+            39,
+            698,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "不同离散时间系统的数学模型是相似的，都可用差分方程描述。",
+        "bbox": [
+            88,
+            231,
+            897,
+            305
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "可以用前向差分方程和后向差分方程描述离散系统，若输入/输出信号是因果信号，一般用后向差分方程。",
+        "bbox": [
+            171,
+            344,
+            850,
+            491
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "离散LTI系统一般用线性常系数差分方程描述",
+        "bbox": [
+            210,
+            576,
+            786,
+            649
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6a09b52b99df51358a5ea77d2428e080716ce67645aa281866a02ac57b7c1e9e.jpg",
+        "text": "$$\n\\begin{array} { l } { { a _ { 0 } y [ k ] + a _ { 1 } y [ k - 1 ] + \\dots + a _ { n - 1 } y [ k - n + 1 ] + a _ { n } y [ k - n ] } } \\\\ { { \\ } } \\\\ { { = b _ { 0 } x [ k ] + b _ { 1 } x [ k - 1 ] + \\dots + b _ { m - 1 } x [ k - m + 1 ] + b _ { m } x [ k - m ] } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            160,
+            694,
+            875,
+            881
+        ],
+        "page_idx": 0
+    }
+]

@@ -1,0 +1,796 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9668,
+                    "bbox": [
+                        74,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法",
+                                    "score": 0.974
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9593,
+                    "bbox": [
+                        32,
+                        36,
+                        88,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                35,
+                                88,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        35,
+                                        88,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "零状态响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9816,
+                    "bbox": [
+                        33,
+                        52,
+                        312,
+                        78
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                52,
+                                311,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        52,
+                                        311,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "初始状态为零，仅由系统的外部信号x(t)产生的响应称为",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                64,
+                                187,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        65,
+                                        138,
+                                        77
+                                    ],
+                                    "type": "text",
+                                    "content": "系统的零状态响应，用",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        139,
+                                        66,
+                                        159,
+                                        77
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { z s } } ( t )",
+                                    "score": 0.9017
+                                },
+                                {
+                                    "bbox": [
+                                        160,
+                                        64,
+                                        187,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "表示。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9735,
+                    "bbox": [
+                        35,
+                        107,
+                        125,
+                        140
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                108,
+                                121,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        108,
+                                        121,
+                                        117
+                                    ],
+                                    "type": "text",
+                                    "content": "电容的初始储能为零，",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                37,
+                                119,
+                                123,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        119,
+                                        123,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "仅由外部输入作用而产",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                128,
+                                77,
+                                140
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        128,
+                                        77,
+                                        140
+                                    ],
+                                    "type": "text",
+                                    "content": "生的输出。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        129,
+                        87,
+                        204,
+                        154
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9617,
+                            "bbox": [
+                                129,
+                                87,
+                                204,
+                                154
+                            ],
+                            "index": 5,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        129,
+                                        87,
+                                        204,
+                                        154
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                129,
+                                                87,
+                                                204,
+                                                154
+                                            ],
+                                            "type": "image",
+                                            "image_path": "272806f29c73c747c96be25e9f17ca152c79f07f48d1e0e0101705a96e2020c1.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.9365,
+                            "bbox": [
+                                139,
+                                158,
+                                187,
+                                167
+                            ],
+                            "index": 6,
+                            "type": "image_caption",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        138,
+                                        157,
+                                        188,
+                                        168
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                138,
+                                                157,
+                                                188,
+                                                168
+                                            ],
+                                            "type": "text",
+                                            "content": "屯容充电系统",
+                                            "score": 0.855
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "score": 0.9617
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        220,
+                        92,
+                        303,
+                        154
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9449,
+                            "bbox": [
+                                220,
+                                92,
+                                303,
+                                154
+                            ],
+                            "index": 7,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        92,
+                                        303,
+                                        154
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                220,
+                                                92,
+                                                303,
+                                                154
+                                            ],
+                                            "type": "image",
+                                            "image_path": "9307ecf94cb74eba760dbe1e8c5b61da79b15b362e83ab85220b31ecc195c9b0.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.9454,
+                            "bbox": [
+                                230,
+                                157,
+                                286,
+                                167
+                            ],
+                            "index": 8,
+                            "type": "image_caption",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        230,
+                                        156,
+                                        286,
+                                        167
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                230,
+                                                156,
+                                                286,
+                                                167
+                                            ],
+                                            "type": "text",
+                                            "content": "电容电压示总图",
+                                            "score": 0.967
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "score": 0.9449
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.9668,
+                    "bbox": [
+                        74,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 基于零输入响应与零状态响应的方法",
+                                    "score": 0.974
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9593,
+                    "bbox": [
+                        32,
+                        36,
+                        88,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                32,
+                                35,
+                                88,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        32,
+                                        35,
+                                        88,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "零状态响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9816,
+                    "bbox": [
+                        33,
+                        52,
+                        312,
+                        78
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                52,
+                                311,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        52,
+                                        311,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "初始状态为零，仅由系统的外部信号x(t)产生的响应称为",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                34,
+                                64,
+                                187,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        34,
+                                        65,
+                                        138,
+                                        77
+                                    ],
+                                    "type": "text",
+                                    "content": "系统的零状态响应，用",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        139,
+                                        66,
+                                        159,
+                                        77
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { z s } } ( t )",
+                                    "score": 0.9017
+                                },
+                                {
+                                    "bbox": [
+                                        160,
+                                        64,
+                                        187,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "表示。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        34,
+                        52,
+                        311,
+                        78
+                    ]
+                },
+                {
+                    "score": 0.9735,
+                    "bbox": [
+                        35,
+                        107,
+                        125,
+                        140
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                108,
+                                121,
+                                117
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        108,
+                                        121,
+                                        117
+                                    ],
+                                    "type": "text",
+                                    "content": "电容的初始储能为零，",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                37,
+                                119,
+                                123,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        119,
+                                        123,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "仅由外部输入作用而产",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                36,
+                                128,
+                                77,
+                                140
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        128,
+                                        77,
+                                        140
+                                    ],
+                                    "type": "text",
+                                    "content": "生的输出。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        36,
+                        108,
+                        123,
+                        140
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        129,
+                        87,
+                        204,
+                        154
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9617,
+                            "bbox": [
+                                129,
+                                87,
+                                204,
+                                154
+                            ],
+                            "index": 5,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        129,
+                                        87,
+                                        204,
+                                        154
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                129,
+                                                87,
+                                                204,
+                                                154
+                                            ],
+                                            "type": "image",
+                                            "image_path": "272806f29c73c747c96be25e9f17ca152c79f07f48d1e0e0101705a96e2020c1.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.9365,
+                            "bbox": [
+                                139,
+                                158,
+                                187,
+                                167
+                            ],
+                            "index": 6,
+                            "type": "image_caption",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        138,
+                                        157,
+                                        188,
+                                        168
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                138,
+                                                157,
+                                                188,
+                                                168
+                                            ],
+                                            "type": "text",
+                                            "content": "屯容充电系统",
+                                            "score": 0.855
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "score": 0.9617
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        220,
+                        92,
+                        303,
+                        154
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9449,
+                            "bbox": [
+                                220,
+                                92,
+                                303,
+                                154
+                            ],
+                            "index": 7,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        220,
+                                        92,
+                                        303,
+                                        154
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                220,
+                                                92,
+                                                303,
+                                                154
+                                            ],
+                                            "type": "image",
+                                            "image_path": "9307ecf94cb74eba760dbe1e8c5b61da79b15b362e83ab85220b31ecc195c9b0.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "score": 0.9454,
+                            "bbox": [
+                                230,
+                                157,
+                                286,
+                                167
+                            ],
+                            "index": 8,
+                            "type": "image_caption",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        230,
+                                        156,
+                                        286,
+                                        167
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                230,
+                                                156,
+                                                286,
+                                                167
+                                            ],
+                                            "type": "text",
+                                            "content": "电容电压示总图",
+                                            "score": 0.967
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7,
+                    "score": 0.9449
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

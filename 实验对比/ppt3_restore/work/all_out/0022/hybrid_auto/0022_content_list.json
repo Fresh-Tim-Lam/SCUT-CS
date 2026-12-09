@@ -1,0 +1,93 @@
+[
+    {
+        "type": "text",
+        "text": "1. 基于求解线性常系数微分方程的方法",
+        "text_level": 2,
+        "bbox": [
+            204,
+            45,
+            795,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "[例] 已知描述某连续LTI系统的微分方程为",
+        "bbox": [
+            91,
+            192,
+            634,
+            265
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\ny ^ {\\prime \\prime} (t) + 6 y ^ {\\prime} (t) = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            193,
+            276,
+            614,
+            350
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "初始条件 $y(0^{+})=1, y'(0^{+})=2$ $y(t)$ ，求全解 $y(t)$ 。",
+        "bbox": [
+            144,
+            367,
+            911,
+            440
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "解: (2) 求微分方程 \\( y''(t)+6y'(t(1)由输入x(t)的形式，设方程的特解为",
+        "bbox": [
+            96,
+            480,
+            767,
+            655
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\ny _ {\\mathrm{p}} (t) = C \\mathrm{e} ^ {- t} {t > 0}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            393,
+            694,
+            653,
+            785
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "将特解带入原微分方程即可求得待定系数 \\(C = 1 / 3。",
+        "bbox": [
+            149,
+            802,
+            783,
+            870
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "◀ ▶ ▶ ▶ ▶ ▶",
+        "bbox": [
+            63,
+            937,
+            216,
+            994
+        ],
+        "page_idx": 0
+    }
+]

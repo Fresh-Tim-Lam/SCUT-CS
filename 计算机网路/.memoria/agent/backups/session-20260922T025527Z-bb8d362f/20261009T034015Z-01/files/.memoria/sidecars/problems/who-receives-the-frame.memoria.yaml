@@ -1,0 +1,45 @@
+schema_version: 1
+file: problems/who-receives-the-frame.md
+knowledge_points:
+- id: received-vs-processed
+  name: 共享式以太网里「谁收到帧」：收到 ≠ 处理
+  range:
+    start:
+      snippet: '# 共享式以太网里「谁收到帧」：收到 ≠ 处理'
+      line_hint: 1
+    end:
+      snippet: <!-- ❓ 存疑：「A 收到」是对题干「收到信息」一词的宽松解释——指帧的传播覆盖了 A 所在的共享介质、且 A 在「边发边听」中一直监测这串信号；若把「收到
+      line_hint: 64
+  tags:
+  - 局域网
+  - 以太网
+  - MAC
+  - 真题辨析
+links:
+- anchor_text: mac-decides-lan
+  occurrence: 0
+  targets:
+  - mac-decides-lan
+  edge_type: reference
+  instances:
+  - line: 60
+    wrapped: true
+  source_id: received-vs-processed
+- anchor_text: mac-throughput-formulas
+  occurrence: 0
+  targets:
+  - mac-throughput-formulas
+  edge_type: reference
+  instances:
+  - line: 61
+    wrapped: true
+  source_id: received-vs-processed
+- anchor_text: ethernet-shared-vs-switched
+  occurrence: 0
+  targets:
+  - ethernet-shared-vs-switched
+  edge_type: reference
+  instances:
+  - line: 62
+    wrapped: true
+  source_id: received-vs-processed

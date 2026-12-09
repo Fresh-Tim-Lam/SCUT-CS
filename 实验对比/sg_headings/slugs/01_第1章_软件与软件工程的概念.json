@@ -1,0 +1,25 @@
+{
+  "file": "01_第1章_软件与软件工程的概念.md",
+  "kps": [
+    {"line": 11, "name": "1.1 软件的概念、特性和分类", "id": "software-concept-and-classification"},
+    {"line": 13, "name": "1.1.1 软件的概念及特性", "id": "software-concepts-and-characteristics"},
+    {"line": 81, "name": "1.1.2 软件的分类", "id": "software-classification"},
+    {"line": 105, "name": "1.2 软件危机与软件工程", "id": "software-crisis-and-engineering"},
+    {"line": 107, "name": "1.2.1 软件危机", "id": "software-crisis"},
+    {"line": 123, "name": "1.2.2 软件工程", "id": "software-engineering"},
+    {"line": 143, "name": "1.3 软件工程的目标", "id": "software-engineering-goals"},
+    {"line": 164, "name": "1.4 软件生存期", "id": "software-life-cycle"},
+    {"line": 212, "name": "1.5 软件工程方法概述", "id": "software-engineering-methods-overview"},
+    {"line": 224, "name": "1.5.1 传统方法", "id": "traditional-methods"},
+    {"line": 232, "name": "1.5.2 面向对象方法", "id": "object-oriented-method"},
+    {"line": 248, "name": "1.5.3 面向服务方法", "id": "service-oriented-method"},
+    {"line": 322, "name": "1.5.4 面向数据方法", "id": "data-oriented-method"},
+    {"line": 338, "name": "1.5.5 形式化方法", "id": "formal-methods"},
+    {"line": 388, "name": "1.6 软件工具概述", "id": "software-tools-overview"},
+    {"line": 392, "name": "1.6.1 软件工具的概念", "id": "software-tool-concepts"},
+    {"line": 396, "name": "1.6.2 软件工具的发展", "id": "software-tool-development"},
+    {"line": 406, "name": "1.6.3 软件工具的分类", "id": "software-tool-classification"},
+    {"line": 420, "name": "1.6.4 常用软件工具介绍", "id": "common-software-tools"},
+    {"line": 502, "name": "1.7 软件工程知识体系及知识域", "id": "software-engineering-knowledge-areas"}
+  ]
+}

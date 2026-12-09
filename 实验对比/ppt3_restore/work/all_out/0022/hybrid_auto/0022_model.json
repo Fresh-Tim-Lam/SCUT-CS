@@ -1,0 +1,261 @@
+[
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.206,
+                0.046,
+                0.797,
+                0.126
+            ],
+            "angle": 0,
+            "content": "1. 基于求解线性常系数微分方程的方法"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.094,
+                0.197,
+                0.636,
+                0.266
+            ],
+            "angle": 0,
+            "content": "[例] 已知描述某连续LTI系统的微分方程为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.195,
+                0.282,
+                0.617,
+                0.351
+            ],
+            "angle": 0,
+            "content": "\\[\ny ^ {\\prime \\prime} (t) + 6 y ^ {\\prime} (t) = 0\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.145,
+                0.368,
+                0.914,
+                0.441
+            ],
+            "angle": 0,
+            "content": "初始条件 \\( y(0^{+})=1, y'(0^{+})=2 \\) \\( y(t) \\) ，求全解 \\( y(t) \\) 。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.097,
+                0.482,
+                0.769,
+                0.66
+            ],
+            "angle": 0,
+            "content": "解: (2) 求微分方程 \\( y''(t)+6y'(t(1)由输入x(t)的形式，设方程的特解为",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.394,
+                0.696,
+                0.654,
+                0.79
+            ],
+            "angle": 0,
+            "content": "\\[\ny _ {\\mathrm{p}} (t) = C \\mathrm{e} ^ {- t} {t > 0}\n\\]"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.152,
+                0.806,
+                0.784,
+                0.873
+            ],
+            "angle": 0,
+            "content": "将特解带入原微分方程即可求得待定系数 \\(C = 1 / 3。",
+            "merge_prev": false
+        },
+        {
+            "type": "footer",
+            "bbox": [
+                0.064,
+                0.943,
+                0.218,
+                0.997
+            ],
+            "angle": 0,
+            "content": "◀ ▶ ▶ ▶ ▶ ▶"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.263,
+                0.369,
+                0.474,
+                0.436
+            ],
+            "latex": "",
+            "score": 0.8473
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.601,
+                0.369,
+                0.74,
+                0.434
+            ],
+            "latex": "",
+            "score": 0.9414
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.36,
+                0.483,
+                0.626,
+                0.552
+            ],
+            "latex": "",
+            "score": 0.8894
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.716,
+                0.485,
+                0.765,
+                0.56
+            ],
+            "latex": "",
+            "score": 0.8828
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.694,
+                0.805,
+                0.772,
+                0.868
+            ],
+            "latex": "",
+            "score": 0.5949
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.204,
+                0.043,
+                0.797,
+                0.124
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.095,
+                0.195,
+                0.634,
+                0.266
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.142,
+                0.361,
+                0.262,
+                0.444
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.475,
+                0.363,
+                0.6,
+                0.442
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.741,
+                0.365,
+                0.914,
+                0.44
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.098,
+                0.479,
+                0.359,
+                0.552
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.627,
+                0.471,
+                0.715,
+                0.558
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.208,
+                0.59,
+                0.654,
+                0.657
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.152,
+                0.803,
+                0.692,
+                0.872
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.773,
+                0.797,
+                0.785,
+                0.876
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

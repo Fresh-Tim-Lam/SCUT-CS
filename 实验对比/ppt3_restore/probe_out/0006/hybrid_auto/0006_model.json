@@ -1,0 +1,105 @@
+[
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.301,
+                0.047,
+                0.698,
+                0.126
+            ],
+            "angle": 0,
+            "content": "1. 连续LTI系统的时域描述"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.2,
+                0.217,
+                0.781,
+                0.377
+            ],
+            "angle": 0,
+            "content": "描述不同连续时间系统的数学模型是相似的，其输入-输出关系都可利用微分方程进行描述。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.268,
+                0.46,
+                0.708,
+                0.617
+            ],
+            "angle": 0,
+            "content": "连续时间LTI系统的输入-输出关系可由线性常系数微分方程进行描述",
+            "merge_prev": false
+        },
+        {
+            "type": "equation",
+            "bbox": [
+                0.168,
+                0.688,
+                0.823,
+                0.873
+            ],
+            "angle": 0,
+            "content": "\\[\n\\begin{array}{l} y ^ {(n)} (t) + a _ {n - 1} y ^ {(n - 1)} (t) + \\dots + a _ {1} y ^ {\\prime} (t) + a _ {0} y (t) \\\\ = b _ {m} x ^ {(m)} (t) + b _ {m - 1} x ^ {(m - 1)} (t) + \\dots + b _ {1} x ^ {\\prime} (t) + b _ {0} x (t) \\\\ \\end{array}\n\\]"
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.3,
+                0.045,
+                0.698,
+                0.126
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.209,
+                0.219,
+                0.775,
+                0.276
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.204,
+                0.316,
+                0.775,
+                0.367
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.27,
+                0.46,
+                0.705,
+                0.525
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.271,
+                0.556,
+                0.705,
+                0.613
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

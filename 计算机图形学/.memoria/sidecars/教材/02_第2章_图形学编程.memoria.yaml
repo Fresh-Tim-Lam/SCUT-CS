@@ -1,0 +1,435 @@
+schema_version: 1
+file: 教材/02_第2章_图形学编程.md
+knowledge_points:
+- id: 第2章-图形学编程
+  name: 第2章 图形学编程
+  range:
+    start:
+      snippet: '## 第2章 图形学编程'
+      line_hint: 1
+    end:
+      snippet: 我们的图形学编程旅途从绘制 Sierpinski 镂垫开始。这是一个简单的示例，但可以从中学到不少东西。从这个例子可以看到，使用简单的算法和少数几个图形函数就能生成一幅有趣的、复杂得出人意料的图像。尽管使用的 API 是 WebGL，但是所讨论的基础概念足够广泛，可以包含绝大多数现代图形系统。特别地，WebGL 程序的 JavaScript 代码可以很容易地转换为 C 或 C++ 代码以便用于桌面版 OpenGL $^{①}$ 。在本章介绍的功能足以编写出不需要和用户交互的基本的二维和三维图形应用程序。
+      line_hint: 7
+- id: 2-1-Sierpinski-镂垫
+  name: 2.1 Sierpinski 镂垫
+  range:
+    start:
+      snippet: '## 2.1 Sierpinski 镂垫'
+      line_hint: 9
+    end:
+      snippet: 一旦回答了这两个问题，就可以把对象的几何数据以一种可以绘制的形式放到 GPU 中。于是，就能够使用现代可编程流水线中强大的可编程着色器重新审视对象的绘制过程。
+      line_hint: 108
+- id: 2-2-编写二维图形应用程序
+  name: 2.2 编写二维图形应用程序
+  range:
+    start:
+      snippet: '## 2.2 编写二维图形应用程序'
+      line_hint: 110
+    end:
+      snippet: 如果首先定义一个二维对象来存储这个对象的位置和操作，那么可以生成更清晰的代码。我们创建了这样的对象和方法，并将它们放在Mv.js中，可以在本书配套网站上找到这个JavaScript包。
+      line_hint: 152
+- id: 边注2-1JS数组和类型化数组
+  name: 边注2.1 JS数组和类型化数组
+  range:
+    start:
+      snippet: '## 边注2.1 JS数组和类型化数组'
+      line_hint: 154
+    end:
+      snippet: 对这些问题的回答是重要的，尽管一开始它们可能看起来不在我们的考虑之内。后面会看到，为了回答这些问题以及控制所绘图形的显示外观而编写的基本代码不会因应用程序的不同而有实质的改变。因此，现在所付出的努力以后会得到回报的。
+      line_hint: 302
+- id: 2-3-WebGL-应用程序编程接口
+  name: 2.3 WebGL 应用程序编程接口
+  range:
+    start:
+      snippet: '## 2.3 WebGL 应用程序编程接口'
+      line_hint: 304
+    end:
+      snippet: 我们的主要目标是学习计算机图形学，使用 API 是为了帮助我们达到这个目标。因此，这里并不打算介绍所有的 WebGL 函数，而且会省略很多细节。不过示例程序是完整的。在本章末尾的“建议阅读资料”中可以找到关于 WebGL 和其他 API 的更多详细信息。
+      line_hint: 310
+- id: 2-3-1-图形函数
+  name: 2.3.1 图形函数
+  range:
+    start:
+      snippet: '## 2.3.1 图形函数'
+      line_hint: 312
+    end:
+      snippet: 如果要编写与设备无关的程序，则应该期望 API 的具体实现会考虑不同设备之间的差异，比如支持的颜色数目或者显示器的尺寸。然而，在一些应用程序中，需要知道 API 的一个特定实现的某些属性。例如，如果事先知道显示器只能支持两种而不是上百万种颜色，我们也许会选择不同的方式来编写程序。更普遍的情形是，在应用程序中，可能经常使用 API 中的其他信息，比如照相机的参数或者帧缓存中的值。此外，通常希望能够检查 API 中的函数所生成的任何错误消息。一个好的 API 通过一组查询函数 (query function) 提供这些信息。
+      line_hint: 348
+- id: 2-3-2-图形绘制流水线和状态机
+  name: 2.3.2 图形绘制流水线和状态机
+  range:
+    start:
+      snippet: '## 2.3.2 图形绘制流水线和状态机'
+      line_hint: 350
+    end:
+      snippet: 从状态机的观点可以得出一个重要结论：WebGL 中的状态变量大多数是持续性的，它们的值保持不变，除非通过调用改变状态的函数来显式地改变它们。例如，一旦设置了一种屏幕清除颜色，这种颜色就一直作为当前的清屏颜色，除非再次调用了改变颜色的函数。从这种观点还可以得出另一个结论：虽然有些属性可以和对象在概念上结合起来，比如一条红色的线或者一个蓝色的圆，但是属性通常是状态的一部分，于是要想把线绘制成红色的，只有当前的颜色状态是红色才行。尽管我们在应用程序中把属性和图元捆绑到一起通常是无害的，而且这往往还是更可取的，但是如果忽视了需要改变的状态或者失去了当前的状态信息就可能会导致不良的后果。对于许多属性，例如用于绘制图元的颜色，WebGL 允许我们选择是将属性与图元关联还是使其成为状态的一部分。
+      line_hint: 356
+- id: 2-3-3-OpenGL-和-WebGL
+  name: 2.3.3 OpenGL 和 WebGL
+  range:
+    start:
+      snippet: '## 2.3.3 OpenGL 和 WebGL'
+      line_hint: 358
+    end:
+      snippet: OpenGL 和 WebGL 都不是面向对象的。因此，OpenGL 必须通过多个不同的函数表示形式来支持各种不同的数据类型，在较小的程度上 WebGL 亦是如此。例如，使用各种不同表示形式的 gl.uniform 函数向着色器传送不同类型的数据。如果传递的是单个浮点数（比如表示时间的数值），那么可以使用 gl.uniform1f 函数；如果传递的是三维空间中的一个坐标位置，那么可以使用 gl.uniform3fv 函数，该函数的一个参数是指针，它指向一个包含三个成员的数值数组。后面将会使用 gl.uniformMatrix4fv 函数传递 4×4 矩阵。不管应用程序编程人员使用何种函数形式，其底层的表示形式是相同的，就像构建 Sierpinski 镂垫所使用的平面，可以是二维空间，也可以是三维空间中 z = 0 对应的子空间。因为 JavaScript 只有一种数值类型，所以 WebGL 应用程序比相应的桌面版 OpenGL 更简单，只需要考虑 CPU 和 GPU 之间的数据传递操作中所涉及的数据类型。
+      line_hint: 368
+- id: 2-3-4-WebGL-接口
+  name: 2.3.4 WebGL 接口
+  range:
+    start:
+      snippet: '## 2.3.4 WebGL 接口'
+      line_hint: 370
+    end:
+      snippet: 此时，如果还从未这样做过，那么最好通过运行本书网站上的应用程序对浏览器进行测试。
+      line_hint: 382
+- id: 2-3-5-坐标系
+  name: 2.3.5 坐标系
+  range:
+    start:
+      snippet: '## 2.3.5 坐标系'
+      line_hint: 384
+    end:
+      snippet: 图 2.5 从世界坐标系到屏幕坐标系的映射
+      line_hint: 436
+- id: 2-4-图元和属性
+  name: 2.4 图元和属性
+  range:
+    start:
+      snippet: '## 2.4 图元和属性'
+      line_hint: 438
+    end:
+      snippet: 当使点变大、线段变宽时，可能开始看到矩形状的像素组。这些较大的像素组会使图像产生锯齿状的外观，我们把这种效果称为走样或更通俗地称为锯齿状。我们会在其他地方看到走样，并将反走样的讨论推迟到第12章。
+      line_hint: 508
+- id: 2-4-1-多边形的基本概念
+  name: 2.4.1 多边形的基本概念
+  range:
+    start:
+      snippet: '## 2.4.1 多边形的基本概念'
+      line_hint: 510
+    end:
+      snippet: 图2.12 凸对象
+      line_hint: 583
+- id: 2-4-2-WebGL中的多边形
+  name: 2.4.2 WebGL中的多边形
+  range:
+    start:
+      snippet: '## 2.4.2 WebGL中的多边形'
+      line_hint: 585
+    end:
+      snippet: 图2.13 点和三角形类型
+      line_hint: 604
+- id: 边注2-2用多边形绘制近似球面
+  name: 边注2.2 用多边形绘制近似球面
+  range:
+    start:
+      snippet: '## 边注2.2 用多边形绘制近似球面'
+      line_hint: 606
+    end:
+      snippet: 图2.15 两极为三角形扇的近似球面
+      line_hint: 656
+- id: 2-4-3-三角剖分
+  name: 2.4.3 三角剖分
+  range:
+    start:
+      snippet: '## 2.4.3 三角剖分'
+      line_hint: 658
+    end:
+      snippet: 在第 11 章讨论曲线和曲面时将再讨论更通用的三角剖分算法。之所以推迟到第 11 章讨论，是因为对物体表面建模还会出现许多相关的处理过程。例如，可以利用激光扫描技术获取数以百万计的非结构化的三维顶点，然后必须从这些顶点生成对象的表面(通常采用三角形网格的形式)。Delaunay 三角剖分(Delaunay triangulation)算法能够得到一组最优的三角形,因为 Delaunay 三角形网格中任意一个三角形的外接圆范围内不会有其他的顶点存在。曲面细分(tessellation)算法可以把多边形剖分成多边形网格，这种网格不一定都是三角形网格，因此三角剖分只是曲面细分这种更一般的剖分技术的一个特例。通用曲面细分算法非常复杂，尤其是处理内部有孔的多边形。
+      line_hint: 687
+- id: 2-4-4-文本
+  name: 2.4.4 文本
+  range:
+    start:
+      snippet: '## 2.4.4 文本'
+      line_hint: 689
+    end:
+      snippet: 光栅文本(raster text)(参见图2.20)更简单, 绘制也更快。在光栅文本中, 字符被定义成由 0 和 1 组成的矩形阵列, 这样的位阵列称为位块(bit block)。每个位块中 0 和 1 的模式定义了字符。光栅字符可以通过位块传输(通常称为 blit 或 bitblt)操作读取到帧缓存中, 移动位块的操作只需要调用一个函数。
+      line_hint: 695
+- id: ComputerGraphics
+  name: Computer Graphics
+  range:
+    start:
+      snippet: '## Computer Graphics'
+      line_hint: 697
+    end:
+      snippet: 此外，由于 WebGL 在浏览器中运行，因此可以单独使用 HTML canvas 对象和其他应用程序生成的内容来显示文本，而不是试图通过 WebGL API 生成文本。
+      line_hint: 717
+- id: 2-4-5-顶点属性
+  name: 2.4.5 顶点属性
+  range:
+    start:
+      snippet: '## 2.4.5 顶点属性'
+      line_hint: 719
+    end:
+      snippet: 并非所有的属性都需要逐个顶点指定。例如，希望用一种颜色(红色)绘制三角形，可以不用给三角形的每个顶点指定红色，而是将颜色值从应用程序发送到着色器中从而一次性指定对象的颜色，或者直接在着色器中为对象一次性地指定颜色。甚至可以像编写 Sierpinski 镂垫程序那样，设置一个当前颜色(current color)用来绘制所有的对象，直到该颜色发生变化。
+      line_hint: 732
+- id: 2-5-颜色
+  name: 2.5 颜色
+  range:
+    start:
+      snippet: '## 2.5 颜色'
+      line_hint: 734
+    end:
+      snippet: 有许多内容在这里没有详细展开，我们将在第12章继续讨论。这些内容主要是各组原色之间的差异以及由于实际设备的物理限制而引起的一些问题。特别是，一个设备可以生成的颜色集，即它的色域(color gamut)，不会与其他设备相同，也不同于人眼可感知的色域。此外，同样的一组三刺激值在不同的设备上产生的可见光颜色也不会相同。
+      line_hint: 830
+- id: 2-5-1-RGB-颜色
+  name: 2.5.1 RGB 颜色
+  range:
+    start:
+      snippet: '## 2.5.1 RGB 颜色'
+      line_hint: 832
+    end:
+      snippet: 指定的 RGB 清屏颜色是白色，因为前三个分量是 1.0，而且这种颜色是不透明的，因为 alpha 分量是 1.0。接下来就可以利用函数 gl.clear 把屏幕上的绘图窗口清空成纯白色。
+      line_hint: 894
+- id: 2-5-2-查色表
+  name: 2.5.2 查色表
+  range:
+    start:
+      snippet: '## 2.5.2 查色表'
+      line_hint: 896
+    end:
+      snippet: 从历史上看, 索引颜色模式很重要, 因为那时的标准硬件无法支持 RGB 颜色。尽管现在已经不是这样了, 但是使用查色表仍然有许多优点。第 7 章将介绍一种称为伪彩色 (pseudocoloring) 的技术, 用它来为单色图像赋予彩色。例如, 可能希望用颜色显示物理实体的标量值 (比如温度)。可以创建这些值到红色、绿色和蓝色的映射, 这些映射与用于索引颜色的颜色查找表相同。为了考虑不同设备的调色板之间的差异, 还可以为每个颜色分量或颜色通道 (color channel) 使用查色表来调整颜色 (参见边注 2.3)。
+      line_hint: 969
+- id: 边注2-3颜色系统
+  name: 边注 2.3 颜色系统
+  range:
+    start:
+      snippet: '## 边注 2.3 颜色系统'
+      line_hint: 971
+    end:
+      snippet: 国家电视系统委员会(NTSC)的 RGB 系统是计算机图形学中使用多年的标准系统，该系统基于 CRT 中荧光粉的颜色分布。存储的 RGB 值(每个颜色分量通常占 8 位)被线性地映射为驱动输出设备的值。最近，sRGB 系统成为显示器的标准系统。sRGB 在将颜色分量值映射到设备的输入中增加了一个非线性步骤，这更好地解释了视觉系统对入射光强度的非线性响应。这个映射的线性部分的斜率称为映射的伽马值(gamma)。我们将在第 12 章更详细地讨论这些以及其他的系统。
+      line_hint: 975
+- id: 2-5-3-设置颜色属性
+  name: 2.5.3 设置颜色属性
+  range:
+    start:
+      snippet: '## 2.5.3 设置颜色属性'
+      line_hint: 977
+    end:
+      snippet: 这里要注意的是，点的大小是为数不多的、可以使用内置着色器变量进行设置的状态变量之一。这样，如果两个显示器的像素大小不一样（由于其屏幕尺寸和分辨率的不同），那么绘制的图像可能会稍有不同。一些图形 API 为了确保相同的用户程序在所有的系统上都生成相同的显示，按照与设备无关的方式来指定所有属性。遗憾的是，确保两个图形系统生成同样的显示是比较困难的实现问题。WebGL 兼顾理想的显示效果和实际的约束，使用了更为实用的折中方案。
+      line_hint: 1005
+- id: 2-6-观察
+  name: 2.6 观察
+  range:
+    start:
+      snippet: '## 2.6 观察'
+      line_hint: 1007
+    end:
+      snippet: 照片。例如，只有把照相机放到离大象足够远才可以对大象拍照，或者想拍摄蚂蚁时，必须将照相机放置在离它们非常近的地方。我们更希望灵活地改变镜头，以便更容易地生成一组对象的图像。在使用图形系统时情况也是如此。
+      line_hint: 1015
+- id: 2-6-1-正投影视图
+  name: 2.6.1 正投影视图
+  range:
+    start:
+      snippet: '## 2.6.1 正投影视图'
+      line_hint: 1017
+    end:
+      snippet: 我们将在第 4 章和第 5 章学习如何使用几何变换。几何变换也可以用于创建其他的视图。目前需要做的就是通过缩放和平移对象使我们希望观察到的场景位于默认的视见体内。
+      line_hint: 1084
+- id: 2-6-2-二维观察
+  name: 2.6.2 二维观察
+  range:
+    start:
+      snippet: '## 2.6.2 二维观察'
+      line_hint: 1086
+    end:
+      snippet: 图2.34 二维观察。(a)裁剪之前的对象；(b)裁剪之后的图像
+      line_hint: 1125
+- id: 2-7-控制函数
+  name: 2.7 控制函数
+  range:
+    start:
+      snippet: '## 2.7 控制函数'
+      line_hint: 1127
+    end:
+      snippet: 对于学习计算机图形学的学生来说, 一个主要的困惑来源是照相机或对象在空间中是否是固定的。我们是朝着对象移动照相机来拍照, 还是朝着照相机移动对象? 答案是, 两种情形都可以。重要的是对象相对于照相机的位置。我们将在第 4 章进一步讨论这个问题。可以选择其中一种情形, 不用知道哪种情形是最好的。WebGL 确实指定了一个固定的坐标系 (裁剪坐标系), 将其默认照相机放置在该坐标系的原点并指向负 $z$ 方向。
+      line_hint: 1141
+- id: 2-7-1-HTML-canvas-元素
+  name: 2.7.1 HTML canvas 元素
+  range:
+    start:
+      snippet: '## 2.7.1 HTML canvas 元素'
+      line_hint: 1143
+    end:
+      snippet: 我们在 JavaScript 文件中可以通过 canvas 标识符访问它。因此，canvas 是 HTML 文件所描述的页面的一部分。WebGL 绘制的图像会显示在 canvas 中，它是一个 canvas.height × canvas.width 的像素阵列。在 OpenGL 中，我们称这个区域为窗口。遗憾的是，窗口 (window) 这个术语在图形界有许多不同的含义 (参见边注 2.5)。因为我们关注的是 WebGL，所以会在应用程序中看到 canvas 对象和 window 对象。
+      line_hint: 1153
+- id: 边注2-5什么是窗口
+  name: 边注2.5 什么是窗口？
+  range:
+    start:
+      snippet: '## 边注2.5 什么是窗口？'
+      line_hint: 1155
+    end:
+      snippet: 在窗口中引用的位置坐标是相对于窗口一角而言的。我们必须注意窗口的哪个角作为坐标原点。在科学和工程中，左下角是原点，其窗口坐标为(0, 0)。然而，几乎所有的光栅系统与商业电视系统具有一样的屏幕显示方式：按照从上到下、从左到右的顺序进行扫描。从这个角度看，左上角应该是坐标原点。WebGL 函数假定原点在左下角，可是从浏览器返回的信息（比如鼠标的位置）假定原点在左上角，于是需要把窗口中的位置从一个坐标系转换到另一个坐标系。
+      line_hint: 1163
+- id: 2-7-2-宽高比和视口
+  name: 2.7.2 宽高比和视口
+  range:
+    start:
+      snippet: '## 2.7.2 宽高比和视口'
+      line_hint: 1165
+    end:
+      snippet: 视口是 WebGL 状态的一部分。如果在绘制多个对象的中间改变视口或者用改变后的视口重新绘制相同的对象，那么会获得多视口的效果，即在图形显示窗口的不同区域显示不同的图像。我们将在第 3 章进一步介绍视口的应用，并考虑如何交互地改变图形显示窗口的形状和大小。
+      line_hint: 1214
+- id: 2-7-3-应用程序的执行
+  name: 2.7.3 应用程序的执行
+  range:
+    start:
+      snippet: '## 2.7.3 应用程序的执行'
+      line_hint: 1216
+    end:
+      snippet: 操作系统和窗口系统可以识别许多类型的事件，这些事件大多数与 WebGL 应用程序无关。在 WebGL 应用程序中，能够通过事件监听器(event listener)或回调函数(callback)识别需要响应的事件。回调函数总是与某类事件关联。因此，一个典型的交互式应用程序可能会用到鼠标回调函数或键盘回调函数。我们将在第 3 章详细讨论交互。
+      line_hint: 1228
+- id: 2-8-Sierpinski-镂垫绘制程序
+  name: 2.8 Sierpinski 镂垫绘制程序
+  range:
+    start:
+      snippet: '## 2.8 Sierpinski 镂垫绘制程序'
+      line_hint: 1230
+    end:
+      snippet: 最后四行代码将点数据发送到 GPU 并绘制这些数据。我们将在接下来的两节介绍这些过程。
+      line_hint: 1316
+- id: 2-8-1-向-GPU-发送数据
+  name: 2.8.1 向 GPU 发送数据
+  range:
+    start:
+      snippet: '## 2.8.1 向 GPU 发送数据'
+      line_hint: 1318
+    end:
+      snippet: GPU 只能接受标准 IEEE 格式的 32 位连续浮点数数组。点数据存储在一个 JavaScript 数组中，它是一个对象而不是一个类似 C 语言的简单数组。因此，使用 MV.js 文件中的函数 flatten 是必要的。该函数在内部临时创建一个 Float32Array 类型的数组，可以直接发送给 GPU。我们还使用 flatten 函数将使用 MV.js 中的矩阵函数创建的数据发送到 GPU。
+      line_hint: 1337
+- id: 2-8-2-绘制点数据
+  name: 2.8.2 绘制点数据
+  range:
+    start:
+      snippet: '## 2.8.2 绘制点数据'
+      line_hint: 1339
+    end:
+      snippet: 代码首先清除帧缓存，然后绘制位于 GPU 中的点数据。但这仅仅是刚开始。为了得到存储在帧缓存中的正确像素，需要在流水线结构中执行一个完整的绘制过程，包括顶点着色器、光栅化模块和片元着色器。由于示例程序只使用了点数据，所以只需要开发简单的着色器，然后将应用程序的所有代码链接起来。由于没有默认的着色器，所以尽管着色器非常简单，但为了构建一个完整的应用程序，必须编写一个顶点着色器和一个片元着色器。首先编写着色器，然后讨论在 init 初始化函数中如何将它们链接到应用程序中。此外，因为示例程序生成的是一个静态显示，所以只需要执行一次绘制。
+      line_hint: 1357
+- id: 2-8-3-顶点着色器
+  name: 2.8.3 顶点着色器
+  range:
+    start:
+      snippet: '## 2.8.3 顶点着色器'
+      line_hint: 1359
+    end:
+      snippet: '    gl_Position = aPosition;'
+      line_hint: 1372
+- id: 边注2-6版本和精度
+  name: 边注 2.6 版本和精度
+  range:
+    start:
+      snippet: '## 边注 2.6 版本和精度'
+      line_hint: 1376
+    end:
+      snippet: 此外，我们还必须建立应用程序中的 positions 数组与顶点着色器中的输入变量 aPosition 之间的关联，这件事情在编译和链接着色器之后再来处理。下面先讨论这个程序的片元着色器。
+      line_hint: 1392
+- id: 2-8-4-片元着色器
+  name: 2.8.4 片元着色器
+  range:
+    start:
+      snippet: '## 2.8.4 片元着色器'
+      line_hint: 1394
+    end:
+      snippet: 将浮点变量的精度设置为 mediump，可以保证着色器能够在所有支持 WebGL 的设备上运行。现在大多数设备都支持精度为 highp 的高精度浮点变量，所以可以直接将浮点变量设置为高精度浮点变量，或者利用编译指令测试系统是否支持高精度，然后在不支持高精度的系统上将浮点变量的精度默认设置为中等精度。
+      line_hint: 1413
+- id: 2-8-5-组合各部分代码
+  name: 2.8.5 组合各部分代码
+  range:
+    start:
+      snippet: '## 2.8.5 组合各部分代码'
+      line_hint: 1415
+    end:
+      snippet: 因为浏览器支持 WebGL，所以它能理解顶点着色器和片元着色器的脚本。我们为每个着色器分配一个标识符(vertex-shader 和 fragment-shader)以便在应用程序中通过标识符访问这些着色器。
+      line_hint: 1466
+- id: 2-8-6-initShaders-函数
+  name: 2.8.6 initShaders 函数
+  range:
+    start:
+      snippet: '## 2.8.6 initShaders 函数'
+      line_hint: 1468
+    end:
+      snippet: 在 gl.vertexAttribPointer 函数中, 第 2 个参数和第 3 个参数说明数组 positions 的每个元素都包含两个浮点数。第 4 个参数说明不需要将数据归一化至 (0.0, 1.0) 这个范围, 而第 5 个参数说明数组中的值是连续的。最后一个参数说明缓冲区中数据的起始位置。在 Sierpinski 镂垫绘制程序中，数据存储在数组 positions 中，因此数据的起始位置从 0 开始。
+      line_hint: 1488
+- id: 2-8-7-init函数
+  name: 2.8.7 init函数
+  range:
+    start:
+      snippet: '## 2.8.7 init函数'
+      line_hint: 1490
+    end:
+      snippet: 可以在本书网站上找到这个程序的完整清单，包括 initShaders 函数以及后面的章节中编写的其他示例程序。在附录 A 中可以找到 initShaders 函数的详细介绍。
+      line_hint: 1532
+- id: 2-8-8-在应用程序中读取着色器
+  name: 2.8.8 在应用程序中读取着色器
+  range:
+    start:
+      snippet: '## 2.8.8 在应用程序中读取着色器'
+      line_hint: 1534
+    end:
+      snippet: 基于这个版本的示例程序 gasket1v2 也可以在本书配套网站上找到。
+      line_hint: 1542
+- id: 2-9-使用多边形和递归
+  name: 2.9 使用多边形和递归
+  range:
+    start:
+      snippet: '## 2.9 使用多边形和递归'
+      line_hint: 1544
+    end:
+      snippet: 图 2.38 显示了五次细分后的输出。可以在本书配套网站上找到名为 gasket2 的完整示例程序。
+      line_hint: 1662
+- id: 2-10-三维-Sierpinski-镂垫
+  name: 2.10 三维 Sierpinski 镂垫
+  range:
+    start:
+      snippet: '## 2.10 三维 Sierpinski 镂垫'
+      line_hint: 1664
+    end:
+      snippet: 图2.39 四面体
+      line_hint: 1676
+- id: 2-10-1-使用三维点
+  name: 2.10.1 使用三维点
+  range:
+    start:
+      snippet: '## 2.10.1 使用三维点'
+      line_hint: 1678
+    end:
+      snippet: 片元着色器保持不变。可以在本书配套网站找到这个版本(gasket3v2)。
+      line_hint: 1796
+- id: 边注2-7命名规范
+  name: 边注2.7 命名规范
+  range:
+    start:
+      snippet: '## 边注2.7 命名规范'
+      line_hint: 1798
+    end:
+      snippet: '- 应用程序中对图元恒定不变且发送到顶点着色器或片元着色器中的 uniform 变量在着色器中将以字母 u 开头，比如应用程序中的 uniform 变量 color 和着色器变量 uColor。'
+      line_hint: 1812
+- id: 2-10-2-使用多边形的三维-Sierpinski-镂垫
+  name: 2.10.2 使用多边形的三维 Sierpinski 镂垫
+  range:
+    start:
+      snippet: '## 2.10.2 使用多边形的三维 Sierpinski 镂垫'
+      line_hint: 1814
+    end:
+      snippet: 注意, 在应用程序和着色器之间混合使用不同维度的变量可以增加程序的灵活性。例如, 可以在应用程序中使用 vec2 声明位置信息, 而在着色器中将对应的变量声明为 vec4。WebGL 使用 vec4 存储位置信息, 其默认值为 (0, 0, 0, 1)。因此, 如果将一个类型为 vec2 的变量 (包括 $x$ 分量和 $y$ 分量) 发送到着色器中, 那么该变量的 $z$ 分量和 $w$ 分量存储的默认值为 0 和 1。
+      line_hint: 1959
+- id: 2-10-3-隐藏面消除
+  name: 2.10.3 隐藏面消除
+  range:
+    start:
+      snippet: '## 2.10.3 隐藏面消除'
+      line_hint: 1961
+    end:
+      snippet: 图2.43 迭代三次后生成的三维Sierpinski镂垫
+      line_hint: 2011
+- id: 代码示例
+  name: 代码示例
+  range:
+    start:
+      snippet: '## 代码示例'
+      line_hint: 2035
+    end:
+      snippet: '6. gasket5.html: 在 gasket2 中添加了滑动条，以允许用户更改细分的次数。'
+      line_hint: 2045

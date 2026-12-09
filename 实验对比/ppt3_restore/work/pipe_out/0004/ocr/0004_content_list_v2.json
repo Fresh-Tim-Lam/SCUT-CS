@@ -1,0 +1,139 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "1. 连续LTI系统的时域描述"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                299,
+                39,
+                700,
+                124
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/bca6a65777a668aec2d2ca6d5ea736066eb29fcf47cd2490fb5411144d7bb1ca.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                135,
+                271,
+                396,
+                728
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "输入：x(t);"
+                    }
+                ]
+            },
+            "bbox": [
+                445,
+                259,
+                595,
+                333
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "输出：i(t)"
+                    }
+                ]
+            },
+            "bbox": [
+                626,
+                259,
+                756,
+                333
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "根据KVL，可得"
+                    }
+                ]
+            },
+            "bbox": [
+                445,
+                389,
+                662,
+                468
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "L \\frac { \\mathrm { d } i ( t ) } { \\mathrm { d } t } + R i ( t ) = x ( t )",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/a9ecc6321a733106e2a4951cd8a3ece24542125499c6c4425ecd929f73c1d65e.jpg"
+                }
+            },
+            "bbox": [
+                451,
+                559,
+                717,
+                723
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "LR一阶电路系统的输入-输出关系，可由一阶微分方程描述"
+                    }
+                ]
+            },
+            "bbox": [
+                108,
+                830,
+                864,
+                903
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "②②②⑥②一"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                943,
+                218,
+                1000
+            ]
+        }
+    ]
+]

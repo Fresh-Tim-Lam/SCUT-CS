@@ -1,0 +1,73 @@
+[
+    {
+        "type": "text",
+        "text": "连续LTI系统的冲激响应",
+        "text_level": 2,
+        "bbox": [
+            313,
+            39,
+            681,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "连续LTI系统的冲激响应h(t)满足微分方程",
+        "bbox": [
+            149,
+            203,
+            681,
+            271
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cb6b93f3f22d7d000f239f1d47e99f02c9ec0b4e480361a64e9c4fd4b994610b.jpg",
+        "text": "$$\n{ \\begin{array} { r } { h ^ { ( n ) } ( \\iota ) + a _ { n - 1 } h ^ { ( n - 1 ) } ( \\iota ) + \\dots + a _ { 1 } h ^ { \\ast } ( \\iota ) + a _ { \\mathfrak { o } } h ( \\iota ) } \\\\ { = b _ { m } \\delta ^ { ( m ) } ( \\iota ) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } ( \\iota ) + \\dots + b _ { 1 } \\delta ^ { \\ast } ( \\iota ) + b _ { 0 } \\delta ( \\iota ) } \\end{array} }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            168,
+            299,
+            800,
+            468
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b968f765340fa7ebcac6fb627bb5d5d0351b1eaeb67719d303e910888e80a8ed.jpg",
+        "text": "$$\nh ( t ) = ( \\sum _ { i = 1 } ^ { n } K _ { i } \\mathrm { e } ^ { s _ { i } t } ) \\mathrm { u } ( t ) + \\sum _ { j = 0 } ^ { m - n } \\ A _ { j } \\delta _ { \\cdot \\cdot } ^ { ( j ) } ( t )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            304,
+            514,
+            717,
+            661
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "由微分方程的特征根确定u(t)前的指数形式（假设为不等实根)",
+        "bbox": [
+            146,
+            723,
+            808,
+            790
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "由微分方程δ(t)的最高阶导数与h(t)的最高阶导数确定 $8 ^ { \\circ } \\mathcal { H } ( 1 )$ 项。",
+        "bbox": [
+            146,
+            813,
+            806,
+            875
+        ],
+        "page_idx": 0
+    }
+]

@@ -1,0 +1,106 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8402,
+                "bbox": [
+                    299,
+                    21,
+                    702,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9563,
+                "bbox": [
+                    154,
+                    107,
+                    729,
+                    143
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9652,
+                "bbox": [
+                    148,
+                    173,
+                    833,
+                    262
+                ],
+                "index": 3,
+                "latex": "\\begin{array} { l } { { a _ { 0 } y [ k ] + a _ { 1 } y [ k - 1 ] + \\dots + a _ { n - 1 } y [ k - n + 1 ] + a _ { n } y [ k - n ] } } \\\\ { { \\ } } \\\\ { { = b _ { 0 } x [ k ] + b _ { 1 } x [ k - 1 ] + \\dots + b _ { m - 1 } x [ k - m + 1 ] + b _ { m } x [ k - m ] } } \\end{array}"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.907,
+                "bbox": [
+                    148,
+                    320,
+                    272,
+                    358
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9649,
+                "bbox": [
+                    334,
+                    294,
+                    702,
+                    381
+                ],
+                "index": 5,
+                "latex": "\\sum _ { i = 0 } ^ { n } a _ { i } y [ k - i ] = \\sum _ { j = 0 } ^ { m } b _ { j } x [ k - j ]"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    300,
+                    21,
+                    701,
+                    61
+                ],
+                "score": 0.988,
+                "text": "2. 离散LTI系统的时域描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    154,
+                    106,
+                    728,
+                    142
+                ],
+                "score": 1.0,
+                "text": "离散LTI系统一般用线性常系数差分方程描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    145,
+                    315,
+                    274,
+                    361
+                ],
+                "score": 1.0,
+                "text": "或简写成"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

@@ -1,0 +1,108 @@
+[
+    {
+        "type": "text",
+        "text": "连续LTI系统的零输入响应",
+        "text_level": 2,
+        "bbox": [
+            296,
+            39,
+            698,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "零输入响 $\\dot { \\operatorname { W } } \\dot { \\boldsymbol { y } } _ { \\mathrm { z i } } ( t )$ 的形式",
+        "bbox": [
+            310,
+            203,
+            606,
+            276
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(1) 特征根出现不等实根 $s _ { 1 } , s _ { 2 } , . . . , s _ { n }$",
+        "bbox": [
+            108,
+            310,
+            567,
+            384
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6b4e363fdbaed004e69a4a3adf87103ccda3c671b0ef4bd18c4051937eae9c15.jpg",
+        "text": "$$\ny _ { \\mathrm { z i } } ( t ) = K _ { \\mathrm { l } } \\mathrm { e } ^ { s _ { 1 } t } + K _ { 2 } \\mathrm { e } ^ { s _ { 2 } t } + \\cdots + K _ { n } \\mathrm { e } ^ { s _ { n } t }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            240,
+            395,
+            681,
+            474
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(2) 特征根出现相等实根 $s _ { 1 } { = } s _ { 2 } { = } . . . { = } s _ { n } { = } s$",
+        "bbox": [
+            108,
+            497,
+            606,
+            570
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0e65000e01879e31a9a840e6ed37e64a36e3540e8cd4309bb4c51840c126fca9.jpg",
+        "text": "$$\ny _ { \\mathrm { z i } } ( t ) = K _ { \\mathrm { l } } \\mathrm { e } ^ { s t } + K _ { \\mathrm { 2 } } t \\mathrm { e } ^ { s t } + \\cdots + K _ { n } t ^ { n - 1 } \\mathrm { e } ^ { s t }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            240,
+            587,
+            720,
+            672
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(3) 特征根出现成对共轭复根 $s _ { i } = \\sigma _ { _ i } \\pm \\mathrm { j } \\omega _ { { i } }$",
+        "bbox": [
+            108,
+            706,
+            662,
+            802
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/632b7438e1e4065ff74e22fa2ccc009b40b0e18bbac80fae461cc68c7bf5b365.jpg",
+        "text": "$$\ny _ { \\mathrm { z i } } ( t ) = \\mathrm { e } ^ { \\sigma _ { i } t } ( K _ { 1 } \\cos { \\omega _ { i } t } + K _ { 2 } \\sin { \\omega _ { i } t } )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            235,
+            830,
+            650,
+            909
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "footer",
+        "text": "②②②⑥②…",
+        "bbox": [
+            63,
+            943,
+            216,
+            1000
+        ],
+        "page_idx": 0
+    }
+]

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "algorithm": "fsrs",
+  "fsrs_version": "5",
+  "params": [
+    0.40255,
+    1.18385,
+    3.173,
+    15.69105,
+    7.1949,
+    0.5345,
+    1.4604,
+    0.0046,
+    1.54575,
+    0.1192,
+    1.01925,
+    1.9395,
+    0.11,
+    0.29605,
+    2.2698,
+    0.2315,
+    2.9898,
+    0.51655,
+    0.6621
+  ],
+  "request_retention": 0.9,
+  "updated_at": "2026-10-13T13:39:57Z",
+  "cards": {
+    "page-replacement-algorithms#1": {
+      "state": "review",
+      "due": "2026-10-16",
+      "stability": 3.173,
+      "difficulty": 5.282434,
+      "elapsed_days": 0,
+      "scheduled_days": 3,
+      "reps": 1,
+      "lapses": 0,
+      "last_review": "2026-10-13"
+    }
+  },
+  "log": [
+    {
+      "ts": "2026-10-13T13:39:57Z",
+      "card_id": "page-replacement-algorithms#1",
+      "grade": 3,
+      "review_date": "2026-10-13",
+      "elapsed_days": 0,
+      "scheduled_days": 3,
+      "next_due": "2026-10-16"
+    }
+  ]
+}

@@ -1,0 +1,1825 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数字通信原理 · 第 5 章课堂讲义（5.1–5.7）</title>
+<style>
+:root{--ink:#1c2430;--soft:#465262;--paper:#fbf9f5;--card:#fff;--teal:#0d6e63;--rust:#a4471c;--gold:#8a6d1f;--line:#e2ddd2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:16px/1.78 -apple-system,"Noto Serif SC","Songti SC","Noto Sans SC","PingFang SC","Microsoft YaHei",serif}
+nav{position:sticky;top:0;z-index:20;background:rgba(251,249,245,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);padding:10px 0}
+nav .in{max-width:920px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:0 18px}
+nav a{flex:0 0 auto;text-decoration:none;color:var(--soft);font-size:12.5px;padding:5px 10px;border-radius:6px;
+  border:1px solid transparent;font-family:-apple-system,"Noto Sans SC",sans-serif}
+nav a:hover{background:#fff;border-color:var(--line);color:var(--ink)}
+main{max-width:920px;margin:0 auto;padding:26px 20px 90px}
+.sec{margin:44px 0 0}
+.eyebrow{font-size:12px;letter-spacing:2px;color:var(--gold);font-family:-apple-system,"Noto Sans SC",sans-serif}
+h1{font-size:26px;line-height:1.35;margin:6px 0 10px;font-weight:700}
+h2{font-size:21px;margin:0 0 4px;font-weight:700;letter-spacing:.3px}
+h2 .no{color:var(--teal);margin-right:10px;font-family:-apple-system,"Noto Sans SC",sans-serif}
+h3{font-size:16px;margin:26px 0 8px;color:var(--teal);font-weight:700}
+p{margin:10px 0}
+.small{font-size:13.5px;color:var(--soft)}
+.chain{border-left:3px solid #d8d2c6;padding:2px 0 2px 12px;color:var(--soft);font-size:14px;margin:14px 0}
+.prob{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:14px 0}
+.prob b{color:var(--rust)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:13.5px;font-family:-apple-system,"Noto Sans SC",sans-serif}
+th,td{border:1px solid var(--line);padding:6px 9px;vertical-align:top}
+th{background:#f4f0e7;font-weight:600;text-align:left;color:#3b4553}
+td:first-child{white-space:nowrap}
+.step{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:16px 0;background:var(--card)}
+.step .hd{background:#f4f0e7;padding:7px 12px;font-size:12.5px;letter-spacing:.6px;color:#6d5a1c;
+  font-family:-apple-system,"Noto Sans SC",sans-serif;font-weight:600}
+.step .row{display:grid;grid-template-columns:96px 1fr;border-top:1px solid var(--line)}
+.step .row:first-of-type{border-top:none}
+.step .k{padding:9px 10px;font-size:12px;font-weight:600;color:var(--teal);background:#fbfaf6;
+  font-family:-apple-system,"Noto Sans SC",sans-serif;letter-spacing:.5px}
+.step .v{padding:9px 14px;font-size:15px}
+.res{border-left:0;background:#f6fbf9}
+.step .v .katex-display{overflow-x:auto;overflow-y:hidden;margin:6px 0}
+.ms{border:1px solid #cfe3dd;border-left:4px solid var(--teal);background:#fff;border-radius:8px;
+  padding:12px 16px;margin:26px 0 6px;font-size:14px}
+.ms .t{font-size:12px;letter-spacing:2px;color:var(--teal);font-family:-apple-system,"Noto Sans SC",sans-serif;margin-bottom:6px}
+.ms ul{margin:6px 0 0 18px;padding:0}
+.formula{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 16px;margin:12px 0}
+canvas{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:10px}
+.fig{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;margin:14px 0}
+.fig .cap{font-size:12.5px;color:var(--soft);margin-top:6px;font-family:-apple-system,"Noto Sans SC",sans-serif}
+.ctl{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0;font-family:-apple-system,"Noto Sans SC",sans-serif;font-size:13px;color:var(--soft)}
+.ctl input[type=range]{flex:1;min-width:220px;accent-color:var(--teal)}
+.ctl .val{color:var(--ink);font-variant-numeric:tabular-nums;min-width:44px;text-align:right}
+.toolrow{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0;font-family:-apple-system,"Noto Sans SC",sans-serif}
+.toolrow input{width:260px;padding:6px 10px;border:1px solid var(--line);border-radius:6px;font:14px monospace}
+.toolrow select,.toolrow button{padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;font:13px -apple-system,"Noto Sans SC",sans-serif;cursor:pointer}
+.toolrow button{background:var(--teal);color:#fff;border-color:var(--teal)}
+code{font-family:ui-monospace,monospace;background:#f4f1e8;padding:1px 5px;border-radius:4px;font-size:13px}
+.q{border:1px solid #e8dcc6;background:#fffdf7;border-radius:10px;padding:10px 16px;margin:10px 0 18px;
+  font-family:-apple-system,"Noto Sans SC",sans-serif;font-size:14px}
+.q .qt{font-size:11.5px;letter-spacing:1.2px;color:var(--rust);margin-bottom:4px}
+.q .qt span{color:#8b8577;letter-spacing:0}
+.q p{margin:4px 0}
+.q details{margin-top:6px}
+.q summary{cursor:pointer;color:var(--teal);font-size:13px;outline:none;list-style:none}
+.q summary::before{content:"▸ "}
+.q details[open] summary::before{content:"▾ "}
+.q .ans{border-left:2px solid #cfe3dd;padding:2px 0 2px 10px;margin-top:6px;color:#2b3440;font-size:13.5px}
+  .q .src{display:block;margin-top:6px;font-size:12px;color:#7a8698;line-height:1.6}
+  .q .src a{color:#2b6cb0;text-decoration:none;border-bottom:1px dotted #2b6cb0}
+  .note{border:1px solid #d7dee8;border-left:4px solid #2b6cb0;background:#f7fafd;padding:12px 16px;margin:14px 0;border-radius:6px;font-size:14px;line-height:1.85}
+  .note b.t{display:block;margin-bottom:6px;color:#1f4e79;font-size:15px}
+  .katex-mathml{display:none!important}
+</style>
+</head>
+<body>
+<nav><div class="in">
+  <a href="#s0">导读</a><a href="#s1">5.1</a><a href="#s2">5.2</a><a href="#s3">5.3</a>
+  <a href="#s4">5.4</a><a href="#s5">5.5</a><a href="#s6">5.6</a><a href="#s7">5.7</a><a href="#s8">5.8</a>
+</div></nav>
+<main>
+
+<section class="sec" id="s0">
+  <div class="eyebrow">CHAPTER 5 · BASEBAND</div>
+  <h1>数字基带传输：从“发一个波形”到“判对一个符号”</h1>
+  <p>这份讲义覆盖 5.1–5.7。体例固定：每节先给<b>问题</b>，再列<b>符号四层定义</b>，然后每个推导都写成<b>先决条件 / 推理 / 结果</b>三栏，最后用<b>里程碑</b>交代“这一节拿到什么、留下什么问题、下一节接哪”。</p>
+
+  <div class="prob">
+    <p><b>全章三条主线</b>，后面的每一节都挂在这三条上：</p>
+    <table>
+      <tr><th style="width:150px">主线</th><th>要回答的问题</th><th style="width:150px">对应小节</th></tr>
+      <tr><td>① 发什么</td><td>0/1 换成什么电平规则？占多宽频谱？</td><td>5.3 码型、5.4 功率谱</td></tr>
+      <tr><td>② 会不会互相踩</td><td>前后码元的拖尾会不会污染判决点？</td><td>5.5 奈氏准则、5.6 部分响应</td></tr>
+      <tr><td>③ 噪声会不会判错</td><td>加上噪声后错概率多大？怎么最优接收？</td><td>5.7（本讲义不含）</td></tr>
+    </table>
+    <p class="small">5.1、5.2 是地基：先把“信号怎么被抽象成一个冲激响应”说清楚，后面才有对象可研究。</p>
+  </div>
+</section>
+
+
+<section class="sec" id="sym">
+  <div class="card">
+    <p><b>符号约定（全篇通用，先钉死再往下走）</b></p>
+    <table>
+      <tr><th style="width:150px">符号</th><th>对象（是什么）</th><th>定义域 / 取值</th><th>量纲</th><th>随机性</th></tr>
+      <tr><td>\(\delta(t)\)</td><td>狄拉克冲激（连续变量上的广义函数）</td><td>\(t\in\mathbb R\)</td><td>面积取 1（严格计为 \(\mathrm s^{-1}\)，见 5.2 先决条件④）</td><td>确定</td></tr>
+      <tr><td>\(\delta_m\)（也写 \(\delta_k,\delta_n\)）</td><td><b>克罗内克 δ</b>：只判断“下标是否为 0”的数列</td><td>\(m\in\mathbb Z\)；\(m=0\Rightarrow1\)，\(m\ne0\Rightarrow0\)</td><td>无量纲</td><td>确定</td></tr>
+      <tr><td>\(\mathbf 1_A\)</td><td>指示函数：条件 \(A\) 成立取 1，否则取 0</td><td>如 \(A=\{x:|f|\lt1/(2T)\}\)</td><td>无量纲</td><td>确定</td></tr>
+      <tr><td>\(\mathrm{Sa}(x)\)</td><td>抽样函数 \(\sin x/x\)</td><td>\(x\in\mathbb R\)；\(x=0\) 处取极限值 1</td><td>无量纲</td><td>确定</td></tr>
+      <tr><td>\(\mathcal F[x]\)</td><td>傅里叶变换（与第 1 章同记号）</td><td>\(x\in L^1\) 或按广义函数理解</td><td>\(\mathrm{V\cdot s}\)（若 \(x\) 为 V）</td><td>随 \(x\)</td></tr>
+      <tr><td>\(\lfloor y\rfloor\)</td><td>向下取整（不超过 \(y\) 的最大整数）</td><td>\(y\in\mathbb R\)</td><td>无量纲</td><td>确定</td></tr>
+      <tr><td>\(Q(x)\)</td><td>高斯尾概率 \(P(Z\gt x)\)，\(Z\sim\mathcal N(0,1)\)；<b>本讲义只在 5.7 预告里用到，正文不出现</b></td><td>\(x\in\mathbb R\)</td><td>无量纲</td><td>确定</td></tr>
+      <tr><td>\(O(\cdot)\)、\(o(\cdot)\)</td><td>渐近记号：分别表示“同阶上界”与“相对无穷小”，用来记录被略去的截断项</td><td>—</td><td>—</td><td>—</td></tr>
+    </table>
+    <p class="small">两条铁律：① \(\delta_m\) 与 \(\delta(t)\) 是<b>两样东西</b>——前者是数列（离散下标，取值 0/1），后者是广义函数（连续变量，面积 1）；凡写下标 \(\delta_m,\delta_k,\delta_n\) 一律指克罗内克，凡写括号 \(\delta(\cdot)\) 一律指狄拉克。② 指示函数 \(\mathbf 1_A\) 与克罗内克 δ 是同一件事的两种写法：\(\mathbf 1_{\{m=0\}}=\delta_m\)。</p>
+  </div>
+</section>
+
+<section class="sec" id="s1">
+  <h2><span class="no">5.1</span>基带信号与基带传输</h2>
+
+  <div class="chain">开局问题：为什么先学“基带”，而不是直接学调制？</div>
+
+  <div class="prob">
+    <p><b>问题</b>：把一串 0/1 送上电缆，最省事的做法是“1 给高电平、0 给低电平”直接送。这样做会遇到三个具体麻烦：长连 0 时收端提不出定时、平均电平不为零（隔直元件把它拦掉）、方波边沿太陡导致频谱很宽。整章就是为了逐个处理这三个麻烦。</p>
+    <p><b>本节只做一件事</b>：把“基带传输”这个词的对象、单位、速率关系钉死，后面不再重复。</p>
+  </div>
+
+  <h3>符号（四层定义）</h3>
+  <table>
+    <tr><th style="width:96px">符号</th><th>对象</th><th>定义域 / 取值</th><th>量纲</th><th>随机性</th></tr>
+    <tr><td>\(s(t)\)</td><td>送到信道入口的基带波形</td><td>\(t\in\mathbb R\)</td><td>V（电压）</td><td>随机（由随机码元决定）</td></tr>
+    <tr><td>\(T\)</td><td>一个码元的持续时间（码元间隔）</td><td>\(T\gt0\)，单位 s</td><td>s</td><td>确定</td></tr>
+    <tr><td>\(R_s\)</td><td>符号速率（波特率）</td><td>\(R_s=1/T\)</td><td>Baud（符号/秒）</td><td>确定</td></tr>
+    <tr><td>\(M\)</td><td>进制数（一个符号携带几种可能电平）</td><td>\(M=2,4,\dots\)</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(R_b\)</td><td>比特速率</td><td>\(R_b=R_s\log_2M\)</td><td>bit/s</td><td>确定</td></tr>
+    <tr><td>\(T_b\)</td><td>一个比特的持续时间</td><td>\(T_b=T/\log_2M\)</td><td>s</td><td>确定</td></tr>
+    <tr><td>\(B\)</td><td>系统（单边）占用带宽</td><td>\(B\gt0\)，Hz</td><td>Hz（\(=\mathrm{s^{-1}}\)）</td><td>确定（由设计选定）</td></tr>
+    <tr><td>\(\eta\)</td><td>频带利用率（按符号计）</td><td>\(\eta=R_s/B\)，\([\mathrm{Baud/Hz}]\)</td><td>无量纲（Baud 与 Hz 同为 \(\mathrm{s^{-1}}\)）</td><td>确定</td></tr>
+    <tr><td>\(\eta_b\)</td><td>频带利用率（按比特计）</td><td>\(\eta_b=R_b/B=\eta\log_2M\)，\([\mathrm{bit/s/Hz}]\)</td><td>无量纲</td><td>确定</td></tr>
+  </table>
+
+  <h3>推导</h3>
+
+  <div class="step">
+    <div class="hd">S1 · 比特率与符号率的关系</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 一个符号在 \(M\) 种电平中取一种，故一个符号携带 \(\log_2M\) 比特（等概时的信息量，见信息论定义）；② 符号间隔为 \(T\)，即每秒发 \(1/T\) 个符号。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">\(1\ \mathrm s\) 内比特数 \(=\)（符号数）\(\times\)（每符号比特数）：
+    \[ R_b=\frac{1}{T}\cdot\log_2M=R_s\log_2M \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(R_b=R_s\log_2M\)；二进制（\(M=2\)）时 \(R_b=R_s=1/T\)，此时“比特”与“符号”是同一个东西。<br><b>意义·去向</b>：\(R_b,R_s\) 是后面所有带宽账的分子——5.5 的 \(\eta_b=\eta\log_2M\) 由它推，例 5.4 的码率也按它折算。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S2 · 频带利用率的两种口径</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">系统占用带宽 \(B\)（单边，单位 Hz）；\(R_s,R_b\) 如 S1。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">按符号算：\(\eta=R_s/B\)（Baud/Hz）；按比特算：\(\eta_b=R_b/B=\eta\log_2M\)（bit/s/Hz）。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">二进制时两口径数值相同。后面说“2 Baud/Hz 是理论极限”，说的是 \(\eta\)。（注：本节 \(B\) 一律指“谱的区间长度”，且默认单边。换口径——第一零点、\(-3\,\mathrm{dB}\)、99% 能量——同一个波形的 \(B\) 会不同，\(\eta\) 也随之变，比较前必须先对齐口径；图 5-1a 画的就是这件事。）</div></div>
+  </div>
+
+
+  <div class="fig">
+    <svg viewBox="0 0 900 280" width="100%" role="img" aria-label="带宽是谱的宽度而不是最高频率值">
+      <defs><marker id="arB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8b8577"/></marker></defs>
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+        <line x1="60" y1="190" x2="850" y2="190" stroke="#c8cfd8"/>
+        <path d="M 98.0,185.3 L 99.8,185.2 L 101.5,185.1 L 103.3,185.0 L 105.0,184.9 L 106.8,184.8 L 108.6,184.7 L 110.3,184.6 L 112.1,184.5 L 113.8,184.4 L 115.6,184.3 L 117.4,184.2 L 119.1,184.2 L 120.9,184.1 L 122.6,184.1 L 124.4,184.0 L 126.2,184.0 L 127.9,183.9 L 129.7,183.9 L 131.4,183.9 L 133.2,183.9 L 135.0,183.9 L 136.7,183.9 L 138.5,183.9 L 140.2,183.9 L 142.0,183.9 L 143.8,184.0 L 145.5,184.0 L 147.3,184.0 L 149.0,184.1 L 150.8,184.2 L 152.6,184.2 L 154.3,184.3 L 156.1,184.4 L 157.8,184.5 L 159.6,184.6 L 161.4,184.7 L 163.1,184.8 L 164.9,185.0 L 166.6,185.1 L 168.4,185.2 L 170.2,185.4 L 171.9,185.5 L 173.7,185.7 L 175.4,185.8 L 177.2,186.0 L 179.0,186.2 L 180.7,186.3 L 182.5,186.5 L 184.2,186.7 L 186.0,186.8 L 187.8,187.0 L 189.5,187.2 L 191.3,187.4 L 193.0,187.6 L 194.8,187.7 L 196.6,187.9 L 198.3,188.1 L 200.1,188.2 L 201.8,188.4 L 203.6,188.6 L 205.4,188.7 L 207.1,188.9 L 208.9,189.0 L 210.6,189.2 L 212.4,189.3 L 214.2,189.4 L 215.9,189.5 L 217.7,189.6 L 219.4,189.7 L 221.2,189.8 L 223.0,189.9 L 224.7,189.9 L 226.5,190.0 L 228.2,190.0 L 230.0,190.0 L 231.8,190.0 L 233.5,190.0 L 235.3,189.9 L 237.0,189.9 L 238.8,189.8 L 240.6,189.7 L 242.3,189.5 L 244.1,189.4 L 245.8,189.2 L 247.6,189.0 L 249.4,188.8 L 251.1,188.6 L 252.9,188.3 L 254.6,188.0 L 256.4,187.7 L 258.2,187.3 L 259.9,187.0 L 261.7,186.6 L 263.4,186.1 L 265.2,185.7 L 267.0,185.2 L 268.7,184.6 L 270.5,184.1 L 272.2,183.5 L 274.0,182.9 L 275.8,182.2 L 277.5,181.6 L 279.3,180.8 L 281.0,180.1 L 282.8,179.3 L 284.6,178.5 L 286.3,177.7 L 288.1,176.8 L 289.8,175.9 L 291.6,174.9 L 293.4,173.9 L 295.1,172.9 L 296.9,171.9 L 298.6,170.8 L 300.4,169.7 L 302.2,168.6 L 303.9,167.4 L 305.7,166.2 L 307.4,164.9 L 309.2,163.7 L 311.0,162.4 L 312.7,161.1 L 314.5,159.7 L 316.2,158.3 L 318.0,156.9 L 319.8,155.5 L 321.5,154.0 L 323.3,152.5 L 325.0,151.0 L 326.8,149.5 L 328.6,147.9 L 330.3,146.3 L 332.1,144.7 L 333.8,143.1 L 335.6,141.5 L 337.4,139.8 L 339.1,138.2 L 340.9,136.5 L 342.6,134.8 L 344.4,133.1 L 346.2,131.3 L 347.9,129.6 L 349.7,127.9 L 351.4,126.1 L 353.2,124.4 L 355.0,122.6 L 356.7,120.8 L 358.5,119.1 L 360.2,117.3 L 362.0,115.5 L 363.8,113.8 L 365.5,112.0 L 367.3,110.3 L 369.0,108.5 L 370.8,106.8 L 372.6,105.1 L 374.3,103.4 L 376.1,101.7 L 377.8,100.0 L 379.6,98.3 L 381.4,96.7 L 383.1,95.0 L 384.9,93.4 L 386.6,91.8 L 388.4,90.3 L 390.2,88.7 L 391.9,87.2 L 393.7,85.7 L 395.4,84.3 L 397.2,82.8 L 399.0,81.4 L 400.7,80.1 L 402.5,78.8 L 404.2,77.5 L 406.0,76.2 L 407.8,75.0 L 409.5,73.8 L 411.3,72.7 L 413.0,71.6 L 414.8,70.6 L 416.6,69.6 L 418.3,68.6 L 420.1,67.7 L 421.8,66.9 L 423.6,66.0 L 425.4,65.3 L 427.1,64.6 L 428.9,63.9 L 430.6,63.3 L 432.4,62.7 L 434.2,62.2 L 435.9,61.7 L 437.7,61.3 L 439.4,61.0 L 441.2,60.7 L 443.0,60.4 L 444.7,60.2 L 446.5,60.1 L 448.2,60.0 L 450.0,60.0 L 451.8,60.0 L 453.5,60.1 L 455.3,60.2 L 457.0,60.4 L 458.8,60.7 L 460.6,61.0 L 462.3,61.3 L 464.1,61.7 L 465.8,62.2 L 467.6,62.7 L 469.4,63.3 L 471.1,63.9 L 472.9,64.6 L 474.6,65.3 L 476.4,66.0 L 478.2,66.9 L 479.9,67.7 L 481.7,68.6 L 483.4,69.6 L 485.2,70.6 L 487.0,71.6 L 488.7,72.7 L 490.5,73.8 L 492.2,75.0 L 494.0,76.2 L 495.8,77.5 L 497.5,78.8 L 499.3,80.1 L 501.0,81.4 L 502.8,82.8 L 504.6,84.3 L 506.3,85.7 L 508.1,87.2 L 509.8,88.7 L 511.6,90.3 L 513.4,91.8 L 515.1,93.4 L 516.9,95.0 L 518.6,96.7 L 520.4,98.3 L 522.2,100.0 L 523.9,101.7 L 525.7,103.4 L 527.4,105.1 L 529.2,106.8 L 531.0,108.5 L 532.7,110.3 L 534.5,112.0 L 536.2,113.8 L 538.0,115.5 L 539.8,117.3 L 541.5,119.1 L 543.3,120.8 L 545.0,122.6 L 546.8,124.4 L 548.6,126.1 L 550.3,127.9 L 552.1,129.6 L 553.8,131.3 L 555.6,133.1 L 557.4,134.8 L 559.1,136.5 L 560.9,138.2 L 562.6,139.8 L 564.4,141.5 L 566.2,143.1 L 567.9,144.7 L 569.7,146.3 L 571.4,147.9 L 573.2,149.5 L 575.0,151.0 L 576.7,152.5 L 578.5,154.0 L 580.2,155.5 L 582.0,156.9 L 583.8,158.3 L 585.5,159.7 L 587.3,161.1 L 589.0,162.4 L 590.8,163.7 L 592.6,164.9 L 594.3,166.2 L 596.1,167.4 L 597.8,168.6 L 599.6,169.7 L 601.4,170.8 L 603.1,171.9 L 604.9,172.9 L 606.6,173.9 L 608.4,174.9 L 610.2,175.9 L 611.9,176.8 L 613.7,177.7 L 615.4,178.5 L 617.2,179.3 L 619.0,180.1 L 620.7,180.8 L 622.5,181.6 L 624.2,182.2 L 626.0,182.9 L 627.8,183.5 L 629.5,184.1 L 631.3,184.6 L 633.0,185.2 L 634.8,185.7 L 636.6,186.1 L 638.3,186.6 L 640.1,187.0 L 641.8,187.3 L 643.6,187.7 L 645.4,188.0 L 647.1,188.3 L 648.9,188.6 L 650.6,188.8 L 652.4,189.0 L 654.2,189.2 L 655.9,189.4 L 657.7,189.5 L 659.4,189.7 L 661.2,189.8 L 663.0,189.9 L 664.7,189.9 L 666.5,190.0 L 668.2,190.0 L 670.0,190.0 L 671.8,190.0 L 673.5,190.0 L 675.3,189.9 L 677.0,189.9 L 678.8,189.8 L 680.6,189.7 L 682.3,189.6 L 684.1,189.5 L 685.8,189.4 L 687.6,189.3 L 689.4,189.2 L 691.1,189.0 L 692.9,188.9 L 694.6,188.7 L 696.4,188.6 L 698.2,188.4 L 699.9,188.2 L 701.7,188.1 L 703.4,187.9 L 705.2,187.7 L 707.0,187.6 L 708.7,187.4 L 710.5,187.2 L 712.2,187.0 L 714.0,186.8 L 715.8,186.7 L 717.5,186.5 L 719.3,186.3 L 721.0,186.2 L 722.8,186.0 L 724.6,185.8 L 726.3,185.7 L 728.1,185.5 L 729.8,185.4 L 731.6,185.2 L 733.4,185.1 L 735.1,185.0 L 736.9,184.8 L 738.6,184.7 L 740.4,184.6 L 742.2,184.5 L 743.9,184.4 L 745.7,184.3 L 747.4,184.2 L 749.2,184.2 L 751.0,184.1 L 752.7,184.0 L 754.5,184.0 L 756.2,184.0 L 758.0,183.9 L 759.8,183.9 L 761.5,183.9 L 763.3,183.9 L 765.0,183.9 L 766.8,183.9 L 768.6,183.9 L 770.3,183.9 L 772.1,183.9 L 773.8,184.0 L 775.6,184.0 L 777.4,184.1 L 779.1,184.1 L 780.9,184.2 L 782.6,184.2 L 784.4,184.3 L 786.2,184.4 L 787.9,184.5 L 789.7,184.6 L 791.4,184.7 L 793.2,184.8 L 795.0,184.9 L 796.7,185.0 L 798.5,185.1 L 800.2,185.2 L 802.0,185.3" fill="none" stroke="#0d6e63" stroke-width="1.8"/>
+        <line x1="230" y1="190" x2="230" y2="140" stroke="#a4471c" stroke-width="1.4" stroke-dasharray="4 3"/>
+        <text x="230" y="206" font-size="10" fill="#a4471c" text-anchor="middle">第一零点</text>
+        <line x1="670" y1="190" x2="670" y2="140" stroke="#a4471c" stroke-width="1.4" stroke-dasharray="4 3"/>
+        <text x="672" y="204" font-size="10" fill="#a4471c" text-anchor="middle">第一零点 1/τ</text>
+        <line x1="450" y1="232" x2="670" y2="232" stroke="#0d6e63" stroke-width="2"/>
+        <line x1="450" y1="226" x2="450" y2="238" stroke="#0d6e63" stroke-width="2"/>
+        <line x1="670" y1="226" x2="670" y2="238" stroke="#0d6e63" stroke-width="2"/>
+        <text x="560" y="252" text-anchor="middle" fill="#0d6e63">带宽 B（单边）= 这段区间的长度</text>
+        <text x="450" y="222" text-anchor="middle" font-size="10.5">0</text>
+        
+        <text x="706" y="112" font-size="10.5" fill="#8b8577">f_max 只是端点坐标</text>
+        <line x1="704" y1="117" x2="678" y2="146" stroke="#8b8577" stroke-width="1.2" marker-end="url(#arB)"/>
+      </g>
+    </svg>
+    <div class="cap">图 5-1a　带宽 \(\ne\) “最高频率分量”。它是谱占据的频率<b>区间长度</b>：基带单边时 \(B=f_{\max}-0\)，通带时 \(B=f_H-f_L\)。矩形脉冲的谱是无限拖尾，所以带宽必须指定口径：第一零点、\(-3\,\mathrm{dB}\)、99% 能量、或奈氏带宽 \(1/(2T)\)——图中标的是“第一零点”口径。</div>
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 5.1 → 5.2</div>
+    <ul>
+      <li><b>拿到</b>：对象（波形 \(s(t)\)）、单位（V）、速率换算（\(R_b=R_s\log_2M\)）、利用率口径（\(\eta=R_s/B\)）。</li>
+      <li><b>留下</b>：只说了“有波形”，还没说这波形由哪些环节产生、判决依据是什么。</li>
+      <li><b>下一节接</b>：把系统拆成四个方框，并证明——判决点之前，全部线性环节可以合成一个冲激响应 \(h(t)\)。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="s2">
+  <h2><span class="no">5.2</span>基本模型：四个方框，一个 \(h(t)\)</h2>
+
+  <div class="chain">承上：5.1 的 \(s(t)\) 从哪里来。<br>启下：为什么后面所有串扰分析只研究一个 \(h(t)\)。</div>
+
+  <div class="prob">
+    <p><b>问题</b>：一条基带链路含码型变换、发送滤波、信道、接收滤波、抽样判决五个环节。若每个环节都单独建模，后面的推导会同时含四个冲激响应，无从下手。能不能把它们合并？</p>
+  </div>
+
+  <h3>符号（四层定义）</h3>
+  <table>
+    <tr><th style="width:96px">符号</th><th>对象</th><th>定义域 / 取值</th><th>量纲</th><th>随机性</th></tr>
+    <tr><td>\(a_n\)</td><td>第 \(n\) 个码元的电平（由码型规则给出）</td><td>\(n\in\mathbb Z\)；取值集合由码型决定</td><td>V</td><td>随机</td></tr>
+    <tr><td>\(g_T(t)\)</td><td>发送滤波器的冲激响应</td><td>\(t\in\mathbb R\)，一般 \(g_T(t)=0\) 当 \(t\notin[0,T)\) 或近似如此</td><td>无量纲（电压增益）</td><td>确定</td></tr>
+    <tr><td>\(h_c(t)\)</td><td>信道冲激响应</td><td>\(t\in\mathbb R\)</td><td>无量纲</td><td>确定（本节不分随机信道）</td></tr>
+    <tr><td>\(h_R(t)\)</td><td>接收滤波器冲激响应</td><td>\(t\in\mathbb R\)</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(h(t)\)</td><td>三者级联的等效冲激响应</td><td>\(t\in\mathbb R\)</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(n(t)\)</td><td>信道加性噪声</td><td>\(t\in\mathbb R\)</td><td>V</td><td>随机（5.7 才用）</td></tr>
+    <tr><td>\(\delta(t)\)</td><td>狄拉克冲激（面积 1 的符号载体）</td><td>\(t\in\mathbb R\)</td><td>无量纲（面积取 1；严格按 \(\mathrm s^{-1}\) 计则 \(a_n\) 应取 \(\mathrm{V\cdot s}\)，两套约定不可混用）</td><td>确定</td></tr>
+  </table>
+
+  <div class="fig">
+    <svg viewBox="0 0 880 150" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto">
+      <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+        <path d="M0,0 L7,3 L0,6 Z" fill="#8a8f99"/></marker></defs>
+      <g font-family="'Noto Sans SC',system-ui,sans-serif" font-size="12.5" fill="#1c2430" text-anchor="middle">
+      <rect x="20" y="52" width="120" height="44" rx="6" fill="#fff" stroke="#c8cfd8"/>
+      <text x="80" y="79">码型变换</text>
+      <rect x="180" y="52" width="120" height="44" rx="6" fill="#fff" stroke="#c8cfd8"/>
+      <text x="240" y="72">发送滤波</text><text x="240" y="88" font-size="11.5" fill="#465262">gT(t)</text>
+      <rect x="340" y="52" width="120" height="44" rx="6" fill="#fff" stroke="#c8cfd8"/>
+      <text x="400" y="72">信道</text><text x="400" y="88" font-size="11.5" fill="#465262">hc(t)+n(t)</text>
+      <rect x="500" y="52" width="120" height="44" rx="6" fill="#fff" stroke="#c8cfd8"/>
+      <text x="560" y="72">接收滤波</text><text x="560" y="88" font-size="11.5" fill="#465262">hR(t)</text>
+      <rect x="660" y="52" width="120" height="44" rx="6" fill="#fff" stroke="#c8cfd8"/>
+      <text x="720" y="72">抽样判决</text><text x="720" y="88" font-size="11.5" fill="#465262">t=kT+t₀</text>
+      <line x1="140" y1="74" x2="176" y2="74" stroke="#8a8f99" stroke-width="1.4" marker-end="url(#ar)"/>
+      <line x1="300" y1="74" x2="336" y2="74" stroke="#8a8f99" stroke-width="1.4" marker-end="url(#ar)"/>
+      <line x1="460" y1="74" x2="496" y2="74" stroke="#8a8f99" stroke-width="1.4" marker-end="url(#ar)"/>
+      <line x1="620" y1="74" x2="656" y2="74" stroke="#8a8f99" stroke-width="1.4" marker-end="url(#ar)"/>
+      <text x="80" y="40" font-size="11.5" fill="#465262">{aₙ}</text>
+      <text x="240" y="40" font-size="11.5" fill="#465262">x(t)</text>
+      <text x="400" y="40" font-size="11.5" fill="#465262">s(t)</text>
+      <text x="560" y="40" font-size="11.5" fill="#465262">r(t)</text>
+      <text x="720" y="40" font-size="11.5" fill="#465262">r(kT+t₀)</text>
+      <text x="440" y="124" font-size="12" fill="#0d6e63">线性部分：三级卷积合成一个 h(t)</text>
+      <line x1="180" y1="112" x2="620" y2="112" stroke="#0d6e63" stroke-width="1" stroke-dasharray="5 5"/>
+      </g>
+    </svg>
+    <div class="cap">图 5-1　基带传输系统四框。虚线标出的三段线性环节（发送滤波、信道、接收滤波）在做串扰分析时被合并。</div>
+  </div>
+
+  <h3>推导</h3>
+
+  <div class="step">
+    <div class="hd">S1 · 发送波形 = 冲激串过发送滤波器（逐步代换，不合并）</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 卷积定义：\((x*g_T)(t)=\int_{-\infty}^{\infty}x(\tau)g_T(t-\tau)\,\mathrm d\tau\)；② \(\delta\) 的抽样性质：\(\int\delta(\tau-t_0)f(\tau)\,\mathrm d\tau=f(t_0)\)（等价形式 \(f*\delta(\cdot-t_0)=f(\cdot-t_0)\)；第 1 章已建立，此处 \(f\) 取连续函数 \(g_T(t-\cdot)\)）；③ 电平 \(a_n\in\mathbb R\)（单位 V），波形 \(g_T\) 支撑有界：对固定 \(t\) 只有有限个 \(n\) 使 \(g_T(t-nT)\ne0\)，故 \(\sum\) 与 \(\int\) 交换是有穷和，无需一致收敛；④ 量纲约定：\(\delta\) 取“面积 \(=1\)”的符号用法（量纲记 1），\(g_T\) 无量纲，则 \(a_n\delta\) 与 \(g_T\) 的量纲记法自洽。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">分五小步，每一步只做一件事。<br>
+    <b>ⅰ 写出发送端的输入</b>：把数字序列变成“加权冲激串”
+    \[ x(t)=\sum_{n}a_n\delta(t-nT). \]
+    这一步是<b>建模</b>：第 \(n\) 个码元用“面积 \(a_n\)”的冲激代表（按先决条件④ 的约定），尚未经过任何滤波器。<br>
+    <br><b>ⅱ 代入卷积定义</b>（先决条件①，把 \(x\) 当作 \(x(\tau)\)）：
+    \[ s(t)=(x*g_T)(t)=\int_{-\infty}^{\infty}\Big[\sum_{n}a_n\delta(\tau-nT)\Big]g_T(t-\tau)\,\mathrm d\tau. \]
+    <br><b>ⅲ 求和号移出积分号</b>（线性性；先决条件③保证对固定 \(t\) 只有有限项非零，是有穷和）：
+    \[ s(t)=\sum_{n}a_n\int_{-\infty}^{\infty}\delta(\tau-nT)\,g_T(t-\tau)\,\mathrm d\tau. \]
+    注意：\(a_n\) 是常数，可以提出；被积函数里含 \(\tau\) 的只有 \(\delta(\tau-nT)\) 与 \(g_T(t-\tau)\)。<br>
+    <br><b>ⅳ 对每个 \(n\) 用抽样性质</b>（先决条件②，取 \(t_0=nT\)、\(f(\tau)=g_T(t-\tau)\)）：\(\delta(\tau-nT)\) 只在 \(\tau=nT\) 处“取值”，于是
+    \[ \int_{-\infty}^{\infty}\delta(\tau-nT)\,g_T(t-\tau)\,\mathrm d\tau=g_T(t-nT). \]
+    这一步是<b>把 \(\tau\) 换成 \(nT\)</b>，不是“δ 等于 1”的算术；写全就是 \(\tau=nT\) 的代入。<br>
+    <br><b>ⅴ 把 ⅳ 的结果代回 ⅲ</b>：
+    \[ s(t)=\sum_{n}a_n\,g_T(t-nT). \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(s(t)=\sum_na_ng_T(t-nT)\)：每一路的脉冲形状相同，只有位置（\(nT\)）与幅度（\(a_n\)）在变。量纲：\(a_n\,[\mathrm V]\times g_T\,[1]=\mathrm V\)，与 \(s(t)\) 的 [V] 一致（按先决条件④ 的约定）。<br><b>意义·去向</b>：把“信息序列 \(a_n\)”与“物理波形 \(s(t)\)”分成两层；后面只在 \(s(t)\) 上做，\(a_n\) 只活在幅度里（5.4 的 \(\bar R(m)\)、5.6 的部分响应都用这一层）。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S2 · 三级线性环节合并</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">三段都是线性时不变（LTI）；卷积满足结合律与交换律，验证如下：\((x*h_1)*h_2(t)=\int\big[\int x(u)h_1(\tau-u)\mathrm du\big]h_2(t-\tau)\mathrm d\tau\)，令 \(v=\tau-u\) 得 \(\iint x(u)h_1(v)h_2(t-u-v)\mathrm du\,\mathrm dv\)，该式对 \(h_1,h_2\) 对称、与卷积次序无关，故等于 \(x*(h_1*h_2)\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">输出为 \((s*h_c)*h_R+n*h_R\)。记 \(h\triangleq g_T*h_c*h_R\)，则
+    \[ (s*h_c)*h_R=s*(h_c*h_R)=s*h,\qquad r(t)=\sum_na_nh(t-nT)+n_o(t),\quad n_o=n*h_R \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">不管中间有几个线性环节，串扰只由唯一的 \(h(t)\) 决定。这是恒等式，不是近似。<br><b>意义·去向</b>：从此全章只说一个 \(h(t)\)（图 5-1 虚线框）；5.5 的判据、5.6 的波形设计都在 \(h\) 上做，滤波器怎么分工不影响结论。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S3 · 抽样点的值与串扰</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">判决时刻 \(t_k=kT+t_0\)（\(t_0\) 为采样相位，单位 s）；\(a_n\) 与 \(n_o\) 相互独立（噪声与信号独立，模型假设）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">把 \(t=kT+t_0\) 代入 S2 的 \(r(t)\)，第 \(n=k\) 项给出 \(a_kh(t_0)\)，其余项给
+    \[ \sum_{n\ne k}a_nh\big(t_0+(k-n)T\big) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v"><p style="margin:0 0 4px">抽样值可分成三块：</p>\[ r(kT+t_0)=\underbrace{a_kh(t_0)}_{\text{有用}}\;+\;\underbrace{\sum_{m\ne0}a_{k-m}h(t_0+mT)}_{\text{码间串扰}}+\;n_o(kT+t_0) \]<p style="margin:6px 0 0">串扰的大小只取决于 \(h\) 在抽样点上的取值。</p></div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S4 · “无串扰”被定义成什么条件</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">\(a_n\) 可正可负、取值集合有限且任意（不是固定的常数序列）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">要让串扰项对<b>任意</b> \(\{a_n\}\) 都为零，只需每个系数为零：若 \(h(t_0+mT)\ne0\)，取 \(a_{k-m}=\pm1\) 即可让该项非零，与“串扰为零”矛盾。故必要条件为 \(h(t_0+mT)=0\)（\(m\ne0\)）。再把净增益归一化 \(h(t_0)=1\)。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">无串扰条件：\(h(t_0+mT)=\delta_m\)，即 \(h(t_0)=1\)、其余抽样点为零（\(\delta_m\) 是<b>克罗内克 δ</b>，不是冲激 \(\delta(t)\)，见符号约定）。这是<b>定义式</b>；若允许“已知且固定的串扰再被抵消”，就是 5.6 部分响应。</div></div>
+  </div>
+
+
+  <div class="ms">
+    <div class="t">里程碑 · 5.2 → 5.3</div>
+    <ul>
+      <li><b>拿到</b>：整个系统被压缩成 \(h(t)\)；判决量 = 有用项 + 串扰项 + 噪声项；无串扰 = 抽样点上 \(h\) 的取值条件。</li>
+      <li><b>留下</b>：\(a_n\) 还没设计（取值规则会决定直流、频谱、定时）；\(h(t)\) 也还没设计。</li>
+      <li><b>下一节接</b>：先解决“\(a_n\) 怎么取”——码型；它直接决定 5.4 要算的功率谱。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="s3">
+  <h2><span class="no">5.3</span>码型：把 0/1 换成“有跳变、无直流”的电平</h2>
+
+  <div class="chain">承上：5.2 说串扰只看 \(h\)，但 \(a_n\) 的取值规则还没定。<br>启下：码型决定 \(a_n\) 的均值、方差与相关性——5.4 要算的谱，全部由这三个量决定。</div>
+
+  <div class="prob">
+    <p><b>问题</b>：直接发“1→+A、0→0”的单极性 NRZ，会在三处出问题：① 平均电平非零，隔直元件把波形拦掉；② 长连 0 时电平不变，收端提不出定时；③ 谱的低频与直流分量白白占功率。码型就是要在这三点上做取舍。</p>
+  </div>
+
+  <h3>符号（四层定义）</h3>
+  <table>
+    <tr><th style="width:96px">符号</th><th>对象</th><th>定义域 / 取值</th><th>量纲</th><th>随机性</th></tr>
+    <tr><td>\(a_n\)</td><td>第 \(n\) 个码元的电平</td><td>\(n\in\mathbb Z\)；取值集合由码型定，如 \(\{+A,-A\}\) 或 \(\{+A,0,-A\}\)</td><td>V</td><td>随机</td></tr>
+    <tr><td>\(A\)</td><td>电平幅度</td><td>\(A\gt0\)</td><td>V</td><td>确定</td></tr>
+    <tr><td>\(\tau\)</td><td>脉冲实际占据的宽度（不等于码元间隔时叫归零/不归零）</td><td>\(0\lt\tau\le T\)</td><td>s</td><td>确定</td></tr>
+    <tr><td>占空比</td><td>\(\tau/T\)</td><td>(0,1]</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(P(1)\)</td><td>发送 1 的概率</td><td>[0,1]</td><td>无量纲</td><td>题设（常取 1/2）</td></tr>
+    <tr><td>\(b_n\)</td><td>差分码/预编码后的电平（5.6 再正式用）</td><td>\(n\in\mathbb Z\)，取 0/1 或 \(\pm\)</td><td>无量纲或 V</td><td>随机</td></tr>
+    <tr><td>\(V,\,B\)</td><td>HDB3 中的破坏脉冲、补脉冲（取值 \(\pm A\)）</td><td>离散时刻</td><td>V</td><td>由规则确定（给定比特序列后不随机）</td></tr>
+  </table>
+
+  <h3>五类基本波形与三条实际码型（速查）</h3>
+  <table>
+    <tr><th style="width:120px">名称</th><th>电平规则</th><th>优点</th><th>关键缺点</th></tr>
+    <tr><td>单极性 NRZ</td><td>1→\(+A\)，0→0</td><td>最简单</td><td>有直流；长连 0 无跳变</td></tr>
+    <tr><td>双极性 NRZ</td><td>1→\(+A\)，0→\(-A\)</td><td>等概时无直流</td><td>长连 0/1 仍无跳变</td></tr>
+    <tr><td>单极性 RZ</td><td>1→\(+A\)（宽 \(\tau\lt T\)），0→0</td><td>含定时分量</td><td>占空比小、带宽要求高</td></tr>
+    <tr><td>差分码</td><td>\(b_n=a_n\oplus b_{n-1}\)，用 \(b_n\) 发</td><td>相位含糊免疫（看跳变不看绝对值）</td><td>一位错 → 两位错</td></tr>
+    <tr><td>AMI</td><td>1 交替取 \(\pm A\)，0 取 0</td><td>无直流、低频小、自带检错</td><td>长连 0 丢定时</td></tr>
+    <tr><td>HDB3</td><td>AMI + 4 连 0 用 \(000V\)/\(B00V\) 取代</td><td>连 0 不超过 3、无直流</td><td>规则复杂（见下）</td></tr>
+  </table>
+
+  <h3>推导</h3>
+
+  <div class="step">
+    <div class="hd">S1 · 单极性 NRZ 为什么有直流</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">电平 \(a_n\in\{A,0\}\)，\(P(a_n=A)=P(1)\)；各码元同分布（码型本身不引入记忆）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">均值 \(m_a=E[a_n]=A\cdot P(1)+0\cdot(1-P(1))=AP(1)\)。若 \(P(1)=1/2\) 则 \(m_a=A/2\ne0\)。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">存在非零均值 ⇒ 波形含直流分量。<b>“直流在谱上表现为 \(f=0\) 处的 \(\delta\)”这一条要等 5.4 用均值项证出来</b>，此处只登记：码型层面已经埋下 \(m_a\ne0\) 这个因。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S2 · 双极性 / AMI 如何把均值压到零</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">双极性：\(a_n\in\{+A,-A\}\)；AMI：\(a_n\in\{+A,0,-A\}\)，且每遇到 1 就换极性。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">双极性等概时 \(m_a=A\cdot\frac12-A\cdot\frac12=0\)。AMI：设长度 \(K\) 的序列里取 \(+A\) 与 \(-A\) 的个数分别为 \(K_+\)、\(K_-\)（0 码元对和不贡献），则 \(\sum_{n=0}^{K-1}a_n=A(K_+-K_-)\)；因每遇 1 就换号，两数之差不超过 1，即 \(|K_+-K_-|\le1\)，故
+    \[ \left|\sum_{n=0}^{K-1}a_n\right|\le A \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">长序列上均值 \(\to0\)（有界偏差 \(A/K\)），无直流、低频分量小。注意：AMI 的 \(a_n\) 之间有<b>相关性</b>，谱不能按“独立等概”套，必须走 5.4 的周期平均形式。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S3 · HDB3 的取代判据</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① AMI 规则（1 交替取 \(\pm A\)，0 取 0）；② 取代脉冲 \(V\) 与其前一个非零脉冲同极性（破坏 AMI 的交替，故名“破坏点”）；③ 相邻两个 \(V\) 极性交替（否则 \(V\) 自身带直流）；④ 只在 4 连 0 处启用；⑤ \(B\) 为补脉冲，插在 \(V\) 之前三位，与 \(V\) 同极性。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">设 \(V_{\rm prev}\) 为上一个 \(V\) 的极性，本次要插的 \(V\) 满足 \(V=-V_{\rm prev}\)。设自上一个 \(V\) 之后出现的非零脉冲个数为 \(U\)（不含本次的 \(V\)），第 \(j\) 个脉冲的极性为 \((-1)^{j-1}V\)（AMI 交替 + 首个脉冲与 \(V_{\mathrm{prev}}\) 反极）。于是第 \(U\) 个脉冲的极性
+    \[ p_U=(-1)^{U-1}V=\begin{cases}V,&U\text{ 为奇}\\ -V,&U\text{ 为偶}\end{cases} \]
+    分两种情形填这 4 个位置（都用第 \(U\) 个脉冲的极性 \(p_U\) 来判断）：
+    <table>
+      <tr><th style="width:200px">判据（\(U\) 的奇偶）</th><th style="width:140px">填入</th><th>理由（符号验证）</th></tr>
+      <tr><td>\(U\) 为奇 \(\iff p_U=V\)</td><td>\(0\,0\,0\,V\)</td><td>第 \(U\) 个脉冲已是 \(V\)，插入的 \(V\) 与它同极，满足条件②；序列与 AMI 交替在 \(V\) 处“断开”，正是“破坏”</td></tr>
+      <tr><td>\(U\) 为偶 \(\iff p_U=-V\)</td><td>\(B\,0\,0\,V\)，且 \(B=V\)</td><td>第 \(U\) 个脉冲是 \(-V\)，直接插 \(V\) 会与前一个脉冲同极却没有配对；先插 \(B=V\) 使交替继续（\(-V\to V\)），再让 \(V=B\) 完成破坏</td></tr>
+    </table>
+    两条合一：<b>数 \(U\)，奇数用 \(000V\)，偶数用 \(B00V\)</b>。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">① 任意连续 4 位至少含一个非零脉冲（第 4 位就是 \(V\)）\(\Rightarrow\) 最长连 0 为 3；② 每个 \(V\) 与它前一个非零脉冲同极、相邻 \(V\) 交替、\(B\) 与 \(V\) 同极 \(\Rightarrow\) 正脉冲数与负脉冲数之差 \(\le1\)，无直流。代价：编码器要记 \(U\) 的奇偶与 \(V\) 的极性两个状态。<br><b>意义·去向</b>：这两个状态就是交互编码器里的两个变量（奇偶计数与上一 \(V\) 极性），接收端反变换必须复现同样的状态。</div></div>
+  </div>
+  <div class="q">
+    <div class="qt">教材习题 5.6 <span>· 冯穗力教材配套习题汇编</span></div>
+    <p>已知信息代码 \(1000000000001110010000101\)。（1）写 AMI（首个“1”为正）；（3）写 HDB3（设前一破坏点为负、首个“1”为正）。</p>
+    <details><summary>看答案</summary><div class="ans">AMI：\(+1\)，中间 11 个 0，其后 \(-1,+1,-1,0,0,+1,0,0,0,0,-1,0,+1\)。HDB3：这段 11 个 0 拆成“两个 4 连零取代节 + 3 个 0 原位”，第一取代节前“1”的个数为奇 ⇒ \(000V\)（\(V\) 与前一脉冲同极性，取 \(+\)）；其后至第二取代节间“1”的个数为偶 ⇒ \(B00V\)（\(B\)、\(V\) 同极性，且 \(V\) 与前一 \(V\) 反极性，故取 \(-\)）。其余位按 AMI。波形略（原题为画图题）。</div></details>
+  </div>
+
+
+
+  <div class="step">
+    <div class="hd">S4 · 差分码为什么能抗“相位含糊”</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">\(a_n\in\{0,1\}\) 为信息比特；\(b_n=a_n\oplus b_{n-1}\)（模 2 加，\(\oplus\)）；发送端用 \(b_n\) 决定电平极性；接收端可能整体反相（\(b_n'\to1-b_n\)）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">若整串反相，则对所有 \(n\) 有 \(b_n'=\bar b_n=1\oplus b_n\)。于是
+    \[ a_n'=b_n'\oplus b_{n-1}'=(1\oplus b_n)\oplus(1\oplus b_{n-1})=b_n\oplus b_{n-1}=a_n \]
+    （用了模 2 加的结合律与 \(1\oplus1=0\)。）</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">差分译码只看相邻两位的“是否相同”，整体反相被抵消。代价：一位判错会带出两位错（\(a_n\) 与 \(a_{n+1}\) 都用 \(b_n\)）。这个“先编码再判决”的思想，5.6 的预编码会再用一次。</div></div>
+  </div>
+  <div class="q">
+    <div class="qt">教材习题 5.1 <span>· 冯穗力教材配套习题汇编</span></div>
+    <p>已知信息代码 \(111001010000101\)。（1）画出单极性不归零码波形；（2）画出传号差分码波形；（3）画出交替极性码（AMI）波形。</p>
+    <details><summary>看答案</summary><div class="ans">AMI（首个“1”取 \(+\)）：\(+,-,+,0,0,-,0,+,0,0,0,0,-,0,+\)。传号差分（遇 1 翻转、遇 0 保持，起始参考 0）：\(1,0,1,1,1,0,0,1,1,1,1,1,0,0,1\)。单极性：1 高、0 低。画图扣分点：差分码记的是“电平变/不变”，不是“电平正负”；AMI 的 0 恒为零电平。</div></details>
+  </div>
+
+
+  <h3>动手：码型编码器</h3>
+  <div class="fig">
+    <div class="toolrow">
+      <input id="bits" value="1010010001000011" spellcheck="false">
+      <select id="scheme"><option value="ami">AMI</option><option value="hdb3" selected>HDB3</option><option value="diff">差分码</option></select>
+      <button id="go">编码并画波形</button>
+    </div>
+    <canvas id="cw" width="1600" height="420"></canvas>
+    <div class="cap" id="clog">输入只允许 0/1；HDB3 的初始极性约定：首个非零脉冲取正、首个 \(V\) 取负。</div>
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 5.3 → 5.4</div>
+    <ul>
+      <li><b>拿到</b>：码型把 \(a_n\) 的均值 \(m_a\)、方差 \(\sigma_a^2\)、相关性三件事定死了；单极性/双极性/AMI/HDB3 各自的直流与定时性质。</li>
+      <li><b>留下</b>：只说“无直流”“低频小”，没有定量；不知道一个码型到底占多宽谱、功率怎么分布。</li>
+      <li><b>下一节接</b>：给随机序列定义功率谱，并用 \(m_a,\sigma_a^2\)、自相关把 5.3 的定性结论算成公式。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="s4">
+  <h2><span class="no">5.4</span>功率谱：随机序列怎么“做傅里叶变换”</h2>
+
+  <div class="chain">承上：5.3 只给了“有没有直流”的定性说法。<br>启下：谱一旦算出来，5.5 才能判断“带宽多宽、串扰从哪来”。</div>
+
+  <div class="prob">
+    <p><b>问题</b>：\(s(t)=\sum_na_ng_T(t-nT)\) 里的 \(a_n\) 是随机的，每次实现都不同，所以不存在“某一次的傅里叶变换”。能不能像随机信号课那样直接说“\(\mathcal F[s]\)”？不能。唯一的出路是把“谱”定义成<b>平均功率在频率上的分布</b>，然后证明它与某条可算的公式相等。</p>
+  </div>
+
+  <h3>符号（四层定义）</h3>
+  <table>
+    <tr><th style="width:120px">符号</th><th>对象</th><th>定义域 / 取值</th><th>量纲</th><th>随机性</th></tr>
+    <tr><td>\(T_0\)</td><td>截断窗口长度</td><td>\(T_0\to\infty\)；\(T_0=MT\)</td><td>s</td><td>确定</td></tr>
+    <tr><td>\(S_{T_0}(f)\)</td><td>截断信号 \(s(t)\mathbf 1_{[-T_0/2,T_0/2]}\) 的傅里叶变换</td><td>\(f\in\mathbb R\)</td><td>V·s</td><td>随机</td></tr>
+    <tr><td>\(P_s(f)\)</td><td>功率谱密度（单位频率的平均功率）</td><td>\(f\in\mathbb R\)</td><td>V²/Hz</td><td>确定（已取期望与极限）</td></tr>
+    <tr><td>\(N\)</td><td>窗口单侧边界（码元序号由 \(-N\) 到 \(N\)）</td><td>\(N\in\mathbb N\)</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(M\)</td><td>窗口内码元总数</td><td>\(M=2N+1\)</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(N_0\)</td><td>序列统计特性的重复周期（周期平稳的周期）</td><td>\(N_0\in\mathbb N\)</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(R(n,m)\)</td><td>相隔 \(m\) 个位置的自相关</td><td>\(E[a_na^*_{n-m}]\)，依赖 \(n\) 与 \(m\)</td><td>V²</td><td>确定（已取期望）</td></tr>
+    <tr><td>\(\bar R(m)\)</td><td>一个统计周期内的平均自相关</td><td>\(\frac1{N_0}\sum_{i=0}^{N_0-1}R(i,m)\)</td><td>V²</td><td>确定</td></tr>
+    <tr><td>\(G_T(f)\)</td><td>单脉冲 \(g_T\) 的谱</td><td>\(f\in\mathbb R\)</td><td>V·s</td><td>确定</td></tr>
+    <tr><td>\(m_a,\ \sigma_a^2\)</td><td>码元电平均值、方差</td><td>\(m_a=E[a_n]\)，\(\sigma_a^2=E[(a_n-m_a)^2]\)</td><td>V、V²</td><td>确定</td></tr>
+  </table>
+
+  <h3>推导</h3>
+
+  <div class="step">
+    <div class="hd">S1 · 定义：为什么必须“截断 + 期望 + 归一”</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">\(s(t)\) 是功率信号（\(t\in\mathbb R\) 上能量无穷），故不能直接求能量；唯一可定义的量是“平均功率”。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">取窗口 \([-\tfrac{T_0}{2},\tfrac{T_0}{2}]\)（含 \(n=-N..N\)，\(M=2N+1\)，\(T_0=MT\)），先算截断谱再按时间归一：
+    \[ P_s(f)=\lim_{T_0\to\infty}\frac{1}{T_0}E\Big[\big|S_{T_0}(f)\big|^2\Big] \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">这是<b>定义</b>，不是假设；唯一前提是极限存在。取 \(1/T_0\) 而非 \(1/T_0^2\)，是因为要的是“功率”不是“能量”。<br><b>意义·去向</b>：定义里的 \(\frac1{T_0}E|\cdot|^2\) 是全章谱的分母；S5 取极限与量纲核对（V²/Hz）都回到这里。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S2 · 代入信号并换元（时移）：窗口、换元、误差 ε 一步一步来</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① S1 已把 \(S_{T_0}\) <b>定义</b>成窗口内信号的谱，窗口是 \([-T_0/2,T_0/2]\)，\(T_0=MT\)，窗内恰有 \(n=-N..N\) 共 \(2N+1\) 个码元；② \(g_T\) 的支撑宽度 \(\tau_d\ll T\)（故 \(T_0\gg\tau_d\)）；③ 时移性质 \(\mathcal F[g(t-t_0)]=G(f)e^{-\mathrm j2\pi ft_0}\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">
+    <b>ⅰ 先把窗口写出来</b>（它就是 S1 定义里的积分限，不是新符号）：
+    \[ S_{T_0}(f)=\int_{-T_0/2}^{T_0/2}s(t)\,e^{-\mathrm j2\pi ft}\,\mathrm dt. \]
+    <br><b>ⅱ 代入 \(s(t)=\sum_na_ng_T(t-nT)\) 并交换 \(\sum\) 与 \(\int\)</b>（窗内只有 \(2N+1\) 项，是有穷和）：
+    \[ S_{T_0}(f)=\sum_{|n|\le N}a_n\int_{-T_0/2}^{T_0/2}g_T(t-nT)\,e^{-\mathrm j2\pi ft}\,\mathrm dt. \]
+    注意积分限仍带窗口，<b>此时还不能直接写成整条轴</b>。<br>
+    <br><b>ⅲ 换元 \(\tau=t-nT\)</b>：\(\mathrm dt=\mathrm d\tau\)，\(e^{-\mathrm j2\pi ft}=e^{-\mathrm j2\pi f\tau}e^{-\mathrm j2\pi fnT}\)，<b>积分限跟着平移</b>：
+    \[ \int_{-(T_0/2+nT)}^{\,T_0/2-nT}g_T(\tau)\,e^{-\mathrm j2\pi f\tau}\,\mathrm d\tau\cdot e^{-\mathrm j2\pi fnT}. \]
+    对 \(|n|\le N-1\)，这个区间把 \(g_T\) 的整段支撑都包住，积分就是 \(G_T(f)\)；<b>只有 \(n=-N\) 与 \(n=+N\) 两个最边上的码元</b>，脉冲有一截伸出窗口，被切掉。<br>
+    <br><b>ⅳ 把“窗口积分”拆成“整轴积分 − 窗外积分”</b>：
+    \[ \int_{\text{窗口}}g_T=\int_{-\infty}^{\infty}g_T-\int_{\text{窗外}}g_T. \]
+    把 \(-\int_{\text{窗外}}\) 的部分乘上 \(a_n\) 全部收进一个符号（<b>先定义</b>）：
+    \[ \varepsilon\triangleq-\sum_{n=-N}^{N}a_n\int_{\text{窗外}}g_T(\tau)e^{-\mathrm j2\pi f\tau}\,\mathrm d\tau \quad(\text{只有 }n=\pm N\text{ 两项非零}). \]
+    <br><b>ⅴ 代回 ⅲ</b>（用 ⅲ 的整轴积分 \(=G_T(f)\)）：
+    \[ S_{T_0}(f)=G_T(f)\sum_{|n|\le N}a_ne^{-\mathrm j2\pi fnT}+\varepsilon. \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">误差只有两块，来自最边上两个码元伸出窗口的尾巴：\(|\varepsilon|\le2\max|a_n|\cdot\max|g_T|\cdot\tau_d\triangleq C\max|a_n|\)，\(C\) 只由 \(g_T\) 与 \(T\) 决定、与 \(N\) 无关；量纲：\(\max|a_n|\,[\mathrm V]\times\max|g_T|\,[1]\times\tau_d\,[\mathrm s]=\mathrm{V\cdot s}\)，与 \(S_{T_0}\) 一致。\(T_0\to\infty\) 后经 \(1/T_0\) 归一，\(\varepsilon/T_0\to0\)。</div></div>
+  </div>
+
+  <div class="fig">
+    <svg viewBox="0 0 900 210" width="100%" role="img" aria-label="窗口与边缘被切掉的脉冲">
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif">
+        <rect x="175" y="30" width="550" height="120" fill="#f6f2e6"/>
+        <line x1="60" y1="150" x2="840" y2="150" stroke="#c8cfd8"/>
+        <g stroke="#0d6e63" stroke-width="1.6" fill="#ffffff">
+          <rect x="142" y="70" width="66" height="80"/>
+          <rect x="417" y="70" width="66" height="80"/>
+          <rect x="692" y="70" width="66" height="80"/>
+        </g>
+        <rect x="142" y="70" width="33" height="80" fill="#f0c9b0" stroke="#a4471c" stroke-width="1.2"/>
+        <rect x="725" y="70" width="33" height="80" fill="#f0c9b0" stroke="#a4471c" stroke-width="1.2"/>
+        <line x1="175" y1="30" x2="175" y2="150" stroke="#8a6d1f" stroke-dasharray="4 4"/>
+        <line x1="725" y1="30" x2="725" y2="150" stroke="#8a6d1f" stroke-dasharray="4 4"/>
+        <text x="175" y="24" text-anchor="middle" font-size="12" fill="#8a6d1f">−T₀/2</text>
+        <text x="725" y="24" text-anchor="middle" font-size="12" fill="#8a6d1f">T₀/2</text>
+        <text x="450" y="24" text-anchor="middle" font-size="12" fill="#465262">窗口（S1 定义里截断的那一刀），共 2N+1 个码元</text>
+        <text x="450" y="182" text-anchor="middle" font-size="12" fill="#465262">t →</text>
+        <text x="120" y="120" font-size="12" fill="#465262">n=−N</text>
+        <text x="450" y="120" text-anchor="middle" font-size="12" fill="#465262">n=0</text>
+        <text x="790" y="120" font-size="12" fill="#465262">n=+N</text>
+        <text x="158" y="66" text-anchor="middle" font-size="11" fill="#a4471c">ε</text>
+        <text x="742" y="66" text-anchor="middle" font-size="11" fill="#a4471c">ε</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-2　窗口来自 S1 的截断定义；只有最边上两个码元的脉冲有尾巴伸到窗口外（浅红两块），二者合起来就是 \(\varepsilon\)。中间的码元脉冲整段在窗内，不产生误差。</div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S3 · 模平方、双求和：串扰式的自相关结构出现</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">\(|z|^2=zz^*\)；期望线性（不要求独立）；\(R(n,k)\triangleq E[a_na_k^*]\) 存在。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">
+    \[ \big|S_{T_0}\big|^2=\big|G_T\big|^2\sum_{n}\sum_{k}a_na_k^*e^{-\mathrm j2\pi fT(n-k)}+O(\varepsilon) \]
+    取期望并令 \(m=n-k\)（\(k=n-m\)）：
+    \[ E\big|S_{T_0}\big|^2=\big|G_T(f)\big|^2\sum_{m}\Big[\sum_{n=-N}^{N}R(n,n-m)\Big]e^{-\mathrm j2\pi fTm}+O(\varepsilon N) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">核心式子。注意：\(R\) 同时依赖 \(n\) 与 \(m\)，<b>此时不能把内层和当成 \(M\bar R(m)\)</b>。是否与 \(n\) 无关，是下一步才允许讨论的事。<br><b>意义·去向</b>：本步只把双求和写成含 \(\bar R\) 的形式，还没做平均；处理 \(n\) 依赖留给 S4，取极限留给 S5。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S4 · 周期平稳：按统计周期求平均（这一步最容易被跳过）</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">序列周期平稳：\(R(n+N_0,m)=R(n,m)\) 对一切 \(n,m\)（\(N_0\) 为统计周期）。若序列本身就是宽平稳（含独立同分布码），取 \(N_0=1\) 即可。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">把窗口内 \(2N+1\) 个 \(n\) 按模 \(N_0\) 分组：共 \(\lfloor M/N_0\rfloor\) 个完整周期，余 \(r=M-N_0\lfloor M/N_0\rfloor\lt N_0\) 项。故对每个固定 \(m\)，
+    \[ \sum_{n=-N}^{N}R(n,m)=\frac{M}{N_0}\sum_{i=0}^{N_0-1}R(i,m)+O(N_0)=M\bar R(m)+O(N_0) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(\bar R(m)=\frac1{N_0}\sum_{i=0}^{N_0-1}R(i,m)\)；相对误差 \(O(N_0/M)=O(1/N)\to0\)。宽平稳时 \(N_0=1\)，\(\bar R(m)=R(m)\)，回到熟悉形式。<br><b>意义·去向</b>：平均后 \(R(n,m)\to\bar R(m)\)，S5 才能写成 \(\sum_m\bar R(m)e^{-\mathrm j2\pi fmT}\)；例 5.4.2 的 AMI 就靠这一步才算得出来。</div></div>
+  </div>
+
+
+  <div class="fig">
+    <svg viewBox="0 0 900 190" width="100%" role="img" aria-label="按统计周期分组取平均">
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif">
+        <rect x="130" y="60" width="150" height="40" fill="#eef4f1"/>
+        <rect x="280" y="60" width="150" height="40" fill="#f7f3e8"/>
+        <rect x="430" y="60" width="150" height="40" fill="#eef4f1"/>
+        <rect x="580" y="60" width="150" height="40" fill="#f7f3e8"/>
+        <rect x="730" y="60" width="50" height="40" fill="#f0c9b0"/>
+        <line x1="80" y1="100" x2="820" y2="100" stroke="#c8cfd8"/>
+        <g stroke="#0d6e63" stroke-width="1.4">
+          <line x1="130" y1="100" x2="130" y2="108"/><line x1="180" y1="100" x2="180" y2="108"/>
+          <line x1="230" y1="100" x2="230" y2="108"/><line x1="280" y1="100" x2="280" y2="112"/>
+          <line x1="330" y1="100" x2="330" y2="108"/><line x1="380" y1="100" x2="380" y2="108"/>
+          <line x1="430" y1="100" x2="430" y2="112"/><line x1="480" y1="100" x2="480" y2="108"/>
+          <line x1="530" y1="100" x2="530" y2="108"/><line x1="580" y1="100" x2="580" y2="112"/>
+          <line x1="630" y1="100" x2="630" y2="108"/><line x1="680" y1="100" x2="680" y2="108"/>
+          <line x1="730" y1="100" x2="730" y2="112"/>
+        </g>
+        <g font-size="11" fill="#465262" text-anchor="middle">
+          <text x="205" y="40">第 1 个周期：N₀ 项</text>
+          <text x="505" y="40">…… 共 ⌊M/N₀⌋ 组</text>
+          <text x="755" y="40" fill="#a4471c">余 r 项</text>
+          <text x="755" y="128" fill="#a4471c">r = M − N₀⌊M/N₀⌋</text>
+        </g>
+        <text x="80" y="82" font-size="12" fill="#465262">n = −N</text>
+        <text x="820" y="82" font-size="12" fill="#465262" text-anchor="end">n = N</text>
+        <text x="450" y="165" font-size="12" fill="#465262" text-anchor="middle">长度 M = 2N+1 的窗口按模 N₀ 分组：前 ⌊M/N₀⌋ 组是完整周期，尾巴 r 项单算</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-5　周期平均的分组。同一组的 \(N_0\) 个位置只差一个周期位移，\(R(i,m)\) 值相同，故 \(\sum_{n=-N}^{N}R(n,m)=\frac{M}{N_0}\sum_{i=0}^{N_0-1}R(i,m)+O(N_0)\)；余项只来自尾巴 \(r\lt N_0\) 项。</div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S5 · 代入极限</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">S1 的定义；S2–S4 的中间结果；\(\sum_m|\bar R(m)|\lt\infty\)（保证对 \(m\) 的级数收敛）；\(T_0=MT\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">把 \(E|S_{T_0}|^2=\big|G_T\big|^2\big[M\sum_m\bar R(m)e^{-\mathrm j2\pi fTm}+O(N_0)\big]+o(M)\) 代入定义，并用 \(M/T_0=1/T\)：
+    \[ P_s(f)=\lim_{T_0}\frac{1}{T_0}\Big[|G_T|^2M\sum_m\bar R(m)e^{-\mathrm j2\pi fTm}\Big]=\frac{|G_T(f)|^2}{T}\sum_{m=-\infty}^{\infty}\bar R(m)e^{-\mathrm j2\pi fTm} \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">量纲核对：\(|G_T|^2\) 的量纲为 \(\mathrm{s^2}\)（\(g_T\) 无量纲、只作形状），\(\bar R\) 为 \(\mathrm{V^2}\)，除 \(T\,[\mathrm{s}]\) 得 \(\mathrm{V^2\cdot s}=\mathrm{V^2/Hz}\)，与 S1 定义中 \(\frac1{T_0}E[|S_{T_0}|^2]\) 一致。<br><b>意义·去向</b>：这是全章功率谱的总公式——S6/S7 只是把它拆成连续谱加线谱，两个例子只是代不同的 \(\bar R(m)\)。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S6 · 引理：δ 梳的傅里叶级数（逐步展开）</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① \(D(f)\triangleq\sum_k\delta(f-k/T)\)，\(k\in\mathbb Z\)，\(T\gt0\)（广义函数，按广义函数意义理解）；②（外部前提，第 1 章傅里叶级数）周期为 \(P\) 的（广义）函数可展成傅里叶级数 \(D(f)=\sum_nc_ne^{\mathrm j2\pi nf/P}\)，系数 \(c_n=\frac1P\int_0^P D(f)e^{-\mathrm j2\pi nf/P}\mathrm df\)，此处 \(P=1/T\)，故 \(c_n=T\int_0^{1/T}D(f)e^{-\mathrm j2\pi nfT}\mathrm df\)；③ 抽样性质 \(\int\delta(f-f_0)\varphi(f)\mathrm df=\varphi(f_0)\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">
+    <b>ⅰ 先确认周期性</b>：令 \(f\to f+1/T\)，则 \(f-k/T=(f+1/T)-(k+1)/T\)，指标 \(k\to k+1\)，求和遍历 \(\mathbb Z\) 不变 ⇒ \(D(f+1/T)=D(f)\)，周期 \(1/T\)。<br>
+    <br><b>ⅱ 算系数</b>：在 \([0,1/T)\) 内 \(D\) 只有一项 δ，即 \(k=0\) 的 \(\delta(f)\)（\(k\ne0\) 时 \(k/T\notin[0,1/T)\)）。由抽样性质（取 \(f_0=0,\ \varphi(f)=e^{-\mathrm j2\pi nfT}\)）：
+    \[ c_n=T\int_0^{1/T}\delta(f)e^{-\mathrm j2\pi nfT}\mathrm df=T\cdot e^{0}=T, \]
+    与 \(n\) 无关。这一步的“代入”是 \(f=0\)，不是“δ 等于 1”。<br>
+    <br><b>ⅲ 写出展开</b>：\(D(f)=\sum_nc_ne^{\mathrm j2\pi nfT}=\sum_nT e^{\mathrm j2\pi nfT}\)。<br>
+    <br><b>ⅳ 两边除以 \(T\)</b>：\(\frac1TD(f)=\sum_ne^{\mathrm j2\pi nfT}\)。<br>
+    <br><b>ⅴ 指标替换</b> \(n\to-n\)（求和仍遍历 \(\mathbb Z\)，替换不改变和）：
+    \[ \sum_ne^{\mathrm j2\pi nfT}=\sum_ne^{-\mathrm j2\pi nfT}. \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(\boxed{\sum_ne^{-\mathrm j2\pi nfT}=\frac1T\sum_k\delta\!\left(f-\frac kT\right)}\)。这是<b>广义函数意义</b>下的等式（两边是同一周期的 δ 梳），不能当普通函数逐点相等；它把“时域离散抽样”翻译成“频域周期复制”。</div></div>
+  </div>
+
+
+  <div class="fig">
+    <svg viewBox="0 0 900 240" width="100%" role="img" aria-label="时域冲激串与频域δ梳">
+      <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#a4471c"/></marker></defs>
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif">
+        <text x="80" y="26" font-size="12" fill="#465262">时域：冲激串 ∑δ(t−nT)，间隔 T，每条面积 1</text>
+        <line x1="80" y1="95" x2="820" y2="95" stroke="#c8cfd8"/>
+        <g stroke="#0d6e63" stroke-width="2">
+          <line x1="210" y1="95" x2="210" y2="55"/><line x1="330" y1="95" x2="330" y2="55"/>
+          <line x1="450" y1="95" x2="450" y2="45"/><line x1="570" y1="95" x2="570" y2="55"/>
+          <line x1="690" y1="95" x2="690" y2="55"/>
+        </g>
+        <g font-size="11" fill="#465262" text-anchor="middle">
+          <text x="210" y="114">−2T</text><text x="330" y="114">−T</text><text x="450" y="118">0</text>
+          <text x="570" y="114">T</text><text x="690" y="114">2T</text>
+        </g>
+        <line x1="560" y1="130" x2="632" y2="130" stroke="#a4471c" marker-end="url(#ar)"/>
+        <text x="642" y="134" font-size="11" fill="#a4471c">傅里叶级数（S6 五步）</text>
+        <text x="80" y="168" font-size="12" fill="#465262">频域：δ 梳 (1/T)∑δ(f−k/T)，间隔 1/T，每条高 1/T</text>
+        <line x1="80" y1="215" x2="820" y2="215" stroke="#c8cfd8"/>
+        <g stroke="#8a6d1f" stroke-width="2">
+          <line x1="210" y1="215" x2="210" y2="185"/><line x1="330" y1="215" x2="330" y2="185"/>
+          <line x1="450" y1="215" x2="450" y2="180"/><line x1="570" y1="215" x2="570" y2="185"/>
+          <line x1="690" y1="215" x2="690" y2="185"/>
+        </g>
+        <g font-size="11" fill="#465262" text-anchor="middle">
+          <text x="210" y="232">−2/T</text><text x="330" y="232">−1/T</text><text x="450" y="232">0</text>
+          <text x="570" y="232">1/T</text><text x="690" y="232">2/T</text>
+        </g>
+      </g>
+    </svg>
+    <div class="cap">图 5-4　时域离散 \(\leftrightarrow\) 频域周期。时域每隔 \(T\) 放一个冲激，频域就每隔 \(1/T\) 复制一条 δ，每条“高度”是 \(1/T\)——这正是 S6 引理两侧。</div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S7 · 拆成“连续谱 + 线谱”：均值管线谱，方差管连续谱</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">
+    <b>归属先说清</b>：本行不是新定理，是教材式 (5.4.29)〔即“平稳序列基带信号的功率谱”式，其来源是对符号序列的自相关做傅里叶变换——维纳–辛钦关系〕在“码元独立同分布”下的<b>特例</b>。下面 ①–⑤ 是它成立所需的全部条件，缺一条结论就不成立，不能直接套数。<br>
+    ① <b>二阶矩有限</b>：\(E|a_n|^2\lt\infty\)，否则 \(\sigma_a^2\)、\(\bar R(0)\) 无定义；<br>
+    ② <b>独立同分布</b>（比“平稳”更强）：均值 \(m_a\) 与 \(n\) 无关，自相关只依赖 \(m\)，且
+    \[ \bar R(m)=E[a_na^*_{n-m}]=\begin{cases}\sigma_a^2+m_a^2,&m=0\\ m_a^2,&m\ne0\end{cases}\qquad(\text{即 }N_0=1) \]
+    这里 \(m\ne0\) 时用“独立 ⇒ 期望可乘”，不是用“对称 ⇒ 为零”；<br>
+    ③ <b>线性、时不变的脉冲成形</b>：\(s(t)=\sum_na_ng_T(t-nT)\)，脉冲形状不随 \(n\) 变（AMI 这类“极性随历史变”的码，变的只是幅度 \(a_n\)，形状不变，故仍可用，但 \(\bar R(m)\) 要按例 5.4.2 逐项算，不能代 ②）；<br>
+    ④ <b>可积与可和</b>：\(g_T\in L^1\) ⇒ \(G_T(f)\) 有界连续、\(\max|G_T|\lt\infty\)；\(\sum_m|\bar R(m)|\lt\infty\)（在 ② 下只有三项，自动成立）⇒ S3–S5 的“求和移出积分”与“逐项取极限”合法；S1 的 \(T_0\to\infty\) 平均按均方可收敛；<br>
+    ⑤ <b>δ 等式的意义</b>：ⅱ 的 \(\sum_ne^{-\mathrm j2\pi nfT}=\frac1T\sum_k\delta(f-k/T)\) 是<b>广义函数（分布）意义</b>下的恒等，普通函数意义下两边都不收敛；正因为 \(G_T\) 连续，右端的 \(\delta\) 乘以 \(|G_T|^2\) 才有定义。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">
+    <b>ⅰ 代入 ②</b>，把 \(m=0\) 与 \(m\ne0\) 分开：
+    \[ P_s(f)=\frac{|G_T|^2}{T}\Big[(\sigma_a^2+m_a^2)+m_a^2\sum_{m\ne0}e^{-\mathrm j2\pi fmT}\Big]. \]
+    <br><b>ⅱ 用 S6 引理算 \(m\ne0\) 的和</b>：\(\sum_{m\ne0}e^{-\mathrm j2\pi fmT}=\sum_me^{-\mathrm j2\pi fmT}-1=\frac1T\sum_k\delta(f-k/T)-1\)。<br>
+    <br><b>ⅲ 代回 ⅰ</b>：\((\sigma_a^2+m_a^2)+m_a^2\big[\frac1T\sum_k\delta-1\big]=\sigma_a^2+\frac{m_a^2}{T}\sum_k\delta(f-k/T)\)，故
+    \[ P_s(f)=\frac{\sigma_a^2}{T}|G_T(f)|^2+\frac{m_a^2}{T^2}|G_T(f)|^2\sum_k\delta\!\left(f-\frac kT\right). \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">
+    \[ P_s(f)=\underbrace{\frac{\sigma_a^2}{T}|G_T(f)|^2}_{\text{连续谱}}+\underbrace{\frac{m_a^2}{T^2}|G_T(f)|^2\sum_k\delta\!\left(f-\frac{k}{T}\right)}_{\text{线谱}} \]
+    <b>读法与条件复核</b>：连续谱由方差 \(\sigma_a^2\) 定标、形状由 \(|G_T|^2\) 定；线谱齿距 \(1/T\)，第 \(k\) 齿的权重是 \(\frac{m_a^2}{T^2}|G_T(k/T)|^2\)。<br>
+    · 线谱“看得见”需<b>两个条件同时成立</b>：\(m_a\ne0\) <u>且</u> \(G_T(k/T)\ne0\)。若 \(m_a\ne0\) 但 \(G_T(k/T)=0\)，该齿被脉冲谱的零点吃掉（例：宽度为 \(T\) 的矩形脉冲，\(\mathrm{Sa}(\pi fT)\) 在 \(f=k/T\) 全为零，即使有直流均值也只剩 \(k=0\) 一条）。<br>
+    · 单位：\(P_s\)［V²/Hz］；\(m_a=0\) 时方差只影响连续谱形状，不产生任何线。<br>
+    · <b>边界</b>：仅对“线性时不变成形 + 平稳（此处 iid）符号序列”成立；脉冲形状随 \(n\) 变、非线性、非平稳（时变信道）都不能套本条，须回到 (5.4.29) 的一般形式逐项算 \(\bar R(m)\)。<br>
+    · <b>反例（AMI，不能套）</b>：AMI 的 \(a_n\) 极性由上一非零脉冲决定，码元<b>不独立</b>，② 直接失效：\(R_a(\pm1)=-A^2/4\ne0\)。硬套本条会得 \(P_s=\frac{\sigma_a^2}{T}|G_T|^2\)、以为除 \(f=0\) 外处处不出现线谱，而 AMI 实际是两瓣连续谱；正确做法是逐项算 \(\bar R(m)\)（例 5.4.2）。HDB3、差分码、部分响应这些有记忆码型同理，一律不能用本条。</div></div>
+  </div>
+  <div class="q">
+    <div class="qt">教材习题 5.2 <span>· 冯穗力教材配套习题汇编</span></div>
+    <p>独立二进制序列，0/1 等概，比特间隔 \(T_b\)，基本波形 \(s_1,s_2\) 如题图。分两种情形：(a) \(s_2=-s_1\)；(b) \(s_2=0\)。写出双边功率谱并标出频率值。</p>
+    <details><summary>看答案</summary><div class="ans">通用式 \(P(f)=\frac{\sigma^2}{T_b}|G(f)|^2+\frac{m_a^2}{T_b^2}\sum_k|G(k/T_b)|^2\delta(f-k/T_b)\)。（a）双极性：\(m_a=0\) ⇒ 只有连续谱（\(\sigma^2=A^2\)），无线谱；（b）单极性：\(m_a=A/2\) ⇒ 连续谱外多一串 \(1/T_b\) 间隔的 \(\delta\)，每根强度 \((m_a^2/T_b^2)|G(k/T_b)|^2\)。题图缺则不必给数值，写对结构即得分。</div></details>
+  </div>
+
+
+  <h3>两个必须会套的例子</h3>
+  <div class="step">
+    <div class="hd">例 5.4.1 · 双极性等概（\(a_n=\pm A\)，彼此独立）</div>
+    <div class="row"><div class="k">先决条件</div>
+      <div class="v">① \(P(+A)=P(-A)=1/2\)，且各码元相互独立（无记忆）；② \(g_T(t)=1\)（\(|t|\lt\tau/2\)），其谱 \(G_T(f)=A\tau\mathrm{Sa}(\pi f\tau)\) 由 5.5 S6 的“同型积分”算出；③ 量纲：\(a_n\)［V］，\(g_T\) 无量纲，故 \(G_T\)［V·s］、\(\bar R\)［V²］、\(P_s\)［V²/Hz］；④ 用 S5 的 \(P_s=\frac{|G_T|^2}{T}\sum_m\bar R(m)e^{-\mathrm j2\pi fmT}\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">
+    <b>ⅰ 均值</b>：\(m_a=\tfrac12(+A)+\tfrac12(-A)=0\)（随机性：每个 \(a_n\) 以 \(1/2\) 取 \(\pm A\)，与 \(n\) 无关）。
+    <br><b>ⅱ \(m=0\)</b>：\(a_n^2=A^2\) 恒成立（\((\pm A)^2=A^2\)），故 \(\bar R(0)=E[a_n^2]=A^2\)。
+    <br><b>ⅲ \(m\ne0\)</b>：独立 ⇒ 联合密度可乘 ⇒ \(E[a_na_{n+m}]=E[a_n]E[a_{n+m}]=m_a\cdot m_a=0\)。这里用的是“独立才可乘期望”这一条，不是“取值对称”就算 0；若两码元相关，乘积期望一般不为零（见例 5.4.2）。
+    <br><b>ⅳ 代入 S5</b>：
+    \[ P_s(f)=\frac{A^2}{T}\big|G_T(f)\big|^2=\frac{A^2\tau^2}{T}\mathrm{Sa}^2(\pi f\tau) \]
+    （只有 \(m=0\) 项非零，指数因子 \(e^{0}=1\)，其余项 \(=0\) 全消失。）</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">纯连续谱、无直流线谱（\(m_a=0\) ⇒ S7 的线谱项整条为零）；第一零点 \(f=1/\tau\)。占空比 \(\tau/T\) 越小，谱越宽——与“矩形越窄、谱越宽”同一事实。</div></div>
+  </div>
+  <div class="q">
+    <div class="qt">教材习题 5.4 <span>· 冯穗力教材配套习题汇编</span></div>
+    <p>推导双极性不归零码的功率谱密度计算公式。</p>
+    <details><summary>看答案</summary><div class="ans">\(a_n=\pm A\) 等概 ⇒ \(m_a=0\)、\(\sigma^2=A^2\)；宽 \(T\) 幅 \(A\) 的矩形 ⇒ \(G(f)=AT\,\mathrm{Sa}(\pi fT)\)。代入得 \(P_s(f)=\frac{A^2}{T}|G(f)|^2=A^2T\,\mathrm{Sa}^2(\pi fT)\)，无线谱，零点 \(f=k/T\;(k\ne0)\)。对照：改成 0/1 单极性，\(m_a=A/2\) 就会凭空多出一串 \(\delta\)——这就是“为什么双极性没有直流”。</div></details>
+  </div>
+
+
+
+  <div class="step">
+    <div class="hd">例 5.4.2 · AMI（有记忆：\(a_n\) 与 \(a_{n-1}\) 相关，必须逐项算）</div>
+    <div class="row"><div class="k">先决条件</div>
+      <div class="v">① 比特独立等概；② AMI 映射：比特 \(b_n=0\Rightarrow a_n=0\)；\(b_n=1\Rightarrow a_n=\pm A\)，极性相对上一个非零脉冲反号（“交替”）；③ 因比特 iid，序列平移后分布不变 ⇒ 序列广义平稳，\(R(n,m)=E[a_na^*_{n+m}]\) 与 \(n\) 无关，可直接套式 (5.4.29) \(P_s=\frac{|G_T|^2}{T}\sum_mR_a(m)e^{-\mathrm j2\pi fmT}\)；④ 量纲：\(a_n\)［V］，\(R_a(m)\)［V²］；⑤ 算法上把“上一非零脉冲极性 \(\pm\)”当隐状态、按 \(N_0=2\) 分组，只是为了让条件概率写得清楚，结果与 N₀=1 一致。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">
+    <b>ⅰ 单符号分布</b>：\(P(a_n=0)=P(b_n=0)=1/2\)；\(b_n=1\) 时极性由历史定、与当前比特独立，故 \(P(+A)=P(-A)=\frac12\cdot\frac12=1/4\)。于是
+    \[ m_a=\tfrac14(-A)+\tfrac12(0)+\tfrac14(+A)=0 .\]
+
+    <br><b>ⅱ \(m=0\)</b>：\(a_n^2\) 只取 \(A^2\)（概率 \(1/2\)）或 \(0\)（概率 \(1/2\)），
+    \[ R_a(0)=E[a_n^2]=\tfrac14A^2+\tfrac12\cdot0+\tfrac14A^2=\tfrac{A^2}{2}. \]
+
+    <br><b>ⅲ \(m=\pm1\)：列九种组合的概率</b>。关键是条件概率 \(P(a_{n+1}\mid a_n)\)：上一脉冲极性已知时，下一个“1”的极性被钉死（交替），而下一个比特本身仍以 \(1/2\) 独立取 0/1。
+
+    <table style="border-collapse:collapse;font-size:12.5px;margin:8px 0;width:100%">
+      <tr style="background:#f4f0e7"><th style="padding:4px 8px;border:1px solid #e2ddd0">\(a_n\)</th><th style="padding:4px 8px;border:1px solid #e2ddd0">\(a_{n+1}\)</th><th style="padding:4px 8px;border:1px solid #e2ddd0">\(a_na_{n+1}\)</th><th style="padding:4px 8px;border:1px solid #e2ddd0">\(P\)（联合）</th></tr>
+      <tr><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">\(1/2\cdot1/2=1/4\)</td></tr>
+      <tr><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">\(+A\)</td><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">\(1/2\cdot1/4=1/8\)</td></tr>
+      <tr><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">\(-A\)</td><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">\(1/2\cdot1/4=1/8\)</td></tr>
+      <tr><td style="padding:3px 8px;border:1px solid #eee">\(+A\)</td><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">\(1/4\cdot1/2=1/8\)</td></tr>
+      <tr><td style="padding:3px 8px;border:1px solid #eee">\(+A\)</td><td style="padding:3px 8px;border:1px solid #eee">\(+A\)</td><td style="padding:3px 8px;border:1px solid #eee">\(+A^2\)</td><td style="padding:3px 8px;border:1px solid #eee">\(1/4\cdot0=0\)（交替，不可能）</td></tr>
+      <tr><td style="padding:3px 8px;border:1px solid #eee">\(+A\)</td><td style="padding:3px 8px;border:1px solid #eee">\(-A\)</td><td style="padding:3px 8px;border:1px solid #eee">\(-A^2\)</td><td style="padding:3px 8px;border:1px solid #eee">\(1/4\cdot1/2=1/8\)</td></tr>
+      <tr><td style="padding:3px 8px;border:1px solid #eee">\(-A\)</td><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">0</td><td style="padding:3px 8px;border:1px solid #eee">\(1/4\cdot1/2=1/8\)</td></tr>
+      <tr><td style="padding:3px 8px;border:1px solid #eee">\(-A\)</td><td style="padding:3px 8px;border:1px solid #eee">\(+A\)</td><td style="padding:3px 8px;border:1px solid #eee">\(-A^2\)</td><td style="padding:3px 8px;border:1px solid #eee">\(1/4\cdot1/2=1/8\)</td></tr>
+      <tr><td style="padding:3px 8px;border:1px solid #eee">\(-A\)</td><td style="padding:3px 8px;border:1px solid #eee">\(-A\)</td><td style="padding:3px 8px;border:1px solid #eee">\(+A^2\)</td><td style="padding:3px 8px;border:1px solid #eee">\(1/4\cdot0=0\)（交替，不可能）</td></tr>
+    </table>
+
+    把非零项加起来（\(+A^2\) 的两项概率都是 0）：
+    \[ R_a(1)=\sum(\text{乘积}\cdot\text{概率})=(-A^2)\cdot\tfrac18+(-A^2)\cdot\tfrac18=-\tfrac{A^2}{4},\qquad R_a(-1)=R_a(1)=-\tfrac{A^2}{4}. \]
+
+    <br><b>ⅳ \(m=2\) 单独算一遍</b>（这一步最容易被“想当然”弄错）：\(a_na_{n+2}\ne0\) 要求 \(b_n=b_{n+2}=1\)，概率 \(\frac12\cdot\frac12=1/4\)；此时两脉冲之间的符号翻转次数是 \(1+b_{n+1}\)（端点那一次 + 中间这位是否为 1），所以
+    \[ a_na_{n+2}=A^2(-1)^{1+b_{n+1}}=\begin{cases}-A^2,&b_{n+1}=0\ (P=1/2)\\ +A^2,&b_{n+1}=1\ (P=1/2)\end{cases} \]
+    条件期望 \(\frac12(-A^2)+\frac12(+A^2)=0\)，故
+    \[ R_a(2)=\tfrac14\cdot0=0 .\]
+
+    <br><b>ⅴ 一般的 \(m\ge2\)</b>：同 ⅳ，\(b_n=b_{n+m}=1\)，中间 \(m-1\) 个比特里“1”的个数 \(K\sim\mathrm{Bin}(m-1,\tfrac12)\)，翻转次数 \(1+K\)，
+    \[ a_na_{n+m}=A^2(-1)^{1+K}=-A^2(-1)^{K}. \]
+    因 \(m-1\ge1\)，\(K\) 与 \(m-1-K\) 同分布 ⇒ \(P(K\text{ 偶})=P(K\text{ 奇})=\frac12\) ⇒ 条件期望 \(=0\) ⇒ \(R_a(m)=0\)。所以
+    \[ \boxed{\,R_a(0)=\tfrac{A^2}{2},\quad R_a(\pm1)=-\tfrac{A^2}{4},\quad R_a(m)=0\ (|m|\ge2)\,} \]
+    注意：\(R_a(\pm2)\ne A^2/16\)。AMI 有记忆，不能按“相邻码元独立”去近似；按 ⅳ 的符号账，±2 处一正一负恰好抵消。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">
+    代入式 (5.4.29)，用 \(R_a(\pm1)=R_a(1)\) 合并：
+    \[ \sum_mR_a(m)e^{-\mathrm j2\pi fmT}=R_a(0)+2R_a(1)\cos(2\pi fT)=\tfrac{A^2}{2}-\tfrac{A^2}{2}\cos(2\pi fT)=A^2\sin^2(\pi fT) \]
+    故
+    \[ P_s(f)=\frac{A^2}{T}\big|G_T(f)\big|^2\sin^2(\pi fT). \]
+    两件事一起读：① \(\sum_mR_a(m)=R_a(0)+2R_a(1)=0\) ⇒ \(f=0\) 处无线谱 ⇒ 无直流；② \(\sin^2(\pi fT)\) 在 \(f=k/T\)（含 \(k=0\)）为零 ⇒ 谱在 \(1/T,2/T,\dots\) 处也有零点，能量集中在 \(1/(2T)\) 附近（AMI 谱的两瓣形状）。若把 \(\bar R\) 当独立的 \(R_a\) 套用，会得到 \(\bar R(m)=0\ (m\ne0)\)，结论“无直流”碰巧对，但连续谱形状全错——这就是 S4 不能跳的原因。</div></div>
+  </div>
+
+
+  <div class="fig">
+    <svg viewBox="0 0 880 230" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto">
+      <g font-family="'Noto Sans SC',system-ui,sans-serif" font-size="12" fill="#1c2430">
+      <line x1="60" y1="190" x2="820" y2="190" stroke="#c8cfd8"/>
+      <line x1="60" y1="40" x2="60" y2="190" stroke="#c8cfd8"/>
+      <path d="M60,190 C120,188 140,120 200,112 C240,106 260,150 300,160 C330,168 340,120 370,96
+               C400,72 420,58 450,60 C480,62 490,110 520,140 C550,168 570,176 620,182 C680,188 760,189 820,190"
+            fill="none" stroke="#0d6e63" stroke-width="2"/>
+      <g stroke="#a4471c" stroke-width="2">
+        <line x1="60" y1="190" x2="60" y2="32"/><line x1="149" y1="190" x2="149" y2="176"/>
+        <line x1="237" y1="190" x2="237" y2="176"/><line x1="326" y1="190" x2="326" y2="60"/>
+        <line x1="415" y1="190" x2="415" y2="176"/><line x1="503" y1="190" x2="503" y2="176"/>
+      </g>
+      <text x="66" y="26" fill="#a4471c" font-size="11.5">线谱：f = k/T 处的 δ</text>
+      <text x="470" y="46" fill="#0d6e63" font-size="11.5">连续谱：|G_T(f)|² 形状</text>
+      <text x="400" y="212" fill="#465262" text-anchor="middle">f</text>
+      <text x="26" y="120" fill="#465262" transform="rotate(-90 26,120)">P_s(f)</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-3　一般码型的谱 = 连续谱（形状由 \(|G_T|^2\) 定）+ 间隔 \(1/T\) 的线谱（高度由 \(m_a^2\) 定）。</div>
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 5.4 → 5.5</div>
+    <ul>
+      <li><b>拿到</b>：\(P_s(f)=\frac{|G_T|^2}{T}\sum_m\bar R(m)e^{-\mathrm j2\pi fmT}\)；连续谱/线谱的分工（方差管连续、均值管线）；两种序列（独立/有记忆）的套用规则。</li>
+      <li><b>留下</b>：谱算出来了，但还没回答“占多宽才算不串扰”。带宽是谱支撑宽度，而串扰是时域抽样点的事——两者尚未连上。</li>
+      <li><b>下一节接</b>：把“抽样点上 \(h\) 为零”翻译成频域条件，得到奈氏第一准则与带宽账。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="s5">
+  <h2><span class="no">5.5</span>奈奎斯特第一准则：把“抽样点为零”翻译成频域</h2>
+
+  <div class="chain">承上：5.2 给出无串扰条件 \(h(t_0+mT)=\delta_m\)，但那是时域条件，无法直接判断一个滤波器合不合格。<br>启下：得到频域判据之后，才有“带宽账”，也才有 5.6 想省带宽的动机。</div>
+
+  <div class="prob">
+    <p><b>问题</b>：给定一个滤波器的频响 \(H(f)\)，怎么一眼看出它抽样点上有没有串扰？反过来，满足 \(h(kT)=\delta_k\) 的 \(H(f)\) 长什么样、最少要占多宽？</p>
+  </div>
+
+  <h3>符号（四层定义）</h3>
+  <table>
+    <tr><th style="width:110px">符号</th><th>对象</th><th>定义域 / 取值</th><th>量纲</th><th>随机性</th></tr>
+    <tr><td>\(h(t)\)</td><td>等效冲激响应（5.2 合成）</td><td>\(t\in\mathbb R\)，连续、绝对可积</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(H(f)\)</td><td>其傅里叶变换</td><td>\(H(f)=\int h(t)e^{-\mathrm j2\pi ft}\mathrm dt\)</td><td>s（因 \(h\) 无量纲）</td><td>确定</td></tr>
+    <tr><td>\(t_0\)</td><td>抽样相位（判决时刻相对码元起点的偏移）</td><td>\(t_0\in[0,T)\)</td><td>s</td><td>确定</td></tr>
+    <tr><td>\(\alpha\)</td><td>滚降系数</td><td>\(0\le\alpha\le1\)</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(B\)</td><td>单边占用带宽</td><td>\(B=\frac{1+\alpha}{2T}\)</td><td>Hz</td><td>确定</td></tr>
+  </table>
+
+  <h3>推导</h3>
+
+  <div class="step">
+    <div class="hd">S1 · 抽样谱复制恒等式（全套推导的地基）</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① \(h\) 连续且 \(\int|h|\mathrm dt\lt\infty\)（⇒ \(H\) 存在、连续）；② \(\sum_n|h(nT)|\lt\infty\)（⇒ 后面的级数绝对收敛）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">
+    ⅰ 记 \(\Gamma(f)=\sum_kH(f-k/T)\)。把 \(f\to f+1/T\)，第 \(k\) 项变成第 \(k-1\) 项，求和不变 ⇒ \(\Gamma\) 以 \(1/T\) 为周期。<br>
+    ⅱ 其傅里叶系数 \(c_n=T\!\int_0^{1/T}\!\Gamma(f)e^{-\mathrm j2\pi nfT}\mathrm df\)：把 \([0,1/T)\) 按 \(k\) 切段并换元 \(u=f-k/T\)，注意 \(e^{-\mathrm j2\pi nfT}=e^{-\mathrm j2\pi nuT}\underbrace{e^{-\mathrm j2\pi nk}}_{=1}\)，各段拼回整条轴：
+    \[ c_n=T\!\int_{-\infty}^{\infty}\!H(u)e^{-\mathrm j2\pi nuT}\mathrm du=T\,h(-nT) \]
+    （末步用逆变换 \(h(t)=\int H(f)e^{\mathrm j2\pi ft}\mathrm df\) 取 \(t=-nT\)。）<br>
+    ⅲ 系数绝对可和 ⇒ \(g\) 的傅里叶级数一致收敛到 \(g\) 本身（连续周期函数展开唯一），把 \(n\to-n\) 换对称：
+    \[ \sum_kH\!\left(f-\frac{k}{T}\right)=T\sum_nh(nT)e^{-\mathrm j2\pi nfT} \tag{★} \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">(★) 是恒等式，不是近似。它说明：抽样在频域的效果就是把 \(H\) 以 \(1/T\) 为步长不断复制、再按 \(h(nT)\) 加权叠加。<br><b>意义·去向</b>：S2 的平顶判据、S4 的带相位判据、5.6 的 \(G(f)\) 计算全靠它；它是频域一切判据的唯一来源。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S2 · 无串扰 ⇔ 叠加成平顶</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">(★) 成立；\(h(kT)=\delta_k\)（5.2 的定义式），且 \(\sum_n|\delta_n|=1\lt\infty\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">把 \(h(nT)=\delta_n\) 代入 (★) 右边：级数只有 \(n=0\) 项非零，该项为 \(T\cdot\delta_0\cdot e^0=T\)：
+    \[ \sum_kH\!\left(f-\frac{k}{T}\right)=T\qquad(\forall f) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">
+    频域判据（教材式 (5.5.24)，称奈奎斯特第一准则 / 抽样无失真条件）：把 \(H\) 按 \(1/T\) 搬移叠加，若处处等于常数 \(K_C\)，则无串扰；图 5-6 就是这个画面。<b>用之前必须核对五条条件</b>：<br>
+    ① \(h\in L^1\) 且 \(\sum_n|h(nT)|\lt\infty\)——(★) 的级数绝对可和才保证“逐点求值”与“级数求和”可交换，否则判据只在几乎处处意义下成立；<br>
+    ② \(H\) 必须是线性时不变系统的传递函数（对应固定的 \(h(t)\)），且 \(h(t)\) 在 \(t=kT\) 处有定义（连续即可）；<br>
+    ③ 常数只能取 \(K_C=T\,h(0)\)，不许随手取 1 或其他值；取 \(K_C=T\) 只是归一化（S3 会证明 \(K_C=T\Leftrightarrow h(0)=1\)）；<br>
+    ④ 只针对 \(t_0=0\) 的抽样相位；判决时刻可滑动的说法要按 S4 的带相位版本重写，不能直接拿本条套（见图 5-7 的反例）；<br>
+    ⑤ 判据只排除码间串扰，<b>不</b>保证无噪声、也无失真以外的其他约束；它对 \(H\) 的实部、虚部分别给出 (5.5.25)(5.5.26) 两个等式（实部叠加为常数、虚部叠加为零），复频响不能只看模。</div></div>
+  </div>
+
+
+
+  <div class="fig">
+    <svg viewBox="0 0 900 300" width="100%" role="img" aria-label="H(f) 按 1/T 搬移叠加成平顶">
+      <defs><marker id="ar2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#a4471c"/></marker></defs>
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+        <text x="30" y="26">① 单个 H(f)</text>
+        <line x1="40" y1="250" x2="280" y2="250" stroke="#c8cfd8"/>
+        <path d="M120,250 L120,120 L200,120 L200,250" fill="none" stroke="#0d6e63" stroke-width="2"/>
+        <text x="160" y="272" text-anchor="middle">|f| &lt; 1/2T</text>
+        <text x="288" y="150" font-size="11">T</text>
+        <text x="330" y="26">② 按 1/T 搬移的副本</text>
+        <line x1="330" y1="250" x2="600" y2="250" stroke="#c8cfd8"/>
+        <path d="M360,250 L360,120 L430,120 L430,250" fill="none" stroke="#8a6d1f" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <path d="M430,250 L430,120 L500,120 L500,250" fill="none" stroke="#0d6e63" stroke-width="2"/>
+        <path d="M500,250 L500,120 L570,120 L570,250" fill="none" stroke="#8a6d1f" stroke-width="1.6" stroke-dasharray="5 4"/>
+        <g text-anchor="middle">
+          <text x="395" y="272">k=−1</text><text x="465" y="272">k=0</text><text x="535" y="272">k=1</text>
+        </g>
+        <line x1="578" y1="150" x2="636" y2="150" stroke="#a4471c" marker-end="url(#ar2)"/>
+        <text x="644" y="140" fill="#a4471c">相加</text>
+        <text x="676" y="26">③ 叠加 Γ(f)</text>
+        <line x1="670" y1="250" x2="870" y2="250" stroke="#c8cfd8"/>
+        <line x1="670" y1="120" x2="870" y2="120" stroke="#0d6e63" stroke-width="2.4"/>
+        <line x1="670" y1="90" x2="870" y2="90" stroke="#a4471c" stroke-dasharray="4 4" stroke-width="1.2"/>
+        <text x="876" y="94" font-size="11">T</text>
+        <text x="770" y="272" text-anchor="middle">处处 = T，与 f 无关</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-6　频域判据的画面：单份 H(f) 宽度不足 1/T 时，每隔 1/T 摆一份，摆满且处处等高（=T）就等价于 h(kT)=δ_k；出现“缺口”（该处副本为 0）或高矮不齐即为串扰。图中是 α=0 的矩形谱，副本互不重叠、正好铺满。</div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S3 · 反向也成立（所以是等价条件）</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">叠加恒为常数 \(C\)；\(g\) 连续（保证傅里叶系数唯一）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">常数函数 \(g\equiv C\) 的系数：\(c_0=T\cdot C\cdot\frac1T=C\)；\(n\ne0\) 时
+    \[ \int_0^{1/T}e^{-\mathrm j2\pi nfT}\mathrm df=\frac{e^{-\mathrm j2\pi n}-1}{-\mathrm j2\pi nT}=0 \]
+    再由 S1 的 \(c_n=T\,h(-nT)\)：\(h(-nT)=0\ (n\ne0)\)，\(h(0)=C/T\)。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">平顶 ⇔ 抽样点无串扰，两者完全等价；归一化取 \(C=T\) 时 \(h(0)=1\)。<br><b>意义·去向</b>：正向 S2 只给“必要”，反向才补上“充分”，所以 S5 求最省带宽时可以放心把“平顶”当等价条件使用。</div></div>
+  </div>
+
+        <div class="step">
+    <div class="hd">S4 · 带相位判据是怎么来的（三步拼出来的）</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 判决在 \(kT+t_0\)，无串扰 ⇔ \(h(t_0+mT)=\delta_m\)；② \(\tilde h(t)=h(t+t_0)\)，它就是把判决点挪到 0 之后的波形；③ 时移性质：\(\tilde H(f)=H(f)e^{\mathrm j2\pi ft_0}\)（第 1 章）；④ S1 的 (★)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">
+    <b>① 先算右边为什么是常数 \(T\)。</b>把 (★) 里的 \(h\) 换成 \(\tilde h\)：
+    \[ \sum_k\tilde H\!\left(f-\frac{k}{T}\right)=T\sum_n\tilde h(-nT)e^{\mathrm j2\pi nfT}. \]
+    无串扰要求 \(\tilde h(mT)=\delta_m\)，于是右边只有 \(n=0\) 那项活着：\(\tilde h(0)=1\)，指数 \(e^0=1\)，故 \(T\cdot1\cdot1=T\)，其余项全含 \(\tilde h(-nT)=0\)。得到
+    \[ \sum_k\tilde H\!\left(f-\frac{k}{T}\right)=T\qquad(\forall f).\tag{A} \]
+    <b>② 再问每份副本长什么样。</b>由时移性质 \(\tilde H(f)=H(f)e^{\mathrm j2\pi ft_0}\)；把它在 \(f-k/T\) 处取值，指数里就是 \(f-k/T\)，不是统一的 \(f\)：
+    \[ \tilde H\!\left(f-\frac{k}{T}\right)=H\!\left(f-\frac{k}{T}\right)e^{\mathrm j2\pi(f-k/T)t_0}. \]
+    <b>③ 把公共相位提出来。</b>指数可拆 \(e^{\mathrm j2\pi(f-k/T)t_0}=e^{\mathrm j2\pi ft_0}\cdot e^{-\mathrm j2\pi kt_0/T}\)，其中前一个因子与 \(k\) 无关。代进 (A)：
+    \[ e^{\mathrm j2\pi ft_0}\sum_kH\!\left(f-\frac{k}{T}\right)e^{-\mathrm j2\pi kt_0/T}=T. \]
+    两边同除 \(e^{\mathrm j2\pi ft_0}\)（模为 1，不为零），就得到判据本身：
+    \[ \boxed{\ \sum_kH\!\left(f-\frac{k}{T}\right)e^{-\mathrm j2\pi kt_0/T}=T\,e^{-\mathrm j2\pi ft_0}\ } \]
+    <b>④ 读这个式子</b>：左端 = 各副本 <u>各带自己的转角</u> \(e^{-\mathrm j2\pi kt_0/T}\) 后相加；右端 = \(T\) 乘一个只随 \(f\) 变的相位。\(t_0=0\) 时转角全是 1、右端退成常数 \(T\)，就是 S2；\(t_0\ne0\) 时两端都随 \(f\) 变，必须逐点验。<br><b>⑤ 为什么“整体延迟”特例能化简</b>：若 \(H=H_0e^{-\mathrm j2\pi f\tau}\) 且取 \(t_0=\tau\)，把左边的两个因子分开算：<br>
+    &nbsp;&nbsp;因子一（把 \(f-\tfrac kT\) 代进 \(H\)）：
+    \[ H\!\left(f-\tfrac kT\right)=H_0\!\left(f-\tfrac kT\right)e^{-\mathrm j2\pi\tau(f-k/T)}=H_0\!\left(f-\tfrac kT\right)e^{-\mathrm j2\pi\tau f}\cdot e^{+\mathrm j2\pi k\tau/T} \]
+    &nbsp;&nbsp;因子二（判据自带）：
+    \[ e^{-\mathrm j2\pi kt_0/T}\Big|_{t_0=\tau}=e^{-\mathrm j2\pi k\tau/T} \]
+    两式相乘，指数上的 \(+k\tau/T\) 与 \(-k\tau/T\) 相消：
+    \[ H_0\!\left(f-\tfrac kT\right)e^{-\mathrm j2\pi\tau f}\cdot e^{+\mathrm j2\pi k\tau/T}\cdot e^{-\mathrm j2\pi k\tau/T}=H_0\!\left(f-\tfrac kT\right)e^{-\mathrm j2\pi\tau f} \]
+    与 \(k\) 无关，提到求和号外后回到 \(\sum_kH_0(f-k/T)=T\)。（指数里那个 \(+k\tau/T\) 不是凭空来的：把 \(f-k/T\) 代进 \(e^{-\mathrm j2\pi f\tau}\) 就得到 \(-k\tau/T\) 的反号项，正好与判据自带的 \(-k\tau/T\) 抵消——这就是“线性相位能抵掉”的全部原因。<u>这里并没有用到“\(\tau\) 是 \(T\) 整数倍”</u>：抵消靠两个互为倒数的因子，与 \(\tau\) 取值无关。整数 \(k\) 只在别处起作用（如 \(e^{-\mathrm j2\pi k}=1\)，S6 的级数系数），别混到这一步。）</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">
+    这个式子不是天上掉的：<b>(★) 用在平移后的波形 \(+\) 时移性质 \(+\) 提公因子</b>，三步就是它的全部来历。<br>
+    用途：① \(t_0=0\) ⇒ 常数判据；② 纯延迟 \(\tau\) ⇒ 取 \(t_0=\tau\)，判据形式不变；③ 一般 \(H\) ⇒ 把定时恢复给出的 \(t_0\) 代进去逐点验，不能只看常数 \(T\)。<br>
+    反面算例（\(h=\mathrm{Sa}(\pi t/T)\) 挪 \(0.3T\) 而采样不动）见 图 5-7a；波形与采样一起挪见 图 5-7b。</div></div>
+  </div>
+
+
+  <div class="fig">
+    <svg viewBox="0 0 900 320" width="100%" role="img" aria-label="抽样相位滑动导致串扰">
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+        <line x1="40" y1="150" x2="860" y2="150" stroke="#e8e4da"/>
+        <path d="M60.0,150.0 L61.3,149.7 L62.6,149.5 L63.9,149.2 L65.2,148.9 L66.5,148.6 L67.8,148.4 L69.1,148.1 L70.4,147.8 L71.7,147.6 L73.0,147.3 L74.3,147.0 L75.6,146.7 L76.9,146.5 L78.2,146.2 L79.5,145.9 L80.8,145.7 L82.1,145.4 L83.4,145.2 L84.7,144.9 L86.0,144.7 L87.3,144.4 L88.6,144.2 L89.9,143.9 L91.2,143.7 L92.5,143.5 L93.8,143.2 L95.1,143.0 L96.4,142.8 L97.7,142.6 L99.0,142.4 L100.3,142.2 L101.6,142.0 L102.9,141.8 L104.2,141.6 L105.5,141.4 L106.8,141.3 L108.1,141.1 L109.4,141.0 L110.7,140.8 L112.0,140.7 L113.3,140.6 L114.6,140.4 L115.9,140.3 L117.2,140.2 L118.5,140.1 L119.8,140.1 L121.1,140.0 L122.4,139.9 L123.7,139.9 L125.0,139.8 L126.3,139.8 L127.6,139.8 L128.9,139.7 L130.2,139.7 L131.5,139.7 L132.8,139.7 L134.1,139.8 L135.4,139.8 L136.7,139.9 L138.0,139.9 L139.3,140.0 L140.6,140.1 L141.9,140.1 L143.2,140.2 L144.5,140.3 L145.8,140.5 L147.1,140.6 L148.4,140.7 L149.7,140.9 L151.0,141.0 L152.3,141.2 L153.6,141.4 L154.9,141.6 L156.2,141.8 L157.5,142.0 L158.8,142.2 L160.1,142.4 L161.4,142.7 L162.7,142.9 L164.0,143.2 L165.3,143.5 L166.6,143.7 L167.9,144.0 L169.2,144.3 L170.5,144.6 L171.8,144.9 L173.1,145.3 L174.4,145.6 L175.7,145.9 L177.0,146.3 L178.3,146.6 L179.6,147.0 L180.9,147.3 L182.2,147.7 L183.5,148.1 L184.8,148.4 L186.1,148.8 L187.4,149.2 L188.7,149.6 L190.0,150.0 L191.3,150.4 L192.6,150.8 L193.9,151.2 L195.2,151.6 L196.5,152.0 L197.8,152.5 L199.1,152.9 L200.4,153.3 L201.7,153.7 L203.0,154.1 L204.3,154.6 L205.6,155.0 L206.9,155.4 L208.2,155.8 L209.5,156.2 L210.8,156.7 L212.1,157.1 L213.4,157.5 L214.7,157.9 L216.0,158.3 L217.3,158.7 L218.6,159.1 L219.9,159.5 L221.2,159.9 L222.5,160.3 L223.8,160.7 L225.1,161.0 L226.4,161.4 L227.7,161.8 L229.0,162.1 L230.3,162.5 L231.6,162.8 L232.9,163.1 L234.2,163.4 L235.5,163.8 L236.8,164.0 L238.1,164.3 L239.4,164.6 L240.7,164.9 L242.0,165.1 L243.3,165.4 L244.6,165.6 L245.9,165.8 L247.2,166.0 L248.5,166.2 L249.8,166.4 L251.1,166.6 L252.4,166.7 L253.7,166.9 L255.0,167.0 L256.3,167.1 L257.6,167.2 L258.9,167.2 L260.2,167.3 L261.5,167.3 L262.8,167.4 L264.1,167.4 L265.4,167.4 L266.7,167.3 L268.0,167.3 L269.3,167.2 L270.6,167.2 L271.9,167.1 L273.2,166.9 L274.5,166.8 L275.8,166.7 L277.1,166.5 L278.4,166.3 L279.7,166.1 L281.0,165.8 L282.3,165.6 L283.6,165.3 L284.9,165.0 L286.2,164.7 L287.5,164.4 L288.8,164.1 L290.1,163.7 L291.4,163.3 L292.7,162.9 L294.0,162.5 L295.3,162.0 L296.6,161.6 L297.9,161.1 L299.2,160.6 L300.5,160.1 L301.8,159.5 L303.1,158.9 L304.4,158.4 L305.7,157.8 L307.0,157.2 L308.3,156.5 L309.6,155.9 L310.9,155.2 L312.2,154.5 L313.5,153.8 L314.8,153.1 L316.1,152.3 L317.4,151.6 L318.7,150.8 L320.0,150.0 L321.3,149.2 L322.6,148.4 L323.9,147.5 L325.2,146.7 L326.5,145.8 L327.8,144.9 L329.1,144.0 L330.4,143.1 L331.7,142.2 L333.0,141.3 L334.3,140.3 L335.6,139.3 L336.9,138.4 L338.2,137.4 L339.5,136.4 L340.8,135.4 L342.1,134.4 L343.4,133.4 L344.7,132.3 L346.0,131.3 L347.3,130.2 L348.6,129.2 L349.9,128.1 L351.2,127.1 L352.5,126.0 L353.8,124.9 L355.1,123.8 L356.4,122.7 L357.7,121.7 L359.0,120.6 L360.3,119.5 L361.6,118.4 L362.9,117.3 L364.2,116.2 L365.5,115.1 L366.8,114.0 L368.1,112.9 L369.4,111.8 L370.7,110.7 L372.0,109.6 L373.3,108.6 L374.6,107.5 L375.9,106.4 L377.2,105.3 L378.5,104.3 L379.8,103.2 L381.1,102.2 L382.4,101.1 L383.7,100.1 L385.0,99.1 L386.3,98.1 L387.6,97.1 L388.9,96.1 L390.2,95.1 L391.5,94.1 L392.8,93.2 L394.1,92.2 L395.4,91.3 L396.7,90.4 L398.0,89.5 L399.3,88.6 L400.6,87.7 L401.9,86.8 L403.2,86.0 L404.5,85.2 L405.8,84.4 L407.1,83.6 L408.4,82.8 L409.7,82.1 L411.0,81.3 L412.3,80.6 L413.6,79.9 L414.9,79.3 L416.2,78.6 L417.5,78.0 L418.8,77.4 L420.1,76.8 L421.4,76.2 L422.7,75.7 L424.0,75.2 L425.3,74.7 L426.6,74.2 L427.9,73.7 L429.2,73.3 L430.5,72.9 L431.8,72.6 L433.1,72.2 L434.4,71.9 L435.7,71.6 L437.0,71.3 L438.3,71.1 L439.6,70.8 L440.9,70.6 L442.2,70.5 L443.5,70.3 L444.8,70.2 L446.1,70.1 L447.4,70.1 L448.7,70.0 L450.0,70.0 L451.3,70.0 L452.6,70.1 L453.9,70.1 L455.2,70.2 L456.5,70.3 L457.8,70.5 L459.1,70.6 L460.4,70.8 L461.7,71.1 L463.0,71.3 L464.3,71.6 L465.6,71.9 L466.9,72.2 L468.2,72.6 L469.5,72.9 L470.8,73.3 L472.1,73.7 L473.4,74.2 L474.7,74.7 L476.0,75.2 L477.3,75.7 L478.6,76.2 L479.9,76.8 L481.2,77.4 L482.5,78.0 L483.8,78.6 L485.1,79.3 L486.4,79.9 L487.7,80.6 L489.0,81.3 L490.3,82.1 L491.6,82.8 L492.9,83.6 L494.2,84.4 L495.5,85.2 L496.8,86.0 L498.1,86.8 L499.4,87.7 L500.7,88.6 L502.0,89.5 L503.3,90.4 L504.6,91.3 L505.9,92.2 L507.2,93.2 L508.5,94.1 L509.8,95.1 L511.1,96.1 L512.4,97.1 L513.7,98.1 L515.0,99.1 L516.3,100.1 L517.6,101.1 L518.9,102.2 L520.2,103.2 L521.5,104.3 L522.8,105.3 L524.1,106.4 L525.4,107.5 L526.7,108.6 L528.0,109.6 L529.3,110.7 L530.6,111.8 L531.9,112.9 L533.2,114.0 L534.5,115.1 L535.8,116.2 L537.1,117.3 L538.4,118.4 L539.7,119.5 L541.0,120.6 L542.3,121.7 L543.6,122.7 L544.9,123.8 L546.2,124.9 L547.5,126.0 L548.8,127.1 L550.1,128.1 L551.4,129.2 L552.7,130.2 L554.0,131.3 L555.3,132.3 L556.6,133.4 L557.9,134.4 L559.2,135.4 L560.5,136.4 L561.8,137.4 L563.1,138.4 L564.4,139.3 L565.7,140.3 L567.0,141.3 L568.3,142.2 L569.6,143.1 L570.9,144.0 L572.2,144.9 L573.5,145.8 L574.8,146.7 L576.1,147.5 L577.4,148.4 L578.7,149.2 L580.0,150.0 L581.3,150.8 L582.6,151.6 L583.9,152.3 L585.2,153.1 L586.5,153.8 L587.8,154.5 L589.1,155.2 L590.4,155.9 L591.7,156.5 L593.0,157.2 L594.3,157.8 L595.6,158.4 L596.9,158.9 L598.2,159.5 L599.5,160.1 L600.8,160.6 L602.1,161.1 L603.4,161.6 L604.7,162.0 L606.0,162.5 L607.3,162.9 L608.6,163.3 L609.9,163.7 L611.2,164.1 L612.5,164.4 L613.8,164.7 L615.1,165.0 L616.4,165.3 L617.7,165.6 L619.0,165.8 L620.3,166.1 L621.6,166.3 L622.9,166.5 L624.2,166.7 L625.5,166.8 L626.8,166.9 L628.1,167.1 L629.4,167.2 L630.7,167.2 L632.0,167.3 L633.3,167.3 L634.6,167.4 L635.9,167.4 L637.2,167.4 L638.5,167.3 L639.8,167.3 L641.1,167.2 L642.4,167.2 L643.7,167.1 L645.0,167.0 L646.3,166.9 L647.6,166.7 L648.9,166.6 L650.2,166.4 L651.5,166.2 L652.8,166.0 L654.1,165.8 L655.4,165.6 L656.7,165.4 L658.0,165.1 L659.3,164.9 L660.6,164.6 L661.9,164.3 L663.2,164.0 L664.5,163.8 L665.8,163.4 L667.1,163.1 L668.4,162.8 L669.7,162.5 L671.0,162.1 L672.3,161.8 L673.6,161.4 L674.9,161.0 L676.2,160.7 L677.5,160.3 L678.8,159.9 L680.1,159.5 L681.4,159.1 L682.7,158.7 L684.0,158.3 L685.3,157.9 L686.6,157.5 L687.9,157.1 L689.2,156.7 L690.5,156.2 L691.8,155.8 L693.1,155.4 L694.4,155.0 L695.7,154.6 L697.0,154.1 L698.3,153.7 L699.6,153.3 L700.9,152.9 L702.2,152.5 L703.5,152.0 L704.8,151.6 L706.1,151.2 L707.4,150.8 L708.7,150.4 L710.0,150.0 L711.3,149.6 L712.6,149.2 L713.9,148.8 L715.2,148.4 L716.5,148.1 L717.8,147.7 L719.1,147.3 L720.4,147.0 L721.7,146.6 L723.0,146.3 L724.3,145.9 L725.6,145.6 L726.9,145.3 L728.2,144.9 L729.5,144.6 L730.8,144.3 L732.1,144.0 L733.4,143.7 L734.7,143.5 L736.0,143.2 L737.3,142.9 L738.6,142.7 L739.9,142.4 L741.2,142.2 L742.5,142.0 L743.8,141.8 L745.1,141.6 L746.4,141.4 L747.7,141.2 L749.0,141.0 L750.3,140.9 L751.6,140.7 L752.9,140.6 L754.2,140.5 L755.5,140.3 L756.8,140.2 L758.1,140.1 L759.4,140.1 L760.7,140.0 L762.0,139.9 L763.3,139.9 L764.6,139.8 L765.9,139.8 L767.2,139.7 L768.5,139.7 L769.8,139.7 L771.1,139.7 L772.4,139.8 L773.7,139.8 L775.0,139.8 L776.3,139.9 L777.6,139.9 L778.9,140.0 L780.2,140.1 L781.5,140.1 L782.8,140.2 L784.1,140.3 L785.4,140.4 L786.7,140.6 L788.0,140.7 L789.3,140.8 L790.6,141.0 L791.9,141.1 L793.2,141.3 L794.5,141.4 L795.8,141.6 L797.1,141.8 L798.4,142.0 L799.7,142.2 L801.0,142.4 L802.3,142.6 L803.6,142.8 L804.9,143.0 L806.2,143.2 L807.5,143.5 L808.8,143.7 L810.1,143.9 L811.4,144.2 L812.7,144.4 L814.0,144.7 L815.3,144.9 L816.6,145.2 L817.9,145.4 L819.2,145.7 L820.5,145.9 L821.8,146.2 L823.1,146.5 L824.4,146.7 L825.7,147.0 L827.0,147.3 L828.3,147.6 L829.6,147.8 L830.9,148.1 L832.2,148.4 L833.5,148.6 L834.8,148.9 L836.1,149.2 L837.4,149.5 L838.7,149.7 L840.0,150.0" fill="none" stroke="#0d6e63" stroke-width="1.8"/>
+        <line x1="60" y1="60" x2="60" y2="255" stroke="#c8cfd8" stroke-dasharray="4 4"/><line x1="190" y1="60" x2="190" y2="255" stroke="#c8cfd8" stroke-dasharray="4 4"/><line x1="320" y1="60" x2="320" y2="255" stroke="#c8cfd8" stroke-dasharray="4 4"/><line x1="450" y1="60" x2="450" y2="255" stroke="#c8cfd8" stroke-dasharray="4 4"/><line x1="580" y1="60" x2="580" y2="255" stroke="#c8cfd8" stroke-dasharray="4 4"/><line x1="710" y1="60" x2="710" y2="255" stroke="#c8cfd8" stroke-dasharray="4 4"/><line x1="840" y1="60" x2="840" y2="255" stroke="#c8cfd8" stroke-dasharray="4 4"/>
+        <circle cx="60" cy="150" r="4" fill="#0d6e63"/><circle cx="190" cy="150" r="4" fill="#0d6e63"/><circle cx="320" cy="150" r="4" fill="#0d6e63"/><circle cx="450" cy="70" r="4" fill="#0d6e63"/><circle cx="580" cy="150" r="4" fill="#0d6e63"/><circle cx="710" cy="150" r="4" fill="#0d6e63"/><circle cx="840" cy="150" r="4" fill="#0d6e63"/>
+        <text x="60" y="36" fill="#0d6e63">抽样时刻 t = kT：取值 1, 0, 0, … → 无串扰</text>
+        <line x1="99" y1="60" x2="99" y2="255" stroke="#f0c9b0" stroke-dasharray="6 3" stroke-width="1.4"/><line x1="229" y1="60" x2="229" y2="255" stroke="#f0c9b0" stroke-dasharray="6 3" stroke-width="1.4"/><line x1="359" y1="60" x2="359" y2="255" stroke="#f0c9b0" stroke-dasharray="6 3" stroke-width="1.4"/><line x1="489" y1="60" x2="489" y2="255" stroke="#f0c9b0" stroke-dasharray="6 3" stroke-width="1.4"/><line x1="619" y1="60" x2="619" y2="255" stroke="#f0c9b0" stroke-dasharray="6 3" stroke-width="1.4"/><line x1="749" y1="60" x2="749" y2="255" stroke="#f0c9b0" stroke-dasharray="6 3" stroke-width="1.4"/><line x1="879" y1="60" x2="879" y2="255" stroke="#f0c9b0" stroke-dasharray="6 3" stroke-width="1.4"/><circle cx="99" cy="142" r="4.5" fill="#a4471c"/><circle cx="229" cy="162" r="4.5" fill="#a4471c"/><circle cx="359" cy="121" r="4.5" fill="#a4471c"/><circle cx="489" cy="81" r="4.5" fill="#a4471c"/><circle cx="619" cy="166" r="4.5" fill="#a4471c"/><circle cx="749" cy="141" r="4.5" fill="#a4471c"/><circle cx="879" cy="156" r="4.5" fill="#a4471c"/>
+        <text x="60" y="300" fill="#a4471c">抽样时刻 t = kT + 0.3T：每个点都掺进邻居 → 串扰</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-7a　判决时刻滑 t_0 会怎样：曲线是 h(t)=Sa(πt/T)（矩形谱的冲激响应）。绿点落在 kT 上时只有 k=0 取 1、其余取 0；栅格整体右移 0.3T（橙点）后，每个抽样值 \(\mathrm{Sa}(\pi(k+0.3))=\sin(0.3\pi)(-1)^k/[\pi(k+0.3)]\ne0\)，全串进来。所以 t_0 不能随手滑——正确判据见下面 S4。</div>
+  </div>
+
+
+  <div class="fig">
+    <svg viewBox="0 0 900 250" width="100%" role="img" aria-label="延迟与采样时刻一起挪">
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+        <line x1="40" y1="130" x2="860" y2="130" stroke="#e8e4da"/>
+        <path d="M60.0,135.0 L61.3,134.9 L62.6,134.8 L63.9,134.7 L65.2,134.6 L66.5,134.4 L67.8,134.3 L69.1,134.2 L70.4,134.0 L71.7,133.9 L73.0,133.7 L74.3,133.6 L75.6,133.4 L76.9,133.3 L78.2,133.1 L79.5,132.9 L80.8,132.8 L82.1,132.6 L83.4,132.4 L84.7,132.2 L86.0,132.0 L87.3,131.8 L88.6,131.6 L89.9,131.4 L91.2,131.2 L92.5,131.0 L93.8,130.8 L95.1,130.6 L96.4,130.4 L97.7,130.2 L99.0,130.0 L100.3,129.8 L101.6,129.6 L102.9,129.4 L104.2,129.1 L105.5,128.9 L106.8,128.7 L108.1,128.5 L109.4,128.3 L110.7,128.0 L112.0,127.8 L113.3,127.6 L114.6,127.4 L115.9,127.2 L117.2,127.0 L118.5,126.8 L119.8,126.5 L121.1,126.3 L122.4,126.1 L123.7,125.9 L125.0,125.7 L126.3,125.5 L127.6,125.3 L128.9,125.1 L130.2,124.9 L131.5,124.8 L132.8,124.6 L134.1,124.4 L135.4,124.2 L136.7,124.1 L138.0,123.9 L139.3,123.7 L140.6,123.6 L141.9,123.4 L143.2,123.3 L144.5,123.2 L145.8,123.0 L147.1,122.9 L148.4,122.8 L149.7,122.7 L151.0,122.5 L152.3,122.4 L153.6,122.4 L154.9,122.3 L156.2,122.2 L157.5,122.1 L158.8,122.0 L160.1,122.0 L161.4,121.9 L162.7,121.9 L164.0,121.9 L165.3,121.8 L166.6,121.8 L167.9,121.8 L169.2,121.8 L170.5,121.8 L171.8,121.8 L173.1,121.8 L174.4,121.8 L175.7,121.9 L177.0,121.9 L178.3,122.0 L179.6,122.0 L180.9,122.1 L182.2,122.2 L183.5,122.3 L184.8,122.4 L186.1,122.5 L187.4,122.6 L188.7,122.7 L190.0,122.8 L191.3,123.0 L192.6,123.1 L193.9,123.3 L195.2,123.4 L196.5,123.6 L197.8,123.8 L199.1,124.0 L200.4,124.2 L201.7,124.4 L203.0,124.6 L204.3,124.8 L205.6,125.0 L206.9,125.2 L208.2,125.5 L209.5,125.7 L210.8,125.9 L212.1,126.2 L213.4,126.5 L214.7,126.7 L216.0,127.0 L217.3,127.3 L218.6,127.6 L219.9,127.9 L221.2,128.1 L222.5,128.4 L223.8,128.7 L225.1,129.1 L226.4,129.4 L227.7,129.7 L229.0,130.0 L230.3,130.3 L231.6,130.6 L232.9,131.0 L234.2,131.3 L235.5,131.6 L236.8,132.0 L238.1,132.3 L239.4,132.6 L240.7,133.0 L242.0,133.3 L243.3,133.7 L244.6,134.0 L245.9,134.3 L247.2,134.7 L248.5,135.0 L249.8,135.3 L251.1,135.7 L252.4,136.0 L253.7,136.3 L255.0,136.7 L256.3,137.0 L257.6,137.3 L258.9,137.6 L260.2,137.9 L261.5,138.2 L262.8,138.5 L264.1,138.8 L265.4,139.1 L266.7,139.4 L268.0,139.7 L269.3,140.0 L270.6,140.2 L271.9,140.5 L273.2,140.8 L274.5,141.0 L275.8,141.2 L277.1,141.5 L278.4,141.7 L279.7,141.9 L281.0,142.1 L282.3,142.3 L283.6,142.5 L284.9,142.7 L286.2,142.8 L287.5,143.0 L288.8,143.1 L290.1,143.3 L291.4,143.4 L292.7,143.5 L294.0,143.6 L295.3,143.7 L296.6,143.7 L297.9,143.8 L299.2,143.8 L300.5,143.9 L301.8,143.9 L303.1,143.9 L304.4,143.9 L305.7,143.9 L307.0,143.8 L308.3,143.8 L309.6,143.7 L310.9,143.6 L312.2,143.6 L313.5,143.4 L314.8,143.3 L316.1,143.2 L317.4,143.0 L318.7,142.9 L320.0,142.7 L321.3,142.5 L322.6,142.3 L323.9,142.0 L325.2,141.8 L326.5,141.5 L327.8,141.2 L329.1,141.0 L330.4,140.6 L331.7,140.3 L333.0,140.0 L334.3,139.6 L335.6,139.3 L336.9,138.9 L338.2,138.5 L339.5,138.0 L340.8,137.6 L342.1,137.2 L343.4,136.7 L344.7,136.2 L346.0,135.7 L347.3,135.2 L348.6,134.7 L349.9,134.2 L351.2,133.6 L352.5,133.0 L353.8,132.5 L355.1,131.9 L356.4,131.3 L357.7,130.6 L359.0,130.0 L360.3,129.4 L361.6,128.7 L362.9,128.0 L364.2,127.3 L365.5,126.6 L366.8,125.9 L368.1,125.2 L369.4,124.5 L370.7,123.8 L372.0,123.0 L373.3,122.2 L374.6,121.5 L375.9,120.7 L377.2,119.9 L378.5,119.1 L379.8,118.3 L381.1,117.5 L382.4,116.7 L383.7,115.9 L385.0,115.0 L386.3,114.2 L387.6,113.4 L388.9,112.5 L390.2,111.7 L391.5,110.8 L392.8,109.9 L394.1,109.1 L395.4,108.2 L396.7,107.3 L398.0,106.5 L399.3,105.6 L400.6,104.7 L401.9,103.8 L403.2,103.0 L404.5,102.1 L405.8,101.2 L407.1,100.3 L408.4,99.4 L409.7,98.6 L411.0,97.7 L412.3,96.8 L413.6,96.0 L414.9,95.1 L416.2,94.3 L417.5,93.4 L418.8,92.6 L420.1,91.7 L421.4,90.9 L422.7,90.1 L424.0,89.3 L425.3,88.4 L426.6,87.6 L427.9,86.8 L429.2,86.1 L430.5,85.3 L431.8,84.5 L433.1,83.8 L434.4,83.0 L435.7,82.3 L437.0,81.6 L438.3,80.9 L439.6,80.2 L440.9,79.5 L442.2,78.8 L443.5,78.1 L444.8,77.5 L446.1,76.9 L447.4,76.2 L448.7,75.6 L450.0,75.1 L451.3,74.5 L452.6,73.9 L453.9,73.4 L455.2,72.9 L456.5,72.4 L457.8,71.9 L459.1,71.4 L460.4,71.0 L461.7,70.5 L463.0,70.1 L464.3,69.7 L465.6,69.4 L466.9,69.0 L468.2,68.7 L469.5,68.3 L470.8,68.0 L472.1,67.8 L473.4,67.5 L474.7,67.3 L476.0,67.0 L477.3,66.8 L478.6,66.7 L479.9,66.5 L481.2,66.4 L482.5,66.3 L483.8,66.2 L485.1,66.1 L486.4,66.0 L487.7,66.0 L489.0,66.0 L490.3,66.0 L491.6,66.0 L492.9,66.1 L494.2,66.2 L495.5,66.3 L496.8,66.4 L498.1,66.5 L499.4,66.7 L500.7,66.8 L502.0,67.0 L503.3,67.3 L504.6,67.5 L505.9,67.8 L507.2,68.0 L508.5,68.3 L509.8,68.7 L511.1,69.0 L512.4,69.4 L513.7,69.7 L515.0,70.1 L516.3,70.5 L517.6,71.0 L518.9,71.4 L520.2,71.9 L521.5,72.4 L522.8,72.9 L524.1,73.4 L525.4,73.9 L526.7,74.5 L528.0,75.1 L529.3,75.6 L530.6,76.2 L531.9,76.9 L533.2,77.5 L534.5,78.1 L535.8,78.8 L537.1,79.5 L538.4,80.2 L539.7,80.9 L541.0,81.6 L542.3,82.3 L543.6,83.0 L544.9,83.8 L546.2,84.5 L547.5,85.3 L548.8,86.1 L550.1,86.8 L551.4,87.6 L552.7,88.4 L554.0,89.3 L555.3,90.1 L556.6,90.9 L557.9,91.7 L559.2,92.6 L560.5,93.4 L561.8,94.3 L563.1,95.1 L564.4,96.0 L565.7,96.8 L567.0,97.7 L568.3,98.6 L569.6,99.4 L570.9,100.3 L572.2,101.2 L573.5,102.1 L574.8,103.0 L576.1,103.8 L577.4,104.7 L578.7,105.6 L580.0,106.5 L581.3,107.3 L582.6,108.2 L583.9,109.1 L585.2,109.9 L586.5,110.8 L587.8,111.7 L589.1,112.5 L590.4,113.4 L591.7,114.2 L593.0,115.0 L594.3,115.9 L595.6,116.7 L596.9,117.5 L598.2,118.3 L599.5,119.1 L600.8,119.9 L602.1,120.7 L603.4,121.5 L604.7,122.2 L606.0,123.0 L607.3,123.8 L608.6,124.5 L609.9,125.2 L611.2,125.9 L612.5,126.6 L613.8,127.3 L615.1,128.0 L616.4,128.7 L617.7,129.4 L619.0,130.0 L620.3,130.6 L621.6,131.3 L622.9,131.9 L624.2,132.5 L625.5,133.0 L626.8,133.6 L628.1,134.2 L629.4,134.7 L630.7,135.2 L632.0,135.7 L633.3,136.2 L634.6,136.7 L635.9,137.2 L637.2,137.6 L638.5,138.0 L639.8,138.5 L641.1,138.9 L642.4,139.3 L643.7,139.6 L645.0,140.0 L646.3,140.3 L647.6,140.6 L648.9,141.0 L650.2,141.2 L651.5,141.5 L652.8,141.8 L654.1,142.0 L655.4,142.3 L656.7,142.5 L658.0,142.7 L659.3,142.9 L660.6,143.0 L661.9,143.2 L663.2,143.3 L664.5,143.4 L665.8,143.6 L667.1,143.6 L668.4,143.7 L669.7,143.8 L671.0,143.8 L672.3,143.9 L673.6,143.9 L674.9,143.9 L676.2,143.9 L677.5,143.9 L678.8,143.8 L680.1,143.8 L681.4,143.7 L682.7,143.7 L684.0,143.6 L685.3,143.5 L686.6,143.4 L687.9,143.3 L689.2,143.1 L690.5,143.0 L691.8,142.8 L693.1,142.7 L694.4,142.5 L695.7,142.3 L697.0,142.1 L698.3,141.9 L699.6,141.7 L700.9,141.5 L702.2,141.2 L703.5,141.0 L704.8,140.8 L706.1,140.5 L707.4,140.2 L708.7,140.0 L710.0,139.7 L711.3,139.4 L712.6,139.1 L713.9,138.8 L715.2,138.5 L716.5,138.2 L717.8,137.9 L719.1,137.6 L720.4,137.3 L721.7,137.0 L723.0,136.7 L724.3,136.3 L725.6,136.0 L726.9,135.7 L728.2,135.3 L729.5,135.0 L730.8,134.7 L732.1,134.3 L733.4,134.0 L734.7,133.7 L736.0,133.3 L737.3,133.0 L738.6,132.6 L739.9,132.3 L741.2,132.0 L742.5,131.6 L743.8,131.3 L745.1,131.0 L746.4,130.6 L747.7,130.3 L749.0,130.0 L750.3,129.7 L751.6,129.4 L752.9,129.1 L754.2,128.7 L755.5,128.4 L756.8,128.1 L758.1,127.9 L759.4,127.6 L760.7,127.3 L762.0,127.0 L763.3,126.7 L764.6,126.5 L765.9,126.2 L767.2,125.9 L768.5,125.7 L769.8,125.5 L771.1,125.2 L772.4,125.0 L773.7,124.8 L775.0,124.6 L776.3,124.4 L777.6,124.2 L778.9,124.0 L780.2,123.8 L781.5,123.6 L782.8,123.4 L784.1,123.3 L785.4,123.1 L786.7,123.0 L788.0,122.8 L789.3,122.7 L790.6,122.6 L791.9,122.5 L793.2,122.4 L794.5,122.3 L795.8,122.2 L797.1,122.1 L798.4,122.0 L799.7,122.0 L801.0,121.9 L802.3,121.9 L803.6,121.8 L804.9,121.8 L806.2,121.8 L807.5,121.8 L808.8,121.8 L810.1,121.8 L811.4,121.8 L812.7,121.8 L814.0,121.9 L815.3,121.9 L816.6,121.9 L817.9,122.0 L819.2,122.0 L820.5,122.1 L821.8,122.2 L823.1,122.3 L824.4,122.4 L825.7,122.4 L827.0,122.5 L828.3,122.7 L829.6,122.8 L830.9,122.9 L832.2,123.0 L833.5,123.2 L834.8,123.3 L836.1,123.4 L837.4,123.6 L838.7,123.7 L840.0,123.9" fill="none" stroke="#0d6e63" stroke-width="1.8"/>
+        <line x1="99" y1="45" x2="99" y2="215" stroke="#9dc3bb" stroke-dasharray="5 4" stroke-width="1.3"/><line x1="229" y1="45" x2="229" y2="215" stroke="#9dc3bb" stroke-dasharray="5 4" stroke-width="1.3"/><line x1="359" y1="45" x2="359" y2="215" stroke="#9dc3bb" stroke-dasharray="5 4" stroke-width="1.3"/><line x1="489" y1="45" x2="489" y2="215" stroke="#9dc3bb" stroke-dasharray="5 4" stroke-width="1.3"/><line x1="619" y1="45" x2="619" y2="215" stroke="#9dc3bb" stroke-dasharray="5 4" stroke-width="1.3"/><line x1="749" y1="45" x2="749" y2="215" stroke="#9dc3bb" stroke-dasharray="5 4" stroke-width="1.3"/><line x1="879" y1="45" x2="879" y2="215" stroke="#9dc3bb" stroke-dasharray="5 4" stroke-width="1.3"/><circle cx="99" cy="130" r="4.5" fill="#0d6e63"/><circle cx="229" cy="130" r="4.5" fill="#0d6e63"/><circle cx="359" cy="130" r="4.5" fill="#0d6e63"/><circle cx="489" cy="66" r="4.5" fill="#0d6e63"/><circle cx="619" cy="130" r="4.5" fill="#0d6e63"/><circle cx="749" cy="130" r="4.5" fill="#0d6e63"/><circle cx="879" cy="130" r="4.5" fill="#0d6e63"/>
+        <text x="60" y="34" fill="#0d6e63">把波形换成 h(t)=Sa(π(t−0.3T)/T)，栅格也右移 0.3T：又只剩 1 和 0</text>
+        <text x="60" y="236" fill="#465262">采样点 t = kT + 0.3T 落在新波形的零点上 → 无串扰 ✓</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-7b　同一件事的另一面：波形整体晚到 0.3T，采样时刻也挪 0.3T，读数依旧是 (1,0,0,…)。所以能“跟着延迟走”的只有整体延迟；波形没延迟却挪栅格，就是图 5-7a 的串扰。</div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S5 · 最省带宽的解与带宽账</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">要求 \(H(f)=0\) 当 \(|f|\gt\tfrac{1+\alpha}{2T}\)（带限），\(\alpha\in[0,1]\)；\(f\in[0,\tfrac{1}{2T})\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">由 \(\Gamma(f)=\sum_kH(f-k/T)\) 以 \(1/T\) 为周期（S1），只需在 \(f\in[0,\tfrac{1}{2T})\) 上验证。<br>
+① 对 \(k\ge2\)：\(H(f-k/T)\ne0\) 要求 \(|f-k/T|\lt\tfrac{1+\alpha}{2T}\)；但由 \(|f|\lt\tfrac{1}{2T}\)，
+\[ |f-k/T|\ge\frac{k}{T}-|f|\gt\frac{k}{T}-\frac{1}{2T}\ge\frac{3}{2T}\gt\frac{1+\alpha}{2T}\quad(\alpha\le1), \]
+矛盾，故 \(H(f-k/T)=0\)。<br>
+② 对 \(k\le-1\)：\(|f-k/T|=|f|+\tfrac{|k|}{T}\ge\tfrac1T\ge\tfrac{1+\alpha}{2T}\)，等号只在 \(\alpha=1,\ f=0\) 一点成立，而该点 \(H=0\)，故同样 \(H(f-k/T)=0\)。<br>
+于是叠加只剩 \(k=0\) 与 \(k=1\) 两项：
+    \[ H(f)+H\!\left(f-\frac1T\right)=T \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(H\) 必在 \(\left[\tfrac{1-\alpha}{2T},\tfrac{1+\alpha}{2T}\right]\) 内滚降，且关于 \(\left(\tfrac{1}{2T},\tfrac T2\right)\) 中心对称。\(\alpha=0\) 时退化为矩形 \(H=T\mathbf 1_{|f|\lt1/2T}\)（\(\mathbf 1\) 为指示函数）（对应 \(h(t)=\mathrm{Sa}(\pi t/T)\)，拖尾 \(1/t\)，见 S6）；升余弦把拖尾降到 \(1/t^3\)，代价是带宽 \(B=\frac{1+\alpha}{2T}\)、利用率 \(\frac{2}{1+\alpha}\) Baud/Hz。</div></div>
+  </div>
+  <div class="q">
+    <div class="qt">教材习题 5.10 / 5.12 <span>· 冯穗力教材配套习题汇编</span></div>
+    <p>（5.10）\(\alpha=1\) 的升余弦无串扰系统，输入十六进制码元，\(R_s=1200\,\mathrm{Baud}\)。求截止频率、频带利用率、信息速率。<br>（5.12）理想低通信道截止频率 \(8\,\mathrm{kHz}\)，分别用 2 电平、16 电平，求无串扰的最高信息速率。</p>
+    <details><summary>看答案</summary><div class="ans">5.10：\(B=(1+\alpha)R_s/2=1200\,\mathrm{Hz}\)；\(\eta=R_s/B=1\,\mathrm{Baud/Hz}\)（\(\alpha=1\) 时 \(2/(1+\alpha)=1\)）；\(R_b=R_s\log_2 16=4800\,\mathrm{bit/s}\)。<br>5.12：\(R_{s,\max}=2f_c=16\,\mathrm{kBaud}\)；2 电平 \(R_b=R_s\log_2 2=16\,\mathrm{kbit/s}\)，16 电平 \(R_b=16\times10^3\times4=64\,\mathrm{kbit/s}\)。两题都要“先落到奈氏速率 \(2f_c\)（\(\alpha=0\)）再乘 \(\log_2M\)”。</div></details>
+  </div>
+
+
+
+  <div class="step">
+    <div class="hd">S6 · 补证：矩形谱与 sinc 之间是傅里叶变换对</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① \(T\gt0\)，区间 \([-1/(2T),1/(2T)]\) 上积分存在；② \(\mathrm{Sa}(x)\triangleq\sin x/x\)（\(x=0\) 处取极限值 1）；③ 欧拉公式 \(e^{\mathrm j\theta}=\cos\theta+\mathrm j\sin\theta\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">取 \(H(f)=T\mathbf 1_{|f|\lt1/(2T)}\) 作逆变换（区间外被积函数为 0，只在区间内积）：
+    \[ h(t)=\int_{-1/(2T)}^{1/(2T)}T e^{\mathrm j2\pi ft}\,\mathrm df=T\cdot\frac{e^{\mathrm j2\pi ft}}{\mathrm j2\pi t}\Big|_{-1/(2T)}^{1/(2T)}=T\cdot\frac{\sin\!\left(\frac{2\pi t}{2T}\right)}{\pi t}=\frac{T\sin(\pi t/T)}{\pi t}=\frac{\sin(\pi t/T)}{\pi t/T} \]
+    （第一步用了 \(e^{\mathrm j2\pi ft}\) 的原函数 \(e^{\mathrm j2\pi ft}/(\mathrm j2\pi t)\)；第二步用欧拉公式把端点代入后相减，虚部抵消。）</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(h(t)=\mathrm{Sa}\!\left(\frac{\pi t}{T}\right)\)，即 \(\mathrm{Sa}(\pi t/T)\leftrightarrow T\mathbf 1_{|f|\lt1/(2T)}\)；反向由傅里叶变换的唯一性成立。本讲义在 \(\alpha=0\)（矩形谱极限）与 5.6 的部分响应中两次用到这一对。<br>
+    <b>同型积分</b>（5.4 例子要用）：宽度 \(\tau\)、幅度 \(A\) 的矩形脉冲 \(y(t)=A\mathbf 1_{|t|\lt\tau/2}\)，其谱
+    \[ G_T(f)=\int_{-\tau/2}^{\tau/2}Ae^{-\mathrm j2\pi ft}\mathrm dt=A\tau\,\mathrm{Sa}(\pi f\tau), \]
+    推导与上式逐字相同，只把区间 \([-1/(2T),1/(2T)]\) 换成 \([-\tau/2,\tau/2]\)、被积幅度换成 \(A\)。</div></div>
+  </div>
+
+  <h3>动手：拖 α，看三件事同时发生</h3>
+  <div class="fig">
+    <div class="ctl"><label>滚降系数 α</label><input id="al" type="range" min="0" max="1" step="0.01" value="0.5"><span class="val" id="alv">0.50</span></div>
+    <canvas id="cs" width="1600" height="700"></canvas>
+    <div class="cap">上：\(H(f)\)、右移副本 \(H(f-1/T)\)、两者之和——和恒等于 \(T\)（黑虚线与金虚线重合，这就是无串扰的频域充要条件）。下：时域 \(h(t)\) 与抽样点 \(t=kT\)（k≠0 时菱形落在 0 上，k=0 落在 1 上）。</div>
+    <div class="ctl" style="margin-top:6px"><span class="small">读数：B = <b id="bwv">0.750/T</b>　η = <b id="etav">1.33</b> Baud/Hz　max<sub>k≠0</sub>|h(kT)| = <b id="isiv">0.000</b></span></div>
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 5.5 → 5.6</div>
+    <ul>
+      <li><b>拿到</b>：\(\sum_kH(f-k/T)=T\) 判据；(★) 恒等式；升余弦族与带宽账 \(B=(1+\alpha)/(2T)\)；采样相位自由。</li>
+      <li><b>留下</b>：要拖尾快就必须 α&gt;0，要 2 Baud/Hz 就必须 α=0（拖尾 \(1/t\)）。两者互斥——除非放弃“抽样点全零”。</li>
+      <li><b>下一节接</b>：故意留一个已知、可控、只影响相邻一位的串扰，把这笔带宽账彻底省掉。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="s6">
+  <h2><span class="no">5.6</span>部分响应：把“带宽账”用可控串扰抵掉</h2>
+
+  <div class="chain">承上：5.5 的结论是二选一——2 Baud/Hz 必配 \(1/t\) 拖尾，拖尾快必多占带宽。<br>启下：若放弃“抽样点全零”，只留一个已知的、只影响相邻一位的串扰，能不能两者都要？</div>
+
+  <div class="prob">
+    <p><b>问题</b>：能否设计一个 \(h(t)\)，使 ① 频谱仍严格限制在 \(|f|\le\tfrac{1}{2T}\)（2 Baud/Hz）；② 拖尾按 \(1/t^2\) 以上衰减；③ 串扰只出现在已知位置、大小可算？</p>
+  </div>
+
+  <h3>符号（四层定义）</h3>
+  <table>
+    <tr><th style="width:110px">符号</th><th>对象</th><th>定义域 / 取值</th><th>量纲</th><th>随机性</th></tr>
+    <tr><td>\(g(t)\)</td><td>部分响应的等效冲激响应（即 5.2 的 \(h\)）</td><td>\(t\in\mathbb R\)</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(R_i\)</td><td>第 \(i\) 个 sinc 的加权系数（部分响应类型由它定）</td><td>\(i=1..N\)，取整数（含 0、负）</td><td>无量纲</td><td>确定</td></tr>
+    <tr><td>\(b_k\)</td><td>预编码后的电平/比特</td><td>\(k\in\mathbb Z\)，取 \(0/1\)（或对应电平）</td><td>无量纲</td><td>随机</td></tr>
+    <tr><td>\(C_k\)</td><td>相关编码后第 \(k\) 个抽样值</td><td>取值 \(\{0,\pm2\}\) 等</td><td>V（按归一化电平计）</td><td>随机</td></tr>
+    <tr><td>\(L\)</td><td>输入进制数（模 \(L\) 加的模数）</td><td>\(L=2,4,\dots\)</td><td>无量纲</td><td>确定</td></tr>
+  </table>
+
+  <h3>推导</h3>
+
+  <div class="step">
+    <div class="hd">S1 · 构造：两个错开 \(T\) 的 sinc 相加</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">\(\mathrm{Sa}\) 的定义见符号约定；\(\mathrm{Sa}(\pi t/T)\) 是理想低通 \(|f|\le\tfrac1{2T}\) 的冲激响应（5.5 S6 已证：矩形谱 ⇄ sinc）；\(T\gt0\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">取
+    \[ g(t)=\mathrm{Sa}\!\left(\frac{\pi t}{T}\right)+\mathrm{Sa}\!\left(\frac{\pi(t-T)}{T}\right) \]
+    化简：\(\sin\!\big(\tfrac{\pi(t-T)}{T}\big)=-\sin\!\big(\tfrac{\pi t}{T}\big)\)，于是
+    \[ g(t)=\frac{\sin(\pi t/T)}{\pi/T}\left[\frac1t-\frac1{t-T}\right]=\frac{\sin(\pi t/T)}{\pi/T}\cdot\frac{-T}{t(t-T)}=\frac{\mathrm{Sa}(\pi t/T)}{1-t/T} \]
+    分母 \(t(t-T)\sim t^2\)（\(|t|\to\infty\)）⇒ 幅度 \(\sim1/t^2\)。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(g(t)=\dfrac{\mathrm{Sa}(\pi t/T)}{1-t/T}\)，拖尾 \(1/t^2\)——比 sinc 的 \(1/t\) 快一阶，原因就是两个 sinc 的拖尾在 \(|t|\) 大时正负相抵。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S2 · 抽样值：\(z(T)=a_i+n_0\)，噪声方差逐项算</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 抽样前经线性滤波器 \(h(t)\)，物理可实现（\(t&lt;0\) 时 \(h=0\)）；② 抽样时刻 \(t=T\)；③ \(h\) 在 \([0,T]\) 上平方可积（\(\int_0^Th^2\mathrm dt&lt;\infty\)，保证下面的期望与积分可交换）；④ \(n(t)\) 零均值、双边谱 \(N_0/2\)，即自相关 \(E[n(t)n(s)]=\frac{N_0}{2}\delta(t-s)\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 信号分量是两个卷积值（确定性）：
+    \[ a_i=\int_0^T h(\tau)s_i(T-\tau)\,\mathrm d\tau,\qquad i=1,2 \]
+    ② 噪声分量 \(n_0=\int_0^Th(\tau)n(T-\tau)\mathrm d\tau\) 是高斯过程的线性泛函 ⇒ 零均值高斯。算方差，先把平方写成二重积分：
+    \[ E[n_0^2]=E\Big[\int_0^Th(\tau)n(T-\tau)\mathrm d\tau\int_0^Th(u)n(T-u)\mathrm du\Big] \]
+    ③ 把期望挪进积分（\(h\) 平方可积、被积函数可积，Fubini 允许）：
+    \[ =\int_0^T\!\!\int_0^Th(\tau)h(u)\,E\big[n(T-\tau)n(T-u)\big]\,\mathrm d\tau\,\mathrm du \]
+    ④ 代自相关，注意这里 \(\delta(\cdot)\) 是<b>狄拉克 δ</b>（单位 Hz 的量纲），不是克罗内克 \(\delta_m\)：
+    \[ =\int_0^T\!\!\int_0^Th(\tau)h(u)\,\frac{N_0}{2}\,\delta\big((T-\tau)-(T-u)\big)\mathrm d\tau\,\mathrm du \]
+    ⑤ 括号里两个 \(T\) 相消，只剩 \(\delta(u-\tau)\)；用抽样性质 \(\int h(u)\delta(u-\tau)\mathrm du=h(\tau)\) 把二重降成一重：
+    \[ =\frac{N_0}{2}\int_0^Th(\tau)h(\tau)\mathrm d\tau=\frac{N_0}{2}\int_0^Th^2(\tau)\mathrm d\tau \]
+    量纲自检：\(\frac{N_0}{2}\) 是 W/Hz \(=\) V²/Hz，乘 \(\int h^2\mathrm dt\)（无量纲²·s）得 V²·s/Hz \(=\) V² ✓。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(\sigma_0^2=\dfrac{N_0}{2}\displaystyle\int_0^Th^2(\tau)\mathrm d\tau\)，\(n_0\sim\mathcal N(0,\sigma_0^2)\)，故
+    \[ p(z\mid s_i)=\frac{1}{\sqrt{2\pi}\,\sigma_0}\exp\!\Big(-\frac{(z-a_i)^2}{2\sigma_0^2}\Big) \]
+    <b>意义·去向</b>：判决的全部信息压成 \(a_i\) 与 \(\sigma_0\) 两个数；S6 要把 \(\sigma_0^2\) 与 \(d\) 一起比值，这个“\(\int h^2\)”就是那时候的分母。</div></div>
+  </div>
+
+
+  <div class="step">
+    <div class="hd">S3 · 频谱：仍是 2 Baud/Hz，只多了一个相位因子</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">\(\mathcal F[\mathrm{Sa}(\pi t/T)]=T\mathbf 1_{|f|\lt1/(2T)}\)（5.5 S6 已证）；时移性质 \(\mathcal F[x(t-t_0)]=X(f)e^{-\mathrm j2\pi ft_0}\)（第 1 章性质）；欧拉公式 \(2\cos\theta=e^{\mathrm j\theta}+e^{-\mathrm j\theta}\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">
+    \[ G(f)=T\mathbf 1_{\{|f|\lt1/2T\}}\Big(1+e^{-\mathrm j2\pi fT}\Big) \]
+    \[ 1+e^{-\mathrm j2\pi fT}=e^{-\mathrm j\pi fT}\big(e^{\mathrm j\pi fT}+e^{-\mathrm j\pi fT}\big)=2\cos(\pi fT)e^{-\mathrm j\pi fT} \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(G(f)=2T\cos(\pi fT)e^{-\mathrm j\pi fT}\)，\(|f|\le\tfrac1{2T}\)，带外严格为 0 ⇒ 利用率 2 Baud/Hz 达到理论极限；\(|G(f)|^2=4T^2\cos^2(\pi fT)\)，形状是半个余弦拱，不是矩形。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S4 · 代价：判决必须参考前一个判决（错误会传播）</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">码元双极性 \(a_k=\pm1\)；S2 的 \(g(kT)=\delta_k+\delta_{k-1}\)；无噪声。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">
+    \[ C_k=r(kT)=a_k+a_{k-1}\in\{-2,0,2\} \]
+    要得 \(a_k\) 必须 \(a_k=C_k-a_{k-1}\)，而 \(a_{k-1}\) 是“刚判出来的”。若某一次 \(a_{k-1}\) 判错，则 \(a_k\) 必错，且错值继续参与下一次减法 ⇒ 错误沿时间轴传下去。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">三个麻烦：① 抽样值三电平、判决二电平，多了一层“算术还原”；② 还原依赖前值 ⇒ 错误传播；③ 即使无噪声，也必须有“起始值”约定。这个结构不能直接上工程。<br><b>意义·去向</b>：正因为这三条，教材要求配预编码（S5）；不配预编码的部分响应系统只能停在实验。</div></div>
+  </div>
+
+  <h3>错误传播表（双极性，信息 \(1011001011\)，取 \(a_{-1}=-1\)）</h3>
+  <table>
+    <tr><th>\(k\)</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
+    <tr><th>比特</th><td>1</td><td>0</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td></tr>
+    <tr><th>\(a_k\)</th><td>+1</td><td>−1</td><td>+1</td><td>+1</td><td>−1</td><td>−1</td><td>+1</td><td>−1</td><td>+1</td><td>+1</td></tr>
+    <tr><th>\(C_k=a_k+a_{k-1}\)</th><td>0</td><td>0</td><td>0</td><td>+2</td><td>0</td><td>−2</td><td>0</td><td>0</td><td>0</td><td>+2</td></tr>
+    <tr><th>\(a_k'\)（\(k=5\) 处判错）</th><td>+1</td><td>−1</td><td>+1</td><td>+1</td><td>−1</td><td><b>+1 ✗</b></td><td><b>−1 ✗</b></td><td><b>+1 ✗</b></td><td><b>−1 ✗</b></td><td><b>+3 ✗</b></td></tr>
+  </table>
+  <p class="small">校验：\(a_k'=C_k-a'_{k-1}\)。\(k=5\) 之前全对；\(k=5\) 判错后，\(k=6\) 起每一步都把上一处错误减进来，误差不衰减；\(k=9\) 甚至算出 \(+3\)（不在 \(\{\pm1\}\) 内，必须限幅，再错一次）。这就是教材要求“必须配预编码”的原因。</p>
+
+  <div class="step">
+    <div class="hd">S5 · 预编码：把“依赖前值”改成“只看自身取模”</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">信息比特 \(a_k\in\{0,1\}\)；模 2 加 \(\oplus\) 满足结合律、交换律，且 \((x+y)\bmod2=x\oplus y\)（对 0/1 变量恒成立：\(0+0,0+1,1+0,1+1\) 四个情形逐一核对）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">发端先做预编码 \(b_k=a_k\oplus b_{k-1}\)，且规定 \(b_{-1}=0\)；再让 \(b_k\) 驱动部分响应波形，则抽样值
+    \[ C_k=b_k+b_{k-1} \]
+    （算术加，电平为 \(0,1,2\) 或改映射为 \(0,\pm2\)）。取模 2：
+    \[ [C_k]\bmod2=[b_k+b_{k-1}]\bmod2=b_k\oplus b_{k-1}=a_k \]
+    最后一步就是把预编码的定义反用。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(a_k=[C_k]\bmod2\)：判决<b>不需要</b>任何前一个判决值。一次判错只污染本位，不再后传。双极性实现时等价规则：\(C_k=\pm2\Rightarrow a_k=0\)，\(C_k=0\Rightarrow a_k=1\)。<br><b>意义·去向</b>：把“判决依赖历史”改成“只看本位的模 2 结果”，错误不再传播；这是部分响应能实用化的关键，也是 5.7 最佳接收能“逐位判”的前提。</div></div>
+  </div>
+  <div class="q">
+    <div class="qt">教材习题 5.15 <span>· 冯穗力教材配套习题汇编</span></div>
+    <p>二进制序列过这样一套“预编码 + 电平转换 + 相关编码”系统：\(b_n=a_n\oplus b_{n-1}\)；\(d_n=2b_n-1\)；\(c_n=d_n+d_{n-1}\)。接收端判决：\(c_n=\pm2\Rightarrow \hat b_n=0\)，\(c_n=0\Rightarrow \hat b_n=1\)。问：\(c_n\) 取哪些电平？为什么这样判不需要知道 \(b_{n-1}\)？</p>
+    <details><summary>看答案</summary><div class="ans">这就是第 I 类部分响应＋预编码：\(d_n\in\{-1,+1\}\)，故 \(c_n\in\{-2,0,+2\}\) 三电平。因 \(b_n\) 已把 \(a_n\) 的“奇偶”累加进去，\(c_n/2\) 的奇偶就等于 \(a_n\)，判决只依赖 \(c_n\) 一个量 ⇒ 错一位不会顺着判决链传下去。演算 \(a=1,0,1\)（\(b_{-1}=0\)）：\(b=1,1,0\)，\(d=1,1,-1\)，\(c=0,2,0\)，判得 \(\hat b=1,0,1\) ✓。</div></details>
+  </div>
+
+
+
+    <div class="step">
+    <div class="hd">S5b · 它不是“叠在 AMI/NRZ 上”，也不是“就是差分码”</div>
+    <div class="row"><div class="k">对照</div><div class="v">
+    <table style="border-collapse:collapse;font-size:12.5px;width:100%;margin:4px 0 8px">
+      <tr style="background:#f4f0e7">
+        <th style="padding:5px 7px;border:1px solid #e2ddd0">对象</th>
+        <th style="padding:5px 7px;border:1px solid #e2ddd0">管哪一层</th>
+        <th style="padding:5px 7px;border:1px solid #e2ddd0">电平</th>
+        <th style="padding:5px 7px;border:1px solid #e2ddd0">判决依据</th>
+        <th style="padding:5px 7px;border:1px solid #e2ddd0">错一个会怎样</th>
+      </tr>
+      <tr><td style="padding:5px 7px;border:1px solid #eee">NRZ / RZ（5.3）</td><td style="padding:5px 7px;border:1px solid #eee">脉冲形状、占空比</td><td style="padding:5px 7px;border:1px solid #eee">2 电平</td><td style="padding:5px 7px;border:1px solid #eee">本位过门限</td><td style="padding:5px 7px;border:1px solid #eee">只错本位</td></tr>
+      <tr><td style="padding:5px 7px;border:1px solid #eee">AMI（5.3）</td><td style="padding:5px 7px;border:1px solid #eee">码型规则（极性交替）</td><td style="padding:5px 7px;border:1px solid #eee">3 电平 ±A,0</td><td style="padding:5px 7px;border:1px solid #eee">本位判 \(\pm\)，规则由编码器维护</td><td style="padding:5px 7px;border:1px solid #eee">只错本位（交替由码型保证，不靠判决）</td></tr>
+      <tr><td style="padding:5px 7px;border:1px solid #eee">差分码（5.3 S4）</td><td style="padding:5px 7px;border:1px solid #eee">用“变 / 不变”载信息</td><td style="padding:5px 7px;border:1px solid #eee">2 电平</td><td style="padding:5px 7px;border:1px solid #eee"><b>与前一码元比较</b></td><td style="padding:5px 7px;border:1px solid #eee"><b>错一位会带出两位</b>（5.3 S4 已算过）</td></tr>
+      <tr style="background:#f2f8f6"><td style="padding:5px 7px;border:1px solid #eee">预编码 + 部分响应（本节）</td><td style="padding:5px 7px;border:1px solid #eee">波形层：专用 \(g(t)=\mathrm{Sa}(\cdot)+\mathrm{Sa}(\cdot-T)\)</td><td style="padding:5px 7px;border:1px solid #eee">3 电平 0,±2</td><td style="padding:5px 7px;border:1px solid #eee">本位取模 2，<b>不看历史</b></td><td style="padding:5px 7px;border:1px solid #eee">只错本位</td></tr>
+    </table>
+    <b>三条界线</b>：<br>
+    ① <b>层次不同</b>：NRZ/RZ/AMI/差分码是“码型”（改电平规则），部分响应是“波形”（改 \(g(t)\) 的频谱）。部分响应不是把 NRZ 波形送进某个滤波器再改码型，而是直接用 \(g(t)\) 造出“只扰下一位”的抽样结构。<br>
+    ② <b>只借了一个算法</b>：预编码 \(b_k=a_k\oplus b_{k-1}\) 与差分码的模 2 累加<b>同形</b>，但差分码用它来“记变/不变”，预编码用它来“让 \(C_k\bmod2\) 等于 \(a_k\)”。同一个式子，目的不同。<br>
+    ③ <b>不能与 AMI 叠</b>：AMI 自己已经带“极性交替”的记忆，再套 \(1+D\) 就成了两层记忆，抽样值不再满足 \(C_k=b_k+b_{k-1}\) 的三电平结构；要省带宽、抗直流同时都要，得另设计码型，不是简单串联。<br>
+    <b>工程实现</b>：可以用“双极性 NRZ 串 → \(1+D\) 网络（延迟 \(T\) 相加）”近似实现，但那是<b>实现手段</b>；教材的定义仍是 \(g(t)=\mathrm{Sa}(\pi t/T)+\mathrm{Sa}(\pi(t-T)/T)\)，两者在理想条件下等价。</div></div>
+  </div>
+
+
+    <div class="fig">
+    <svg viewBox="0 0 900 212" width="100%" role="img" aria-label="预编码在传输链中的位置">
+      <defs><marker id="ar9" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8b8577"/></marker></defs>
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11" fill="#465262">
+        <rect x="30" y="60" width="96" height="52" rx="8" fill="#fff" stroke="#c8cfd8"/>
+        <text x="78" y="82" text-anchor="middle">信源比特</text><text x="78" y="100" text-anchor="middle">aₖ</text>
+        <rect x="152" y="60" width="130" height="52" rx="8" fill="#fdf6e3" stroke="#a4471c" stroke-width="2"/>
+        <text x="217" y="82" text-anchor="middle" fill="#a4471c">预编码</text><text x="217" y="100" text-anchor="middle" fill="#a4471c">bₖ = aₖ ⊕ bₖ₋₁</text>
+        <rect x="308" y="60" width="104" height="52" rx="8" fill="#fff" stroke="#c8cfd8"/>
+        <text x="360" y="82" text-anchor="middle">电平映射</text><text x="360" y="100" text-anchor="middle">0 / 1 → 0 / ±2</text>
+        <rect x="438" y="60" width="126" height="52" rx="8" fill="#fff" stroke="#c8cfd8"/>
+        <text x="501" y="82" text-anchor="middle">波形成形</text><text x="501" y="100" text-anchor="middle">Σ bₙ g(t−nT)</text>
+        <rect x="590" y="60" width="150" height="52" rx="8" fill="#fff" stroke="#c8cfd8"/>
+        <text x="665" y="82" text-anchor="middle">发送滤波+信道+接收滤波</text><text x="665" y="100" text-anchor="middle">合起来是 h(t)</text>
+        <rect x="766" y="60" width="104" height="52" rx="8" fill="#fff" stroke="#c8cfd8"/>
+        <text x="818" y="82" text-anchor="middle">抽样</text><text x="818" y="100" text-anchor="middle">Cₖ = bₖ + bₖ₋₁</text>
+        <g stroke="#8b8577" stroke-width="1.4" marker-end="url(#ar9)">
+          <line x1="126" y1="86" x2="150" y2="86"/><line x1="282" y1="86" x2="306" y2="86"/>
+          <line x1="412" y1="86" x2="436" y2="86"/><line x1="564" y1="86" x2="588" y2="86"/>
+          <line x1="740" y1="86" x2="764" y2="86"/>
+        </g>
+        <line x1="818" y1="112" x2="818" y2="140" stroke="#8b8577" stroke-width="1.4" marker-end="url(#ar9)"/>
+        <rect x="694" y="140" width="186" height="50" rx="8" fill="#fdf6e3" stroke="#a4471c" stroke-width="2"/>
+        <text x="787" y="160" text-anchor="middle" fill="#a4471c">判决</text>
+        <text x="787" y="180" text-anchor="middle" fill="#a4471c">[Cₖ] mod 2 = âₖ</text>
+        <text x="217" y="140" text-anchor="middle" fill="#a4471c" font-size="10.5">↑ 就在这里：波形出生前</text>
+        <text x="217" y="34" text-anchor="middle" fill="#8b8577" font-size="10.5">发送端（数字域）</text>
+        <text x="665" y="34" text-anchor="middle" fill="#8b8577" font-size="10.5">模拟/线性滤波</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-9　预编码的位置：信源比特之后、波形成形之前，属发送端数字处理。它只决定“发哪串电平 \(b_k\)”，不参与滤波；接收端拿到 \(C_k\) 直接取模 2，不需要反解 \(b_k\)。</div>
+  </div>
+
+
+
+<div class="step">
+    <div class="hd">S6 · 一般形式：\(N\) 个加权 sinc</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">加权系数 \(R_i\) 为整数（含 0、负）；输入 \(L\) 进制。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">一般波形与抽样值
+    \[ g(t)=\sum_{i=1}^{N}R_i\,\mathrm{Sa}\!\left(\frac{\pi(t-(i-1)T)}{T}\right),\qquad g(kT)=R_{k+1}\ (k=0..N-1)，\text{其余 }0 \]
+    预编码与判决
+    \[ a_k=\Big[\sum_{i=1}^{N}R_ib_{k-(i-1)}\Big]\bmod L,\qquad C_k=\sum_{i=1}^{N}R_ib_{k-(i-1)} \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(R_1=R_2=1\)、其余为 0 即第 I 类（本节主线）；\(R=(1,0,-1)\)（隔 \(2T\) 相减）得第 IV 类，\(|G(f)|=2T|\sin(2\pi fT)|\)，仍是三电平 \(\{+2,0,-2\}\) 结构。\(C_k\) 的电平数超过 \(L\)，故抗噪性能不如零类（无串扰）系统。</div></div>
+  </div>
+
+
+  <div class="fig">
+    <canvas id="cg" width="1600" height="420"></canvas>
+    <div class="cap">图 5-8　两个相隔 \(T\) 的 sinc（细线）与其和（粗线）：拖尾在 \(|t|\) 大时正负相抵，合成波形按 \(1/t^2\) 衰减。</div>
+  </div>
+
+  <div class="prob">
+    <p><b>优点</b>：① 带宽严格 \(1/(2T)\)，利用率 2 Baud/Hz（理论极限）；② 拖尾 \(1/t^2\)，对定时误差不敏感；③ 可实现（\(|G(f)|\) 连续，无跳变）。</p>
+    <p><b>缺点</b>：① 必须预编码，收发都多一层逻辑；② 电平数由 \(L\) 增到 \(2L-1\)，同信噪比下判决门限间距变小，误码率高于零类；③ 相关编码使噪声在判决前被“两两相加”，噪声方差增大（\(\sqrt2\) 倍的标准差），这也是抗噪变差的一半原因。</p>
+  </div>
+
+<h3>5.6 收尾 · 错误传播 vs 预编码（并排看）</h3>
+
+  <div class="fig">
+    <svg viewBox="0 0 900 330" width="100%" role="img" aria-label="错误传播与预编码并排对照">
+      <defs><marker id="arG" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#0d6e63"/></marker>
+      <marker id="arR" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#a4471c"/></marker>
+      <marker id="arK" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#465262"/></marker></defs>
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="12.5" fill="#1c2430">
+        <line x1="450" y1="24" x2="450" y2="300" stroke="#e2ddd2"/>
+        <!-- 左：无预编码 -->
+        <text x="40" y="30" fill="#a4471c" font-size="12" letter-spacing="1">无预编码：串扰直接进判决</text>
+        <rect x="30" y="58" width="108" height="40" rx="6" fill="#fff" stroke="#d8d2c6"/><text x="84" y="83" text-anchor="middle">信源 aₖ</text>
+        <line x1="138" y1="78" x2="162" y2="78" stroke="#465262" marker-end="url(#arK)"/>
+        <rect x="164" y="58" width="104" height="40" rx="6" fill="#fff" stroke="#d8d2c6"/><text x="216" y="83" text-anchor="middle">g(t) 成形</text>
+        <line x1="268" y1="78" x2="292" y2="78" stroke="#465262" marker-end="url(#arK)"/>
+        <rect x="294" y="58" width="126" height="40" rx="6" fill="#fff" stroke="#d8d2c6"/><text x="357" y="83" text-anchor="middle">Cₖ = aₖ + aₖ₋₁</text>
+        <line x1="357" y1="98" x2="357" y2="126" stroke="#465262" marker-end="url(#arK)"/>
+        <rect x="294" y="128" width="126" height="40" rx="6" fill="#fff" stroke="#d8d2c6"/><text x="357" y="153" text-anchor="middle">判决 0 / ±2</text>
+        <line x1="294" y1="148" x2="270" y2="148" stroke="#465262" marker-end="url(#arK)"/>
+        <rect x="164" y="128" width="104" height="40" rx="6" fill="#fff" stroke="#d8d2c6"/><text x="216" y="153" text-anchor="middle">âₖ</text>
+        <line x1="220" y1="126" x2="306" y2="100" stroke="#a4471c" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arR)"/>
+        <text x="30" y="196" fill="#a4471c">错值被带进下一符号 ⇒ 连错</text>
+        <text x="30" y="232" fill="#465262" font-size="11.5">根源：判决要减 aₖ₋₁，而 âₖ₋₁ 本身可能已经错了 —— 误差进了“记忆”。</text>
+        <!-- 右：预编码 -->
+        <text x="480" y="30" fill="#0d6e63" font-size="12" letter-spacing="1">预编码：判决先取模 2，记忆只用来“生成”，不用来“抵消”</text>
+        <rect x="470" y="58" width="96" height="40" rx="6" fill="#fff" stroke="#d8d2c6"/><text x="518" y="83" text-anchor="middle">信源 aₖ</text>
+        <line x1="566" y1="78" x2="590" y2="78" stroke="#0d6e63" marker-end="url(#arG)"/>
+        <rect x="592" y="58" width="104" height="40" rx="6" fill="#f6fbf9" stroke="#0d6e63"/><text x="644" y="83" text-anchor="middle">bₖ = aₖ ⊕ bₖ₋₁</text>
+        <line x1="696" y1="78" x2="720" y2="78" stroke="#0d6e63" marker-end="url(#arG)"/>
+        <rect x="722" y="58" width="86" height="40" rx="6" fill="#fff" stroke="#d8d2c6"/><text x="765" y="83" text-anchor="middle">g(t) 成形</text>
+        <line x1="808" y1="78" x2="832" y2="78" stroke="#0d6e63" marker-end="url(#arG)"/>
+        <rect x="694" y="128" width="150" height="40" rx="6" fill="#fff" stroke="#d8d2c6"/><text x="769" y="153" text-anchor="middle">Cₖ = bₖ + bₖ₋₁</text>
+        <line x1="765" y1="98" x2="765" y2="126" stroke="#0d6e63" marker-end="url(#arG)"/>
+        <rect x="694" y="196" width="150" height="40" rx="6" fill="#f6fbf9" stroke="#0d6e63"/><text x="769" y="221" text-anchor="middle">âₖ = [Cₖ] mod 2</text>
+        <line x1="769" y1="168" x2="769" y2="194" stroke="#0d6e63" marker-end="url(#arG)"/>
+        <path d="M769 236 C 769 262 640 262 640 100" fill="none" stroke="#0d6e63" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arG)"/>
+        <text x="652" y="272" fill="#0d6e63" font-size="11.5">bₖ₋₁ 只参与“造波形”，不出现在判决式里</text>
+        <text x="480" y="300" fill="#465262" font-size="11.5">一位判错 ⇒ 只错本位。代价：电平翻倍、噪声两两相加。</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-10　同一个“1+D”信道，判决式里有没有 <b>âₖ₋₁</b> 是分水岭：有，错误沿判决链传播；没有（取模 2 抹掉历史），错误被封在本位。</div>
+  </div>
+
+
+
+
+
+  <div class="q">
+    <div class="qt">课堂演练 · 自编（非真题）</div>
+    <p>信息位 \(a=1,0,1,1,0,0,1,0,1,1\)，第 I 类部分响应，\(a_{-1}=-1\)，<b>不做预编码</b>，直接 \(g(t)=\mathrm{Sa}(\pi t/T)+\mathrm{Sa}(\pi(t-T)/T)\)。（1）写出 \(C_k\)；（2）设第 5 个判决点被噪声推错，后续 \(\hat a\) 会怎样？</p>
+    <details><summary>看答案</summary><div class="ans">
+    由 \(a_{-1}=-1\) 得 \(C_0=0\)，其后 \(C=0,0,0,+2,0,-2,0,0,0,+2\)。（2）第 5 位判错后，后面每位都把上一位的错“减进”本位的和 ⇒ 连续 4 位全错，还冒出非法电平 \(+3\)。这正是错误传播，所以教材要先预编码。
+    </div></details>
+  </div>
+
+  <div class="q">
+    <div class="qt">课堂演练 · 自编（非真题）</div>
+    <p>同上数据、同信道，加预编码：\(b_k=a_k\oplus b_{k-1}\)，\(b_{-1}=0\)。（1）写 \(b_k\)、\(C_k\)；（2）第 5 个 \(C\) 判错时 \(\hat a\) 错几位？</p>
+    <details><summary>看答案</summary><div class="ans">
+    \(b=1,1,0,1,1,1,0,0,1,0\)；\(C_k=b_k+b_{k-1}=1,2,1,1,2,2,1,0,1,1\)；\(\hat a_k=[C_k]\bmod2\) 只与 \(C_k\) 有关 ⇒ 只错 1 位。
+    </div></details>
+  </div>
+
+  <div class="q">
+    <div class="qt">课堂演练 · 自编（非真题）</div>
+    <p>三电平部分响应系统（\(0,\pm2\)）叠加方差 \(\sigma^2\) 的高斯噪声：为什么“电平数翻倍”会让误码率上升？</p>
+    <details><summary>看答案</summary><div class="ans">
+    门限间距由 \(2A\) 缩到 \(A\)，同样 \(\sigma\) 下越界概率变大；再叠加相关编码把两个独立噪声相加，方差变 \(2\sigma^2\)。两条合起来，抗噪必不如零类——这就是用带宽换 2 Baud/Hz 的代价。
+    </div></details>
+  </div>
+
+  <div class="ms">
+    <div class="t">里程碑 · 5.1–5.6 闭环</div>
+    <ul>
+      <li><b>链条</b>：波形与码型（5.3）→ 谱（5.4）→ 抽样点条件与带宽（5.5）→ 用可控串扰换极限带宽（5.6）。</li>
+      <li><b>已解决</b>：无噪声前提下“发什么、占多宽、串扰怎么消或怎么用”。</li>
+      <li><b>未解决</b>：噪声下怎么判最优？判决门限放哪？错概率多大？——5.7 匹配滤波与最佳接收。</li>
+      <li><b>下一节接</b>：把 \(n(t)\) 正式引入，用“条件概率密度 + 许瓦兹不等式”给出最大输出信噪比的滤波器，并算 \(P_E=Q(\cdot)\)（\(Q\) 为高斯尾概率，5.7 正式定义）。</li>
+    </ul>
+  </div>
+</section>
+
+
+<section class="sec" id="s7">
+  <div class="eyebrow">5.7 · DETECTION &amp; MATCHED FILTER</div>
+  <h2><span class="no">5.7</span>基带信号的检测与最佳接收</h2>
+
+  <p><b>问题</b>：前六节都在无噪声假设下谈“波形对不对”。一旦引入噪声，“判决点上的值是 1 还是 0”就变成随机事件——门限放哪？错多少？什么样的滤波器能把错压到最小？本节只回答这三件事。</p>
+
+  <div class="prob">
+    <p><b>符号四层定义</b>（只列本节新出现的）：</p>
+    <table>
+      <tr><th style="width:92px">符号</th><th>含义</th><th>定义域</th><th>量纲</th><th>随机性</th></tr>
+      <tr><td>\(n(t)\)</td><td>加性白高斯噪声，零均值</td><td>\(t\in\mathbb R\)</td><td>V；双边功率谱 \(N_0/2\)（W/Hz）</td><td>随机（高斯过程）</td></tr>
+      <tr><td>\(s_i(t)\)</td><td>第 \(i\) 个候选发送波形</td><td>\(0\le t\le T\)</td><td>V</td><td>确定（二选一由 \(a_n\) 定）</td></tr>
+      <tr><td>\(h(t)\)</td><td>接收端前置滤波器冲激响应，物理可实现</td><td>\(t\ge0\)，有效支撑 \(\le T\)</td><td>无量纲（电压增益）</td><td>确定</td></tr>
+      <tr><td>\(z(T)\)</td><td>抽样判决值</td><td>离散时刻 \(t=T\)</td><td>V</td><td>随机（\(a_i+n_0\)）</td></tr>
+      <tr><td>\(a_i\)</td><td>抽样值中信号分量 \(s_i*h|_{t=T}\)</td><td>\(i=1,2\)</td><td>V</td><td>确定（两个常数）</td></tr>
+      <tr><td>\(\sigma_0^2\)</td><td>抽样值中噪声分量 \(n_0\) 的方差</td><td>—</td><td>V²</td><td>随机量的二阶矩</td></tr>
+      <tr><td>\(\gamma_0\)</td><td>判决门限</td><td>\(a_2&lt;\gamma_0&lt;a_1\)</td><td>V</td><td>确定（由先验与噪声定）</td></tr>
+      <tr><td>\(\rho\)</td><td>两波形的相关系数</td><td>\(-1\le\rho\le1\)</td><td>无量纲</td><td>确定</td></tr>
+      <tr><td>\(E_b\)</td><td>平均每比特能量</td><td>—</td><td>J（或 V²·s）</td><td>对先验取平均</td></tr>
+      <tr><td>\(Q(x)\)</td><td>标准高斯尾概率 \(P(Z>x)\)</td><td>\(x\in\mathbb R\)</td><td>无量纲</td><td>—</td></tr>
+    </table>
+    <p class="small">两条约定：① 噪声功率谱一律指<b>双边</b> \(N_0/2\)，写成单边要乘 2，别混；② \(a_i\) 是“抽样点上的电压值”，不是波形，也不是能量——后面 \(d=a_1-a_2\) 才是拿来做判据的量。</p>
+  </div>
+
+  <h3>推导</h3>
+
+  <div class="step">
+    <div class="hd">S1 · 信道模型：为什么可以写成 \(r(t)=s(t)+n(t)\)（要交代 \(N_0\) 被改过）</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 信道只做衰减与固定时延，\(h_c(t)=K_c\delta(t-\tau)\)，\(K_c&gt;0\)；② 叠加零均值高斯白噪声 \(n_f(t)\)，双边谱 \(N_0/2\)（这是<b>到达接收端、未经归一化</b>的谱）；③ 接收端只关心信噪比，不关心绝对电平。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 卷积：\(r(t)=s(t)*h_c(t)+n_f(t)=K_c\,s(t-\tau)+n_f(t)\)。<br>② 两边<b>同时</b>除 \(K_c\)——注意左边也变了：
+    \[ \frac{r(t)}{K_c}=s(t-\tau)+\frac{n_f(t)}{K_c} \]
+    记 \(\tilde r\triangleq r/K_c\)、\(\tilde n\triangleq n_f/K_c\)，这一步没有丢任何东西。<br>③ 固定时延 \(\tau\) 只是把抽样时刻整体挪 \(\tau\)，对判决无影响：把 \(s(t-\tau)\) 仍记作 \(s(t)\)（等价于“以到达时刻为时间原点”）。得 \(\tilde r(t)=s(t)+\tilde n(t)\)。<br>④ 关键是噪声谱变了：\(\tilde n\) 的双边谱是 \(\dfrac{N_0/2}{K_c^2}\)。<b>所以不能只说“记作 \(r,s,n\) 就完了</b>——符号可以简化，谱不能偷偷改。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">本节统一写 \(r(t)=s(t)+n(t)\)，并约定：<b>此后的 \(N_0\) 一律指已除以 \(K_c^2\) 的那个值</b>，即 \(N_0^{\prime}\triangleq N_0/K_c^2\)（为省符号仍写 \(N_0\)）。等价说法：衰减 \(K_c\) 折进去后，信噪比变成原来的 \(1/K_c^2\)。<br><b>意义·去向</b>：S6 的 \(\sigma_0^2=\frac{N_0}{2}\int_0^Th^2\) 用的就是这个“吸收后”的 \(N_0\)；若某题给了 \(K_c\) 却没做这步归一化，误码率会差 \(K_c^2\) 倍（幅度差 \(K_c\)）。</div></div>
+  </div>
+
+
+  
+
+  <div class="step">
+    <div class="hd">S2 · 抽样值：\(z(T)=a_i+n_0\)，噪声方差逐项算</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">① 抽样前经线性滤波器 \(h(t)\)，物理可实现（\(t&lt;0\) 时 \(h=0\)）；② 抽样时刻 \(t=T\)；③ \(h\) 在 \([0,T]\) 上平方可积（\(\int_0^Th^2\mathrm dt&lt;\infty\)，保证期望与积分可交换）；④ \(n(t)\) 零均值、双边谱 \(N_0/2\)，即自相关 \(E[n(t)n(s)]=\frac{N_0}{2}\delta(t-s)\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 信号分量是两个卷积值（确定性）：
+    \[ a_i=\int_0^T h(\tau)s_i(T-\tau)\,\mathrm d\tau,\qquad i=1,2 \]
+    ② 噪声分量 \(n_0=\int_0^Th(\tau)n(T-\tau)\mathrm d\tau\) 是高斯过程的线性泛函 ⇒ 零均值高斯。方差先把平方写成二重积分：
+    \[ E[n_0^2]=E\Big[\int_0^Th(\tau)n(T-\tau)\mathrm d\tau\int_0^Th(u)n(T-u)\mathrm du\Big] \]
+    ③ 期望挪进积分（Fubini，靠③的可积性）：
+    \[ =\int_0^T\!\!\int_0^Th(\tau)h(u)\,E\big[n(T-\tau)n(T-u)\big]\,\mathrm d\tau\,\mathrm du \]
+    ④ 代自相关。注意这里是<b>狄拉克 δ</b>（量纲 1/Hz），不是克罗内克 \(\delta_m\)：
+    \[ =\int_0^T\!\!\int_0^Th(\tau)h(u)\,\frac{N_0}{2}\,\delta\big((T-\tau)-(T-u)\big)\mathrm d\tau\,\mathrm du \]
+    ⑤ 括号内两个 \(T\) 相消，只剩 \(\delta(u-\tau)\)；用抽样性质 \(\int h(u)\delta(u-\tau)\mathrm du=h(\tau)\) 把二重降成一重：
+    \[ =\frac{N_0}{2}\int_0^Th(\tau)h(\tau)\mathrm d\tau=\frac{N_0}{2}\int_0^Th^2(\tau)\mathrm d\tau \]
+    量纲自检：\(N_0/2\) 是 V²/Hz，乘 \(\int h^2\mathrm dt\)（s）得 V²·s/Hz \(=\) V² ✓。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(\sigma_0^2=\dfrac{N_0}{2}\displaystyle\int_0^Th^2(\tau)\mathrm d\tau\)，\(n_0\sim\mathcal N(0,\sigma_0^2)\)，故
+    \[ p(z\mid s_i)=\frac{1}{\sqrt{2\pi}\,\sigma_0}\exp\!\Big(-\frac{(z-a_i)^2}{2\sigma_0^2}\Big) \]
+    <b>意义·去向</b>：判决的全部信息压成 \(a_i\) 与 \(\sigma_0\) 两个数；S6 把 \(\sigma_0^2\) 放进 \(d/\sigma_0\) 的分母，用的正是这个“\(\int h^2\)”。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S3 · 判决规则与误码率：两块尾巴面积</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">门限 \(\gamma_0\) 满足 \(a_2&lt;\gamma_0&lt;a_1\)；两波形先验概率 \(P(s_1),P(s_2)\)（\(\sum=1\)）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">判决规则：\(z>\gamma_0\) 判 \(s_1\)，\(z\le\gamma_0\) 判 \(s_2\)。发 \(s_1\) 却判成 \(s_2\) 的概率是 \(p(z|s_1)\) 在 \((-\infty,\gamma_0]\) 上的面积；发 \(s_2\) 判错是 \(p(z|s_2)\) 在 \([\gamma_0,\infty)\) 上的面积。加权相加：
+    \[ P_E=P(s_1)\int_{-\infty}^{\gamma_0}p(z|s_1)\mathrm dz+P(s_2)\int_{\gamma_0}^{\infty}p(z|s_2)\mathrm dz \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(P_E\) 就是“以门限为界、两块被误判的尾面积按先验加权”。<br><b>意义·去向</b>：下一步对它求导，把 \(\gamma_0\) 调到面积和最小——这就是“最佳门限”的来源。</div></div>
+  </div>
+
+  <div class="fig">
+    <svg viewBox="0 0 920 250" width="100%" role="img" aria-label="两个条件密度、判决门限与误判尾面积">
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+        <line x1="60" y1="180" x2="860" y2="180" stroke="#c8cfd8"/>
+        <path d="M 60.0,169.3 L 63.3,168.7 L 66.7,168.0 L 70.0,167.3 L 73.3,166.6 L 76.7,165.8 L 80.0,165.0 L 83.3,164.2 L 86.7,163.3 L 90.0,162.4 L 93.3,161.5 L 96.7,160.5 L 100.0,159.5 L 103.3,158.5 L 106.7,157.4 L 110.0,156.3 L 113.3,155.1 L 116.7,153.9 L 120.0,152.7 L 123.3,151.4 L 126.7,150.1 L 130.0,148.7 L 133.3,147.3 L 136.7,145.9 L 140.0,144.5 L 143.3,143.0 L 146.7,141.4 L 150.0,139.9 L 153.3,138.3 L 156.7,136.6 L 160.0,135.0 L 163.3,133.3 L 166.7,131.5 L 170.0,129.8 L 173.3,128.0 L 176.7,126.2 L 180.0,124.4 L 183.3,122.5 L 186.7,120.7 L 190.0,118.8 L 193.3,116.9 L 196.7,115.0 L 200.0,113.0 L 203.3,111.1 L 206.7,109.2 L 210.0,107.2 L 213.3,105.3 L 216.7,103.3 L 220.0,101.4 L 223.3,99.5 L 226.7,97.6 L 230.0,95.7 L 233.3,93.8 L 236.7,91.9 L 240.0,90.1 L 243.3,88.3 L 246.7,86.5 L 250.0,84.8 L 253.3,83.1 L 256.7,81.4 L 260.0,79.8 L 263.3,78.2 L 266.7,76.7 L 270.0,75.2 L 273.3,73.7 L 276.7,72.4 L 280.0,71.1 L 283.3,69.8 L 286.7,68.6 L 290.0,67.5 L 293.3,66.5 L 296.7,65.5 L 300.0,64.6 L 303.3,63.8 L 306.7,63.0 L 310.0,62.4 L 313.3,61.8 L 316.7,61.3 L 320.0,60.9 L 323.3,60.5 L 326.7,60.3 L 330.0,60.1 L 333.3,60.0 L 336.7,60.0 L 340.0,60.1 L 343.3,60.3 L 346.7,60.5 L 350.0,60.9 L 353.3,61.3 L 356.7,61.8 L 360.0,62.4 L 363.3,63.0 L 366.7,63.8 L 370.0,64.6 L 373.3,65.5 L 376.7,66.5 L 380.0,67.5 L 383.3,68.6 L 386.7,69.8 L 390.0,71.1 L 393.3,72.4 L 396.7,73.7 L 400.0,75.2 L 403.3,76.7 L 406.7,78.2 L 410.0,79.8 L 413.3,81.4 L 416.7,83.1 L 420.0,84.8 L 423.3,86.5 L 426.7,88.3 L 430.0,90.1 L 433.3,91.9 L 436.7,93.8 L 440.0,95.7 L 443.3,97.6 L 446.7,99.5 L 450.0,101.4 L 453.3,103.3 L 456.7,105.3 L 460.0,107.2 L 463.3,109.2 L 466.7,111.1 L 470.0,113.0 L 473.3,115.0 L 476.7,116.9 L 480.0,118.8 L 483.3,120.7 L 486.7,122.5 L 490.0,124.4 L 493.3,126.2 L 496.7,128.0 L 500.0,129.8 L 503.3,131.5 L 506.7,133.3 L 510.0,135.0 L 513.3,136.6 L 516.7,138.3 L 520.0,139.9 L 523.3,141.4 L 526.7,143.0 L 530.0,144.5 L 533.3,145.9 L 536.7,147.3 L 540.0,148.7 L 543.3,150.1 L 546.7,151.4 L 550.0,152.7 L 553.3,153.9 L 556.7,155.1 L 560.0,156.3 L 563.3,157.4 L 566.7,158.5 L 570.0,159.5 L 573.3,160.5 L 576.7,161.5 L 580.0,162.4 L 583.3,163.3 L 586.7,164.2 L 590.0,165.0 L 593.3,165.8 L 596.7,166.6 L 600.0,167.3 L 603.3,168.0 L 606.7,168.7 L 610.0,169.3 L 613.3,169.9 L 616.7,170.5 L 620.0,171.1 L 623.3,171.6 L 626.7,172.1 L 630.0,172.6 L 633.3,173.0 L 636.7,173.5 L 640.0,173.9 L 643.3,174.3 L 646.7,174.6 L 650.0,175.0 L 653.3,175.3 L 656.7,175.6 L 660.0,175.9 L 663.3,176.2 L 666.7,176.4 L 670.0,176.7 L 673.3,176.9 L 676.7,177.1 L 680.0,177.3 L 683.3,177.5 L 686.7,177.7 L 690.0,177.9 L 693.3,178.0 L 696.7,178.2 L 700.0,178.3 L 703.3,178.4 L 706.7,178.6 L 710.0,178.7 L 713.3,178.8 L 716.7,178.9 L 720.0,179.0 L 723.3,179.0 L 726.7,179.1 L 730.0,179.2 L 733.3,179.3 L 736.7,179.3 L 740.0,179.4 L 743.3,179.4 L 746.7,179.5 L 750.0,179.5 L 753.3,179.6 L 756.7,179.6 L 760.0,179.6 L 763.3,179.7 L 766.7,179.7 L 770.0,179.7 L 773.3,179.7 L 776.7,179.8 L 780.0,179.8 L 783.3,179.8 L 786.7,179.8 L 790.0,179.8 L 793.3,179.9 L 796.7,179.9 L 800.0,179.9 L 803.3,179.9 L 806.7,179.9 L 810.0,179.9 L 813.3,179.9 L 816.7,179.9 L 820.0,179.9 L 823.3,179.9 L 826.7,179.9 L 830.0,180.0 L 833.3,180.0 L 836.7,180.0 L 840.0,180.0 L 843.3,180.0 L 846.7,180.0 L 850.0,180.0 L 853.3,180.0 L 856.7,180.0 L 860.0,180.0" fill="none" stroke="#8a6d1f" stroke-width="1.6"/>
+        <path d="M 60.0,180.0 L 63.3,180.0 L 66.7,180.0 L 70.0,180.0 L 73.3,180.0 L 76.7,180.0 L 80.0,180.0 L 83.3,180.0 L 86.7,180.0 L 90.0,180.0 L 93.3,179.9 L 96.7,179.9 L 100.0,179.9 L 103.3,179.9 L 106.7,179.9 L 110.0,179.9 L 113.3,179.9 L 116.7,179.9 L 120.0,179.9 L 123.3,179.9 L 126.7,179.9 L 130.0,179.8 L 133.3,179.8 L 136.7,179.8 L 140.0,179.8 L 143.3,179.8 L 146.7,179.7 L 150.0,179.7 L 153.3,179.7 L 156.7,179.7 L 160.0,179.6 L 163.3,179.6 L 166.7,179.6 L 170.0,179.5 L 173.3,179.5 L 176.7,179.4 L 180.0,179.4 L 183.3,179.3 L 186.7,179.3 L 190.0,179.2 L 193.3,179.1 L 196.7,179.0 L 200.0,179.0 L 203.3,178.9 L 206.7,178.8 L 210.0,178.7 L 213.3,178.6 L 216.7,178.4 L 220.0,178.3 L 223.3,178.2 L 226.7,178.0 L 230.0,177.9 L 233.3,177.7 L 236.7,177.5 L 240.0,177.3 L 243.3,177.1 L 246.7,176.9 L 250.0,176.7 L 253.3,176.4 L 256.7,176.2 L 260.0,175.9 L 263.3,175.6 L 266.7,175.3 L 270.0,175.0 L 273.3,174.6 L 276.7,174.3 L 280.0,173.9 L 283.3,173.5 L 286.7,173.0 L 290.0,172.6 L 293.3,172.1 L 296.7,171.6 L 300.0,171.1 L 303.3,170.5 L 306.7,169.9 L 310.0,169.3 L 313.3,168.7 L 316.7,168.0 L 320.0,167.3 L 323.3,166.6 L 326.7,165.8 L 330.0,165.0 L 333.3,164.2 L 336.7,163.3 L 340.0,162.4 L 343.3,161.5 L 346.7,160.5 L 350.0,159.5 L 353.3,158.5 L 356.7,157.4 L 360.0,156.3 L 363.3,155.1 L 366.7,153.9 L 370.0,152.7 L 373.3,151.4 L 376.7,150.1 L 380.0,148.7 L 383.3,147.3 L 386.7,145.9 L 390.0,144.5 L 393.3,143.0 L 396.7,141.4 L 400.0,139.9 L 403.3,138.3 L 406.7,136.6 L 410.0,135.0 L 413.3,133.3 L 416.7,131.5 L 420.0,129.8 L 423.3,128.0 L 426.7,126.2 L 430.0,124.4 L 433.3,122.5 L 436.7,120.7 L 440.0,118.8 L 443.3,116.9 L 446.7,115.0 L 450.0,113.0 L 453.3,111.1 L 456.7,109.2 L 460.0,107.2 L 463.3,105.3 L 466.7,103.3 L 470.0,101.4 L 473.3,99.5 L 476.7,97.6 L 480.0,95.7 L 483.3,93.8 L 486.7,91.9 L 490.0,90.1 L 493.3,88.3 L 496.7,86.5 L 500.0,84.8 L 503.3,83.1 L 506.7,81.4 L 510.0,79.8 L 513.3,78.2 L 516.7,76.7 L 520.0,75.2 L 523.3,73.7 L 526.7,72.4 L 530.0,71.1 L 533.3,69.8 L 536.7,68.6 L 540.0,67.5 L 543.3,66.5 L 546.7,65.5 L 550.0,64.6 L 553.3,63.8 L 556.7,63.0 L 560.0,62.4 L 563.3,61.8 L 566.7,61.3 L 570.0,60.9 L 573.3,60.5 L 576.7,60.3 L 580.0,60.1 L 583.3,60.0 L 586.7,60.0 L 590.0,60.1 L 593.3,60.3 L 596.7,60.5 L 600.0,60.9 L 603.3,61.3 L 606.7,61.8 L 610.0,62.4 L 613.3,63.0 L 616.7,63.8 L 620.0,64.6 L 623.3,65.5 L 626.7,66.5 L 630.0,67.5 L 633.3,68.6 L 636.7,69.8 L 640.0,71.1 L 643.3,72.4 L 646.7,73.7 L 650.0,75.2 L 653.3,76.7 L 656.7,78.2 L 660.0,79.8 L 663.3,81.4 L 666.7,83.1 L 670.0,84.8 L 673.3,86.5 L 676.7,88.3 L 680.0,90.1 L 683.3,91.9 L 686.7,93.8 L 690.0,95.7 L 693.3,97.6 L 696.7,99.5 L 700.0,101.4 L 703.3,103.3 L 706.7,105.3 L 710.0,107.2 L 713.3,109.2 L 716.7,111.1 L 720.0,113.0 L 723.3,115.0 L 726.7,116.9 L 730.0,118.8 L 733.3,120.7 L 736.7,122.5 L 740.0,124.4 L 743.3,126.2 L 746.7,128.0 L 750.0,129.8 L 753.3,131.5 L 756.7,133.3 L 760.0,135.0 L 763.3,136.6 L 766.7,138.3 L 770.0,139.9 L 773.3,141.4 L 776.7,143.0 L 780.0,144.5 L 783.3,145.9 L 786.7,147.3 L 790.0,148.7 L 793.3,150.1 L 796.7,151.4 L 800.0,152.7 L 803.3,153.9 L 806.7,155.1 L 810.0,156.3 L 813.3,157.4 L 816.7,158.5 L 820.0,159.5 L 823.3,160.5 L 826.7,161.5 L 830.0,162.4 L 833.3,163.3 L 836.7,164.2 L 840.0,165.0 L 843.3,165.8 L 846.7,166.6 L 850.0,167.3 L 853.3,168.0 L 856.7,168.7 L 860.0,169.3" fill="none" stroke="#0d6e63" stroke-width="1.6"/>
+        <path d="M 60.0,180 L 60.0,169.3 L 63.3,168.7 L 66.7,168.0 L 70.0,167.3 L 73.3,166.6 L 76.7,165.8 L 80.0,165.0 L 83.3,164.2 L 86.7,163.3 L 90.0,162.4 L 93.3,161.5 L 96.7,160.5 L 100.0,159.5 L 103.3,158.5 L 106.7,157.4 L 110.0,156.3 L 113.3,155.1 L 116.7,153.9 L 120.0,152.7 L 123.3,151.4 L 126.7,150.1 L 130.0,148.7 L 133.3,147.3 L 136.7,145.9 L 140.0,144.5 L 143.3,143.0 L 146.7,141.4 L 150.0,139.9 L 153.3,138.3 L 156.7,136.6 L 160.0,135.0 L 163.3,133.3 L 166.7,131.5 L 170.0,129.8 L 173.3,128.0 L 176.7,126.2 L 180.0,124.4 L 183.3,122.5 L 186.7,120.7 L 190.0,118.8 L 193.3,116.9 L 196.7,115.0 L 200.0,113.0 L 203.3,111.1 L 206.7,109.2 L 210.0,107.2 L 213.3,105.3 L 216.7,103.3 L 220.0,101.4 L 223.3,99.5 L 226.7,97.6 L 230.0,95.7 L 233.3,93.8 L 236.7,91.9 L 240.0,90.1 L 243.3,88.3 L 246.7,86.5 L 250.0,84.8 L 253.3,83.1 L 256.7,81.4 L 260.0,79.8 L 263.3,78.2 L 266.7,76.7 L 270.0,75.2 L 273.3,73.7 L 276.7,72.4 L 280.0,71.1 L 283.3,69.8 L 286.7,68.6 L 290.0,67.5 L 293.3,66.5 L 296.7,65.5 L 300.0,64.6 L 303.3,63.8 L 306.7,63.0 L 310.0,62.4 L 313.3,61.8 L 316.7,61.3 L 320.0,60.9 L 323.3,60.5 L 326.7,60.3 L 330.0,60.1 L 333.3,60.0 L 336.7,60.0 L 340.0,60.1 L 343.3,60.3 L 346.7,60.5 L 350.0,60.9 L 353.3,61.3 L 356.7,61.8 L 360.0,62.4 L 363.3,63.0 L 366.7,63.8 L 370.0,64.6 L 373.3,65.5 L 376.7,66.5 L 380.0,67.5 L 383.3,68.6 L 386.7,69.8 L 390.0,71.1 L 393.3,72.4 L 396.7,73.7 L 400.0,75.2 L 403.3,76.7 L 406.7,78.2 L 410.0,79.8 L 413.3,81.4 L 416.7,83.1 L 420.0,84.8 L 423.3,86.5 L 426.7,88.3 L 430.0,90.1 L 433.3,91.9 L 436.7,93.8 L 440.0,95.7 L 443.3,97.6 L 446.7,99.5 L 450.0,101.4 L 453.3,103.3 L 456.7,105.3 L 460.0,107.2 L 460.0,180 Z" fill="#8a6d1f" fill-opacity=".18"/>
+        <path d="M 460.0,180 L 460.0,107.2 L 463.3,105.3 L 466.7,103.3 L 470.0,101.4 L 473.3,99.5 L 476.7,97.6 L 480.0,95.7 L 483.3,93.8 L 486.7,91.9 L 490.0,90.1 L 493.3,88.3 L 496.7,86.5 L 500.0,84.8 L 503.3,83.1 L 506.7,81.4 L 510.0,79.8 L 513.3,78.2 L 516.7,76.7 L 520.0,75.2 L 523.3,73.7 L 526.7,72.4 L 530.0,71.1 L 533.3,69.8 L 536.7,68.6 L 540.0,67.5 L 543.3,66.5 L 546.7,65.5 L 550.0,64.6 L 553.3,63.8 L 556.7,63.0 L 560.0,62.4 L 563.3,61.8 L 566.7,61.3 L 570.0,60.9 L 573.3,60.5 L 576.7,60.3 L 580.0,60.1 L 583.3,60.0 L 586.7,60.0 L 590.0,60.1 L 593.3,60.3 L 596.7,60.5 L 600.0,60.9 L 603.3,61.3 L 606.7,61.8 L 610.0,62.4 L 613.3,63.0 L 616.7,63.8 L 620.0,64.6 L 623.3,65.5 L 626.7,66.5 L 630.0,67.5 L 633.3,68.6 L 636.7,69.8 L 640.0,71.1 L 643.3,72.4 L 646.7,73.7 L 650.0,75.2 L 653.3,76.7 L 656.7,78.2 L 660.0,79.8 L 663.3,81.4 L 666.7,83.1 L 670.0,84.8 L 673.3,86.5 L 676.7,88.3 L 680.0,90.1 L 683.3,91.9 L 686.7,93.8 L 690.0,95.7 L 693.3,97.6 L 696.7,99.5 L 700.0,101.4 L 703.3,103.3 L 706.7,105.3 L 710.0,107.2 L 713.3,109.2 L 716.7,111.1 L 720.0,113.0 L 723.3,115.0 L 726.7,116.9 L 730.0,118.8 L 733.3,120.7 L 736.7,122.5 L 740.0,124.4 L 743.3,126.2 L 746.7,128.0 L 750.0,129.8 L 753.3,131.5 L 756.7,133.3 L 760.0,135.0 L 763.3,136.6 L 766.7,138.3 L 770.0,139.9 L 773.3,141.4 L 776.7,143.0 L 780.0,144.5 L 783.3,145.9 L 786.7,147.3 L 790.0,148.7 L 793.3,150.1 L 796.7,151.4 L 800.0,152.7 L 803.3,153.9 L 806.7,155.1 L 810.0,156.3 L 813.3,157.4 L 816.7,158.5 L 820.0,159.5 L 823.3,160.5 L 826.7,161.5 L 830.0,162.4 L 833.3,163.3 L 836.7,164.2 L 840.0,165.0 L 843.3,165.8 L 846.7,166.6 L 850.0,167.3 L 853.3,168.0 L 856.7,168.7 L 860.0,169.3 L 860.0,180 Z" fill="#0d6e63" fill-opacity=".18"/>
+        <line x1="460" y1="180" x2="460" y2="40" stroke="#a4471c" stroke-width="1.4" stroke-dasharray="4 3"/>
+        <text x="466" y="20" fill="#a4471c">γ₀ ＝ 两曲线交点（最佳门限）</text>
+        <text x="600" y="36" fill="#0d6e63">p(z|s₁)，中心 a₁</text>
+        <text x="250" y="36" fill="#8a6d1f">p(z|s₂)，中心 a₂</text>
+        <text x="470" y="200" text-anchor="middle">z（V）</text>
+        <text x="640" y="196" font-size="10.5">判 s₁</text><text x="352" y="196" font-size="10.5">判 s₂</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-11　两个似然函数（同方差、不同均值）与判决门限：阴影就是两块误判面积，\(\gamma_0\) 落在交点处时两者之和最小。</div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S4 · 最大似然准则：门限到底放哪</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">两条密度方差同为 \(\sigma_0^2\)（同一滤波器，噪声方差与发送哪个无关）；先验 \(0&lt;P(s_i)&lt;1\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">令 \(\partial P_E/\partial\gamma_0=0\)。注意对 \(\gamma_0\) 求导时，上限含参的积分给出 \(p(\gamma_0|s_1)\)、下限含参给出 \(-p(\gamma_0|s_2)\)，于是
+    \[ P(s_1)p(\gamma_0|s_1)-P(s_2)p(\gamma_0|s_2)=0\ \Longrightarrow\ \frac{p(\gamma_0|s_1)}{p(\gamma_0|s_2)}=\frac{P(s_2)}{P(s_1)} \]
+    代入高斯密度，\(\dfrac{1}{\sqrt{2\pi}\sigma_0}\) 两边约掉，两边取对数：
+    \[ -\frac{(\gamma_0-a_1)^2}{2\sigma_0^2}+\frac{(\gamma_0-a_2)^2}{2\sigma_0^2}=\ln\frac{P(s_1)}{P(s_2)} \]
+    左边展开成 \(2\gamma_0(a_1-a_2)+(a_2^2-a_1^2)\) 除以 \(2\sigma_0^2\)，解出
+    \[ \gamma_0=\frac{2\sigma_0^2\ln\frac{P(s_1)}{P(s_2)}+a_2^2-a_1^2}{2(a_2-a_1)} \]
+    等概时对数项为 0，退化为 \(\gamma_0=\dfrac{a_1+a_2}{2}\)（两曲线交点，图 5-11 的红虚线）。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">最佳门限如上；等概 ⇒ 中点；若 \(s_2=-s_1\)（\(a_2=-a_1\)）⇒ \(\gamma_0=0\)。<br><b>意义·去向</b>：先验不等时门限朝“小概率”方向偏，且偏多少由 \(\sigma_0^2\) 放大——噪声越大越要靠先验“押宝”。S5 把这个门限代回去算错多少。</div></div>
+  </div>
+  <div class="q">
+    <div class="qt">真题 · 北京科技大学 2017 年考研「通信原理」计算题 4（第 1 问） <span>· 网上真题试卷</span></div>
+    <p>某基带系统接收端抽样值 \(y=a+n+i_m\)：\(a\) 为发送信号，等概取 \(+1\) 或 \(-1\)；\(n\) 为零均值、方差 \(\sigma^2=1\) 的噪声；\(i_m\) 为码间干扰，取 \(-\tfrac12,\,0,\,+\tfrac12\)，概率分别为 \(\tfrac14,\tfrac12,\tfrac14\)。求：(1) 若 \(i_m=0\)，最佳判决门限是多少？（第 2 问“在该门限下求误比特率”要用码间干扰的三值加权密度，属 5.8 串扰统计，本节不越界，先不做。）<span class="src">来源：北京科技大学 802 通信原理 2017 年真题（启航教育公开试卷 PDF）<a href="https://jixun.iqihang.com/uploadfile/2020/0114/20200114021904708.pdf" target="_blank" rel="noopener">jixun.iqihang.com/…/20200114021904708.pdf</a></span></p>
+    <details><summary>看答案</summary><div class="ans">
+    ① 题设 \(i_m=0\) 时 \(y=a+n\)，两条件密度为 \(\mathcal N(+1,1)\) 与 \(\mathcal N(-1,1)\)，方差相同（\(n\) 与发哪一个无关）。
+    ② 等概 \(P(s_1)=P(s_2)\)，代 S4 一般式 \(\gamma_0=\dfrac{2\sigma_0^2\ln(P_1/P_2)+a_2^2-a_1^2}{2(a_2-a_1)}\)：\(\ln1=0\)，分子 \(=1-1=0\)，故 \(\gamma_0=0\)。
+    ③ 读法：门限落在两均值的正中间；一旦先验不等或 \(i_m\neq0\) 使两密度方差/位置不对称，中点就不再最佳——这正是 S4 求导结论的用武之地。
+    </div></details>
+  </div>
+
+
+  <div class="step">
+    <div class="hd">S5 · 等概误码率：一个 \(Q\) 函数收尾</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">\(P(s_1)=P(s_2)=1/2\)；两密度方差均为 \(\sigma_0^2\)；\(d\triangleq a_1-a_2&gt;0\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">代 \(\gamma_0=\frac{a_1+a_2}{2}\)：
+    \[ P_E=\frac12\int_{-\infty}^{\frac{a_1+a_2}{2}}p(z|s_1)\mathrm dz+\frac12\int_{\frac{a_1+a_2}{2}}^{\infty}p(z|s_2)\mathrm dz \]
+    因两曲线只差一个平移，第一块的面积等于第二块（把 \(z\mapsto a_1+a_2-z\) 对称过去即可），故两块相等，只算一块：
+    \[ P_E=\int_{\frac{a_1+a_2}{2}}^{\infty}\frac{1}{\sqrt{2\pi}\sigma_0}\exp\!\Big(-\frac{(z-a_2)^2}{2\sigma_0^2}\Big)\mathrm dz \]
+    换元 \(u=\dfrac{z-a_2}{\sigma_0}\)，则 \(\mathrm dz=\sigma_0\mathrm du\)，下限变成 \(\dfrac{(a_1+a_2)/2-a_2}{\sigma_0}=\dfrac{d}{2\sigma_0}\)：
+    \[ P_E=\int_{\frac{d}{2\sigma_0}}^{\infty}\frac{1}{\sqrt{2\pi}}e^{-u^2/2}\mathrm du=Q\!\Big(\frac{a_1-a_2}{2\sigma_0}\Big) \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(P_E=Q\!\big(\frac{a_1-a_2}{2\sigma_0}\big)\)，自变量无量纲（V/V）。<br><b>意义·去向</b>：误码只取决于一个比值“判决点上的距离 ÷ 噪声标准差”。于是“设计最佳接收机”＝“把 \(d/\sigma_0\) 做到最大”，S6 就来干这件事。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S6 · 匹配滤波：把 \(d/\sigma_0\) 顶到上限</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">白噪声双边谱 \(N_0/2\)；\(h\) 物理可实现且 \(\int_0^Th^2&lt;\infty\)；\(a_i\) 如 S2。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">先把两个量并列：\(d=\int_0^Th(\tau)[s_1(T-\tau)-s_2(T-\tau)]\mathrm d\tau\)，\(\sigma_0^2=\frac{N_0}{2}\int_0^Th^2(\tau)\mathrm d\tau\)。于是
+    \[ \Big(\frac{d}{2\sigma_0}\Big)^2=\frac{\big|\int_0^Th(\tau)\Delta(\tau)\mathrm d\tau\big|^2}{2N_0\int_0^Th^2(\tau)\mathrm d\tau},\qquad \Delta(\tau)\triangleq s_1(T-\tau)-s_2(T-\tau) \]
+    对分子用许瓦兹不等式 \(\big|\int h\Delta\big|^2\le\int h^2\cdot\int\Delta^2\)：
+    \[ \Big(\frac{d}{2\sigma_0}\Big)^2\le\frac{\int_0^T\Delta^2(\tau)\mathrm d\tau}{2N_0}=\frac{\int_0^T[s_1(t)-s_2(t)]^2\mathrm dt}{2N_0} \]
+    （末一步换元 \(t=T-\tau\)，积分限翻转两次抵消。）等号成立条件是 \(h(\tau)=c\,\Delta(\tau)\)，取 \(c=1\) 即
+    \[ h_{\mathrm{opt}}(t)=s_1(T-t)-s_2(T-t),\qquad 0\le t\le T \]</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">最佳接收滤波器＝“\(s_1\) 的匹配滤波器减去 \(s_2\) 的匹配滤波器”，此时 \(d_{\max}^2=\dfrac{1}{2N_0}\int_0^T(s_1-s_2)^2\mathrm dt\)。<br><b>意义·去向</b>：这解释了图 5-12 的三套等价结构；也说明“最佳”与波形形状无关，只与两波形之差的能量有关——S7 把它换写成 \(E_b\) 与 \(\rho\)。</div></div>
+  </div>
+
+  <div class="fig">
+    <svg viewBox="0 0 900 220" width="100%" role="img" aria-label="最佳接收机的两种等价实现">
+      <defs><marker id="a1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#465262"/></marker></defs>
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="12" fill="#1c2430">
+        <text x="30" y="26" fill="#0d6e63" font-size="11.5">(a) 两个匹配滤波器相减</text>
+        <rect x="24" y="70" width="86" height="34" rx="5" fill="#fff" stroke="#d8d2c6"/><text x="67" y="92" text-anchor="middle">r(t)</text>
+        <line x1="110" y1="87" x2="150" y2="60" stroke="#465262" marker-end="url(#a1)"/>
+        <line x1="110" y1="87" x2="150" y2="116" stroke="#465262" marker-end="url(#a1)"/>
+        <rect x="152" y="38" width="150" height="34" rx="5" fill="#fff" stroke="#d8d2c6"/><text x="227" y="60" text-anchor="middle">h₁(t)=s₁(T−t)</text>
+        <rect x="152" y="102" width="150" height="34" rx="5" fill="#fff" stroke="#d8d2c6"/><text x="227" y="124" text-anchor="middle">h₂(t)=s₂(T−t)</text>
+        <line x1="302" y1="55" x2="356" y2="80" stroke="#465262" marker-end="url(#a1)"/>
+        <line x1="302" y1="119" x2="356" y2="96" stroke="#465262" marker-end="url(#a1)"/>
+        <circle cx="372" cy="88" r="13" fill="#fff" stroke="#465262"/><text x="372" y="93" text-anchor="middle" font-size="13">−</text>
+        <line x1="385" y1="88" x2="424" y2="88" stroke="#465262" marker-end="url(#a1)"/>
+        <text x="430" y="93">z′ ⩾0 判 s₁</text>
+        <!-- (b) 一个相关器 -->
+        <text x="540" y="26" fill="#0d6e63" font-size="11.5">(b) 与 s₁−s₂ 相关（等价）</text>
+        <rect x="540" y="70" width="80" height="34" rx="5" fill="#fff" stroke="#d8d2c6"/><text x="580" y="92" text-anchor="middle">r(t)</text>
+        <line x1="620" y1="87" x2="652" y2="87" stroke="#465262" marker-end="url(#a1)"/>
+        <circle cx="668" cy="87" r="14" fill="#fff" stroke="#465262"/><text x="668" y="91" text-anchor="middle" font-size="14">×</text>
+        <text x="668" y="128" text-anchor="middle" font-size="11" fill="#8a6d1f">s₁−s₂</text>
+        <line x1="682" y1="87" x2="712" y2="87" stroke="#465262" marker-end="url(#a1)"/>
+        <rect x="714" y="70" width="74" height="34" rx="5" fill="#fff" stroke="#d8d2c6"/><text x="751" y="92" text-anchor="middle">∫₀ᵀ</text>
+        <line x1="788" y1="87" x2="814" y2="87" stroke="#465262" marker-end="url(#a1)"/>
+        <text x="820" y="92">判决</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-12　最佳接收的两种实现：两条匹配支路相减，或直接与 \(s_1-s_2\) 做相关（还能写成单滤波器形式）。三者数学等价，选哪种看工程实现。</div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S7 · 换成 \(E_b\) 与 \(\rho\)：正交 / 对极的差距</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">\(E_{s_i}=\int_0^Ts_i^2\mathrm dt\)；\(
+ho=\dfrac{1}{\sqrt{E_{s_1}E_{s_2}}}\int_0^Ts_1s_2\mathrm dt\)；等概、等能量 \(E_{s_1}=E_{s_2}=E_b\)。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">把 S6 的 \(d_{\max}^2\) 展开：
+    \[ d_{\max}^2=\frac{1}{2N_0}\Big(\int s_1^2-2\int s_1s_2+\int s_2^2\Big)=\frac{E_{s_1}+E_{s_2}-2
+ho\sqrt{E_{s_1}E_{s_2}}}{2N_0} \]
+    于是 \(P_E=Q(d_{\max}/2)=Q\!\Big(\sqrt{\frac{E_{s_1}+E_{s_2}-2
+ho\sqrt{E_{s_1}E_{s_2}}}{2N_0}}\Big)\)；等能量时方括号化简为 \(\sqrt{\frac{E_b}{N_0}(1-
+ho)}\)。两种极端：\(
+ho=0\)（正交）⇒ \(Q(\sqrt{E_b/N_0})\)；\(
+ho=-1\)（对极，\(s_2=-s_1\)）⇒ \(Q(\sqrt{2E_b/N_0})\)。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">\(P_E=Q\!\big(\sqrt{(E_b/N_0)(1-
+ho)}\big)\)；正交 \(Q(\sqrt{E_b/N_0})\)，对极 \(Q(\sqrt{2E_b/N_0})\)。<br><b>意义·去向</b>：同样每比特能量，\(
+ho=-1\) 的“距离”\(\sqrt{2E_b}\) 是正交的 \(\sqrt2\) 倍 ⇒ 误码指数上差 3 dB，这就是 S8 单/双极性 3 dB 的来源。</div></div>
+  </div>
+
+  <div class="fig">
+    <svg viewBox="0 0 900 200" width="100%" role="img" aria-label="正交与对极信号的判决距离">
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="12" fill="#1c2430">
+        <text x="60" y="26" fill="#0d6e63" font-size="11.5">正交信号（ρ=0）：距离 √2E_b</text>
+        <line x1="60" y1="160" x2="180" y2="160" stroke="#c8cfd8"/>
+        <line x1="60" y1="160" x2="60" y2="70" stroke="#c8cfd8"/>
+        <line x1="60" y1="160" x2="140" y2="160" stroke="#8a6d1f" stroke-width="2"/>
+        <line x1="60" y1="160" x2="60" y2="90" stroke="#8a6d1f" stroke-width="2"/>
+        <line x1="60" y1="160" x2="140" y2="90" stroke="#a4471c" stroke-width="2" stroke-dasharray="5 3"/>
+        <text x="130" y="176" font-size="10.5">√E_b</text>
+        <text x="22" y="95" font-size="10.5">√E_b</text>
+        <text x="118" y="118" fill="#a4471c" font-size="10.5">√(2E_b)</text>
+        <text x="470" y="26" fill="#0d6e63" font-size="11.5">对极信号（ρ=−1）：距离 2√E_b</text>
+        <line x1="470" y1="140" x2="820" y2="140" stroke="#c8cfd8"/>
+        <line x1="560" y1="124" x2="730" y2="124" stroke="#0d6e63" stroke-width="2"/>
+        <circle cx="560" cy="140" r="4" fill="#8a6d1f"/><circle cx="730" cy="140" r="4" fill="#0d6e63"/>
+        <text x="560" y="160" font-size="10.5" text-anchor="middle">−√E_b</text>
+        <text x="730" y="160" font-size="10.5" text-anchor="middle">+√E_b</text>
+        <text x="645" y="112" font-size="10.5" text-anchor="middle">2√E_b</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-13　同等 \(E_b\) 下，对极信号在判决轴上的“距离”是正交信号的 \(\sqrt2\) 倍——同一噪声 σ，距离越大尾面积越小。</div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S8 · 单极性 vs 双极性：那 3 dB 是怎么丢的</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">同为“同噪声容限”比较：单极性 \(s_1=g(t),s_2=0\)，幅度 \(a\)；双极性 \(s_1=+g/2\) 级别的对称写法，峰峰值同为 \(a\)；等概。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">① 相关系数：单极性 \(
+ho=\frac{1}{\sqrt{E_{s_1}E_{s_2}}}\int g\cdot0=0\)（正交）；双极性 \(s_2=-s_1\) ⇒ \(
+ho=-1\)（对极）。② 每比特能量：单极性 \(E_b'=\frac12a^2T+\frac12\cdot0\)；双极性每符号 \(\pm a/2\)、等概 ⇒ \(E_b''=\frac12(a/2)^2T+\frac12(a/2)^2T=\frac14a^2T\)。两者之比 \(E_b'/E_b''=2\)（3 dB）。③ 于是在<b>相同误码率</b>下，双极性只需一半的 \(E_b\)：单极性 \(Q(\sqrt{E_b/N_0})\)、双极性 \(Q(\sqrt{2E_b/N_0})\)。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">同峰峰值、同噪声 ⇒ 同门限间距、同误码；但按“每比特能量”算，双极性便宜 3 dB。<br><b>意义·去向</b>：这就是 5.3 里“为什么工程偏爱双极性/AMI”的定量理由（除直流之外还有 3 dB）；也解释了 5.6 部分响应为何“电平翻倍”要付抗噪代价——它的距离被压小了。</div></div>
+  </div>
+
+  <div class="step">
+    <div class="hd">S9 · 眼图：把上面所有条件“看”出来</div>
+    <div class="row"><div class="k">先决条件</div><div class="v">示波器扫描周期 \(=T\)（与码元定时同步），余辉叠加若干码元段；信号为基带波形（可先经低通）。</div></div>
+    <div class="row"><div class="k">推理</div><div class="v">把每段 \((kT-T/2,kT+T/2)\) 的波形搬到同一屏上叠加：无 ISI、无噪声时所有段在抽样时刻都取同一值，迹线重合，中间留出一块空“眼”；有 ISI 时不同段的抽样值散开，眼开度变小；有噪声时迹线加粗。抽样时刻应取“眼开最大”的竖线处，判决门限取上下迹线的中线。</div></div>
+    <div class="row res"><div class="k">结果</div><div class="v">眼图三读：① 眼开度＝噪声容限（对应 S5 里的 \(d/2\sigma_0\)）；② 眼斜度＝定时误差灵敏度（越陡越怕抖）；③ 交叉点＝门限参考（对应 S4 的 \(\gamma_0\)）。<br><b>意义·去向</b>：它是 5.5 判据与本节误码率的“示波器版验收”；第 6 章带通系统仍用它，只是搬到中频看。</div></div>
+  </div>
+
+  <div class="fig">
+    <svg viewBox="0 0 900 240" width="100%" role="img" aria-label="眼图三读：眼开度、交叉点、斜率">
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="11.5" fill="#465262">
+        <text x="26" y="20" fill="#0d6e63">理想（无 ISI、无噪声）：一只干净的眼</text>
+        <text x="470" y="20" fill="#a4471c">有 ISI/噪声：迹线散开，眼被压小</text>
+        <line x1="40" y1="200" x2="420" y2="200" stroke="#e2ddd2"/>
+        <line x1="470" y1="200" x2="860" y2="200" stroke="#e2ddd2"/>
+        <!-- 左：理想眼 -->
+        <path d="M60,100 C 100,100 110,60 140,60 L 320,60 C 350,60 360,100 400,100" fill="none" stroke="#0d6e63" stroke-width="1.8"/>
+        <path d="M60,140 C 100,140 110,180 140,180 L 320,180 C 350,180 360,140 400,140" fill="none" stroke="#0d6e63" stroke-width="1.8"/>
+        <line x1="230" y1="60" x2="230" y2="180" stroke="#0d6e63" stroke-width="1" stroke-dasharray="3 3"/>
+        <line x1="230" y1="60" x2="270" y2="60" stroke="#8a6d1f" stroke-width="1"/>
+        <line x1="230" y1="180" x2="270" y2="180" stroke="#8a6d1f" stroke-width="1"/>
+        <text x="276" y="124" fill="#8a6d1f">眼开度 2A</text>
+        <circle cx="230" cy="120" r="3" fill="#0d6e63"/><text x="196" y="112" font-size="10.5">抽样时刻</text>
+        <text x="52" y="126" font-size="10.5" fill="#8a6d1f">交叉点</text>
+        <text x="150" y="215" font-size="10.5">斜率越陡 ⇒ 越怕定时抖</text>
+        <!-- 右：散开 -->
+        <path d="M490,100 C 530,100 540,60 570,60 L 750,60 C 780,60 790,100 830,100" fill="none" stroke="#a4471c" stroke-width="1.6"/>
+        <path d="M490,140 C 530,140 540,180 570,180 L 750,180 C 780,180 790,140 830,140" fill="none" stroke="#a4471c" stroke-width="1.6"/>
+        <path d="M490,116 C 530,116 540,86 570,86 L 750,86 C 780,86 790,116 830,116" fill="none" stroke="#a4471c" stroke-width="1" stroke-opacity=".7"/>
+        <path d="M490,158 C 530,158 540,128 570,128 L 750,128 C 780,128 790,158 830,158" fill="none" stroke="#a4471c" stroke-width="1" stroke-opacity=".7"/>
+        <line x1="610" y1="86" x2="610" y2="128" stroke="#8a6d1f"/>
+        <text x="618" y="112" fill="#8a6d1f">容限只剩一半</text>
+        <text x="600" y="215" font-size="10.5">判决门限取迹线中线</text>
+      </g>
+    </svg>
+    <div class="cap">图 5-14　眼图三读：<b>眼开度</b>＝噪声容限（对应 S5 的 \(d/2\sigma_0\)）；<b>斜率</b>＝定时误差灵敏度；<b>交叉点</b>＝门限参考（对应 S4 的 \(\gamma_0\)）。右图虚线间距就是容限被 ISI 吃掉的部分。</div>
+  </div>
+
+
+  <div class="note">
+    <b class="t">名词辨析：抽样点（时间轴） vs 判决点／门限（电平轴）</b>
+    <b>抽样点</b>：时间轴上的一个时刻 \(t_k=kT+t_0\)，由定时（位同步）给出。它的作用是“把连续波形取成一个数” \(z_k=z(t_k)\)；它决定<b>什么时候取</b>，取偏了就产生残余码间干扰（眼图收窄，S9 第二、第三读）。<br>
+    <b>判决点／判决门限</b>：电平轴上的一个数 \(\gamma_0\)，由先验概率与噪声（S4）算出。它的作用是“把这个数变成符号” \(\hat a_k=\arg\min_i|z_k-a_i|\) 的等价形式：\(z_k&gt;\gamma_0\) 判 \(s_1\)；它决定<b>跟谁比</b>，取偏了就系统性偏向某一符号（先验不等时中点不再最佳）。<br>
+    <b>两者关系</b>：抽样判决器里两个动作发生在同一瞬间，但一个在时间轴上（取点），一个在电平轴上（划线）。所以“最佳抽样时刻”和“最佳判决门限”是<b>两个独立的最优化</b>：前者让 \(d=a_1-a_2\) 最大（匹配滤波/眼开度最大处），后者让 \(P_E\) 最小（S4 求导）。<br>
+    <b>眼图上的位置</b>：抽样点在“眼开度最大”的竖线上（交叉点之间），判决门限在上下轨的横中线上——一个竖着切、一个横着切。<br>
+    <b>第 5 章到哪一步为止</b>：本章只给“抽样点应当在哪”的<b>判据</b>（5.2 的无串扰条件 \(h(t_0+mT)=\delta_m\)、5.5 的平顶判据 \(K_Ch(0)=T\) 与最佳抽样 \(t=T\)、5.7.3 眼图的“眼开度最大处”），并默认<b>抽样时刻已知</b>（教材 5.7.3 里示波器正是“用码元时钟触发”的）。真正把 \(t_0\) 生成出来、并且跟踪漂移，是第 9 章同步（位同步/时钟恢复）；把 \(t_0\) 与滤波器一起自适应调整，是均衡（5.8 之后/第 8 章）。
+  </div>
+  <div class="q">
+    <div class="qt">教材习题 5.7 <span>· 冯穗力教材配套习题汇编</span></div>
+    <p>相关接收机输出信号分量取 \(+1\,\mathrm V\) 与 \(-1\,\mathrm V\)，等概；输出高斯噪声方差为 \(1\,\mathrm{V^2}\)。求误比特率。</p>
+    <details><summary>看答案</summary><div class="ans">
+    \(a_1-a_2=2\,\mathrm V\)，\(\sigma_0=1\,\mathrm V\) ⇒ \(P_E=Q\big(\frac{2}{2\cdot1}\big)=Q(1)\approx0.159\)。注意题目给的是<b>方差</b>，代公式时不要开方两次；也要看清是 \(2\sigma_0\) 不是 \(\sigma_0\)。
+    </div></details>
+  </div>
+
+  <div class="q">
+    <div class="qt">教材习题 5.18 <span>· 冯穗力教材配套习题汇编</span></div>
+    <p>基带系统码元速率 2000 Baud，接收端匹配滤波，输入为二进制双极性矩形脉冲，“1”码幅度 \(1\,\mathrm{mV}\)，白噪声单边功率谱 \(N_0=1.25\times10^{-10}\,\mathrm{W/Hz}\)。求误码率。</p>
+    <details><summary>看答案</summary><div class="ans">
+    \(T=1/2000\,\mathrm s\)，\(E_b=A^2T=10^{-6}\times5\times10^{-4}=5\times10^{-10}\,\mathrm J\)；\(\frac{2E_b}{N_0}=\frac{10^{-9}}{1.25\times10^{-10}}=8\) ⇒ \(P_E=Q(\sqrt8)=Q(2.83)\approx2\times10^{-3}\)。要点：双极性用 \(\sqrt{2E_b/N_0}\)；单极性只剩 \(\sqrt{E_b/N_0}\)，同样条件会差 3 dB。
+    </div></details>
+  </div>
+
+  <div class="q">
+    <div class="qt">教材习题 5.19 <span>· 冯穗力教材配套习题汇编</span></div>
+    <p>单极性非归零码，“1”的概率 \(3/5\)、“0”的概率 \(2/5\)，信号幅度 \(A\)，高斯白噪声均值为 0、抽样值噪声方差 \(\sigma_0^2\)。求最佳判决门限与平均误比特率。</p>
+    <details open><summary>看答案（含完整代入）</summary><div class="ans">
+    ⓪ <b>先交代“均值为什么是 \(A\) 和 0”</b>。由 5.7 S2，抽样值是 \(z(T)=a_i+n_0\)，而 \(n_0\) 零均值、与发送符号无关，所以<b>条件均值就是 \(a_i\) 本身</b>：
+    \[ E[z\mid s_i]=a_i+E[n_0]=a_i,\qquad a_i=\int_0^T h(\tau)s_i(T-\tau)\mathrm d\tau \]
+    也就是说，均值由两件事决定：<b>发送电平</b>（5.3 定义的单极性码“1”→\(A\)、“0”→0）和<b>接收滤波器的增益</b>。本节按理想情形 \(h\) 的增益归一（\(K_ch(0)=1\)，见 5.5 S2），故 \(a_1=A,\ a_2=0\)。若滤波器不归一，\(a_i\) 会整体变成 \(K_cA\) 与 0 —— 密度、门限、误码率全都要跟着搬，这也是 5.7 S1 先把 \(K_c\) 折进 \(r(t)\) 的意义。
+    ① <b>两条件密度</b>（各写对象与随机性：\(z\) 是随机变量，\(A,\sigma_0\) 是常数）：
+    \[ p(z|s_1)=\frac{1}{\sqrt{2\pi}\sigma_0}\exp\Big[-\frac{(z-A)^2}{2\sigma_0^2}\Big],\qquad
+       p(z|s_2)=\frac{1}{\sqrt{2\pi}\sigma_0}\exp\Big[-\frac{z^2}{2\sigma_0^2}\Big] \]
+    单极性：发“1”均值 \(a_1=A\)，发“0”均值 \(a_2=0\)，方差同为 \(\sigma_0^2\)（同一个滤波器，噪声方差与发谁无关）。
+    ② <b>平均误码率</b>（先验加权，两块尾巴面积）：
+    \[ P_E=P_1\int_{-\infty}^{\gamma_0}p(z|s_1)\mathrm dz+P_2\int_{\gamma_0}^{\infty}p(z|s_2)\mathrm dz=\frac35\int_{-\infty}^{\gamma_0}p(z|s_1)\mathrm dz+\frac25\int_{\gamma_0}^{\infty}p(z|s_2)\mathrm dz \]
+    ③ <b>求导定门限</b>（对 \(\gamma_0\) 求导，注意第一项上限、第二项下限都带 \(\gamma_0\)，各出一个 \(-p\) 与 \(+p\) 号）：
+    \[ \frac{\mathrm dP_E}{\mathrm d\gamma_0}=P_1\,p(\gamma_0|s_1)-P_2\,p(\gamma_0|s_2)=0\ \Longrightarrow\ \frac{p(\gamma_0|s_1)}{p(\gamma_0|s_2)}=\frac{P_2}{P_1}=\frac23 \]
+    ④ <b>代入密度、取对数</b>（两边同除 \(\frac{1}{\sqrt{2\pi}\sigma_0}\)，公共因子消失）：
+    \[ \exp\Big[-\frac{(\gamma_0-A)^2}{2\sigma_0^2}+\frac{\gamma_0^2}{2\sigma_0^2}\Big]=\frac23 \]
+    \[ \Longrightarrow\ -\frac{(A-\gamma_0)^2-\gamma_0^2}{2\sigma_0^2}=\ln\frac23\quad(\text{此处 }\ln\tfrac23=-0.4055) \]
+    展开 \((A-\gamma_0)^2-\gamma_0^2=A^2-2A\gamma_0\)，两边乘 \(-2\sigma_0^2\)：
+    \[ A^2-2A\gamma_0=2\sigma_0^2\ln\frac{P_2}{P_1}\ \Longrightarrow\ \gamma_0=\frac{A}{2}+\frac{\sigma_0^2}{A}\ln\frac{P_2}{P_1}=\frac{A}{2}-\frac{\sigma_0^2}{A}\ln 1.5 \]
+    <b>代入数值</b>：\(\ln1.5=0.4055\)，故 \(\gamma_0=\dfrac{A}{2}-0.4055\dfrac{\sigma_0^2}{A}\)。因 \(P_1>P_2\)，“1”更常见，门限从 \(A/2\) 往下压，偏向“1”一侧的判决区。
+    ⑤ <b>代回求 \(P_E\)</b>。先认准两件事：<br>（a）<b>分母是标准差 \(\sigma_0\)，不是方差 \(\sigma_0^2\)</b>——标准化要求 \((z-a_i)/\sigma_0\sim\mathcal N(0,1)\)（方差恰为 1）；若误除 \(\sigma_0^2\)，得到的量方差是 \(1/\sigma_0^2\)，量纲也不是“几个标准差”，\(Q\) 表就查不了。<br>（b）<b>分子是“门限到该假设均值的距离”</b>，写 \(\left|\gamma_0-a_i\right|\)：因为门限被夹在两均值之间（\(a_2&lt;\gamma_0&lt;a_1\)），距离恒为正。具体落到两个假设上：错判区在均值<b>右侧</b>（\(z&gt;\gamma_0\)，发 \(s_2\)）时 \(Q\big(\frac{\gamma_0-a_2}{\sigma_0}\big)=Q\big(\frac{\gamma_0}{\sigma_0}\big)\)；错判区在均值<b>左侧</b>（\(z&lt;\gamma_0\)，发 \(s_1\)）时面积是 \(1-Q\big(\frac{\gamma_0-a_1}{\sigma_0}\big)\)，用对称性 \(Q(-x)=1-Q(x)\) 化成 \(Q\big(\frac{a_1-\gamma_0}{\sigma_0}\big)\)——所以 \(s_1\) 那项分子是 \(A-\gamma_0\) 而非 \(\gamma_0-A\)。发 \(s_2\)（均值 0）时它等于 \(\gamma_0/\sigma_0\)；发 \(s_1\)（均值 \(A\)）时是 \((A-\gamma_0)/\sigma_0\)——先减均值、再除标准差，两步都不能省（只减不减会把 \(Q\) 的自变量错算进一个 \(A/\sigma_0\) 的系统偏差）。代数上就是把 \(\gamma_0=\frac A2-\frac{\sigma_0^2}{A}\ln1.5\) 除以 \(\sigma_0\)——<b>分母的 \(\sigma_0\) 只抵掉 \(\sigma_0^2\) 里的一个</b>，所以第二项从 \(\frac{\sigma_0^2}{A}\) 变成 \(\frac{\sigma_0}{A}\)：
+    \[ \frac{\gamma_0}{\sigma_0}=\frac{1}{\sigma_0}\Big(\frac A2-\frac{\sigma_0^2}{A}\ln1.5\Big)=\frac{A}{2\sigma_0}-\frac{\sigma_0}{A}\ln1.5 \]
+    \[ \frac{A-\gamma_0}{\sigma_0}=\frac{A}{\sigma_0}-\frac{\gamma_0}{\sigma_0}=\frac{A}{\sigma_0}-\Big(\frac{A}{2\sigma_0}-\frac{\sigma_0}{A}\ln1.5\Big)=\frac{A}{2\sigma_0}+\frac{\sigma_0}{A}\ln1.5 \]
+    量纲：\(\gamma_0/\sigma_0\) 无量纲；\(\frac{A}{2\sigma_0}\) 与 \(\frac{\sigma_0}{A}\ln1.5\) 也都无量纲，可以做差——这也是“偏移项越大越显著”要拿 \(\sigma_0/A\) 而不是 \(\sigma_0^2/A\) 去比的原因。
+    <b>注意归属</b>：\(P(E|s_1)=P(z&lt;\gamma_0\mid \text{发 }A)=Q\big(\frac{A-\gamma_0}{\sigma_0}\big)\)（“漏判成 0”），\(P(E|s_2)=P(z&gt;\gamma_0\mid\text{发 }0)=Q\big(\frac{\gamma_0}{\sigma_0}\big)\)（“误判成 1”），别弄反：
+    \[ P_E=\frac35\,Q\!\Big(\frac{A-\gamma_0}{\sigma_0}\Big)+\frac25\,Q\!\Big(\frac{\gamma_0}{\sigma_0}\Big)=\frac35\,Q\!\Big(\frac{A}{2\sigma_0}+\frac{\sigma_0}{A}\ln1.5\Big)+\frac25\,Q\!\Big(\frac{A}{2\sigma_0}-\frac{\sigma_0}{A}\ln1.5\Big) \]
+    ⑥ <b>读这个结果</b>：若不顾先验、硬取中点 \(\gamma_0=A/2\)，则 \(P_E=Q\big(\frac{A}{2\sigma_0}\big)\)（两项同值、加权为 1）。现在门限下移到 \(A/2-\frac{\sigma_0^2}{A}\ln1.5\)，<b>两个自变量一个变大、一个变小</b>，\(\frac35\) 那份配给变大的自变量（\(Q\) 更小），\(\frac25\) 那份配给变小的（\(Q\) 更大），加权和严格小于 \(Q\big(\frac{A}{2\sigma_0}\big)\)——这就是“按先验挪门限”省下来的那一点。偏移项 \(\frac{\sigma_0}{A}\ln1.5\) 越大（噪声相对幅度越大），省得越明显；\(\sigma_0/A\to0\) 时两项都 \(\to0\)，偏移也失去意义。
+    ⑦ <b>考点</b>：先验不等<b>不能</b>取中点 \(A/2\)；单极性（\(a_1=A,a_2=0\)）的偏移是 \(\frac{\sigma_0^2}{A}\ln\frac{P_1}{P_2}\)，双极性（电平 \(\pm A/2\)、峰峰值 \(A\)）代入后偏移量是 \(\frac{\sigma_0^2}{A}\ln\frac{P_2}{P_1}\)，量级相同、只是符号相反（往下/往上取决于谁概率大）——先分清“幅度 \(A\)”指的是峰值还是峰峰值再代入。
+  </div></details>
+  </div>
+
+    <div class="q">
+    <div class="qt">清华版《通信原理》教材习题 5.14 <span>· 清华大学出版社官网在线解答（同构核对题）</span></div>
+    <p>数字基带信号受均值 0、方差 \(\sigma^2\) 的加性高斯白噪声干扰，采用单极性非归零码，“1”的概率 \(3/5\)、“0”的概率 \(2/5\)，幅度 \(A\)。试推导最佳判决门限 \(V_d\) 与平均误比特率公式。<span class="src">来源：清华大学出版社教辅页 <a href="https://www.tup.tsinghua.edu.cn/upload/books/yz/085782-01.txt" target="_blank" rel="noopener">tup.tsinghua.edu.cn/…/085782-01.txt</a>（习题 5.14 官方解答）</span></p>
+    <details><summary>看答案（与本题 5.19 互校）</summary><div class="ans">
+    该题与本节 5.19 参数完全相同（\(P_1=3/5,P_2=2/5\)、单极性 NRZ、幅度 \(A\)），官方解答给出的结论是 \(V_d=\frac A2+\frac{\sigma^2}{A}\ln\frac{P_0}{P_1}=\frac A2+\frac{\sigma^2}{A}\ln\frac23\)，以及
+    \[ P_b=\frac25Q\!\Big(\frac{V_d}{\sigma}\Big)+\frac35Q\!\Big(\frac{A-V_d}{\sigma}\Big) \]
+    与 5.19 我们算的 \(\gamma_0=\frac A2-\frac{\sigma^2}{A}\ln1.5\) 是同一个数（\(\ln\frac23=-\ln\frac32=-\ln1.5\)），两项归属也与本题一致：\(\frac35\) 配 \(Q\big(\frac{A-\gamma_0}{\sigma_0}\big)\)、\(\frac25\) 配 \(Q\big(\frac{\gamma_0}{\sigma_0}\big)\)。两处可互相核对：若你的答案符号相反，错在“\(\ln\frac{P_2}{P_1}\) 还是 \(\ln\frac{P_1}{P_2}\)”。
+    </div></details>
+  </div>
+
+<div class="ms">
+    <div class="t">里程碑 · 5.7（本章闭环）</div>
+    <ul>
+      <li><b>拿到</b>：<b>一个判据</b> \(P_E=Q(d/2\sigma_0)\)；<b>一个最优解</b> \(h=s_1(T-t)-s_2(T-t)\)；<b>一个换算</b> \(P_E=Q(\sqrt{(E_b/N_0)(1-\rho)})\)。</li>
+      <li><b>已解决</b>：噪声下门限放哪、能错多少、滤波器怎么设计；单/双极性的 3 dB。</li>
+      <li><b>未解决</b>：判决还要“知道抽样时刻”，定时怎么恢复？信道畸变怎么办？——前者是同步（第 9 章），后者是均衡（第 7 章 7.6）。</li>
+      <li><b>下一章接</b>：把这套“匹配滤波 + \(Q\)”整套搬到载波上（ASK/PSK/FSK），只是把 \(E_b\) 换成 \(E_b/N_0\) 与调制方式有关的系数。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="s8">
+  <div class="eyebrow">5.8 · 本章小结</div>
+  <h2>5.8 小结：把七节压成一张“可查表”</h2>
+  <p>教材 5.8 是<b>本章小结</b>（不是“均衡”，均衡在教材第 7 章 7.6；同步在第 9 章）。这一节的任务不是再推新公式，而是回答考试里最实际的问题：<b>一个判据什么时候能用、用错了会错成什么样</b>。</p>
+
+  <div class="prob">
+    <p><b>问题</b>：七节里有十几个判据，长得都像“某个式子等于 T / 等于 δ”。凭记忆背，考试时一定会张冠李戴。能不能找到一条把它们的<b>依赖关系</b>串起来的线？</p>
+  </div>
+
+  <div class="hd" style="margin-top:18px">全章因果链（每一框的输入条件都来自上一框）</div>
+  <div class="fig">
+    <svg viewBox="0 0 900 250" width="100%" role="img" aria-label="第5章因果链：速率带宽→波形码型→功率谱→无失真判据→部分响应→检测→眼图">
+      <g font-family="-apple-system,'Noto Sans SC',sans-serif">
+        <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8aa0b8"/></marker></defs>
+        <g font-size="12.5">
+          <rect x="20" y="30" width="118" height="56" rx="6" fill="#eef4fb" stroke="#9db8d6"/><text x="79" y="54" text-anchor="middle" fill="#1f4e79">5.1 速率/带宽</text><text x="79" y="72" text-anchor="middle" fill="#5a6b80">Rb=Rs log₂M</text>
+          <rect x="158" y="30" width="118" height="56" rx="6" fill="#eef4fb" stroke="#9db8d6"/><text x="217" y="54" text-anchor="middle" fill="#1f4e79">5.2/5.3 波形码型</text><text x="217" y="72" text-anchor="middle" fill="#5a6b80">NRZ/AMI/HDB3</text>
+          <rect x="296" y="30" width="118" height="56" rx="6" fill="#eef4fb" stroke="#9db8d6"/><text x="355" y="54" text-anchor="middle" fill="#1f4e79">5.4 功率谱</text><text x="355" y="72" text-anchor="middle" fill="#5a6b80">连续谱+线谱</text>
+          <rect x="434" y="30" width="118" height="56" rx="6" fill="#eef4fb" stroke="#9db8d6"/><text x="493" y="54" text-anchor="middle" fill="#1f4e79">5.5 无失真判据</text><text x="493" y="72" text-anchor="middle" fill="#5a6b80">奈氏三准则</text>
+          <rect x="572" y="30" width="118" height="56" rx="6" fill="#eef4fb" stroke="#9db8d6"/><text x="631" y="54" text-anchor="middle" fill="#1f4e79">5.6 部分响应</text><text x="631" y="72" text-anchor="middle" fill="#5a6b80">换来 2 倍速率</text>
+          <rect x="710" y="30" width="118" height="56" rx="6" fill="#e8f3ec" stroke="#8fc0a3"/><text x="769" y="54" text-anchor="middle" fill="#2f6b45">5.7 检测/最佳接收</text><text x="769" y="72" text-anchor="middle" fill="#4a6b56">门限 + Q + 匹配滤波</text>
+        </g>
+        <g stroke="#8aa0b8" stroke-width="1.6" marker-end="url(#ar)">
+          <line x1="140" y1="58" x2="154" y2="58"/><line x1="278" y1="58" x2="292" y2="58"/>
+          <line x1="416" y1="58" x2="430" y2="58"/><line x1="554" y1="58" x2="568" y2="58"/><line x1="692" y1="58" x2="706" y2="58"/>
+        </g>
+        <g font-size="11.5" fill="#5a6b80">
+          <text x="20" y="112">① 每框只解决一件事：能传多快 → 用什么波形 → 占多宽频谱 → 拖尾会不会踩到判决点 → 踩了怎么用可控的串扰换速率。</text>
+          <text x="20" y="134">② 5.7 是终点：前面所有“无串扰”的努力，只为了在 t₀ 处得到一个干净的数 z(T)；之后只剩“门限怎么划、噪声让它错多少”。</text>
+        </g>
+        <g>
+          <rect x="20" y="158" width="808" height="78" rx="6" fill="#fbfaf6" stroke="#e2d6b8"/>
+          <text x="34" y="180" font-size="12" fill="#7a6a3f">5.8.1 收口三问：</text>
+          <text x="34" y="200" font-size="12" fill="#4a5462">· 传得对不对？（5.5 无串扰、5.6 部分响应）　· 传得多不多？（5.1 η、5.5 滚降、5.6 2 倍）　· 错了多少？（5.7 σ₀、γ₀、Q）</text>
+          <text x="34" y="222" font-size="12" fill="#4a5462">三个问题互相拉扯：η 越大越省带宽，滚降越小 ISI 越大；部分响应把 ISI 变成可控，代价是噪声放大 3 dB。</text>
+        </g>
+      </g>
+    </svg>
+    <div class="cap">图 5-15　第 5 章因果链：最后一框（5.7，绿框）是所有前期工作的兑现处；每一框的“能用”都依赖上一框的成立。</div>
+  </div>
+
+  <div class="hd" style="margin-top:22px">判据总表（考试可直接照抄的“使用条件”）</div>
+  <table>
+    <tr><th style="width:158px">判据</th><th>式子</th><th style="width:210px">成立条件（少一条就废）</th><th style="width:56px">节</th></tr>
+    <tr><td>速率换算</td><td>\(R_b=R_s\log_2M\)</td><td>\(M\) 进制、每符号载 \(\log_2M\) bit；\(R_s\) 以 Baud 计</td><td>5.1</td></tr>
+    <tr><td>频带利用率</td><td>\(\eta=R_s/B,\ \eta_b=\eta\log_2M\)</td><td><b>必须写明带宽口径</b>（第一零点/−3 dB/99% 能量/奈氏）</td><td>5.1</td></tr>
+    <tr><td>功率谱</td><td>\(P_s(f)=\frac{\sigma_a^2}{T}|G(f)|^2+\frac{m_a^2}{T^2}|G(f)|^2\sum_k\delta(f-\frac kT)\)</td><td>码元独立同分布、平稳；\(m_a,\sigma_a^2\) 是<b>电平</b>的均值与方差</td><td>5.4</td></tr>
+    <tr><td>无串扰（时域）</td><td>\(h(t_0+mT)=\delta_m\)</td><td>线性时不变；抽样时刻准；\(\delta_m\) 是克罗内克（\(m=0\) 取 1，否则 0）</td><td>5.2</td></tr>
+    <tr><td>平顶判据</td><td>\(K_Ch(0)=T\)（等价 \(\int h=T\) 型面积归一）</td><td>抽样值是“面积平均”而非瞬时值；\(h(0)\) 与 \(\int h\) 别混</td><td>5.5</td></tr>
+    <tr><td>奈氏第一准则</td><td>\(\sum_kH(f-\frac kT)=Te^{-j2\pi ft_0}\)（纯延迟时可写成 \(=T\)）</td><td>只允许<b>纯延迟</b>；\(t_0\) 可为任意实数（与是否 \(T\) 的整数倍无关）</td><td>5.5</td></tr>
+    <tr><td>升余弦带宽</td><td>\(B=\frac{(1+\alpha)R_s}{2},\ \eta=\frac{2}{1+\alpha}\)</td><td>\(\alpha\in[0,1]\)；\(B\) 指<b>单边</b>带宽（双边要 ×2）</td><td>5.5</td></tr>
+    <tr><td>部分响应</td><td>\(g(kT)=\delta_k+\delta_{k-1}\)；预编码 \(b_k=a_k\oplus b_{k-1}\)</td><td>发端先预编码、收端模 2 判决；\(b_{-1}=0\) 初值约定</td><td>5.6</td></tr>
+    <tr><td>抽样值方差</td><td>\(\sigma_0^2=\frac{N_0}{2}\int_0^Th^2(\tau)\mathrm d\tau\)</td><td>噪声白、双边谱 \(N_0/2\)；<b>\(N_0\) 已按 \(K_c\) 归一</b>；\(\delta(\cdot)\) 是狄拉克</td><td>5.7</td></tr>
+    <tr><td>最佳门限</td><td>\(\gamma_0=\frac{2\sigma_0^2\ln(P_1/P_2)+a_2^2-a_1^2}{2(a_2-a_1)}\)</td><td>两密度<b>等方差</b>高斯；\(a_2&lt;\gamma_0&lt;a_1\)；先验不等时不能取中点</td><td>5.7</td></tr>
+    <tr><td>误码率（等概）</td><td>\(P_E=Q\big(\frac{d}{2\sigma_0}\big),\ d=a_1-a_2\)</td><td>等概、等方差；\(Q\) 自变量用<b>标准差</b> \(\sigma_0\) 归一</td><td>5.7</td></tr>
+    <tr><td>匹配滤波上界</td><td>\(d_{\max}^2=\frac{2E_b}{N_0}(1-\rho)\)</td><td>白噪声、\(h=s_1(T-t)-s_2(T-t)\)；\(E_b\) 是<b>平均每比特</b>能量</td><td>5.7</td></tr>
+    <tr><td>单/双极性差</td><td>同一峰峰值 \(a\)：\(E_b'=\frac12a^2T\) vs \(E_b''=\frac14a^2T\)</td><td>“幅度”指<b>峰值</b>还是<b>峰峰值</b>必先说清</td><td>5.7</td></tr>
+  </table>
+
+  <div class="hd" style="margin-top:22px">易错点核对表（错法 → 正确记法 → 后果）</div>
+  <table>
+    <tr><th style="width:34%">常见错法</th><th style="width:34%">正确记法</th><th>错下去的后果</th></tr>
+    <tr><td>“\(\delta_m\) 就是狄拉克 \(\delta\)”</td><td>\(\delta_m\)：克罗内克（下标是整数差 \(m\)）；\(\delta(t)\)：狄拉克（宗量是连续变量，量纲 \(1/\text{Hz}\) 或 \(1/\text{s}\)）</td><td>无串扰条件与噪声方差公式互换，量纲全错</td></tr>
+    <tr><td>“带宽 \(B\)” 不说明口径</td><td>第一零点 / −3 dB / 99% 能量 / 奈氏带宽，四者数值不同，\(\eta\) 随口径变</td><td>\(\eta\) 与 \(R_b\) 算出来对不上答案</td></tr>
+    <tr><td>两边同除 \(K_c\)，只写一边</td><td>\(\frac{r}{K_c}=s(t-\tau)+\frac{n_f}{K_c}\)，并声明此后 \(N_0\) 指 \(N_0/K_c^2\)</td><td>误码率差 \(K_c^2\) 倍（“看起来对、数值全错”）</td></tr>
+    <tr><td>\(h(0)\) 与 \(\int h\) 混用</td><td>平顶判据用的是 \(h\) 的<b>积分面积</b>（抽样值是平均）；无串扰条件用的是 \(h(t)\) 在 \(t_0+mT\) 的<b>采样值</b></td><td>串扰与增益两头都算错</td></tr>
+    <tr><td>先验不等仍取中点 \(A/2\)</td><td>\(\gamma_0=\frac A2-\frac{\sigma_0^2}{A}\ln\frac{P_1}{P_2}\)（单极性），先验大的一侧要被“照顾”</td><td>误码率不是最小，白丢分</td></tr>
+    <tr><td>\(Q\) 里除方差 \(\sigma_0^2\)</td><td>标准化分母是<b>标准差</b> \(\sigma_0\)；分子是门限到该假设均值的<b>距离</b> \(|\gamma_0-a_i|\)</td><td>自变量量纲不对，\(Q\) 表查不了</td></tr>
+    <tr><td>部分响应“就是差分码 / 叠在 AMI 上”</td><td>预编码是<b>发端做的异或</b>，目的是让收端模 2 判决不传播错误；与码型（AMI/HDB3）和差分码（抗相位含糊）无关</td><td>编码顺序搞反，波形图必错</td></tr>
+    <tr><td>单/双极性“差 3 dB”当结论背</td><td>3 dB 来自 \(E_b\) 差 2 倍（单极性一半能量花在直流），前提是同一<b>峰峰值</b></td><td>换幅度定义就失效，答案差 2 倍</td></tr>
+    <tr><td>抽样点 = 判决点</td><td>抽样点在<b>时间轴</b>（何时取值）；门限在<b>电平轴</b>（跟谁比）</td><td>把定时误差与门限偏差当成同一件事</td></tr>
+  </table>
+
+  <div class="ms">
+    <div class="t">里程碑 · 5.8（全章闭环）</div>
+    <ul>
+      <li><b>拿到</b>：一条因果链（速率→波形→谱→无串扰→部分响应→检测）＋ 一张判据表（12 条，每条都写着“少一条就废”的条件）＋ 一张易错表（9 条）。</li>
+      <li><b>能用</b>：拿到任何一道基带题，先定位它在链上的位置，再只取那一格的条件与式子；不必从头推。</li>
+      <li><b>未解决（诚实交代）</b>：① 定时从哪来 → 第 9 章同步（本章 5.2 的模型里“同步”是判决器外接的一根箭头）；② 信道畸变后的补偿 → 第 7 章 <b>7.6 信道均衡</b>（横向滤波器、时域均衡）；③ 带宽受限于带通 → 第 6 章调制。</li>
+      <li><b>习题覆盖</b>：本章 5.1–5.19 中已挂 <b>10 道</b>（5.1、5.2、5.4、5.6、5.7、5.10、5.12、5.15、5.18、5.19）。剩下 5.3（曼彻斯特谱）、5.5（三角脉冲谱）、5.8（先验不等求 \(\gamma_0\)）、5.9（均匀噪声的最佳门限）、5.11（8-PAM 升余弦）、5.13/5.14（依赖题图的串扰判断）、5.16/5.17 未挂——不是漏，是它们要么需要题图、要么与本章判据重复；你要练我可以单独出。</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<script defer src="https://fastly.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://fastly.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false},{left:'$$',right:'$$',display:true}],throwOnError:false})"></script>
+
+<script>
+/* ================= 码型编码器 ================= */
+const inBits=document.getElementById('bits'),scheme=document.getElementById('scheme'),
+      btn=document.getElementById('go'),cw=document.getElementById('cw'),gx=cw.getContext('2d'),
+      clog=document.getElementById('clog');
+
+function parseBits(str){return str.replace(/[^01]/g,'').split('').map(Number);}
+
+function ami(b){
+  const out=new Array(b.length).fill(0); let p=-1;
+  b.forEach((v,i)=>{ if(v===1){out[i]=-p; p=out[i];} else out[i]=0; });
+  return out;
+}
+
+function amiWithMarks(b){
+  const out=new Array(b.length).fill(0), marks=new Array(b.length).fill('');
+  let p=-1, vPrev=-1, z=0;
+  for(let i=0;i<b.length;i++){
+    if(b[i]===1){ out[i]=-p; p=out[i]; z=0; }
+    else{
+      z++;
+      if(z===4){
+        const v=-vPrev;                      // V 与上一个 V 反极
+        if(p===v){ out[i]=v; marks[i]='V'; } // 000V
+        else{ out[i-3]=v; marks[i-3]='B'; out[i]=v; marks[i]='V'; p=v; }
+        vPrev=v; z=0;
+      } else out[i]=0;
+    }
+  }
+  return {out,marks};
+}
+
+function diff(b){
+  const out=new Array(b.length).fill(0); let prev=0;
+  b.forEach((v,i)=>{ const bn=v^prev; out[i]=bn? -1:1; prev=bn; });
+  return out;
+}
+
+function drawConst(x0,y0,totalW,h,levels,marks,label){
+  const w=totalW/levels.length, mid=y0+h/2, amp=h*0.42;
+  // 基线
+  gx.strokeStyle='#efebe2'; gx.lineWidth=1;
+  gx.beginPath(); gx.moveTo(x0,mid); gx.lineTo(x0+levels.length*w,mid); gx.stroke();
+  // 每个码元单独画：竖条 + 该码元自己的水平段
+  gx.lineWidth=2;
+  levels.forEach((v,i)=>{
+    const X0=x0+i*w, X1=X0+w, Y=mid-amp*v;
+    if(v===0) return;
+    gx.strokeStyle = v>0 ? '#0d6e63' : '#a4471c';
+    gx.beginPath();
+    gx.moveTo(X0+1,mid); gx.lineTo(X0+1,Y); gx.lineTo(X1-1,Y); gx.lineTo(X1-1,mid);
+    gx.stroke();
+    gx.fillStyle='#465262'; gx.font='15px ui-monospace,monospace'; gx.textAlign='center';
+    gx.fillText((v>0?'+':'')+v, X0+w/2, v>0 ? Y+22 : Y-10);
+    if(marks[i]){
+      gx.fillStyle = marks[i]==='V' ? '#a4471c' : '#0d6e63';
+      gx.font='bold 16px sans-serif';
+      gx.fillText(marks[i], X0+w/2, Y+(v>0?-30:36));
+    }
+  });
+  // 码元分隔线
+  gx.strokeStyle='#f0ece3'; gx.lineWidth=1;
+  for(let i=1;i<levels.length;i++){ gx.beginPath(); gx.moveTo(x0+i*w,y0+4); gx.lineTo(x0+i*w,y0+h-4); gx.stroke(); }
+  gx.fillStyle='#8a6d1f'; gx.font='bold 16px -apple-system,sans-serif'; gx.textAlign='left';
+  gx.fillText(label, 14, y0-4);
+}
+
+function render(){
+  const b=parseBits(inBits.value); if(!b.length) return;
+  const n=b.length, x0=110, W=cw.width-x0-40, w=W/n;
+  gx.clearRect(0,0,cw.width,cw.height);
+  // 比特行
+  gx.fillStyle='#8a6d1f'; gx.font='bold 16px -apple-system,sans-serif'; gx.textAlign='left';
+  gx.fillText('输入比特',18,54);
+  gx.font='16px ui-monospace,monospace'; gx.textAlign='center';
+  b.forEach((v,i)=>{
+    const X=x0+i*w;
+    gx.strokeStyle=v?'#0d6e63':'#e2ddd2'; gx.lineWidth=v?2:1; gx.strokeRect(X+1,32,w-2,34);
+    gx.fillStyle=v?'#0d6e63':'#8f98a3'; gx.font='bold 17px ui-monospace,monospace';
+    gx.fillText(v,X+w/2,56);
+  });
+  // 编码与波形
+  let levels,marks=new Array(n).fill(''),encLabel='';
+  if(scheme.value==='hdb3'){ const r=amiWithMarks(b); levels=r.out; marks=r.marks; encLabel='HDB3'; }
+  else if(scheme.value==='ami'){ levels=ami(b); encLabel='AMI'; }
+  else { levels=diff(b); encLabel='差分码（电平 ±1）'; }
+  drawConst(x0,110,W,150,levels,marks,encLabel);
+  drawConst(x0,300,W,110,levels,marks,'波形（NRZ 阶梯）');
+
+  // 校验
+  let maxZeros=0,cur=0; levels.forEach(v=>{ if(v===0){cur++;maxZeros=Math.max(maxZeros,cur);} else cur=0; });
+  const nz=levels.filter(v=>v!==0); const pos=nz.filter(v=>v>0).length, neg=nz.length-pos;
+  const mean=levels.reduce((a,c)=>a+c,0)/n;
+  clog.innerHTML='编码结果：<code>'+levels.map(v=>v>0?'+1':(v<0?'-1':'0')).join(' ')+'</code>　'+
+      '最长连 0 = <b>'+maxZeros+'</b>　非零脉冲 正/负 = <b>'+pos+'/'+neg+'</b>　均值 = <b>'+mean.toFixed(3)+'</b>';
+}
+
+btn.addEventListener('click',render);
+inBits.addEventListener('keydown',e=>{if(e.key==='Enter')render();});
+scheme.addEventListener('change',render);
+render();
+
+/* ================= 升余弦滑块 ================= */
+const al=document.getElementById('al'),alv=document.getElementById('alv'),
+      cs=document.getElementById('cs'),sx=cs.getContext('2d'),
+      bwv=document.getElementById('bwv'),etav=document.getElementById('etav'),isiv=document.getElementById('isiv');
+let alpha=0.5;
+
+function Hn(x){
+  const a=alpha, ax=Math.abs(x);
+  if(a<=1e-9) return ax<0.5?1:0;
+  if(ax<=(1-a)/2) return 1;
+  if(ax<(1+a)/2) return 0.5*(1-Math.sin(Math.PI/a*(ax-0.5)));
+  return 0;
+}
+function sinc(t){ return t===0?1:Math.sin(Math.PI*t)/(Math.PI*t); }
+function hn(t){
+  const s=sinc(t); if(alpha<=1e-9) return s;
+  const d=1-Math.pow(2*alpha*t,2);
+  if(Math.abs(d)<1e-7) return s*Math.PI/4;
+  return s*Math.cos(Math.PI*alpha*t)/d;
+}
+
+function frame(xr,yr,L,R,T,B){
+  const px=x=>L+(x-xr[0])/(xr[1]-xr[0])*(R-L);
+  const py=y=>B-(y-yr[0])/(yr[1]-yr[0])*(B-T);
+  sx.strokeStyle='#efebe2'; sx.lineWidth=1;
+  for(let x=Math.ceil(xr[0]*2)/2;x<=xr[1];x+=0.5){sx.beginPath();sx.moveTo(px(x),T);sx.lineTo(px(x),B);sx.stroke();}
+  for(let y=Math.ceil(yr[0]*5)/5;y<=yr[1];y+=0.2){sx.beginPath();sx.moveTo(L,py(y));sx.lineTo(R,py(y));sx.stroke();}
+  sx.strokeStyle='#c8cfd8'; sx.beginPath(); sx.moveTo(L,py(0)); sx.lineTo(R,py(0)); sx.stroke();
+  sx.fillStyle='#465262'; sx.font='17px sans-serif'; sx.textAlign='center';
+  for(let x=Math.ceil(xr[0]);x<=xr[1];x++){ const X=px(x); if(X>L+14 && X<R-14) sx.fillText(x,X,B+18); }
+  sx.textAlign='right';
+  for(let y=Math.ceil(yr[0]*5)/5;y<=yr[1];y+=0.4) sx.fillText(y.toFixed(1),L-8,py(y)+4);
+  return {px,py};
+}
+
+function curve(m,f,color,w,dash){
+  sx.save(); sx.setLineDash(dash||[]); sx.strokeStyle=color; sx.lineWidth=w;
+  sx.beginPath(); let first=true;
+  for(const [x,y] of f){ const X=m.px(x),Y=m.py(y); if(first){sx.moveTo(X,Y); first=false;} else sx.lineTo(X,Y);} 
+  sx.stroke(); sx.restore();
+}
+
+function drawAll(){
+  alv.textContent=alpha.toFixed(2);
+  sx.clearRect(0,0,cs.width,cs.height);
+  /* 上：频域 */
+  const m=frame([-2,2],[-0.12,1.45],90,1550,24,330);
+  const f1=[],f2=[],f3=[];
+  for(let i=0;i<=800;i++){
+    const x=-2+4*i/800;
+    f1.push([x,Hn(x)]); f2.push([x,Hn(x-1)]); f3.push([x,Hn(x)+Hn(x-1)]);
+  }
+  curve(m,f1,'#0d6e63',6);
+  curve(m,f2,'#a4471c',6);
+  curve(m,f3,'#1c2430',5,[9,7]);
+  sx.strokeStyle='#8a6d1f'; sx.setLineDash([4,6]); sx.lineWidth=1.4;
+  sx.beginPath(); sx.moveTo(m.px(-2),m.py(1)); sx.lineTo(m.px(2),m.py(1)); sx.stroke(); sx.setLineDash([]);
+  sx.fillStyle='#465262'; sx.font='17px sans-serif'; sx.textAlign='left';
+  sx.fillText('H(f) 青 / H(f−1/T) 红 / 和 黑虚线 / 平顶 金虚线',100,44);
+  sx.fillText('f·T',1530,352);
+  /* 下：时域 */
+  const m2=frame([-5,5],[-0.45,1.12],90,1550,400,660);
+  const g1=[],g2=[];
+  for(let i=0;i<=1200;i++){ const t=-5+10*i/1200; g1.push([t,hn(t)]); g2.push([t,sinc(t)]); }
+  curve(m2,g2,'#8a6d1f',3.5,[7,7]);
+  curve(m2,g1,'#a4471c',5.5);
+  for(let k=-5;k<=5;k++){
+    const X=m2.px(k),Y=m2.py(hn(k));
+    sx.beginPath(); sx.moveTo(X,Y-10); sx.lineTo(X+10,Y); sx.lineTo(X,Y+10); sx.lineTo(X-8,Y); sx.closePath();
+    sx.fillStyle='#0d6e63'; sx.fill();
+  }
+  sx.fillStyle='#465262'; sx.font='17px sans-serif'; sx.textAlign='left';
+  sx.fillText('h(t) 实线 / sinc 虚线 / 菱形 = 抽样点 kT',100,424);
+  sx.fillText('t/T',1530,692);
+
+  bwv.textContent=((1+alpha)/2).toFixed(3)+'/T';
+  etav.textContent=(2/(1+alpha)).toFixed(2);
+  let mx=0; for(let k=-40;k<=40;k++) if(k) mx=Math.max(mx,Math.abs(hn(k)));
+  isiv.textContent=mx.toFixed(3);
+}
+al.addEventListener('input',()=>{ alpha=parseFloat(al.value); drawAll(); });
+drawAll();
+
+/* ================= 图 5-8：两 sinc 叠加 ================= */
+(function(){
+  const cg=document.getElementById('cg'), cx=cg.getContext('2d');
+  const W=cg.width,Hh=cg.height,L=100,R=W-60,T=30,B=Hh-50;
+  const xr=[-5,6], yr=[-0.5,1.3];
+  const px=x=>L+(x-xr[0])/(xr[1]-xr[0])*(R-L);
+  const py=y=>B-(y-yr[0])/(yr[1]-yr[0])*(B-T);
+  cx.clearRect(0,0,W,Hh);
+  cx.strokeStyle='#efebe2';
+  for(let x=-5;x<=6;x++){cx.beginPath();cx.moveTo(px(x),T);cx.lineTo(px(x),B);cx.stroke();}
+  for(let y=-0.4;y<=1.2;y+=0.2){cx.beginPath();cx.moveTo(L,py(y));cx.lineTo(R,py(y));cx.stroke();}
+  cx.strokeStyle='#c8cfd8'; cx.beginPath(); cx.moveTo(L,py(0)); cx.lineTo(R,py(0)); cx.stroke();
+  cx.fillStyle='#465262'; cx.font='17px sans-serif'; cx.textAlign='center';
+  for(let x=-5;x<=6;x++){ const X=px(x); if(X>L+16 && X<R-16) cx.fillText(x,X,B+20); }
+  function plot(fn,color,w,dash){
+    cx.save(); cx.setLineDash(dash||[]); cx.strokeStyle=color; cx.lineWidth=w; cx.beginPath();
+    for(let i=0;i<=1200;i++){const t=-5+11*i/1200; const X=px(t),Y=py(fn(t));
+      if(i===0)cx.moveTo(X,Y); else cx.lineTo(X,Y);} cx.stroke(); cx.restore();
+  }
+  const s1=t=>Math.sin(Math.PI*t)/(Math.PI*t)||1;
+  const s2=t=>{const u=t-1; return u===0?1:Math.sin(Math.PI*u)/(Math.PI*u);};
+  plot(s1,'#9aa4b0',1.6,[5,5]);
+  plot(s2,'#c8a06a',1.6,[5,5]);
+  plot(t=>s1(t)+s2(t),'#0d6e63',4);
+  cx.fillStyle='#465262'; cx.font='17px sans-serif'; cx.textAlign='left';
+  cx.fillText('细线：两个相隔 T 的 sinc　粗线：相加后的 g(t)　t/T',L+8,T+16);
+})();
+</script>
+</body>
+</html>
+<!-- （注：内容由AI生成） -->

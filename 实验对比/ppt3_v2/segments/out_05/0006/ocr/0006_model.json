@@ -1,0 +1,213 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 1,
+                "label": "algorithm",
+                "score": 0.4653,
+                "bbox": [
+                    92,
+                    126,
+                    727,
+                    492
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8705,
+                "bbox": [
+                    171,
+                    17,
+                    684,
+                    53
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8797,
+                "bbox": [
+                    192,
+                    62,
+                    525,
+                    105
+                ],
+                "index": 3,
+                "latex": "\\boxed { y ^ { * } ( t ) + 3 y ( t ) = 2 x ( t ) , t > 0 }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7408,
+                "bbox": [
+                    190,
+                    62,
+                    816,
+                    107
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6228,
+                "bbox": [
+                    179,
+                    133,
+                    463,
+                    167
+                ],
+                "index": 5,
+                "latex": "h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.4979,
+                "bbox": [
+                    264,
+                    170,
+                    355,
+                    221
+                ],
+                "index": 6,
+                "latex": "s = \\widehat { - 3 }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6588,
+                "bbox": [
+                    358,
+                    225,
+                    642,
+                    259
+                ],
+                "index": 7,
+                "latex": "h ^ { \\prime } ( \\iota ) + 3 h ( \\iota ) = 2 \\delta ( \\iota )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5272,
+                "bbox": [
+                    189,
+                    274,
+                    658,
+                    313
+                ],
+                "index": 8,
+                "latex": "\\begin{array} { r } { [ A \\textrm { e } ^ { - 3 \\iota } \\mathsf { u } \\left( t \\right) ] ^ { \\prime } + 3 A \\textrm { e } ^ { - 3 \\iota } \\mathsf { u } \\left( t \\right) = 2 \\delta \\left( t \\right) } \\end{array}"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5024,
+                "bbox": [
+                    209,
+                    322,
+                    717,
+                    362
+                ],
+                "index": 9,
+                "latex": "- 3 A \\mathrm { e } ^ { - 3 t } \\mathrm { u } \\left( t \\right) + 4 \\delta \\left( t \\right) + 3 A \\mathrm { e } ^ { - 3 t } \\mathrm { u } \\left( t \\right) = 2 \\delta \\left( t \\right)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    93,
+                    123,
+                    151,
+                    167
+                ],
+                "score": 0.896,
+                "text": "解:"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    174,
+                    180,
+                    263,
+                    219
+                ],
+                "score": 1.0,
+                "text": "特征根"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    476,
+                    176,
+                    659,
+                    217
+                ],
+                "score": 0.876,
+                "text": "(h(t) = Ae−3 tu(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    176,
+                    222,
+                    357,
+                    259
+                ],
+                "score": 1.0,
+                "text": "代入微分方程"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    360,
+                    379,
+                    680,
+                    414
+                ],
+                "score": 0.945,
+                "text": "A δ(t) = 2 δ(t) A=2"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    366,
+                    426,
+                    549,
+                    465
+                ],
+                "score": 0.962,
+                "text": "h(t)=2e−3tu(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    172,
+                    16,
+                    683,
+                    52
+                ],
+                "score": 1.0,
+                "text": "【例】描述某连续LTI系统的微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    526,
+                    61,
+                    816,
+                    106
+                ],
+                "score": 1.0,
+                "text": "试求系统的冲激响应。"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

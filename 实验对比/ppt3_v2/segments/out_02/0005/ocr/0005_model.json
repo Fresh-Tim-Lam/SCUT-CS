@@ -1,0 +1,342 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9507,
+                "bbox": [
+                    205,
+                    21,
+                    800,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8036,
+                "bbox": [
+                    94,
+                    96,
+                    639,
+                    132
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.7096,
+                "bbox": [
+                    197,
+                    138,
+                    617,
+                    172
+                ],
+                "index": 3,
+                "latex": "y \" ( t ) + 6 y \" ( t ) + 8 y ( t ) = x ( t ) , t > 0"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8546,
+                "bbox": [
+                    264,
+                    182,
+                    475,
+                    215
+                ],
+                "index": 4,
+                "latex": "{ } \\cdot y ( 0 ^ { + } ) { = } 1 , y ^ { \\prime } ( 0 ^ { + } ) { = } 2 ."
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7817,
+                "bbox": [
+                    145,
+                    180,
+                    917,
+                    217
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9459,
+                "bbox": [
+                    603,
+                    182,
+                    743,
+                    214
+                ],
+                "index": 6,
+                "latex": "\\mathtt { \\Delta } x ( t ) { \\mathrm { = } } \\mathrm e ^ { - 1 } \\mathrm { \\ u { u } } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8552,
+                "bbox": [
+                    408,
+                    238,
+                    642,
+                    272
+                ],
+                "index": 7,
+                "latex": "y ^ { * } ( t ) + 6 y ^ { * } ( t ) + 8 y ( t ) = 0"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8904,
+                "bbox": [
+                    757,
+                    239,
+                    807,
+                    273
+                ],
+                "index": 8,
+                "latex": "y _ { \\mathrm { h } } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7451,
+                "bbox": [
+                    466,
+                    293,
+                    660,
+                    330
+                ],
+                "index": 9,
+                "latex": "s ^ { 2 } + 6 s + 8 = 0"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.726,
+                "bbox": [
+                    100,
+                    234,
+                    901,
+                    464
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6723,
+                "bbox": [
+                    466,
+                    349,
+                    686,
+                    388
+                ],
+                "index": 11,
+                "latex": "s _ { 1 } = - 2 , s _ { 2 } = - 4"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8826,
+                "bbox": [
+                    304,
+                    411,
+                    356,
+                    446
+                ],
+                "index": 12,
+                "latex": "y _ { \\mathrm { h } } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7348,
+                "bbox": [
+                    460,
+                    399,
+                    726,
+                    445
+                ],
+                "index": 13,
+                "latex": "y _ { \\mathrm { h } } ( t ) = A  { \\mathrm { e } } ^ { - 2 t } + B  { \\mathrm { e } } ^ { - 4 t }"
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.7421,
+                "bbox": [
+                    66,
+                    464,
+                    220,
+                    492
+                ],
+                "index": 14
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    206,
+                    21,
+                    800,
+                    62
+                ],
+                "score": 0.989,
+                "text": "1. 基于求解线性常系数微分方程的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    95,
+                    95,
+                    638,
+                    131
+                ],
+                "score": 0.99,
+                "text": "[例]已知描述某连续LTI系统的微分方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    143,
+                    177,
+                    263,
+                    219
+                ],
+                "score": 1.0,
+                "text": "初始条件"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    476,
+                    177,
+                    602,
+                    219
+                ],
+                "score": 1.0,
+                "text": "输入信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    744,
+                    179,
+                    918,
+                    217
+                ],
+                "score": 1.0,
+                "text": "，求全解y(t)。"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    105,
+                    236,
+                    407,
+                    271
+                ],
+                "score": 0.943,
+                "text": "解:（1）确定齐次方程"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    643,
+                    236,
+                    756,
+                    272
+                ],
+                "score": 1.0,
+                "text": "的齐次解"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    808,
+                    235,
+                    899,
+                    270
+                ],
+                "score": 1.0,
+                "text": "的形式"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    215,
+                    296,
+                    365,
+                    332
+                ],
+                "score": 1.0,
+                "text": "特征方程为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    216,
+                    350,
+                    340,
+                    387
+                ],
+                "score": 1.0,
+                "text": "特征根为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    212,
+                    407,
+                    303,
+                    448
+                ],
+                "score": 1.0,
+                "text": "齐次解"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    769,
+                    406,
+                    821,
+                    443
+                ],
+                "score": 0.995,
+                "text": "t>0"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    648,
+                    445,
+                    662,
+                    462
+                ],
+                "score": 0.823,
+                "text": "4"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    65,
+                    464,
+                    220,
+                    492
+                ],
+                "score": 0.61,
+                "text": "②②②⑥②"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

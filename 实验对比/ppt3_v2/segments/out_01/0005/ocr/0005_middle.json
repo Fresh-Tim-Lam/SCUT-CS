@@ -1,0 +1,616 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.7907,
+                    "bbox": [
+                        107,
+                        7,
+                        252,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 离散LTI系统的时域描述",
+                                    "score": 0.99
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9292,
+                    "bbox": [
+                        51,
+                        38,
+                        284,
+                        51
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                38,
+                                283,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        38,
+                                        283,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "离散LTI系统具有线性特性和非时变特性，因此有：",
+                                    "score": 0.98
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9061,
+                    "bbox": [
+                        53,
+                        65,
+                        115,
+                        77
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                63,
+                                115,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        63,
+                                        115,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "差分特性",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.4692,
+                    "bbox": [
+                        54,
+                        86,
+                        293,
+                        104
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                86,
+                                293,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        86,
+                                        293,
+                                        104
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array} { r } { \\frac { \\# \\mathbb { R } } { \\# } ~ x [ k ] \\longrightarrow y [ k ] ~ \\# \\mathbb { I } \\mathbb { I } \\mathbb { I } \\mathbb { I } \\longrightarrow \\nabla x [ k ] \\longrightarrow \\nabla y [ k ] } \\end{array}",
+                                    "image_path": "58d2f109b439ffae6fe9fbcdad23631ced57850b8d22974bb4982645f87d0476.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.912,
+                    "bbox": [
+                        53,
+                        118,
+                        115,
+                        130
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                117,
+                                115,
+                                130
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        117,
+                                        115,
+                                        130
+                                    ],
+                                    "type": "text",
+                                    "content": "求和特性",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.5046,
+                    "bbox": [
+                        55,
+                        138,
+                        146,
+                        154
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                137,
+                                146,
+                                155
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        137,
+                                        73,
+                                        155
+                                    ],
+                                    "type": "text",
+                                    "content": "若",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        73,
+                                        138,
+                                        146,
+                                        154
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x [ k ] { \\longrightarrow } y [ k ]",
+                                    "score": 0.4952
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.6072,
+                    "bbox": [
+                        160,
+                        140,
+                        183,
+                        153
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                158,
+                                138,
+                                184,
+                                154
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        158,
+                                        138,
+                                        184,
+                                        154
+                                    ],
+                                    "type": "text",
+                                    "content": "则有",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.538,
+                    "bbox": [
+                        198,
+                        130,
+                        294,
+                        161
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                198,
+                                130,
+                                294,
+                                161
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        198,
+                                        130,
+                                        294,
+                                        161
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\sum _ { n = - \\infty } ^ { k } x [ n ] \\longrightarrow \\sum _ { n = - \\infty } ^ { k } y [ n ]",
+                                    "image_path": "4ae1888a4af6a2abe5f59e6860e0c798f710f7b13d0e4a147d09ce5b07f37bd4.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.7907,
+                    "bbox": [
+                        107,
+                        7,
+                        252,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 离散LTI系统的时域描述",
+                                    "score": 0.99
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9292,
+                    "bbox": [
+                        51,
+                        38,
+                        284,
+                        51
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                38,
+                                283,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        38,
+                                        283,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "离散LTI系统具有线性特性和非时变特性，因此有：",
+                                    "score": 0.98
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        51,
+                        38,
+                        283,
+                        51
+                    ]
+                },
+                {
+                    "score": 0.9061,
+                    "bbox": [
+                        53,
+                        65,
+                        115,
+                        77
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                63,
+                                115,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        63,
+                                        115,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "差分特性",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        52,
+                        63,
+                        115,
+                        78
+                    ]
+                },
+                {
+                    "score": 0.4692,
+                    "bbox": [
+                        54,
+                        86,
+                        293,
+                        104
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                86,
+                                293,
+                                104
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        86,
+                                        293,
+                                        104
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array} { r } { \\frac { \\# \\mathbb { R } } { \\# } ~ x [ k ] \\longrightarrow y [ k ] ~ \\# \\mathbb { I } \\mathbb { I } \\mathbb { I } \\mathbb { I } \\longrightarrow \\nabla x [ k ] \\longrightarrow \\nabla y [ k ] } \\end{array}",
+                                    "image_path": "58d2f109b439ffae6fe9fbcdad23631ced57850b8d22974bb4982645f87d0476.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.912,
+                    "bbox": [
+                        53,
+                        118,
+                        115,
+                        130
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                51,
+                                117,
+                                115,
+                                130
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        51,
+                                        117,
+                                        115,
+                                        130
+                                    ],
+                                    "type": "text",
+                                    "content": "求和特性",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        51,
+                        117,
+                        115,
+                        130
+                    ]
+                },
+                {
+                    "score": 0.5046,
+                    "bbox": [
+                        55,
+                        138,
+                        146,
+                        154
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                137,
+                                146,
+                                155
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        137,
+                                        73,
+                                        155
+                                    ],
+                                    "type": "text",
+                                    "content": "若",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        73,
+                                        138,
+                                        146,
+                                        154
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x [ k ] { \\longrightarrow } y [ k ]",
+                                    "score": 0.4952
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        53,
+                        137,
+                        146,
+                        155
+                    ]
+                },
+                {
+                    "score": 0.6072,
+                    "bbox": [
+                        160,
+                        140,
+                        183,
+                        153
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                158,
+                                138,
+                                184,
+                                154
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        158,
+                                        138,
+                                        184,
+                                        154
+                                    ],
+                                    "type": "text",
+                                    "content": "则有",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        158,
+                        138,
+                        184,
+                        154
+                    ]
+                },
+                {
+                    "score": 0.538,
+                    "bbox": [
+                        198,
+                        130,
+                        294,
+                        161
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                198,
+                                130,
+                                294,
+                                161
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        198,
+                                        130,
+                                        294,
+                                        161
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\sum _ { n = - \\infty } ^ { k } x [ n ] \\longrightarrow \\sum _ { n = - \\infty } ^ { k } y [ n ]",
+                                    "image_path": "4ae1888a4af6a2abe5f59e6860e0c798f710f7b13d0e4a147d09ce5b07f37bd4.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

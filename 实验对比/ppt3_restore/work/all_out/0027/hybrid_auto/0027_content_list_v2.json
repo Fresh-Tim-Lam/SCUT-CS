@@ -1,0 +1,97 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "2. 基于零输入响应与零状态响应的方法"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                204,
+                45,
+                789,
+                124
+            ]
+        },
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "零输入响应"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                91,
+                203,
+                240,
+                271
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "输入信号为零，仅由系统的初始状态单独作用于系统产生的影响。"
+                    }
+                ]
+            },
+            "bbox": [
+                88,
+                299,
+                908,
+                468
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "系统没有外部的输入，只有电容的初始储能。"
+                    }
+                ]
+            },
+            "bbox": [
+                96,
+                649,
+                329,
+                762
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/2fbaa8df46d067f71433b4f7028d1c8a2342f09963f541de00167665e6939ea5.jpg"
+                },
+                "content": "",
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "电容放电系统"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "sub_type": "text_image",
+            "bbox": [
+                368,
+                491,
+                570,
+                864
+            ]
+        }
+    ]
+]

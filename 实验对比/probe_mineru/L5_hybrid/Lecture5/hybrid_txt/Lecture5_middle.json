@@ -1,0 +1,3938 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        18,
+                        76,
+                        188,
+                        138
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                17,
+                                75,
+                                188,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        17,
+                                        75,
+                                        188,
+                                        107
+                                    ],
+                                    "type": "text",
+                                    "content": "计算机图形学",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                18,
+                                107,
+                                162,
+                                139
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        107,
+                                        162,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": "与虚拟现实",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        18,
+                        140,
+                        202,
+                        156
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 2,
+                    "lines": [
+                        {
+                            "bbox": [
+                                18,
+                                140,
+                                201,
+                                155
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        140,
+                                        201,
+                                        155
+                                    ],
+                                    "type": "text",
+                                    "content": "第五讲：光栅化、采样与抗锯齿",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        18,
+                        187,
+                        51,
+                        199
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 3,
+                    "lines": [
+                        {
+                            "bbox": [
+                                18,
+                                186,
+                                51,
+                                199
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        186,
+                                        51,
+                                        199
+                                    ],
+                                    "type": "text",
+                                    "content": "冼楚华",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        18,
+                        200,
+                        250,
+                        212
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 4,
+                    "lines": [
+                        {
+                            "bbox": [
+                                18,
+                                199,
+                                250,
+                                212
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        199,
+                                        250,
+                                        212
+                                    ],
+                                    "type": "text",
+                                    "content": "华南理工大学计算机科学与工程学院 | 2026 年秋季学期",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "type": "chart",
+                    "bbox": [
+                        241,
+                        110,
+                        351,
+                        254
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                241,
+                                110,
+                                351,
+                                254
+                            ],
+                            "type": "chart_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        110,
+                                        351,
+                                        254
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                110,
+                                                351,
+                                                254
+                                            ],
+                                            "type": "chart",
+                                            "content": "| X | Y |\n| --- | --- |\n| ~1 | ~1 |\n| ~2 | ~2 |\n| ~3 | ~3 |\n| ~4 | ~4 |\n| ~5 | ~5 |",
+                                            "image_path": "8a4580ec0e438c15274f6edc58d1b8878779ad19f91ca11dcca9b51289b1bd65.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5
+                        }
+                    ],
+                    "index": 5,
+                    "sub_type": "scatter"
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        21,
+                        31,
+                        150,
+                        42
+                    ],
+                    "type": "header",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                21,
+                                31,
+                                150,
+                                42
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        21,
+                                        31,
+                                        150,
+                                        42
+                                    ],
+                                    "type": "text",
+                                    "content": "COMPUTER GRAPHICS",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_size": [
+                362,
+                272
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        18,
+                        76,
+                        188,
+                        138
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                17,
+                                75,
+                                188,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        17,
+                                        75,
+                                        188,
+                                        107
+                                    ],
+                                    "type": "text",
+                                    "content": "计算机图形学",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                18,
+                                107,
+                                162,
+                                139
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        107,
+                                        162,
+                                        139
+                                    ],
+                                    "type": "text",
+                                    "content": "与虚拟现实",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        18,
+                        140,
+                        202,
+                        156
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 2,
+                    "lines": [
+                        {
+                            "bbox": [
+                                18,
+                                140,
+                                201,
+                                155
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        140,
+                                        201,
+                                        155
+                                    ],
+                                    "type": "text",
+                                    "content": "第五讲：光栅化、采样与抗锯齿",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        18,
+                        187,
+                        51,
+                        199
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 3,
+                    "lines": [
+                        {
+                            "bbox": [
+                                18,
+                                186,
+                                51,
+                                199
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        186,
+                                        51,
+                                        199
+                                    ],
+                                    "type": "text",
+                                    "content": "冼楚华",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        18,
+                        200,
+                        250,
+                        212
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 4,
+                    "lines": [
+                        {
+                            "bbox": [
+                                18,
+                                199,
+                                250,
+                                212
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        18,
+                                        199,
+                                        250,
+                                        212
+                                    ],
+                                    "type": "text",
+                                    "content": "华南理工大学计算机科学与工程学院 | 2026 年秋季学期",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "type": "chart",
+                    "bbox": [
+                        241,
+                        110,
+                        351,
+                        254
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                241,
+                                110,
+                                351,
+                                254
+                            ],
+                            "type": "chart_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        241,
+                                        110,
+                                        351,
+                                        254
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                241,
+                                                110,
+                                                351,
+                                                254
+                                            ],
+                                            "type": "chart",
+                                            "content": "| X | Y |\n| --- | --- |\n| ~1 | ~1 |\n| ~2 | ~2 |\n| ~3 | ~3 |\n| ~4 | ~4 |\n| ~5 | ~5 |",
+                                            "image_path": "8a4580ec0e438c15274f6edc58d1b8878779ad19f91ca11dcca9b51289b1bd65.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5
+                        }
+                    ],
+                    "index": 5,
+                    "sub_type": "scatter"
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        105,
+                        27,
+                        257,
+                        58
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                104,
+                                26,
+                                257,
+                                60
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        104,
+                                        26,
+                                        257,
+                                        60
+                                    ],
+                                    "type": "text",
+                                    "content": "上节课回顾",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        27,
+                        91,
+                        112,
+                        107
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                26,
+                                88,
+                                112,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        88,
+                                        112,
+                                        107
+                                    ],
+                                    "type": "text",
+                                    "content": "观测变换观测",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        39,
+                        113,
+                        127,
+                        147
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 4,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                39,
+                                113,
+                                127,
+                                127
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 2,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        113,
+                                        126,
+                                        127
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                38,
+                                                113,
+                                                126,
+                                                127
+                                            ],
+                                            "type": "text",
+                                            "content": "视图 / 相机变换",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                134,
+                                97,
+                                147
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 3,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        130,
+                                        97,
+                                        149
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                37,
+                                                130,
+                                                97,
+                                                149
+                                            ],
+                                            "type": "text",
+                                            "content": "投影变换",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        51,
+                        155,
+                        108,
+                        188
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 7,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                51,
+                                155,
+                                108,
+                                167
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 5,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        49,
+                                        152,
+                                        110,
+                                        170
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                49,
+                                                152,
+                                                110,
+                                                170
+                                            ],
+                                            "type": "text",
+                                            "content": "正交投影",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                52,
+                                176,
+                                108,
+                                188
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 6,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        173,
+                                        109,
+                                        190
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                50,
+                                                173,
+                                                109,
+                                                190
+                                            ],
+                                            "type": "text",
+                                            "content": "透视投影",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        7,
+                        261,
+                        34,
+                        267
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "index": 8,
+                    "lines": [
+                        {
+                            "bbox": [
+                                7,
+                                261,
+                                34,
+                                267
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        7,
+                                        261,
+                                        34,
+                                        267
+                                    ],
+                                    "type": "text",
+                                    "content": "计算机图形学",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        177,
+                        261,
+                        191,
+                        267
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "index": 9,
+                    "lines": [
+                        {
+                            "bbox": [
+                                177,
+                                261,
+                                191,
+                                267
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        177,
+                                        261,
+                                        191,
+                                        267
+                                    ],
+                                    "type": "text",
+                                    "content": "第五讲",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        348,
+                        262,
+                        351,
+                        266
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "index": 10,
+                    "lines": []
+                }
+            ],
+            "page_size": [
+                362,
+                272
+            ],
+            "page_idx": 1,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        105,
+                        27,
+                        257,
+                        58
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                104,
+                                26,
+                                257,
+                                60
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        104,
+                                        26,
+                                        257,
+                                        60
+                                    ],
+                                    "type": "text",
+                                    "content": "上节课回顾",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        27,
+                        91,
+                        112,
+                        107
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                26,
+                                88,
+                                112,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        88,
+                                        112,
+                                        107
+                                    ],
+                                    "type": "text",
+                                    "content": "观测变换观测",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        39,
+                        113,
+                        127,
+                        147
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 4,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                39,
+                                113,
+                                127,
+                                127
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 2,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        113,
+                                        126,
+                                        127
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                38,
+                                                113,
+                                                126,
+                                                127
+                                            ],
+                                            "type": "text",
+                                            "content": "视图 / 相机变换",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                134,
+                                97,
+                                147
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 3,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        130,
+                                        97,
+                                        149
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                37,
+                                                130,
+                                                97,
+                                                149
+                                            ],
+                                            "type": "text",
+                                            "content": "投影变换",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        51,
+                        155,
+                        108,
+                        188
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 7,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                51,
+                                155,
+                                108,
+                                167
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 5,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        49,
+                                        152,
+                                        110,
+                                        170
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                49,
+                                                152,
+                                                110,
+                                                170
+                                            ],
+                                            "type": "text",
+                                            "content": "正交投影",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                52,
+                                176,
+                                108,
+                                188
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 6,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        50,
+                                        173,
+                                        109,
+                                        190
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                50,
+                                                173,
+                                                109,
+                                                190
+                                            ],
+                                            "type": "text",
+                                            "content": "透视投影",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        147,
+                        27,
+                        214,
+                        91
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                142,
+                                23,
+                                218,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        142,
+                                        23,
+                                        218,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "本 讲",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                143,
+                                58,
+                                218,
+                                95
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        143,
+                                        58,
+                                        218,
+                                        95
+                                    ],
+                                    "type": "text",
+                                    "content": "内 容",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        27,
+                        79,
+                        112,
+                        94
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                26,
+                                76,
+                                112,
+                                95
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        76,
+                                        112,
+                                        95
+                                    ],
+                                    "type": "text",
+                                    "content": "完成观测变换",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        100,
+                        97,
+                        112
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 2,
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                97,
+                                97,
+                                114
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        97,
+                                        97,
+                                        114
+                                    ],
+                                    "type": "text",
+                                    "content": "视口变换",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        27,
+                        126,
+                        78,
+                        140
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 3,
+                    "lines": [
+                        {
+                            "bbox": [
+                                24,
+                                120,
+                                80,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        24,
+                                        120,
+                                        80,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "光栅化",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        146,
+                        136,
+                        177
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 4,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                39,
+                                146,
+                                136,
+                                158
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 5,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        146,
+                                        135,
+                                        160
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                38,
+                                                146,
+                                                135,
+                                                160
+                                            ],
+                                            "type": "text",
+                                            "content": "不同的光栅显示器",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                165,
+                                116,
+                                177
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 6,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        162,
+                                        116,
+                                        179
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                38,
+                                                162,
+                                                116,
+                                                179
+                                            ],
+                                            "type": "text",
+                                            "content": "三角形光栅化",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        27,
+                        192,
+                        112,
+                        205
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 7,
+                    "lines": [
+                        {
+                            "bbox": [
+                                24,
+                                187,
+                                113,
+                                208
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        24,
+                                        187,
+                                        113,
+                                        208
+                                    ],
+                                    "type": "text",
+                                    "content": "遮挡与可见性",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        7,
+                        261,
+                        34,
+                        267
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "index": 8,
+                    "lines": [
+                        {
+                            "bbox": [
+                                7,
+                                261,
+                                33,
+                                267
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        7,
+                                        261,
+                                        33,
+                                        267
+                                    ],
+                                    "type": "text",
+                                    "content": "计算机图形学",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        177,
+                        261,
+                        190,
+                        267
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "index": 9,
+                    "lines": [
+                        {
+                            "bbox": [
+                                177,
+                                261,
+                                191,
+                                267
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        177,
+                                        261,
+                                        191,
+                                        267
+                                    ],
+                                    "type": "text",
+                                    "content": "第五讲",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        348,
+                        261,
+                        351,
+                        266
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "index": 10,
+                    "lines": []
+                }
+            ],
+            "page_size": [
+                362,
+                272
+            ],
+            "page_idx": 2,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        147,
+                        27,
+                        214,
+                        91
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                142,
+                                23,
+                                218,
+                                65
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        142,
+                                        23,
+                                        218,
+                                        65
+                                    ],
+                                    "type": "text",
+                                    "content": "本 讲",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                143,
+                                58,
+                                218,
+                                95
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        143,
+                                        58,
+                                        218,
+                                        95
+                                    ],
+                                    "type": "text",
+                                    "content": "内 容",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        27,
+                        79,
+                        112,
+                        94
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                26,
+                                76,
+                                112,
+                                95
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        76,
+                                        112,
+                                        95
+                                    ],
+                                    "type": "text",
+                                    "content": "完成观测变换",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        100,
+                        97,
+                        112
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 2,
+                    "lines": [
+                        {
+                            "bbox": [
+                                37,
+                                97,
+                                97,
+                                114
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        97,
+                                        97,
+                                        114
+                                    ],
+                                    "type": "text",
+                                    "content": "视口变换",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        27,
+                        126,
+                        78,
+                        140
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 3,
+                    "lines": [
+                        {
+                            "bbox": [
+                                24,
+                                120,
+                                80,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        24,
+                                        120,
+                                        80,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "光栅化",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        146,
+                        136,
+                        177
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 4,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                39,
+                                146,
+                                136,
+                                158
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 5,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        146,
+                                        135,
+                                        160
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                38,
+                                                146,
+                                                135,
+                                                160
+                                            ],
+                                            "type": "text",
+                                            "content": "不同的光栅显示器",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                165,
+                                116,
+                                177
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 6,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        162,
+                                        116,
+                                        179
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                38,
+                                                162,
+                                                116,
+                                                179
+                                            ],
+                                            "type": "text",
+                                            "content": "三角形光栅化",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        27,
+                        192,
+                        112,
+                        205
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 7,
+                    "lines": [
+                        {
+                            "bbox": [
+                                24,
+                                187,
+                                113,
+                                208
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        24,
+                                        187,
+                                        113,
+                                        208
+                                    ],
+                                    "type": "text",
+                                    "content": "遮挡与可见性",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        107,
+                        27,
+                        254,
+                        58
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                107,
+                                26,
+                                254,
+                                59
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        107,
+                                        26,
+                                        254,
+                                        59
+                                    ],
+                                    "type": "text",
+                                    "content": "透 视 投 影",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        26,
+                        64,
+                        177,
+                        78
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                25,
+                                61,
+                                176,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        25,
+                                        61,
+                                        176,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "近裁剪面的 l, r, b, t 是什么？",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        84,
+                        205,
+                        114
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 5,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                39,
+                                84,
+                                205,
+                                96
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 2,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        85,
+                                        203,
+                                        96
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                39,
+                                                85,
+                                                203,
+                                                96
+                                            ],
+                                            "type": "text",
+                                            "content": "若已直接给出这些参数，就没有问",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                96,
+                                66,
+                                105
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 3,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        96,
+                                        66,
+                                        106
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                55,
+                                                96,
+                                                66,
+                                                106
+                                            ],
+                                            "type": "text",
+                                            "content": "题。",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                103,
+                                147,
+                                114
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 4,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        101,
+                                        147,
+                                        115
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                39,
+                                                101,
+                                                147,
+                                                115
+                                            ],
+                                            "type": "text",
+                                            "content": "有时人们更愿意使用：",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        54,
+                        115,
+                        153,
+                        127
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 6,
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                115,
+                                152,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        115,
+                                        152,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "垂直视场角（fovY）和",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        54,
+                        127,
+                        85,
+                        138
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 7,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                124,
+                                86,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        124,
+                                        86,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "宽高比",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        139,
+                        193,
+                        151
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 8,
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                138,
+                                192,
+                                151
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        138,
+                                        192,
+                                        151
+                                    ],
+                                    "type": "text",
+                                    "content": "（假设对称，即 l = r,b = t）",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        216,
+                        70,
+                        282,
+                        130
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                216,
+                                70,
+                                282,
+                                130
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        70,
+                                        282,
+                                        130
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                216,
+                                                70,
+                                                282,
+                                                130
+                                            ],
+                                            "type": "image",
+                                            "content": "Pure geometric diagram of interconnected nodes and lines without any text, numbers, or symbols",
+                                            "image_path": "20e91539c8d614a4f7c175aa7a0f4f731b961b5820b6a1ba73efb99ee3d05ad0.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 9,
+                    "sub_type": "natural_image"
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        293,
+                        90,
+                        344,
+                        126
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                293,
+                                90,
+                                344,
+                                126
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        293,
+                                        90,
+                                        344,
+                                        126
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                293,
+                                                90,
+                                                344,
+                                                126
+                                            ],
+                                            "type": "image",
+                                            "content": "Pure geometric diagram of a cube with internal lines and nodes, no text or symbols present",
+                                            "image_path": "931a481c2b15faef35c7516027d6b44ac5d729ba9e8021fe42ec713a715896c9.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 10,
+                    "sub_type": "natural_image"
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        88,
+                        155,
+                        259,
+                        247
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                88,
+                                155,
+                                259,
+                                247
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        155,
+                                        259,
+                                        247
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                88,
+                                                155,
+                                                259,
+                                                247
+                                            ],
+                                            "type": "image",
+                                            "content": "垂直\n视场角\n(FOVY)\n宽度\n高度",
+                                            "image_path": "df5f0f68fa95de6b0267e76e2f1f972cbb40ad4a798d7af0d7f5bd876fb9ba80.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 11
+                        },
+                        {
+                            "bbox": [
+                                146,
+                                252,
+                                215,
+                                261
+                            ],
+                            "type": "image_caption",
+                            "angle": 0,
+                            "index": 12,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        148,
+                                        253,
+                                        213,
+                                        260
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                148,
+                                                253,
+                                                213,
+                                                260
+                                            ],
+                                            "type": "text",
+                                            "content": "宽高比 = 宽度 / 高度",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "sub_type": "text_image"
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        7,
+                        261,
+                        34,
+                        267
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "index": 13,
+                    "lines": [
+                        {
+                            "bbox": [
+                                7,
+                                261,
+                                34,
+                                267
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        7,
+                                        261,
+                                        34,
+                                        267
+                                    ],
+                                    "type": "text",
+                                    "content": "计算机图形学",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        177,
+                        261,
+                        191,
+                        267
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "index": 14,
+                    "lines": [
+                        {
+                            "bbox": [
+                                177,
+                                261,
+                                191,
+                                267
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        177,
+                                        261,
+                                        191,
+                                        267
+                                    ],
+                                    "type": "text",
+                                    "content": "第五讲",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        348,
+                        261,
+                        352,
+                        266
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "index": 15,
+                    "lines": []
+                }
+            ],
+            "page_size": [
+                362,
+                272
+            ],
+            "page_idx": 3,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        107,
+                        27,
+                        254,
+                        58
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                107,
+                                26,
+                                254,
+                                59
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        107,
+                                        26,
+                                        254,
+                                        59
+                                    ],
+                                    "type": "text",
+                                    "content": "透 视 投 影",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        26,
+                        64,
+                        177,
+                        78
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                25,
+                                61,
+                                176,
+                                80
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        25,
+                                        61,
+                                        176,
+                                        80
+                                    ],
+                                    "type": "text",
+                                    "content": "近裁剪面的 l, r, b, t 是什么？",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        84,
+                        205,
+                        114
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 5,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                39,
+                                84,
+                                205,
+                                96
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 2,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        85,
+                                        203,
+                                        96
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                39,
+                                                85,
+                                                203,
+                                                96
+                                            ],
+                                            "type": "text",
+                                            "content": "若已直接给出这些参数，就没有问",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                96,
+                                66,
+                                105
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 3,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        96,
+                                        66,
+                                        106
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                55,
+                                                96,
+                                                66,
+                                                106
+                                            ],
+                                            "type": "text",
+                                            "content": "题。",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                103,
+                                147,
+                                114
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 4,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        101,
+                                        147,
+                                        115
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                39,
+                                                101,
+                                                147,
+                                                115
+                                            ],
+                                            "type": "text",
+                                            "content": "有时人们更愿意使用：",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        54,
+                        115,
+                        153,
+                        127
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 6,
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                115,
+                                152,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        115,
+                                        152,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "垂直视场角（fovY）和",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        54,
+                        127,
+                        85,
+                        138
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 7,
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                124,
+                                86,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        124,
+                                        86,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "宽高比",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        59,
+                        139,
+                        193,
+                        151
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 8,
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                138,
+                                192,
+                                151
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        138,
+                                        192,
+                                        151
+                                    ],
+                                    "type": "text",
+                                    "content": "（假设对称，即 l = r,b = t）",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        216,
+                        70,
+                        282,
+                        130
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                216,
+                                70,
+                                282,
+                                130
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        216,
+                                        70,
+                                        282,
+                                        130
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                216,
+                                                70,
+                                                282,
+                                                130
+                                            ],
+                                            "type": "image",
+                                            "content": "Pure geometric diagram of interconnected nodes and lines without any text, numbers, or symbols",
+                                            "image_path": "20e91539c8d614a4f7c175aa7a0f4f731b961b5820b6a1ba73efb99ee3d05ad0.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 9
+                        }
+                    ],
+                    "index": 9,
+                    "sub_type": "natural_image"
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        293,
+                        90,
+                        344,
+                        126
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                293,
+                                90,
+                                344,
+                                126
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        293,
+                                        90,
+                                        344,
+                                        126
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                293,
+                                                90,
+                                                344,
+                                                126
+                                            ],
+                                            "type": "image",
+                                            "content": "Pure geometric diagram of a cube with internal lines and nodes, no text or symbols present",
+                                            "image_path": "931a481c2b15faef35c7516027d6b44ac5d729ba9e8021fe42ec713a715896c9.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 10
+                        }
+                    ],
+                    "index": 10,
+                    "sub_type": "natural_image"
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        88,
+                        155,
+                        259,
+                        247
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                88,
+                                155,
+                                259,
+                                247
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        88,
+                                        155,
+                                        259,
+                                        247
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                88,
+                                                155,
+                                                259,
+                                                247
+                                            ],
+                                            "type": "image",
+                                            "content": "垂直\n视场角\n(FOVY)\n宽度\n高度",
+                                            "image_path": "df5f0f68fa95de6b0267e76e2f1f972cbb40ad4a798d7af0d7f5bd876fb9ba80.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 11
+                        },
+                        {
+                            "bbox": [
+                                146,
+                                252,
+                                215,
+                                261
+                            ],
+                            "type": "image_caption",
+                            "angle": 0,
+                            "index": 12,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        148,
+                                        253,
+                                        213,
+                                        260
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                148,
+                                                253,
+                                                213,
+                                                260
+                                            ],
+                                            "type": "text",
+                                            "content": "宽高比 = 宽度 / 高度",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 11,
+                    "sub_type": "text_image"
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        107,
+                        27,
+                        254,
+                        58
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                107,
+                                26,
+                                254,
+                                59
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        107,
+                                        26,
+                                        254,
+                                        59
+                                    ],
+                                    "type": "text",
+                                    "content": "透 视 投 影",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        26,
+                        77,
+                        218,
+                        91
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                26,
+                                74,
+                                217,
+                                93
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        74,
+                                        217,
+                                        93
+                                    ],
+                                    "type": "text",
+                                    "content": "如何由 fovY 和宽高比得到 l, r, b, t？",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        96,
+                        87,
+                        109
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 2,
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                92,
+                                89,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        92,
+                                        89,
+                                        111
+                                    ],
+                                    "type": "text",
+                                    "content": "很简单",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        11,
+                        130,
+                        242,
+                        219
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                11,
+                                130,
+                                242,
+                                219
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        11,
+                                        130,
+                                        242,
+                                        219
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                11,
+                                                130,
+                                                242,
+                                                219
+                                            ],
+                                            "type": "image",
+                                            "content": "Y\n(0, t, n)\nfovY / 2\nZ\n|n|",
+                                            "image_path": "7aed62f26a131d98b09bc30fb30f3acdf401e43f1bcf83538ac2a4533d04acd7.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "index": 3,
+                    "sub_type": "text_image"
+                },
+                {
+                    "bbox": [
+                        248,
+                        139,
+                        339,
+                        172
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                248,
+                                139,
+                                339,
+                                172
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        248,
+                                        139,
+                                        339,
+                                        172
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\tan {\\frac {f o v Y}{2}} = \\frac {t}{| n |}",
+                                    "image_path": "11a02774cf07cc406d6ce62c2a1d5d49c513d817838587127effe12376c279ff.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "bbox": [
+                        262,
+                        177,
+                        326,
+                        203
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                262,
+                                177,
+                                326,
+                                203
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        262,
+                                        177,
+                                        326,
+                                        203
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "a s p e c t = \\frac {r}{t}",
+                                    "image_path": "8a0569ae99c16d0b34b0257d884b7fcc096d70555a0d0e0ddbb687a30b253742.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        7,
+                        261,
+                        34,
+                        267
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "index": 6,
+                    "lines": [
+                        {
+                            "bbox": [
+                                7,
+                                262,
+                                33,
+                                266
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        7,
+                                        262,
+                                        33,
+                                        266
+                                    ],
+                                    "type": "text",
+                                    "content": "计算机图形学",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        177,
+                        261,
+                        191,
+                        267
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "index": 7,
+                    "lines": [
+                        {
+                            "bbox": [
+                                177,
+                                261,
+                                191,
+                                267
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        177,
+                                        261,
+                                        191,
+                                        267
+                                    ],
+                                    "type": "text",
+                                    "content": "第五讲",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        348,
+                        261,
+                        352,
+                        266
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "index": 8,
+                    "lines": []
+                }
+            ],
+            "page_size": [
+                362,
+                272
+            ],
+            "page_idx": 4,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        107,
+                        27,
+                        254,
+                        58
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                107,
+                                26,
+                                254,
+                                59
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        107,
+                                        26,
+                                        254,
+                                        59
+                                    ],
+                                    "type": "text",
+                                    "content": "透 视 投 影",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        26,
+                        77,
+                        218,
+                        91
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 1,
+                    "lines": [
+                        {
+                            "bbox": [
+                                26,
+                                74,
+                                217,
+                                93
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        74,
+                                        217,
+                                        93
+                                    ],
+                                    "type": "text",
+                                    "content": "如何由 fovY 和宽高比得到 l, r, b, t？",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        39,
+                        96,
+                        87,
+                        109
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 2,
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                92,
+                                89,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        92,
+                                        89,
+                                        111
+                                    ],
+                                    "type": "text",
+                                    "content": "很简单",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        11,
+                        130,
+                        242,
+                        219
+                    ],
+                    "blocks": [
+                        {
+                            "bbox": [
+                                11,
+                                130,
+                                242,
+                                219
+                            ],
+                            "type": "image_body",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        11,
+                                        130,
+                                        242,
+                                        219
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                11,
+                                                130,
+                                                242,
+                                                219
+                                            ],
+                                            "type": "image",
+                                            "content": "Y\n(0, t, n)\nfovY / 2\nZ\n|n|",
+                                            "image_path": "7aed62f26a131d98b09bc30fb30f3acdf401e43f1bcf83538ac2a4533d04acd7.jpg"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3
+                        }
+                    ],
+                    "index": 3,
+                    "sub_type": "text_image"
+                },
+                {
+                    "bbox": [
+                        248,
+                        139,
+                        339,
+                        172
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                248,
+                                139,
+                                339,
+                                172
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        248,
+                                        139,
+                                        339,
+                                        172
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\tan {\\frac {f o v Y}{2}} = \\frac {t}{| n |}",
+                                    "image_path": "11a02774cf07cc406d6ce62c2a1d5d49c513d817838587127effe12376c279ff.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "bbox": [
+                        262,
+                        177,
+                        326,
+                        203
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                262,
+                                177,
+                                326,
+                                203
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        262,
+                                        177,
+                                        326,
+                                        203
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "a s p e c t = \\frac {r}{t}",
+                                    "image_path": "8a0569ae99c16d0b34b0257d884b7fcc096d70555a0d0e0ddbb687a30b253742.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5
+                }
+            ]
+        },
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        122,
+                        31,
+                        239,
+                        77
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                120,
+                                31,
+                                241,
+                                54
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        120,
+                                        31,
+                                        241,
+                                        54
+                                    ],
+                                    "type": "text",
+                                    "content": "MVP 之后还",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                131,
+                                54,
+                                229,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        131,
+                                        54,
+                                        229,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "需要什么",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        27,
+                        76,
+                        151,
+                        147
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 4,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                27,
+                                76,
+                                151,
+                                91
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 1,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        72,
+                                        151,
+                                        91
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                26,
+                                                72,
+                                                151,
+                                                91
+                                            ],
+                                            "type": "text",
+                                            "content": "模型变换（放置物体）",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                27,
+                                104,
+                                150,
+                                119
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 2,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        101,
+                                        150,
+                                        121
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                26,
+                                                101,
+                                                150,
+                                                121
+                                            ],
+                                            "type": "text",
+                                            "content": "视图变换（放置相机）",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                27,
+                                133,
+                                89,
+                                147
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 3,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        24,
+                                        128,
+                                        91,
+                                        149
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                24,
+                                                128,
+                                                91,
+                                                149
+                                            ],
+                                            "type": "text",
+                                            "content": "投影变换",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        39,
+                        153,
+                        254,
+                        184
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 7,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                39,
+                                153,
+                                254,
+                                167
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 5,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        152,
+                                        254,
+                                        167
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                38,
+                                                152,
+                                                254,
+                                                167
+                                            ],
+                                            "type": "text",
+                                            "content": "正交投影（长方体到“规范”立方体 [ 1,1]<sup>3</sup>）",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                172,
+                                219,
+                                184
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 6,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        172,
+                                        219,
+                                        184
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                39,
+                                                172,
+                                                219,
+                                                184
+                                            ],
+                                            "type": "text",
+                                            "content": "透视投影（视锥体到“规范”立方体）",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        27,
+                        199,
+                        174,
+                        212
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 8,
+                    "lines": [
+                        {
+                            "bbox": [
+                                26,
+                                196,
+                                174,
+                                213
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        196,
+                                        174,
+                                        213
+                                    ],
+                                    "type": "text",
+                                    "content": "规范立方体接下来到哪里？",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                }
+            ],
+            "discarded_blocks": [
+                {
+                    "bbox": [
+                        7,
+                        261,
+                        34,
+                        267
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "index": 9,
+                    "lines": [
+                        {
+                            "bbox": [
+                                7,
+                                261,
+                                33,
+                                267
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        7,
+                                        261,
+                                        33,
+                                        267
+                                    ],
+                                    "type": "text",
+                                    "content": "计算机图形学",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        177,
+                        261,
+                        190,
+                        267
+                    ],
+                    "type": "footer",
+                    "angle": 0,
+                    "index": 10,
+                    "lines": [
+                        {
+                            "bbox": [
+                                177,
+                                261,
+                                191,
+                                267
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        177,
+                                        261,
+                                        191,
+                                        267
+                                    ],
+                                    "type": "text",
+                                    "content": "第五讲",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "bbox": [
+                        348,
+                        261,
+                        351,
+                        266
+                    ],
+                    "type": "page_number",
+                    "angle": 0,
+                    "index": 11,
+                    "lines": []
+                }
+            ],
+            "page_size": [
+                362,
+                272
+            ],
+            "page_idx": 5,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        122,
+                        31,
+                        239,
+                        77
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "index": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                120,
+                                31,
+                                241,
+                                54
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        120,
+                                        31,
+                                        241,
+                                        54
+                                    ],
+                                    "type": "text",
+                                    "content": "MVP 之后还",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                131,
+                                54,
+                                229,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        131,
+                                        54,
+                                        229,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "需要什么",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        27,
+                        76,
+                        151,
+                        147
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 4,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                27,
+                                76,
+                                151,
+                                91
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 1,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        72,
+                                        151,
+                                        91
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                26,
+                                                72,
+                                                151,
+                                                91
+                                            ],
+                                            "type": "text",
+                                            "content": "模型变换（放置物体）",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                27,
+                                104,
+                                150,
+                                119
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 2,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        101,
+                                        150,
+                                        121
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                26,
+                                                101,
+                                                150,
+                                                121
+                                            ],
+                                            "type": "text",
+                                            "content": "视图变换（放置相机）",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                27,
+                                133,
+                                89,
+                                147
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 3,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        24,
+                                        128,
+                                        91,
+                                        149
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                24,
+                                                128,
+                                                91,
+                                                149
+                                            ],
+                                            "type": "text",
+                                            "content": "投影变换",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        39,
+                        153,
+                        254,
+                        184
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 7,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                39,
+                                153,
+                                254,
+                                167
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 5,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        152,
+                                        254,
+                                        167
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                38,
+                                                152,
+                                                254,
+                                                167
+                                            ],
+                                            "type": "text",
+                                            "content": "正交投影（长方体到“规范”立方体 [ 1,1]<sup>3</sup>）",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                39,
+                                172,
+                                219,
+                                184
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "index": 6,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        172,
+                                        219,
+                                        184
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                39,
+                                                172,
+                                                219,
+                                                184
+                                            ],
+                                            "type": "text",
+                                            "content": "透视投影（视锥体到“规范”立方体）",
+                                            "score": 1.0
+                                        }
+                                    ]
+                                }
+                            ],
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                },
+                {
+                    "bbox": [
+                        27,
+                        199,
+                        174,
+                        212
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "index": 8,
+                    "lines": [
+                        {
+                            "bbox": [
+                                26,
+                                196,
+                                174,
+                                213
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        26,
+                                        196,
+                                        174,
+                                        213
+                                    ],
+                                    "type": "text",
+                                    "content": "规范立方体接下来到哪里？",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "merge_prev": false
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": false,
+    "_version_name": "3.4.5"
+}

@@ -1,0 +1,177 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9325,
+                "bbox": [
+                    315,
+                    21,
+                    686,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9536,
+                "bbox": [
+                    152,
+                    100,
+                    685,
+                    135
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9532,
+                "bbox": [
+                    175,
+                    138,
+                    818,
+                    219
+                ],
+                "index": 3,
+                "latex": "{ \\begin{array} { r l } & { \\qquad h ^ { ( n ) } ( t ) + a _ { n - 1 } h ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } h ^ { \\prime } ( t ) + a _ { 0 } h ( t ) } \\\\ & { = b _ { m } \\delta ^ { ( m ) } ( t ) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } \\delta ^ { * } ( t ) + b _ { 0 } \\delta ( t ) } \\end{array} }"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6668,
+                "bbox": [
+                    241,
+                    235,
+                    303,
+                    263
+                ],
+                "index": 4,
+                "latex": "\\scriptstyle n > m"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9468,
+                "bbox": [
+                    152,
+                    231,
+                    649,
+                    268
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.8696,
+                "bbox": [
+                    326,
+                    274,
+                    574,
+                    346
+                ],
+                "index": 6,
+                "latex": "h ( t ) = ( \\sum _ { i = 1 } ^ { n } K _ { i } \\mathbf { e } ^ { s _ { i } t } ) \\mathsf { u } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7167,
+                "bbox": [
+                    238,
+                    355,
+                    299,
+                    383
+                ],
+                "index": 7,
+                "latex": "\\pmb { n } \\leq \\pmb { m }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9399,
+                "bbox": [
+                    153,
+                    351,
+                    719,
+                    391
+                ],
+                "index": 8
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    316,
+                    21,
+                    684,
+                    61
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统的冲激响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    152,
+                    99,
+                    684,
+                    134
+                ],
+                "score": 0.999,
+                "text": "连续LTI系统的冲激响应h(t)满足微分方程"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    149,
+                    227,
+                    240,
+                    271
+                ],
+                "score": 0.952,
+                "text": "(1) 当"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    305,
+                    230,
+                    648,
+                    267
+                ],
+                "score": 1.0,
+                "text": "时(假设特征根为不等实根)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    151,
+                    349,
+                    237,
+                    392
+                ],
+                "score": 0.988,
+                "text": "(2) 当"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    300,
+                    349,
+                    718,
+                    392
+                ],
+                "score": 0.972,
+                "text": "时,h(t)应含有冲激及其高阶导数"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

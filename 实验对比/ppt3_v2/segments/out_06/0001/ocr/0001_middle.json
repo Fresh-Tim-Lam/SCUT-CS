@@ -1,0 +1,534 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9325,
+                    "bbox": [
+                        113,
+                        7,
+                        246,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                7,
+                                246,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        7,
+                                        246,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9536,
+                    "bbox": [
+                        54,
+                        36,
+                        246,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                35,
+                                246,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        35,
+                                        246,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应h(t)满足微分方程",
+                                    "score": 0.999
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9532,
+                    "bbox": [
+                        63,
+                        49,
+                        294,
+                        78
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                63,
+                                49,
+                                294,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        63,
+                                        49,
+                                        294,
+                                        78
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "{ \\begin{array} { r l } & { \\qquad h ^ { ( n ) } ( t ) + a _ { n - 1 } h ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } h ^ { \\prime } ( t ) + a _ { 0 } h ( t ) } \\\\ & { = b _ { m } \\delta ^ { ( m ) } ( t ) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } \\delta ^ { * } ( t ) + b _ { 0 } \\delta ( t ) } \\end{array} }",
+                                    "image_path": "48e33729bde1716af498e60f5caf9ec53e54b8b3ad05d9f3c6fc1d94cf3b30e9.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9468,
+                    "bbox": [
+                        54,
+                        83,
+                        233,
+                        96
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                81,
+                                233,
+                                97
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        81,
+                                        86,
+                                        97
+                                    ],
+                                    "type": "text",
+                                    "content": "(1) 当",
+                                    "score": 0.952
+                                },
+                                {
+                                    "bbox": [
+                                        86,
+                                        84,
+                                        109,
+                                        94
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\scriptstyle n > m",
+                                    "score": 0.6668
+                                },
+                                {
+                                    "bbox": [
+                                        109,
+                                        82,
+                                        233,
+                                        96
+                                    ],
+                                    "type": "text",
+                                    "content": "时(假设特征根为不等实根)",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8696,
+                    "bbox": [
+                        117,
+                        98,
+                        206,
+                        124
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                117,
+                                98,
+                                206,
+                                124
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        117,
+                                        98,
+                                        206,
+                                        124
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "h ( t ) = ( \\sum _ { i = 1 } ^ { n } K _ { i } \\mathbf { e } ^ { s _ { i } t } ) \\mathsf { u } ( t )",
+                                    "image_path": "5ab2f325554e5538d45946a8cec400efd72abc2eb2713dbbce9aa404c9df0ffc.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9399,
+                    "bbox": [
+                        55,
+                        126,
+                        258,
+                        140
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                125,
+                                258,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        125,
+                                        85,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "(2) 当",
+                                    "score": 0.988
+                                },
+                                {
+                                    "bbox": [
+                                        85,
+                                        127,
+                                        107,
+                                        137
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\pmb { n } \\leq \\pmb { m }",
+                                    "score": 0.7167
+                                },
+                                {
+                                    "bbox": [
+                                        108,
+                                        125,
+                                        258,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "时,h(t)应含有冲激及其高阶导数",
+                                    "score": 0.972
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.9325,
+                    "bbox": [
+                        113,
+                        7,
+                        246,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                7,
+                                246,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        7,
+                                        246,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9536,
+                    "bbox": [
+                        54,
+                        36,
+                        246,
+                        48
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                35,
+                                246,
+                                48
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        35,
+                                        246,
+                                        48
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应h(t)满足微分方程",
+                                    "score": 0.999
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        54,
+                        35,
+                        246,
+                        48
+                    ]
+                },
+                {
+                    "score": 0.9532,
+                    "bbox": [
+                        63,
+                        49,
+                        294,
+                        78
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                63,
+                                49,
+                                294,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        63,
+                                        49,
+                                        294,
+                                        78
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "{ \\begin{array} { r l } & { \\qquad h ^ { ( n ) } ( t ) + a _ { n - 1 } h ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } h ^ { \\prime } ( t ) + a _ { 0 } h ( t ) } \\\\ & { = b _ { m } \\delta ^ { ( m ) } ( t ) + b _ { m - 1 } \\delta ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } \\delta ^ { * } ( t ) + b _ { 0 } \\delta ( t ) } \\end{array} }",
+                                    "image_path": "48e33729bde1716af498e60f5caf9ec53e54b8b3ad05d9f3c6fc1d94cf3b30e9.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9468,
+                    "bbox": [
+                        54,
+                        83,
+                        233,
+                        96
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                81,
+                                233,
+                                97
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        81,
+                                        86,
+                                        97
+                                    ],
+                                    "type": "text",
+                                    "content": "(1) 当",
+                                    "score": 0.952
+                                },
+                                {
+                                    "bbox": [
+                                        86,
+                                        84,
+                                        109,
+                                        94
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\scriptstyle n > m",
+                                    "score": 0.6668
+                                },
+                                {
+                                    "bbox": [
+                                        109,
+                                        82,
+                                        233,
+                                        96
+                                    ],
+                                    "type": "text",
+                                    "content": "时(假设特征根为不等实根)",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        53,
+                        81,
+                        233,
+                        97
+                    ]
+                },
+                {
+                    "score": 0.8696,
+                    "bbox": [
+                        117,
+                        98,
+                        206,
+                        124
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                117,
+                                98,
+                                206,
+                                124
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        117,
+                                        98,
+                                        206,
+                                        124
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "h ( t ) = ( \\sum _ { i = 1 } ^ { n } K _ { i } \\mathbf { e } ^ { s _ { i } t } ) \\mathsf { u } ( t )",
+                                    "image_path": "5ab2f325554e5538d45946a8cec400efd72abc2eb2713dbbce9aa404c9df0ffc.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9399,
+                    "bbox": [
+                        55,
+                        126,
+                        258,
+                        140
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                54,
+                                125,
+                                258,
+                                141
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        54,
+                                        125,
+                                        85,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "(2) 当",
+                                    "score": 0.988
+                                },
+                                {
+                                    "bbox": [
+                                        85,
+                                        127,
+                                        107,
+                                        137
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\pmb { n } \\leq \\pmb { m }",
+                                    "score": 0.7167
+                                },
+                                {
+                                    "bbox": [
+                                        108,
+                                        125,
+                                        258,
+                                        141
+                                    ],
+                                    "type": "text",
+                                    "content": "时,h(t)应含有冲激及其高阶导数",
+                                    "score": 0.972
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        54,
+                        125,
+                        258,
+                        141
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

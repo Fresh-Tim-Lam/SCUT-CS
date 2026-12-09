@@ -1,0 +1,48 @@
+[
+    {
+        "type": "text",
+        "text": "2. 离散LTI系统的时域描述",
+        "text_level": 2,
+        "bbox": [
+            299,
+            45,
+            695,
+            118
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "离散LTI系统一般用线性常系数差分方程描述",
+        "bbox": [
+            155,
+            214,
+            725,
+            282
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "text": "$$\n\\begin{array}{l} a _ {0} y [ k ] + a _ {1} y [ k - 1 ] + \\dots + a _ {n - 1} y [ k - n + 1 ] + a _ {n} y [ k - n ] \\\\ = b _ {0} x [ k ] + b _ {1} x [ k - 1 ] + \\dots + b _ {m - 1} x [ k - m + 1 ] + b _ {m} x [ k - m ] \\\\ \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            146,
+            350,
+            828,
+            525
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "或简写成 $\\sum_{i=0}^{n} a_i y[k-i] = \\sum_{j=0}^{m} b_j x[k-j]$",
+        "bbox": [
+            146,
+            598,
+            695,
+            768
+        ],
+        "page_idx": 0
+    }
+]

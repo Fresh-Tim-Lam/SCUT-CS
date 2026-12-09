@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "txid": "20261020T060744Z-01",
+ "session_id": "manual-force",
+ "ts": 1792476464235,
+ "plugin": null,
+ "tool_id": "force_save",
+ "files": [
+  {
+   "rel_path": "教材/01_第1章_软件与软件工程的概念.md",
+   "existed": true,
+   "sha256": "be33791e73f7b8c339a6ac00ffb9be8f3175dd487bda263a6dedc4f5a127b5cb",
+   "bytes": 76477
+  }
+ ]
+}

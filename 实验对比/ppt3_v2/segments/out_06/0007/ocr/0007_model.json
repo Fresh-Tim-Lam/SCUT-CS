@@ -1,0 +1,107 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8547,
+                "bbox": [
+                    166,
+                    20,
+                    869,
+                    69
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8488,
+                "bbox": [
+                    296,
+                    23,
+                    832,
+                    67
+                ],
+                "index": 2,
+                "latex": "x ( t ) \\ast h ( t ) , x ( t ) = \\underbrace { 2 \\mathrm { e } ^ { - 2 t } \\mathrm { u } \\left( t \\right) } _ { \\mathrm { ~ } } h ( t ) = \\underbrace { 3 \\mathrm { e } ^ { - t } \\mathrm { u } } _ { \\mathrm { ~ } }"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7285,
+                "bbox": [
+                    153,
+                    96,
+                    199,
+                    132
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.6978,
+                "bbox": [
+                    225,
+                    94,
+                    803,
+                    291
+                ],
+                "index": 4,
+                "latex": "\\begin{array}{c} \\begin{array} { r l } { { } } & { { 2 } \\mathrm { e } ^ { - 2 \\tau } \\mathrm { u } \\left( t \\right) \\ast 3 \\mathrm { e } ^ { - \\tau } \\mathrm { u } \\left( t \\right) } \\\\ { } & { { } = \\displaystyle \\int _ { - \\infty } ^ { + \\infty } 2 \\mathrm { e } ^ { - 2 \\tau } \\mathrm { u } \\left( \\tau \\right) \\cdot 3 \\mathrm { e } ^ { - ( t - \\tau ) } \\mathrm { u } \\left( t - \\tau \\right) \\mathrm { d } \\tau } \\\\ { } & { { } = \\displaystyle \\left. 6 \\int _ { 0 } ^ { t } \\mathrm { e } ^ { - 2 \\tau } \\mathrm { e } ^ { - ( t - \\tau ) } \\mathrm { d } \\tau , \\quad t > 0 \\right.} \\\\ { } & { { } \\quad t < 0 } \\end{array}   \\end{array}"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.7032,
+                "bbox": [
+                    152,
+                    323,
+                    807,
+                    449
+                ],
+                "index": 5,
+                "latex": "\\overbrace { \\int ^ { \\alpha t } \\mathbf { u } ( t ) \\ast \\mathrm { e } ^ { \\beta t } \\mathbf { u } ( t ) } ^ { \\left( \\alpha t \\right) } = \\left\\{ \\begin{array} { l l } { \\displaystyle \\frac { 1 } { \\beta - \\alpha } ( \\mathrm { e } ^ { \\beta t } - \\mathrm { e } ^ { \\alpha t } ) \\mathrm { u } ( t ) , } & { \\alpha \\neq \\beta } \\\\ { t \\mathrm { e } ^ { \\alpha t } \\mathrm { u } ( t ) , } & { \\alpha = \\beta } \\end{array} \\right."
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    163,
+                    15,
+                    295,
+                    71
+                ],
+                "score": 1.0,
+                "text": "【例】计算"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    833,
+                    17,
+                    872,
+                    72
+                ],
+                "score": 0.91,
+                "text": "(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    150,
+                    91,
+                    202,
+                    135
+                ],
+                "score": 0.908,
+                "text": "解:"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

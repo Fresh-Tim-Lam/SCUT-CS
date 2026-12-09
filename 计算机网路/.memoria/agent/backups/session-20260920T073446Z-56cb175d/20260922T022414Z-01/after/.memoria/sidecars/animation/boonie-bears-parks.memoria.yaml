@@ -1,0 +1,41 @@
+schema_version: 1
+file: animation/boonie-bears-parks.md
+knowledge_points:
+- id: boonie-bears-parks
+  name: 熊出没主题乐园与舞台剧
+  range:
+    start:
+      snippet: '## 熊出没主题乐园与舞台剧'
+      line_hint: 3
+    end:
+      snippet: 所属作品见 [[boonie-bears]]；作品谱系见 [[boonie-bears-series]]；登场角色见 [[boonie-bears-charac
+      line_hint: 8
+  tags:
+  - 动画
+  - 主题乐园
+  - 舞台剧
+- id: boonie-bears-parks-forms
+  name: 线下项目形态
+  range:
+    start:
+      snippet: '## 线下项目形态'
+      line_hint: 10
+    end:
+      snippet: <!-- ⚠ 来源待核实：形态归类为助手的概括，未逐项核对官方资料。 -->
+      line_hint: 13
+  tags:
+  - 动画
+  - 主题乐园
+- id: boonie-bears-parks-vs-film
+  name: 与院线电影的关系
+  range:
+    start:
+      snippet: '## 与院线电影的关系'
+      line_hint: 15
+    end:
+      snippet: 延伸看点：[[boonie-bears-highlights]]
+      line_hint: 22
+  tags:
+  - 动画
+  - 主题乐园
+  - 电影

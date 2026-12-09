@@ -1,0 +1,63 @@
+﻿待分类 12 个文件夹
+
+01_2026-09-01第5-7节                       总= 30  放映= 29 编辑= 1  空白= 0 录屏器= 0  其它= 0 暗屏=0  重复→ 2  ≈保留= 28
+02_2026-09-08第5-7节                       总= 60  放映= 55 编辑= 3  空白= 0 录屏器= 2  其它= 0 暗屏=0  重复→ 2  ≈保留= 56
+03_2026-09-15第5-7节                       总=101  放映=100 编辑= 1  空白= 0 录屏器= 0  其它= 0 暗屏=0  重复→ 9  ≈保留= 92
+04_2026-09-20第5-7节                       总=104  放映= 94 编辑= 2  空白= 0 录屏器= 7  其它= 0 暗屏=1  重复→ 4  ≈保留= 92
+05_2026-09-22第5-7节                       总= 85  放映= 84 编辑= 1  空白= 0 录屏器= 0  其它= 0 暗屏=0  重复→ 7  ≈保留= 78
+06_2026-09-29第5-7节                       总=  8  放映=  0 编辑= 1  空白= 7 录屏器= 0  其它= 0 暗屏=0  重复→ 0  ≈保留=  1
+08_2026-10-20第5-7节                       总= 86  放映= 82 编辑= 2  空白= 0 录屏器= 2  其它= 0 暗屏=0  重复→ 8  ≈保留= 76
+09_2026-10-27第5-7节                       总= 44  放映= 43 编辑= 1  空白= 0 录屏器= 0  其它= 0 暗屏=0  重复→ 8  ≈保留= 36
+10_2026-11-03第5-7节                       总= 72  放映= 69 编辑= 3  空白= 0 录屏器= 0  其它= 0 暗屏=0  重复→ 2  ≈保留= 70
+11_2026-11-10第5-7节                       总= 81  放映= 77 编辑= 1  空白= 0 录屏器= 3  其它= 0 暗屏=0  重复→ 1  ≈保留= 77
+12_2026-11-17第5-6节                       总= 32  放映= 31 编辑= 1  空白= 0 录屏器= 0  其它= 0 暗屏=0  重复→ 0  ≈保留= 32
+13_2026-11-24第5-7节                       总=108  放映= 59 编辑=21  空白= 0 录屏器= 5  其它=21 暗屏=2  重复→ 3  ≈保留= 77
+
+==========================================================================================
+非 PPT 样本（前 5 张 / 文件夹）：
+==========================================================================================
+
+[02_2026-09-08第5-7节]  非 PPT 共 2 张：
+   page_059.jpg   [recorder_ui   ]  bright=0.359 gap=0.020 reason=dark UI
+   page_060.jpg   [recorder_ui   ]  bright=0.355 gap=0.016 reason=dark UI
+
+[04_2026-09-20第5-7节]  非 PPT 共 8 张：
+   page_001.jpg   [recorder_ui   ]  bright=0.146 gap=-0.052 reason=dark UI
+   page_002.jpg   [recorder_ui   ]  bright=0.173 gap=-0.000 reason=dark UI
+   page_074.jpg   [recorder_ui   ]  bright=0.105 gap=0.025 reason=dark UI
+   page_075.jpg   [recorder_ui   ]  bright=0.105 gap=0.021 reason=dark UI
+   page_076.jpg   [recorder_ui   ]  bright=0.105 gap=0.025 reason=dark UI
+
+[06_2026-09-29第5-7节]  非 PPT 共 7 张：
+   page_001.jpg   [ppt_blank     ]  bright=0.802 gap=0.206 reason=low contrast + left thumb + gray edge
+   page_002.jpg   [ppt_blank     ]  bright=0.802 gap=0.206 reason=low contrast + left thumb + gray edge
+   page_003.jpg   [ppt_blank     ]  bright=0.802 gap=0.206 reason=low contrast + left thumb + gray edge
+   page_004.jpg   [ppt_blank     ]  bright=0.802 gap=0.206 reason=low contrast + left thumb + gray edge
+   page_005.jpg   [ppt_blank     ]  bright=0.802 gap=0.206 reason=low contrast + left thumb + gray edge
+
+[08_2026-10-20第5-7节]  非 PPT 共 2 张：
+   page_070.jpg   [recorder_ui   ]  bright=0.355 gap=0.015 reason=dark UI
+   page_086.jpg   [recorder_ui   ]  bright=0.354 gap=0.012 reason=dark UI
+
+[11_2026-11-10第5-7节]  非 PPT 共 3 张：
+   page_051.jpg   [recorder_ui   ]  bright=0.339 gap=0.011 reason=dark UI
+   page_053.jpg   [recorder_ui   ]  bright=0.385 gap=0.051 reason=dark UI
+   page_062.jpg   [recorder_ui   ]  bright=0.114 gap=0.000 reason=dark UI
+
+[13_2026-11-24第5-7节]  非 PPT 共 28 张：
+   page_062.jpg   [other_window  ]  bright=0.877 gap=0.130 reason=uniform bright, no border
+   page_066.jpg   [other_window  ]  bright=0.886 gap=0.139 reason=uniform bright, no border
+   page_074.jpg   [other_window  ]  bright=0.878 gap=0.131 reason=uniform bright, no border
+   page_078.jpg   [other_window  ]  bright=0.878 gap=0.134 reason=uniform bright, no border
+   page_079.jpg   [other_window  ]  bright=0.880 gap=0.134 reason=uniform bright, no border
+
+==========================================================================================
+全库合计：
+  ppt_show          723  (89.1%)
+  ppt_edit           38  (4.7%)
+  ppt_blank           7  (0.9%)
+  recorder_ui        19  (2.3%)
+  other_window       21  (2.6%)
+  dark_screen         3  (0.4%)
+  去重丢弃                46
+  最终保留（估算）       715  (88.2%)

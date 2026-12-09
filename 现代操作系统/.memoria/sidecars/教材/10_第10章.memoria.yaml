@@ -1,0 +1,35 @@
+schema_version: 1
+file: 教材/10_第10章.md
+knowledge_points:
+- id: linux-memory-syscalls
+  name: 10.4.2 Linux中的内存管理系统调用
+  range:
+    start:
+      snippet: '## 10.4.2 Linux中的内存管理系统调用'
+      line_hint: 1425
+    end:
+      snippet: 另一个调用，unmap，移除一个被映射的文件。如果仅仅是文件的一部分撤销映射，那么其他部分仍然保持映射。
+      line_hint: 1443
+  tags:
+  - 操作系统
+  - Linux
+  - 系统调用
+  - 内存管理
+  - mmap
+  - munmap
+links:
+- anchor_text: 内存映射文件
+  occurrence: 0
+  targets:
+  - memory-mapped-file
+  edge_type: reference
+  target_edges:
+    memory-mapped-file:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 1431
+    wrapped: true
+  excluded: []
+  pool:
+  - memory-mapped-file

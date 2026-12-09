@@ -1,0 +1,45 @@
+[
+    {
+        "type": "text",
+        "text": "连续LTI系统响应的时域分析",
+        "text_level": 2,
+        "bbox": [
+            282,
+            45,
+            714,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/0d66c10a81d0d1fa70f3b059b6d217864c36fa099e0a84a0267d218525144ebe.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "sub_type": "flowchart",
+        "bbox": [
+            146,
+            299,
+            803,
+            491
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "list",
+        "sub_type": "text",
+        "list_items": [
+            "$\\spadesuit$ 基于求解线性常系数微分方程的方法",
+            "$\\spadesuit$ 基于零输入响应与零状态响应的方法",
+            "$\\diamond$ 连续LTI系统的时域特性—冲激响应"
+        ],
+        "bbox": [
+            229,
+            621,
+            734,
+            926
+        ],
+        "page_idx": 0
+    }
+]

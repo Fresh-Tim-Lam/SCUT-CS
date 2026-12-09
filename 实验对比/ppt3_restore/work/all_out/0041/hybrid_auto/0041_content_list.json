@@ -1,0 +1,62 @@
+[
+    {
+        "type": "text",
+        "text": "连续LTI系统的冲激响应",
+        "text_level": 2,
+        "bbox": [
+            315,
+            45,
+            681,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "在系统初始状态为零的条件下，以冲激信号 $\\delta(t)$ 激励系统所产生的输出响应，称为系统的冲激响应，以符号 $h(t)$ 表示。",
+        "bbox": [
+            174,
+            220,
+            808,
+            395
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/d120d196b3c3de4163bc243e8179caa808fa10d8936172eaa1a5444336c8c398.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "```mermaid\ngraph LR\n  A[\"δ(t)\"] --> B[\"连续LTI系统\"]\n  B --> C[\"h(t)\"]\n```",
+        "sub_type": "flowchart",
+        "bbox": [
+            238,
+            491,
+            728,
+            728
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "系统的冲激响应 $h(t)$ 反映了连续LTI系统的时域特性。",
+        "bbox": [
+            196,
+            768,
+            745,
+            824
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "其只与系统本身特性有关，而与系统的输入和输出无关。",
+        "bbox": [
+            196,
+            858,
+            795,
+            920
+        ],
+        "page_idx": 0
+    }
+]

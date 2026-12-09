@@ -1,0 +1,199 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】利用M点的滑动平均系统滤除信号噪声。"
+                    }
+                ]
+            },
+            "bbox": [
+                199,
+                39,
+                795,
+                112
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解：M点的滑动平均系统的输入-输出关系为"
+                    }
+                ]
+            },
+            "bbox": [
+                149,
+                214,
+                717,
+                288
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y [ k ] = { \\frac { 1 } { M } } \\sum _ { n = 0 } ^ { M - 1 } \\ x [ k - n ]",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/ed6dbb5183a4aa53e6386155467748c4e5fbdbf8d99303ddc30219ec156d9c2b.jpg"
+                }
+            },
+            "bbox": [
+                329,
+                322,
+                653,
+                514
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "原始信号："
+                    }
+                ]
+            },
+            "bbox": [
+                218,
+                553,
+                357,
+                627
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "s [ k ] = 5 + 2 \\cos ( 0 . 0 2 \\pi k ) + ( 2 k ) 0 . 9 ^ { k }",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/1a473796f23d7b87b93da7964ae27172e27ada1f658de267959d115ebd4dc3f9.jpg"
+                }
+            },
+            "bbox": [
+                470,
+                553,
+                831,
+                627
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "噪声信号："
+                    }
+                ]
+            },
+            "bbox": [
+                218,
+                638,
+                357,
+                711
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "n [ k ]",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/dc31b9f9b9b9fee9d57e6d1b0e4132734389dc36508558854aeb79e548103565.jpg"
+                }
+            },
+            "bbox": [
+                476,
+                638,
+                531,
+                711
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "加噪信号："
+                    }
+                ]
+            },
+            "bbox": [
+                218,
+                717,
+                357,
+                796
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x [ k ] { = } s [ k ] { + } n [ k ]",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/5c3743f1552e42ff7d6391b12de306bb60af562d4296560bbd5ca78a14272e96.jpg"
+                }
+            },
+            "bbox": [
+                476,
+                717,
+                653,
+                796
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "利用M点的滑动平均系统从信号 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x [ k ]"
+                    },
+                    {
+                        "type": "text",
+                        "content": "中滤除噪声信号 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "n [ k ]"
+                    }
+                ]
+            },
+            "bbox": [
+                144,
+                830,
+                850,
+                909
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "②②②⑥②"
+                    }
+                ]
+            },
+            "bbox": [
+                63,
+                943,
+                218,
+                1000
+            ]
+        }
+    ]
+]

@@ -1,0 +1,161 @@
+[
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.206,
+                0.046,
+                0.79,
+                0.126
+            ],
+            "angle": 0,
+            "content": "2. 基于零输入响应与零状态响应的方法"
+        },
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.092,
+                0.206,
+                0.243,
+                0.272
+            ],
+            "angle": 0,
+            "content": "零输入响应"
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.091,
+                0.302,
+                0.91,
+                0.469
+            ],
+            "angle": 0,
+            "content": "输入信号为零，仅由系统的初始状态单独作用于系统产生的影响。",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.099,
+                0.652,
+                0.332,
+                0.768
+            ],
+            "angle": 0,
+            "content": "系统没有外部的输入，只有电容的初始储能。",
+            "merge_prev": false
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.37,
+                0.496,
+                0.573,
+                0.869
+            ],
+            "angle": 0,
+            "content": "",
+            "sub_type": "text_image"
+        },
+        {
+            "type": "image_caption",
+            "bbox": [
+                0.393,
+                0.891,
+                0.527,
+                0.943
+            ],
+            "angle": 0,
+            "content": "电容放电系统"
+        },
+        {
+            "type": "inline_formula",
+            "bbox": [
+                0.489,
+                0.391,
+                0.56,
+                0.467
+            ],
+            "latex": "",
+            "score": 0.9065
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.205,
+                0.045,
+                0.788,
+                0.122
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.09,
+                0.201,
+                0.243,
+                0.274
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.151,
+                0.302,
+                0.907,
+                0.365
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.097,
+                0.398,
+                0.485,
+                0.458
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.561,
+                0.424,
+                0.57,
+                0.454
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.099,
+                0.649,
+                0.33,
+                0.708
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.1,
+                0.708,
+                0.331,
+                0.767
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

@@ -1,0 +1,194 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "信号卷积积分的计算"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                343,
+                45,
+                653,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "图形方法： \\(y(t) = x(t)*h(t) = \\int_{-\\infty}"
+                    }
+                ]
+            },
+            "bbox": [
+                119,
+                203,
+                725,
+                310
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "图形法计算卷积积分的步骤："
+                    }
+                ]
+            },
+            "bbox": [
+                121,
+                350,
+                490,
+                418
+            ]
+        },
+        {
+            "type": "list",
+            "content": {
+                "list_type": "text_list",
+                "list_items": [
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "(1)将  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "x(t)"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 和  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "h(t)"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 中的自变量由  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "t"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 为  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "t"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 的变量来取"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "(2)将其中一个信号翻转得  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "h(-\\tau)"
+                            },
+                            {
+                                "type": "text",
+                                "content": " ，再平移t得到h(t-1)"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "(3) 将  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "x(t)"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 与  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "h(t - \\tau)"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 相相乘, 对乘积后信号进行积分。"
+                            }
+                        ]
+                    },
+                    {
+                        "item_type": "text",
+                        "item_content": [
+                            {
+                                "type": "text",
+                                "content": "(4)不断改变平移量  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "t"
+                            },
+                            {
+                                "type": "text",
+                                "content": " ,分别计算  "
+                            },
+                            {
+                                "type": "equation_inline",
+                                "content": "x\\left( t\\{x_{1},x_{2}\\} \\}"
+                            },
+                            {
+                                "type": "text",
+                                "content": " 分别计算"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "bbox": [
+                119,
+                446,
+                817,
+                909
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "h (\\tau) \\xrightarrow {\\text {翻转}} h (- \\tau) \\xrightarrow{\\text{翻转}} t \\xrightarrow{\\text{平移} t} h (- (\\tau - t)) = h (t - \\tau)",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/9d2e4451f96c4f9851f47b5e3ba465f8ddbf6bc8b755f7276bd0cbf2a7f044fa.jpg"
+                }
+            },
+            "bbox": [
+                177,
+                627,
+                642,
+                706
+            ]
+        }
+    ]
+]

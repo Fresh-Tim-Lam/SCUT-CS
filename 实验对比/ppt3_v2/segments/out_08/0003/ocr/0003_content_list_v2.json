@@ -1,0 +1,115 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】利用平移特性及 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "{ \\mathrm { u } } ( t ) ^ { * } { \\mathrm { u } } ( t ) { = } r ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "，计算 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\nu ( t ) = x ( t ) \\ast h ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "。"
+                    }
+                ]
+            },
+            "bbox": [
+                105,
+                42,
+                956,
+                116
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/ce1a3a9d01093f649aa130360d941d936216cfc6c8fa9d6b85ce2f693f39f217.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                92,
+                225,
+                265,
+                490
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/e3271ecfef93b342b7e041bb4173dfd7034713f3efb1d093eac0ed3383a76749.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                355,
+                221,
+                566,
+                486
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解: "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y ( t ) = x ( t ) ^ { * } h ( t ) = [ \\mathrm { ~ u ( } t ) - \\mathrm { u ( } t - 1 ) ] ^ { * } [ \\mathrm { ~ u ( } t ) - \\mathrm { u ( } t - 2 ) ]"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "= \\mathrm { u } ( t ) ^ { \\ast } \\mathrm { u } ( t ) - \\mathrm { u } ( t - 1 ) ^ { \\ast } \\mathrm { u } ( t ) - \\mathrm { u } ( t ) ^ { \\ast } \\mathrm { u } ( t - 2 ) + \\mathrm { u } ( t - 1 ) ^ { \\ast } \\mathrm { u } ( t - 2 )"
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "= r ( t ) - r ( t - 1 ) - r ( t - 2 ) + r ( t - 3 )"
+                    }
+                ]
+            },
+            "bbox": [
+                43,
+                595,
+                922,
+                910
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "④②②⑥②"
+                    }
+                ]
+            },
+            "bbox": [
+                6,
+                945,
+                181,
+                1000
+            ]
+        }
+    ]
+]

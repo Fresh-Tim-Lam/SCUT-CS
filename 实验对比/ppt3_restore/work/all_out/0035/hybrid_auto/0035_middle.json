@@ -1,0 +1,388 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        107,
+                        8,
+                        253,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                107,
+                                8,
+                                253,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        107,
+                                        8,
+                                        253,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的零输入响应"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        140,
+                        43,
+                        185,
+                        56
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                140,
+                                43,
+                                185,
+                                56
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        140,
+                                        43,
+                                        185,
+                                        56
+                                    ],
+                                    "type": "text",
+                                    "content": "求解过程"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        70,
+                        70,
+                        252,
+                        144
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 2,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                71,
+                                71,
+                                209,
+                                83
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        71,
+                                        209,
+                                        83
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                71,
+                                                71,
+                                                209,
+                                                83
+                                            ],
+                                            "type": "text",
+                                            "content": "1. 求出微分方程对应的特征根"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                70,
+                                100,
+                                241,
+                                113
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        100,
+                                        241,
+                                        113
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                100,
+                                                241,
+                                                113
+                                            ],
+                                            "type": "text",
+                                            "content": "2. 根据特征根确定零输入响应的形式"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                70,
+                                132,
+                                251,
+                                144
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        132,
+                                        251,
+                                        144
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                132,
+                                                251,
+                                                144
+                                            ],
+                                            "type": "text",
+                                            "content": "3. 代入系统的初始状态，解出待定系数"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5,
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        107,
+                        8,
+                        253,
+                        22
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                107,
+                                8,
+                                253,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        107,
+                                        8,
+                                        253,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的零输入响应"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        140,
+                        43,
+                        185,
+                        56
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                140,
+                                43,
+                                185,
+                                56
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        140,
+                                        43,
+                                        185,
+                                        56
+                                    ],
+                                    "type": "text",
+                                    "content": "求解过程"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        70,
+                        70,
+                        252,
+                        144
+                    ],
+                    "type": "list",
+                    "angle": 0,
+                    "index": 2,
+                    "blocks": [
+                        {
+                            "bbox": [
+                                71,
+                                71,
+                                209,
+                                83
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        71,
+                                        71,
+                                        209,
+                                        83
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                71,
+                                                71,
+                                                209,
+                                                83
+                                            ],
+                                            "type": "text",
+                                            "content": "1. 求出微分方程对应的特征根"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 3,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                70,
+                                100,
+                                241,
+                                113
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        100,
+                                        241,
+                                        113
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                100,
+                                                241,
+                                                113
+                                            ],
+                                            "type": "text",
+                                            "content": "2. 根据特征根确定零输入响应的形式"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 4,
+                            "merge_prev": false
+                        },
+                        {
+                            "bbox": [
+                                70,
+                                132,
+                                251,
+                                144
+                            ],
+                            "type": "text",
+                            "angle": 0,
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        70,
+                                        132,
+                                        251,
+                                        144
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                70,
+                                                132,
+                                                251,
+                                                144
+                                            ],
+                                            "type": "text",
+                                            "content": "3. 代入系统的初始状态，解出待定系数"
+                                        }
+                                    ]
+                                }
+                            ],
+                            "index": 5,
+                            "merge_prev": false
+                        }
+                    ],
+                    "sub_type": "text"
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

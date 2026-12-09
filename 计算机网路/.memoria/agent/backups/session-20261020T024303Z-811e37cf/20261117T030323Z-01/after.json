@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "txid": "20261117T030323Z-01",
+ "session_id": "session-20261020T024303Z-811e37cf",
+ "plain": true,
+ "files": {
+  "教材/05_第5章.md": {
+   "existed": true,
+   "sha256": "d5500981a146ea0263445bdd40441440c5cd398b6d14f5d58a6224c5e2c93b74",
+   "bytes": 408333
+  },
+  ".memoria/sidecars/教材/05_第5章.memoria.yaml": {
+   "existed": true,
+   "sha256": "13cd047b7bc18148652886378f4ec30b7927b6532fbd8d151356c28af3d9759b",
+   "bytes": 8244
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "027ddb4f19c032d69cb7127b19aa0226be467c1f8cada84b359c9393489e37f8",
+   "bytes": 5592
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "536e3a22f30be8e85235ef4639c74bd242df02d1794d92c9a8d3fb0b99aec9ac",
+   "bytes": 1331617
+  }
+ }
+}

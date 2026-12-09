@@ -1,0 +1,522 @@
+schema_version: 1
+file: 教材/10_第10章_软件测试方法.md
+knowledge_points:
+- id: software-testing-concepts
+  name: 10.1 软件测试的基本概念
+  range:
+    start:
+      snippet: '## 10.1 软件测试的基本概念'
+      line_hint: 17
+    end:
+      snippet: '## 10.1 软件测试的基本概念'
+      line_hint: 17
+- id: what-is-software-testing
+  name: 10.1.1 什么是软件测试
+  range:
+    start:
+      snippet: '### 10.1.1 什么是软件测试'
+      line_hint: 19
+    end:
+      snippet: 现在，软件开发机构将研制力量的40%以上投入到软件测试之中的事例越来越多。特殊情况下，对于性命攸关的软件，例如飞行控制、核反应堆监控软件等，其测试费用甚至高达所有其他软件工程阶段费用总和的3～5倍。
+      line_hint: 25
+- id: testing-objectives-principles
+  name: 10.1.2 软件测试的目的和原则
+  range:
+    start:
+      snippet: '### 10.1.2 软件测试的目的和原则'
+      line_hint: 27
+    end:
+      snippet: 8）妥善保存测试计划、测试用例、出错统计和最终分析报告，为未来实施的维护提供方便。
+      line_hint: 73
+- id: software-testing-objects
+  name: 10.1.3 软件测试的对象
+  range:
+    start:
+      snippet: '### 10.1.3 软件测试的对象'
+      line_hint: 75
+    end:
+      snippet: 图 10-2 软件生存期各个阶段之间需要保持的正确性
+      line_hint: 107
+- id: test-information-flow
+  name: 10.1.4 测试信息流
+  range:
+    start:
+      snippet: '### 10.1.4 测试信息流'
+      line_hint: 109
+    end:
+      snippet: 最后，如果测试发现不了错误，那么几乎可以肯定，测试配置考虑得不够细致充分，错误仍然潜伏在软件中。这些错误最终不得不由用户在使用中发现，并在维护时去改正。但那时改正错误的费用将比在开发阶段改正错误的费用要高出40～60倍。
+      line_hint: 143
+- id: testing-development-relationship
+  name: 10.1.5 测试与软件开发各阶段的关系
+  range:
+    start:
+      snippet: '### 10.1.5 测试与软件开发各阶段的关系'
+      line_hint: 145
+    end:
+      snippet: 图10-4 软件测试与软件开发过程的关系
+      line_hint: 182
+- id: white-box-black-box-testing
+  name: 10.1.6 白盒测试与黑盒测试
+  range:
+    start:
+      snippet: '### 10.1.6 白盒测试与黑盒测试'
+      line_hint: 184
+    end:
+      snippet: 下面将介绍几种实用的测试用例设计方法。其中，[[logic-coverage|逻辑覆盖]]属于白盒测试，[[equivalence-class-partitioning|等价类划分]]、[[boundary-value-analysis|边界值分析]]、因果图等属于黑盒测试。
+      line_hint: 406
+- id: white-box-test-case-design
+  name: 10.2 白盒测试的测试用例设计
+  range:
+    start:
+      snippet: '## 10.2 白盒测试的测试用例设计'
+      line_hint: 408
+    end:
+      snippet: '## 10.2 白盒测试的测试用例设计'
+      line_hint: 408
+- id: logic-coverage
+  name: 10.2.1 逻辑覆盖
+  range:
+    start:
+      snippet: '### 10.2.1 逻辑覆盖'
+      line_hint: 410
+    end:
+      snippet: 在上面为各条路径所导出的逻辑式中，由符号“and”（与）联结起来的断言是为了遍历这条路径各个输入变量应取值的范围，而用符号“or”（或）划分了几组可选的取值。依据以上推导出来的结果可以设计满足要求的测试用例。
+      line_hint: 447
+- id: statement-coverage
+  name: 10.2.2 语句覆盖
+  range:
+    start:
+      snippet: '### 10.2.2 语句覆盖'
+      line_hint: 449
+    end:
+      snippet: 从程序中每个可执行语句都得到执行这一点来看，语句覆盖的方法似乎能够比较全面地检验每一个可执行语句。但与后面介绍的其他覆盖相比，语句覆盖是最弱的[[logic-coverage|逻辑覆盖]]准则。
+      line_hint: 461
+- id: decision-coverage
+  name: 10.2.3 判定覆盖
+  range:
+    start:
+      snippet: '### 10.2.3 判定覆盖'
+      line_hint: 463
+    end:
+      snippet: 以上仅讨论了两出口的判断，我们还应把判定覆盖准则扩充到多出口判断（如 case 语句）的情况，这方面的情况请读者思考。
+      line_hint: 479
+- id: condition-coverage
+  name: 10.2.4 条件覆盖
+  range:
+    start:
+      snippet: '### 10.2.4 条件覆盖'
+      line_hint: 481
+    end:
+      snippet: 注意，前一组测试用例不但覆盖了所有判断的取真分支和取假分支，而且覆盖了判断中所有条件的可能取值。但是后一组测试用例虽满足了条件覆盖，但只覆盖了第一个判断的取假分支和第二个判断的取真分支，不满足[[decision-coverage|判定覆盖]]的要求。为解决这一矛盾，需要兼顾条件和分支，有必要考虑以下的[[decision-condition-coverage|判定-条件覆盖]]。
+      line_hint: 508
+- id: decision-condition-coverage
+  name: 10.2.5 判定-条件覆盖
+  range:
+    start:
+      snippet: '### 10.2.5 判定-条件覆盖'
+      line_hint: 510
+    end:
+      snippet: 图10-8 分解为基本判定的例子
+      line_hint: 545
+- id: multiple-condition-coverage
+  name: 10.2.6 条件组合覆盖
+  range:
+    start:
+      snippet: '### 10.2.6 条件组合覆盖'
+      line_hint: 547
+    end:
+      snippet: 这组测试用例覆盖了所有条件的可能取值的组合，覆盖了所有判断的可取分支，但路径漏掉了L4。测试还不完全。
+      line_hint: 569
+- id: path-coverage
+  name: 10.2.7 路径覆盖
+  range:
+    start:
+      snippet: '### 10.2.7 路径覆盖'
+      line_hint: 571
+    end:
+      snippet: '| 【(3,0,3),(3,0,1)】 | acd (L4) | T1 T2 $\overline{T3}$ $\overline{T4}$
+        |'
+      line_hint: 580
+- id: basic-path-coverage
+  name: 10.3 基本路径覆盖
+  range:
+    start:
+      snippet: '## 10.3 基本路径覆盖'
+      line_hint: 582
+    end:
+      snippet: 图 10-16 连接矩阵及环路复杂性的计算
+      line_hint: 862
+- id: black-box-test-case-design
+  name: 10.4 黑盒测试的测试用例设计
+  range:
+    start:
+      snippet: '## 10.4 黑盒测试的测试用例设计'
+      line_hint: 864
+    end:
+      snippet: '## 10.4 黑盒测试的测试用例设计'
+      line_hint: 864
+- id: equivalence-class-partitioning
+  name: 10.4.1 等价类划分
+  range:
+    start:
+      snippet: '### 10.4.1 等价类划分'
+      line_hint: 866
+    end:
+      snippet: \mathrm{PAP} := \mathrm{SIN} (3. 1 4 * 0. 8) / 6;
+      line_hint: 967
+- id: boundary-value-analysis
+  name: 10.4.2 边界值分析
+  range:
+    start:
+      snippet: '### 10.4.2 边界值分析'
+      line_hint: 970
+    end:
+      snippet: 这个方法看起来似乎很简单，但是由于许多程序中的边界情况很复杂，要找出适当的测试用例还需针对问题的输入域、输出域边界，耐心细致地逐个考虑。
+      line_hint: 1068
+- id: software-testing-strategies
+  name: 10.5 软件测试的策略
+  range:
+    start:
+      snippet: '## 10.5 软件测试的策略'
+      line_hint: 1070
+    end:
+      snippet: 开始是单元测试，集中对用源代码实现的每一个程序单元进行测试，检查各个程序模块是否正确地实现了规定的功能。然后，把已测试过的模块组装起来，进行组装测试，主要对与设计相关的软件体系结构的构造进行测试。确认测试则是要检查已实现的软件是否满足了需求规格说明中确定了的各种需求，以及软件配置是否完全、正确。最后是系统测试，把已经经过确认的软件纳入实际运行环境中，与系统其他成分组合在一起进行测试。严格地说，系统测试已超出了软件工程的范围。
+      line_hint: 1100
+- id: unit-testing
+  name: 10.5.1 单元测试
+  range:
+    start:
+      snippet: '### 10.5.1 单元测试'
+      line_hint: 1102
+    end:
+      snippet: 当然，一个模块有多种功能，且以程序包（package）的形式出现的也不少见，例如 Ada 中的包，C++ 中的类。这时可将模块看成由几个小程序组成。必须对其中的每个小程序先进行单元测试要做的工作，对关键模块还要做性能测试。对支持某些标准规则的程序，更要着手进行互联测试。有人把这种情况称为模块测试，以区别于单元测试。
+      line_hint: 1190
+- id: integration-testing
+  name: 10.5.2 组装测试
+  range:
+    start:
+      snippet: '### 10.5.2 组装测试'
+      line_hint: 1192
+    end:
+      snippet: 在完成预定的组装测试工作之后，测试小组应负责对测试结果进行整理、分析，形成测试报告。测试报告中要记录实际的测试结果、在测试中发现的问题、解决这些问题的方法以及解决之后再次测试的结果。此外还应提出目前不能解决以及还需要管理人员和开发人员注意的一些问题，提供测试评审和最终决策，以提出处理意见。
+      line_hint: 1384
+- id: validation-testing
+  name: 10.5.3 确认测试
+  range:
+    start:
+      snippet: '### 10.5.3 确认测试'
+      line_hint: 1386
+    end:
+      snippet: 2）测试结果与预期的结果不符，这说明软件的这部分功能或性能特征与需求规格说明不一致，因此需要开列一张软件各项缺陷表或软件问题报告，通过与用户的协商，解决所发现的缺陷和错误。
+      line_hint: 1454
+- id: system-testing
+  name: 10.5.4 系统测试
+  range:
+    start:
+      snippet: '### 10.5.4 系统测试'
+      line_hint: 1456
+    end:
+      snippet: '**系统测试**的目的在于通过与系统的需求定义做比较，发现软件与系统定义不符合或与之矛盾的地方。系统测试的测试用例应根据系统的需求规格说明书设计，并在实际使用环境下运行。'
+      line_hint: 1460
+- id: types-of-testing
+  name: 10.5.5 测试的类型
+  range:
+    start:
+      snippet: '### 10.5.5 测试的类型'
+      line_hint: 1462
+    end:
+      snippet: 16）文档测试（documentation testing）：这种测试是检查用户文档（如用户手册）的清晰性和精确性。用户文档中所使用的例子必须在测试中一一试过，确保叙述正确无误。
+      line_hint: 1536
+- id: manual-testing
+  name: 10.6 人工测试
+  range:
+    start:
+      snippet: '## 10.6 人工测试'
+      line_hint: 1538
+    end:
+      snippet: '**人工测试**不要求在计算机上实际执行被测程序，而是以一些人工的模拟技术和一些类似动态分析所使用的方法对程序进行分析和测试。'
+      line_hint: 1540
+- id: static-analysis
+  name: 10.6.1 静态分析
+  range:
+    start:
+      snippet: '### 10.6.1 静态分析'
+      line_hint: 1542
+    end:
+      snippet: '- 过程、函数过程之间接口的一致性；全局变量和公共数据区在使用上的一致性。'
+      line_hint: 1586
+- id: manual-testing-methods
+  name: 10.6.2 人工测试方法
+  range:
+    start:
+      snippet: '### 10.6.2 人工测试方法'
+      line_hint: 1588
+    end:
+      snippet: 人们借助于测试用例的媒介作用，对程序的逻辑和功能提出各种疑问，结合问题开展热烈的讨论和争议，以便发现更多的问题。
+      line_hint: 1629
+- id: automated-testing
+  name: 10.7 自动化测试
+  range:
+    start:
+      snippet: '## 10.7 自动化测试'
+      line_hint: 1631
+    end:
+      snippet: 随着软件规模的不断扩大，业务逻辑愈加复杂，软件测试的工作量增长迅速，单纯依靠手工测试往往无法满足软件开发的实际需要，有必要应用**自动化测试**。另外，软件测试具有重复性，不仅要检查缺陷是否得到修复，还要检查在修复过程中是否引入了新的缺陷，这种重复性的回归测试促进了自动化测试的快速发展。
+      line_hint: 1633
+- id: automated-vs-manual-testing
+  name: 10.7.1 自动化测试与手工测试
+  range:
+    start:
+      snippet: '### 10.7.1 自动化测试与手工测试'
+      line_hint: 1635
+    end:
+      snippet: 不过，自动化测试也有[[\h:red|局限性]]。首先，自动化测试缺乏创造性，难以发现新的缺陷，而手工测试却能举一反三，发现新的缺陷或者由一个缺陷追踪出更多的缺陷；其次，自动化测试很难进行界面和用户体验方面的测试；再则，实施自动化测试需要做大量的准备工作，测试过程更复杂。因此自动化测试不能完全取代手工测试，两者互为补充。据统计，自动化测试能够找出约30%的缺陷，大多数缺陷仍然需要依靠手工测试来发现。
+      line_hint: 1651
+- id: scripting-techniques
+  name: 10.7.2 脚本技术
+  range:
+    start:
+      snippet: '### 10.7.2 脚本技术'
+      line_hint: 1653
+    end:
+      snippet: 4）关键字驱动脚本是将测试脚本中的通用功能剥离出来，封装成关键字。开发脚本时，可以直接调用已定义好的关键字，[[\h|因此也就提高了脚本编写的效率]]。
+      line_hint: 1660
+- id: automated-testing-framework-workflow
+  name: 10.7.3 自动化测试框架及测试流程
+  range:
+    start:
+      snippet: '### 10.7.3 自动化测试框架及测试流程'
+      line_hint: 1662
+    end:
+      snippet: 自动化测试框架能够与持续集成环境、配置管理系统、缺陷管理系统等集成起来，形成一个良好的开发和测试整合的环境，让构建、集成、测试、部署和维护等工作贯通起来，形成高度的自动化，提高测试效率，缩短开发周期，降低产品成本。
+      line_hint: 1697
+- id: debugging
+  name: 10.8 调试
+  range:
+    start:
+      snippet: '## 10.8 调试'
+      line_hint: 1699
+    end:
+      snippet: '# 第11章'
+      line_hint: 1774
+links:
+- anchor_text: software-life-cycle
+  occurrence: 0
+  targets:
+  - software-life-cycle
+  edge_type: reference
+  instances:
+  - line: 85
+    wrapped: true
+  source_id: software-testing-objects
+- anchor_text: software-design-specification
+  occurrence: 0
+  targets:
+  - software-design-specification
+  edge_type: reference
+  instances:
+  - line: 135
+    wrapped: true
+  source_id: test-information-flow
+- anchor_text: static-analysis
+  occurrence: 0
+  targets:
+  - static-analysis
+  edge_type: reference
+  instances:
+  - line: 137
+    wrapped: true
+  - line: 1590
+    wrapped: true
+  source_id: test-information-flow
+- anchor_text: unit-testing
+  occurrence: 0
+  targets:
+  - unit-testing
+  edge_type: reference
+  instances:
+  - line: 149
+    wrapped: true
+  - line: 1072
+    wrapped: true
+  - line: 1194
+    wrapped: true
+  - line: 1474
+    wrapped: true
+  - line: 1594
+    wrapped: true
+  - line: 1664
+    wrapped: true
+  source_id: testing-development-relationship
+- anchor_text: validation-testing
+  occurrence: 0
+  targets:
+  - validation-testing
+  edge_type: reference
+  instances:
+  - line: 149
+    wrapped: true
+  - line: 1072
+    wrapped: true
+  - line: 1458
+    wrapped: true
+  source_id: testing-development-relationship
+- anchor_text: logic-coverage
+  occurrence: 0
+  targets:
+  - logic-coverage
+  edge_type: reference
+  instances:
+  - line: 406
+    wrapped: true
+  - line: 461
+    wrapped: true
+  - line: 477
+    wrapped: true
+  source_id: white-box-black-box-testing
+- anchor_text: equivalence-class-partitioning
+  occurrence: 0
+  targets:
+  - equivalence-class-partitioning
+  edge_type: reference
+  instances:
+  - line: 406
+    wrapped: true
+  - line: 975
+    wrapped: true
+  - line: 1764
+    wrapped: true
+  source_id: white-box-black-box-testing
+- anchor_text: boundary-value-analysis
+  occurrence: 0
+  targets:
+  - boundary-value-analysis
+  edge_type: reference
+  instances:
+  - line: 406
+    wrapped: true
+  source_id: white-box-black-box-testing
+- anchor_text: statement-coverage
+  occurrence: 0
+  targets:
+  - statement-coverage
+  edge_type: reference
+  instances:
+  - line: 412
+    wrapped: true
+  - line: 1603
+    wrapped: true
+  - line: 1736
+    wrapped: true
+  source_id: logic-coverage
+- anchor_text: decision-condition-coverage
+  occurrence: 0
+  targets:
+  - decision-condition-coverage
+  edge_type: reference
+  instances:
+  - line: 412
+    wrapped: true
+  - line: 508
+    wrapped: true
+  source_id: logic-coverage
+- anchor_text: multiple-condition-coverage
+  occurrence: 0
+  targets:
+  - multiple-condition-coverage
+  edge_type: reference
+  instances:
+  - line: 414
+    wrapped: true
+  source_id: logic-coverage
+- anchor_text: path-coverage
+  occurrence: 0
+  targets:
+  - path-coverage
+  edge_type: reference
+  instances:
+  - line: 414
+    wrapped: true
+  - line: 1736
+    wrapped: true
+  source_id: logic-coverage
+- anchor_text: decision-coverage
+  occurrence: 0
+  targets:
+  - decision-coverage
+  edge_type: reference
+  instances:
+  - line: 508
+    wrapped: true
+  source_id: condition-coverage
+- anchor_text: program-flowchart
+  occurrence: 0
+  targets:
+  - program-flowchart
+  edge_type: reference
+  instances:
+  - line: 600
+    wrapped: true
+  source_id: basic-path-coverage
+- anchor_text: programming-language
+  occurrence: 0
+  targets:
+  - programming-language
+  edge_type: reference
+  instances:
+  - line: 926
+    wrapped: true
+  - line: 1604
+    wrapped: true
+  source_id: equivalence-class-partitioning
+- anchor_text: integration-testing
+  occurrence: 0
+  targets:
+  - integration-testing
+  edge_type: reference
+  instances:
+  - line: 1072
+    wrapped: true
+  - line: 1458
+    wrapped: true
+  - line: 1474
+    wrapped: true
+  source_id: software-testing-strategies
+- anchor_text: system-testing
+  occurrence: 0
+  targets:
+  - system-testing
+  edge_type: reference
+  instances:
+  - line: 1072
+    wrapped: true
+  - line: 1474
+    wrapped: true
+  source_id: software-testing-strategies
+- anchor_text: system-requirement-specification
+  occurrence: 0
+  targets:
+  - system-requirement-specification
+  edge_type: reference
+  instances:
+  - line: 1498
+    wrapped: true
+  source_id: types-of-testing
+- anchor_text: programming-style
+  occurrence: 0
+  targets:
+  - programming-style
+  edge_type: reference
+  instances:
+  - line: 1601
+    wrapped: true
+  source_id: manual-testing-methods
+- anchor_text: automated-testing
+  occurrence: 0
+  targets:
+  - automated-testing
+  edge_type: reference
+  instances:
+  - line: 1655
+    wrapped: true
+  source_id: scripting-techniques

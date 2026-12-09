@@ -1,0 +1,1103 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9676,
+                    "bbox": [
+                        64,
+                        2,
+                        298,
+                        27
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                64,
+                                3,
+                                291,
+                                14
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        64,
+                                        3,
+                                        179,
+                                        13
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】已知离散时间LTI系统在",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        179,
+                                        3,
+                                        196,
+                                        14
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } [ k ]",
+                                    "score": 0.9052
+                                },
+                                {
+                                    "bbox": [
+                                        196,
+                                        3,
+                                        273,
+                                        13
+                                    ],
+                                    "type": "text",
+                                    "content": "激励下产生的响应为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        274,
+                                        3,
+                                        291,
+                                        14
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { 1 } } [ k ]",
+                                    "score": 0.8956
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                86,
+                                16,
+                                242,
+                                27
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        16,
+                                        138,
+                                        26
+                                    ],
+                                    "type": "text",
+                                    "content": "试求该系统在",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        139,
+                                        17,
+                                        155,
+                                        27
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 2 } [ k ]",
+                                    "score": 0.9103
+                                },
+                                {
+                                    "bbox": [
+                                        156,
+                                        16,
+                                        225,
+                                        26
+                                    ],
+                                    "type": "text",
+                                    "content": "激励下产生的响应",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        226,
+                                        16,
+                                        242,
+                                        27
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 2 } [ k ]",
+                                    "score": 0.914
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        40,
+                        30,
+                        122,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9127,
+                            "bbox": [
+                                40,
+                                30,
+                                122,
+                                88
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        40,
+                                        30,
+                                        122,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                40,
+                                                30,
+                                                122,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "52e8e797b202af1b3a7b41b4b5f0ea9f6ce94bace5f5c47eb5c5919332f31343.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9127
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        129,
+                        32,
+                        229,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8734,
+                            "bbox": [
+                                129,
+                                32,
+                                229,
+                                88
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        129,
+                                        32,
+                                        229,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                129,
+                                                32,
+                                                229,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "225adc7a84cd656000c289640f4ac0f0c6eba47af5fa30009243e67c5b6ec657.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.8734
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        240,
+                        30,
+                        319,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8913,
+                            "bbox": [
+                                240,
+                                30,
+                                319,
+                                88
+                            ],
+                            "index": 4,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        240,
+                                        30,
+                                        319,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                240,
+                                                30,
+                                                319,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "af3349c340cd429088038bb8b13348a1b4b487bc52d188389280cbc947a8a6fe.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "score": 0.8913
+                },
+                {
+                    "score": 0.9648,
+                    "bbox": [
+                        37,
+                        92,
+                        280,
+                        105
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                91,
+                                280,
+                                106
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        91,
+                                        71,
+                                        106
+                                    ],
+                                    "type": "text",
+                                    "content": "解：从",
+                                    "score": 0.995
+                                },
+                                {
+                                    "bbox": [
+                                        71,
+                                        94,
+                                        88,
+                                        104
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } [ k ]",
+                                    "score": 0.8976
+                                },
+                                {
+                                    "bbox": [
+                                        89,
+                                        93,
+                                        96,
+                                        105
+                                    ],
+                                    "type": "text",
+                                    "content": "和",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        97,
+                                        94,
+                                        114,
+                                        104
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "| x _ { 2 } [ k ]",
+                                    "score": 0.9002
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        92,
+                                        183,
+                                        105
+                                    ],
+                                    "type": "text",
+                                    "content": "图形可以看得出，",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        183,
+                                        94,
+                                        201,
+                                        104
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 2 } [ k ]",
+                                    "score": 0.9373
+                                },
+                                {
+                                    "bbox": [
+                                        201,
+                                        93,
+                                        209,
+                                        105
+                                    ],
+                                    "type": "text",
+                                    "content": "与",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        209,
+                                        94,
+                                        226,
+                                        104
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } [ k ]",
+                                    "score": 0.9081
+                                },
+                                {
+                                    "bbox": [
+                                        226,
+                                        92,
+                                        280,
+                                        105
+                                    ],
+                                    "type": "text",
+                                    "content": "存在以下关系",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9575,
+                    "bbox": [
+                        90,
+                        109,
+                        238,
+                        123
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                90,
+                                109,
+                                238,
+                                123
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        90,
+                                        109,
+                                        238,
+                                        123
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x _ { 2 } [ k ] = \\nabla x _ { 1 } [ k ] = x _ { 1 } [ k ] - x _ { 1 } [ k - 1 ]",
+                                    "image_path": "65c4dfc2e77e59d610f9061c93cd19959005e6659f5c128af6cd21b925265b67.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9404,
+                    "bbox": [
+                        60,
+                        130,
+                        249,
+                        143
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                129,
+                                248,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        129,
+                                        91,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "因此，",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        91,
+                                        131,
+                                        112,
+                                        143
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 2 } [ k ]",
+                                    "score": 0.9373
+                                },
+                                {
+                                    "bbox": [
+                                        113,
+                                        129,
+                                        122,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "与",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        123,
+                                        131,
+                                        143,
+                                        143
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 1 } [ k ]",
+                                    "score": 0.9008
+                                },
+                                {
+                                    "bbox": [
+                                        143,
+                                        129,
+                                        248,
+                                        143
+                                    ],
+                                    "type": "text",
+                                    "content": "之间也存在同样的关系",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8217,
+                    "bbox": [
+                        42,
+                        148,
+                        301,
+                        166
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                148,
+                                301,
+                                166
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        148,
+                                        301,
+                                        166
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { 2 } [ k ] = \\nabla y _ { 1 } [ k ] = y _ { 1 } [ k ] - y _ { 1 } [ k - 1 ] = \\{ 1 , 1 , 1 , - 1 , - 1 , - 1 ; k = 1 , 2 , 3 , 4 , 5 , 6 \\}",
+                                    "image_path": "3ad3618b223e1b77d5ca351b19df8ee4f061bca239558f639bc13bcf86472429.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.8644,
+                    "bbox": [
+                        23,
+                        167,
+                        78,
+                        177
+                    ],
+                    "index": 9,
+                    "type": "footer",
+                    "lines": []
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9676,
+                    "bbox": [
+                        64,
+                        2,
+                        298,
+                        27
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                64,
+                                3,
+                                291,
+                                14
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        64,
+                                        3,
+                                        179,
+                                        13
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】已知离散时间LTI系统在",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        179,
+                                        3,
+                                        196,
+                                        14
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } [ k ]",
+                                    "score": 0.9052
+                                },
+                                {
+                                    "bbox": [
+                                        196,
+                                        3,
+                                        273,
+                                        13
+                                    ],
+                                    "type": "text",
+                                    "content": "激励下产生的响应为",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        274,
+                                        3,
+                                        291,
+                                        14
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { 1 } } [ k ]",
+                                    "score": 0.8956
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                86,
+                                16,
+                                242,
+                                27
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        16,
+                                        138,
+                                        26
+                                    ],
+                                    "type": "text",
+                                    "content": "试求该系统在",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        139,
+                                        17,
+                                        155,
+                                        27
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 2 } [ k ]",
+                                    "score": 0.9103
+                                },
+                                {
+                                    "bbox": [
+                                        156,
+                                        16,
+                                        225,
+                                        26
+                                    ],
+                                    "type": "text",
+                                    "content": "激励下产生的响应",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        226,
+                                        16,
+                                        242,
+                                        27
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 2 } [ k ]",
+                                    "score": 0.914
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        64,
+                        3,
+                        291,
+                        27
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        40,
+                        30,
+                        122,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9127,
+                            "bbox": [
+                                40,
+                                30,
+                                122,
+                                88
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        40,
+                                        30,
+                                        122,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                40,
+                                                30,
+                                                122,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "52e8e797b202af1b3a7b41b4b5f0ea9f6ce94bace5f5c47eb5c5919332f31343.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9127
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        129,
+                        32,
+                        229,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8734,
+                            "bbox": [
+                                129,
+                                32,
+                                229,
+                                88
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        129,
+                                        32,
+                                        229,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                129,
+                                                32,
+                                                229,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "225adc7a84cd656000c289640f4ac0f0c6eba47af5fa30009243e67c5b6ec657.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.8734
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        240,
+                        30,
+                        319,
+                        88
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8913,
+                            "bbox": [
+                                240,
+                                30,
+                                319,
+                                88
+                            ],
+                            "index": 4,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        240,
+                                        30,
+                                        319,
+                                        88
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                240,
+                                                30,
+                                                319,
+                                                88
+                                            ],
+                                            "type": "image",
+                                            "image_path": "af3349c340cd429088038bb8b13348a1b4b487bc52d188389280cbc947a8a6fe.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4,
+                    "score": 0.8913
+                },
+                {
+                    "score": 0.9648,
+                    "bbox": [
+                        37,
+                        92,
+                        280,
+                        105
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                36,
+                                91,
+                                280,
+                                106
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        36,
+                                        91,
+                                        71,
+                                        106
+                                    ],
+                                    "type": "text",
+                                    "content": "解：从",
+                                    "score": 0.995
+                                },
+                                {
+                                    "bbox": [
+                                        71,
+                                        94,
+                                        88,
+                                        104
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } [ k ]",
+                                    "score": 0.8976
+                                },
+                                {
+                                    "bbox": [
+                                        89,
+                                        93,
+                                        96,
+                                        105
+                                    ],
+                                    "type": "text",
+                                    "content": "和",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        97,
+                                        94,
+                                        114,
+                                        104
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "| x _ { 2 } [ k ]",
+                                    "score": 0.9002
+                                },
+                                {
+                                    "bbox": [
+                                        114,
+                                        92,
+                                        183,
+                                        105
+                                    ],
+                                    "type": "text",
+                                    "content": "图形可以看得出，",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        183,
+                                        94,
+                                        201,
+                                        104
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 2 } [ k ]",
+                                    "score": 0.9373
+                                },
+                                {
+                                    "bbox": [
+                                        201,
+                                        93,
+                                        209,
+                                        105
+                                    ],
+                                    "type": "text",
+                                    "content": "与",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        209,
+                                        94,
+                                        226,
+                                        104
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } [ k ]",
+                                    "score": 0.9081
+                                },
+                                {
+                                    "bbox": [
+                                        226,
+                                        92,
+                                        280,
+                                        105
+                                    ],
+                                    "type": "text",
+                                    "content": "存在以下关系",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        36,
+                        91,
+                        280,
+                        106
+                    ]
+                },
+                {
+                    "score": 0.9575,
+                    "bbox": [
+                        90,
+                        109,
+                        238,
+                        123
+                    ],
+                    "index": 6,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                90,
+                                109,
+                                238,
+                                123
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        90,
+                                        109,
+                                        238,
+                                        123
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x _ { 2 } [ k ] = \\nabla x _ { 1 } [ k ] = x _ { 1 } [ k ] - x _ { 1 } [ k - 1 ]",
+                                    "image_path": "65c4dfc2e77e59d610f9061c93cd19959005e6659f5c128af6cd21b925265b67.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9404,
+                    "bbox": [
+                        60,
+                        130,
+                        249,
+                        143
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                59,
+                                129,
+                                248,
+                                144
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        59,
+                                        129,
+                                        91,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "因此，",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        91,
+                                        131,
+                                        112,
+                                        143
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 2 } [ k ]",
+                                    "score": 0.9373
+                                },
+                                {
+                                    "bbox": [
+                                        113,
+                                        129,
+                                        122,
+                                        144
+                                    ],
+                                    "type": "text",
+                                    "content": "与",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        123,
+                                        131,
+                                        143,
+                                        143
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { 1 } [ k ]",
+                                    "score": 0.9008
+                                },
+                                {
+                                    "bbox": [
+                                        143,
+                                        129,
+                                        248,
+                                        143
+                                    ],
+                                    "type": "text",
+                                    "content": "之间也存在同样的关系",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        59,
+                        129,
+                        248,
+                        144
+                    ]
+                },
+                {
+                    "score": 0.8217,
+                    "bbox": [
+                        42,
+                        148,
+                        301,
+                        166
+                    ],
+                    "index": 8,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                148,
+                                301,
+                                166
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        148,
+                                        301,
+                                        166
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y _ { 2 } [ k ] = \\nabla y _ { 1 } [ k ] = y _ { 1 } [ k ] - y _ { 1 } [ k - 1 ] = \\{ 1 , 1 , 1 , - 1 , - 1 , - 1 ; k = 1 , 2 , 3 , 4 , 5 , 6 \\}",
+                                    "image_path": "3ad3618b223e1b77d5ca351b19df8ee4f061bca239558f639bc13bcf86472429.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

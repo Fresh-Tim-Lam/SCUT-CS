@@ -1,0 +1,579 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9439,
+                    "bbox": [
+                        49,
+                        11,
+                        444,
+                        30
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                49,
+                                9,
+                                445,
+                                31
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        49,
+                                        10,
+                                        196,
+                                        29
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】利用平移特性及",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        196,
+                                        12,
+                                        290,
+                                        28
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "{ \\mathrm { u } } ( t ) ^ { * } { \\mathrm { u } } ( t ) { = } r ( t )",
+                                    "score": 0.8429
+                                },
+                                {
+                                    "bbox": [
+                                        290,
+                                        9,
+                                        340,
+                                        31
+                                    ],
+                                    "type": "text",
+                                    "content": "，计算",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        340,
+                                        12,
+                                        436,
+                                        29
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\nu ( t ) = x ( t ) \\ast h ( t )",
+                                    "score": 0.8946
+                                },
+                                {
+                                    "bbox": [
+                                        437,
+                                        10,
+                                        445,
+                                        30
+                                    ],
+                                    "type": "text",
+                                    "content": "。",
+                                    "score": 0.661
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        43,
+                        58,
+                        123,
+                        126
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9673,
+                            "bbox": [
+                                43,
+                                58,
+                                123,
+                                126
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        58,
+                                        123,
+                                        126
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                43,
+                                                58,
+                                                123,
+                                                126
+                                            ],
+                                            "type": "image",
+                                            "image_path": "ce1a3a9d01093f649aa130360d941d936216cfc6c8fa9d6b85ce2f693f39f217.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9673
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        165,
+                        57,
+                        263,
+                        125
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9701,
+                            "bbox": [
+                                165,
+                                57,
+                                263,
+                                125
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        165,
+                                        57,
+                                        263,
+                                        125
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                165,
+                                                57,
+                                                263,
+                                                125
+                                            ],
+                                            "type": "image",
+                                            "image_path": "e3271ecfef93b342b7e041bb4173dfd7034713f3efb1d093eac0ed3383a76749.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.9701
+                },
+                {
+                    "score": 0.8832,
+                    "bbox": [
+                        20,
+                        153,
+                        428,
+                        234
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                20,
+                                151,
+                                385,
+                                173
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        20,
+                                        151,
+                                        49,
+                                        173
+                                    ],
+                                    "type": "text",
+                                    "content": "解:",
+                                    "score": 0.97
+                                },
+                                {
+                                    "bbox": [
+                                        50,
+                                        154,
+                                        385,
+                                        172
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ( t ) = x ( t ) ^ { * } h ( t ) = [ \\mathrm { ~ u ( } t ) - \\mathrm { u ( } t - 1 ) ] ^ { * } [ \\mathrm { ~ u ( } t ) - \\mathrm { u ( } t - 2 ) ]",
+                                    "score": 0.8005
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                77,
+                                185,
+                                427,
+                                203
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        185,
+                                        427,
+                                        203
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "= \\mathrm { u } ( t ) ^ { \\ast } \\mathrm { u } ( t ) - \\mathrm { u } ( t - 1 ) ^ { \\ast } \\mathrm { u } ( t ) - \\mathrm { u } ( t ) ^ { \\ast } \\mathrm { u } ( t - 2 ) + \\mathrm { u } ( t - 1 ) ^ { \\ast } \\mathrm { u } ( t - 2 )",
+                                    "score": 0.5781
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                77,
+                                214,
+                                286,
+                                233
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        214,
+                                        286,
+                                        233
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "= r ( t ) - r ( t - 1 ) - r ( t - 2 ) + r ( t - 3 )",
+                                    "score": 0.5023
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                464,
+                257
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.6445,
+                    "bbox": [
+                        3,
+                        243,
+                        84,
+                        257
+                    ],
+                    "index": 5,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                2,
+                                243,
+                                84,
+                                258
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        2,
+                                        243,
+                                        84,
+                                        258
+                                    ],
+                                    "type": "text",
+                                    "content": "④②②⑥②",
+                                    "score": 0.541
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9439,
+                    "bbox": [
+                        49,
+                        11,
+                        444,
+                        30
+                    ],
+                    "index": 1,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                49,
+                                9,
+                                445,
+                                31
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        49,
+                                        10,
+                                        196,
+                                        29
+                                    ],
+                                    "type": "text",
+                                    "content": "【例】利用平移特性及",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        196,
+                                        12,
+                                        290,
+                                        28
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "{ \\mathrm { u } } ( t ) ^ { * } { \\mathrm { u } } ( t ) { = } r ( t )",
+                                    "score": 0.8429
+                                },
+                                {
+                                    "bbox": [
+                                        290,
+                                        9,
+                                        340,
+                                        31
+                                    ],
+                                    "type": "text",
+                                    "content": "，计算",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        340,
+                                        12,
+                                        436,
+                                        29
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\nu ( t ) = x ( t ) \\ast h ( t )",
+                                    "score": 0.8946
+                                },
+                                {
+                                    "bbox": [
+                                        437,
+                                        10,
+                                        445,
+                                        30
+                                    ],
+                                    "type": "text",
+                                    "content": "。",
+                                    "score": 0.661
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        49,
+                        9,
+                        445,
+                        31
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        43,
+                        58,
+                        123,
+                        126
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9673,
+                            "bbox": [
+                                43,
+                                58,
+                                123,
+                                126
+                            ],
+                            "index": 2,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        43,
+                                        58,
+                                        123,
+                                        126
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                43,
+                                                58,
+                                                123,
+                                                126
+                                            ],
+                                            "type": "image",
+                                            "image_path": "ce1a3a9d01093f649aa130360d941d936216cfc6c8fa9d6b85ce2f693f39f217.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "score": 0.9673
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        165,
+                        57,
+                        263,
+                        125
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9701,
+                            "bbox": [
+                                165,
+                                57,
+                                263,
+                                125
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        165,
+                                        57,
+                                        263,
+                                        125
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                165,
+                                                57,
+                                                263,
+                                                125
+                                            ],
+                                            "type": "image",
+                                            "image_path": "e3271ecfef93b342b7e041bb4173dfd7034713f3efb1d093eac0ed3383a76749.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.9701
+                },
+                {
+                    "score": 0.8832,
+                    "bbox": [
+                        20,
+                        153,
+                        428,
+                        234
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                20,
+                                151,
+                                385,
+                                173
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        20,
+                                        151,
+                                        49,
+                                        173
+                                    ],
+                                    "type": "text",
+                                    "content": "解:",
+                                    "score": 0.97
+                                },
+                                {
+                                    "bbox": [
+                                        50,
+                                        154,
+                                        385,
+                                        172
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ( t ) = x ( t ) ^ { * } h ( t ) = [ \\mathrm { ~ u ( } t ) - \\mathrm { u ( } t - 1 ) ] ^ { * } [ \\mathrm { ~ u ( } t ) - \\mathrm { u ( } t - 2 ) ]",
+                                    "score": 0.8005
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                77,
+                                185,
+                                427,
+                                203
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        185,
+                                        427,
+                                        203
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "= \\mathrm { u } ( t ) ^ { \\ast } \\mathrm { u } ( t ) - \\mathrm { u } ( t - 1 ) ^ { \\ast } \\mathrm { u } ( t ) - \\mathrm { u } ( t ) ^ { \\ast } \\mathrm { u } ( t - 2 ) + \\mathrm { u } ( t - 1 ) ^ { \\ast } \\mathrm { u } ( t - 2 )",
+                                    "score": 0.5781
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                77,
+                                214,
+                                286,
+                                233
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        77,
+                                        214,
+                                        286,
+                                        233
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "= r ( t ) - r ( t - 1 ) - r ( t - 2 ) + r ( t - 3 )",
+                                    "score": 0.5023
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        20,
+                        151,
+                        427,
+                        233
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

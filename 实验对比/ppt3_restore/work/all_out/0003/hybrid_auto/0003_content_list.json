@@ -1,0 +1,39 @@
+[
+    {
+        "type": "text",
+        "text": "线性非时变系统的时域描述",
+        "text_level": 2,
+        "bbox": [
+            290,
+            45,
+            706,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/4917f2d0731420c76454d7b4689f9d83fa2cd33e6b3098819bc54bde318c7255.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "content": "",
+        "bbox": [
+            279,
+            248,
+            700,
+            644
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "时域描述：建立系统输出与输入之间的约束关系",
+        "bbox": [
+            188,
+            785,
+            803,
+            853
+        ],
+        "page_idx": 0
+    }
+]

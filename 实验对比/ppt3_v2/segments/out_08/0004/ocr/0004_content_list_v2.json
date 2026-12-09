@@ -1,0 +1,163 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】利用信号卷积的等效特性，计算 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "y ( t ) = x ( t ) ^ { * } h ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "o"
+                    }
+                ]
+            },
+            "bbox": [
+                122,
+                38,
+                896,
+                112
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/1a5254d927aac07e40346ac89fd449770e6f011a56780abb68da859546b4b352.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                107,
+                221,
+                280,
+                482
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/40c2cf39ff9fa042376ba9cadf0d8cc3898e268430fc16b0ec556edf58784905.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                370,
+                217,
+                581,
+                478
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解: "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x \\ ^ { \\prime } ( t ) = 8 \\ ( t ) - 8 \\ ( t { - } 1 )"
+                    }
+                ]
+            },
+            "bbox": [
+                75,
+                575,
+                437,
+                645
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y ^ { \\prime } \\left( t \\right) = x ^ { * } ( t ) ^ { * } h ( t ) = h ( t ) - h ( t - 1 )",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/925270a388274ca8ce36dca5adff115851dee82bc92655bace1d7988d2d7d45e.jpg"
+                }
+            },
+            "bbox": [
+                133,
+                680,
+                564,
+                778
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "y ( t ) = \\int _ { - \\infty } ^ { t } ~ [ h ( t ) - h ( t - 1 ) ] \\mathrm { d } t",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/b8c15221814889772607711113203fe7eb4a6f17c600253f17db3ede16b4170a.jpg"
+                }
+            },
+            "bbox": [
+                131,
+                782,
+                487,
+                887
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/f06db6c466a94937373538b29be391b0c2386b7405c0ce84b12e3619e29c2827.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                674,
+                229,
+                872,
+                517
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/c4f44c8796c3d32754fd4e7749147615fe8e502e3020d37467d142bc6c72cf39.jpg"
+                },
+                "image_caption": [],
+                "image_footnote": []
+            },
+            "bbox": [
+                644,
+                595,
+                946,
+                875
+            ]
+        },
+        {
+            "type": "page_footer",
+            "content": {
+                "page_footer_content": [
+                    {
+                        "type": "text",
+                        "content": "②②②④②O"
+                    }
+                ]
+            },
+            "bbox": [
+                6,
+                945,
+                181,
+                1000
+            ]
+        }
+    ]
+]

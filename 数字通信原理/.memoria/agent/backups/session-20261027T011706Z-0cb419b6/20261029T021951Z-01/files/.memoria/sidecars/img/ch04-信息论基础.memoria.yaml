@@ -1,0 +1,396 @@
+schema_version: 1
+file: img/ch04-信息论基础.md
+knowledge_points:
+- id: ch04-introduction
+  name: 4.1 引言：信息论与通信的数学理论
+  range:
+    start:
+      snippet: '## 4.1 引言：信息论与通信的数学理论'
+      line_hint: 20
+    end:
+      snippet: '---'
+      line_hint: 63
+  tags:
+  - 信息论
+  - 引言
+  - 香农
+  - 不确定性
+- id: ch04-information-measure-concept
+  name: 4.2.0 信息度量的概念
+  range:
+    start:
+      snippet: '### 4.2.0 信息度量的概念'
+      line_hint: 69
+    end:
+      snippet: '- 信息量应该是**满足可加性的概率的函数**。'
+      line_hint: 75
+  tags:
+  - 信息度量
+  - 可加性
+- id: ch04-self-information
+  name: 4.2.1 离散信源信息的度量
+  range:
+    start:
+      snippet: '### 4.2.1 离散信源信息的度量'
+      line_hint: 77
+    end:
+      snippet: '> **要点**：可加性使得「序列的信息量 = 各符号信息量之和」，这是熵（平均信息量）能够成立的基础。'
+      line_hint: 166
+  tags:
+  - 自信息
+  - 概率场
+  - 比特
+  - 例4-1
+- id: ch04-entropy
+  name: 4.2.2 离散信源的平均信息量：信源的熵
+  range:
+    start:
+      snippet: '### 4.2.2 离散信源的平均信息量：信源的熵'
+      line_hint: 168
+    end:
+      snippet: '**两种算法的差别**：精确计算逐符号相加得 107.55；用熵估计等于把各符号的出现频率换成概率，得 108.62。序列越长，二者越接近。'
+      line_hint: 237
+  tags:
+  - 熵
+  - 定义4.2.2
+  - 例4-2
+- id: ch04-max-entropy
+  name: 4.2.3 熵的最大化
+  range:
+    start:
+      snippet: '### 4.2.3 熵的最大化'
+      line_hint: 239
+    end:
+      snippet: 这一条是后面「信源编码（先做符号变换再编码）」「扰乱/加密/信道编码交织」等做法的共同依据。
+      line_hint: 318
+  tags:
+  - 凸函数
+  - Jensen不等式
+  - 最大熵定理
+  - 等概分布
+- id: ch04-joint-conditional-entropy
+  name: 4.2.4 离散信源的联合熵与条件熵
+  range:
+    start:
+      snippet: '### 4.2.4 离散信源的联合熵与条件熵'
+      line_hint: 320
+    end:
+      snippet: '---'
+      line_hint: 383
+  tags:
+  - 联合熵
+  - 条件熵
+  - 定义4.2.3
+- id: ch04-channel-model
+  name: 4.3.1 信道的模型
+  range:
+    start:
+      snippet: '### 4.3.1 信道的模型'
+      line_hint: 389
+    end:
+      snippet: $$
+      line_hint: 449
+  tags:
+  - 信道模型
+  - 转移概率
+  - 转移矩阵
+  - 无记忆信道
+- id: ch04-mutual-information
+  name: 4.3.2 互信息量
+  range:
+    start:
+      snippet: '### 4.3.2 互信息量'
+      line_hint: 451
+    end:
+      snippet: 表明：从统计上来说，两相关联的随机变量集，其中一个集中符号的出现**总是有利于提供**有关另外一个集的信息。
+      line_hint: 503
+  tags:
+  - 互信息
+  - 后验概率
+  - 定义4.3.1
+- id: ch04-entropy-mutual-info-relation
+  name: 4.3.3 熵函数与平均互信息量之间的关系
+  range:
+    start:
+      snippet: '### 4.3.3 熵函数与平均互信息量之间的关系'
+      line_hint: 505
+    end:
+      snippet: '> 原课件 p50 有熵关系 Venn 图：以 $H(XY)$ 为外框，左圆为 $H(X)$、右圆为 $H(Y)$，左月牙为 $H(X/Y)$、右月牙为
+        $H('
+      line_hint: 551
+  tags:
+  - 熵关系
+  - 维恩图
+  - 独立
+  - 相关
+- id: ch04-channel-capacity
+  name: 4.3.4 离散信道的容量
+  range:
+    start:
+      snippet: '### 4.3.4 离散信道的容量'
+      line_hint: 553
+    end:
+      snippet: '> **注**：若求解过程中出现 $p_m(x_i)<0$，可在方程组中令 $p_m(x_i)=0$，重新求解。'
+      line_hint: 743
+  tags:
+  - 信道容量
+  - 匹配信源
+  - 拉格朗日乘子
+  - 定义4.3.3
+- id: ch04-symmetric-channel
+  name: 4.3.5 离散无记忆对称信道及特性
+  range:
+    start:
+      snippet: '### 4.3.5 离散无记忆对称信道及特性'
+      line_hint: 745
+    end:
+      snippet: '---'
+      line_hint: 857
+  tags:
+  - 对称信道
+  - 条件熵
+  - 等概输入
+  - 信道容量
+- id: ch04-differential-entropy
+  name: 4.4.1 连续信源的相对熵
+  range:
+    start:
+      snippet: '### 4.4.1 连续信源的相对熵'
+      line_hint: 863
+    end:
+      snippet: '> 换句话说：$h(X)$ 只用于与「同一尺度下的其他分布」比较，绝对大小没有意义；而$I(X;Y)=h(X)-h(X/Y)$ 这种**差值**才有意义。'
+      line_hint: 939
+  tags:
+  - 相对熵
+  - 绝对熵发散
+  - 定义4.4.1
+- id: ch04-differential-mutual-information
+  name: 4.4.2 相对条件熵和互信息量
+  range:
+    start:
+      snippet: '### 4.4.2 相对条件熵和互信息量'
+      line_hint: 941
+    end:
+      snippet: $$
+      line_hint: 974
+  tags:
+  - 相对条件熵
+  - 互信息
+  - 差值抵消
+- id: ch04-max-differential-entropy
+  name: 4.4.3 连续信源相对熵的最大化
+  range:
+    start:
+      snippet: '### 4.4.3 连续信源相对熵的最大化'
+      line_hint: 976
+    end:
+      snippet: '> 这三条正好对应高斯信道容量推导所需的前提：噪声功率（方差）固定时，**高斯噪声是最“坏”的噪声**（使 $h(N)$ 最大）；信号功率固定时，**高斯分布的'
+      line_hint: 1054
+  tags:
+  - 最大熵
+  - 均匀分布
+  - 指数分布
+  - 高斯分布
+- id: ch04-awgn-capacity
+  name: 4.4.4 加性高斯噪声干扰信道的容量
+  range:
+    start:
+      snippet: '### 4.4.4 加性高斯噪声干扰信道的容量'
+      line_hint: 1056
+    end:
+      snippet: '- **华为把极化码推入 5G 标准**：华为将极化码推向 5G 标准，是对香农定理最前沿的工程实践。通过采用逼近香农极限的极化码，5G
+        网络能在有限频谱资源下'
+      line_hint: 1194
+  tags:
+  - AWGN
+  - 香农公式
+  - 信道容量
+  - 极化码
+- id: ch04-normalized-capacity
+  name: 4.4.5 信道容量和信道带宽的归一化分析
+  range:
+    start:
+      snippet: '### 4.4.5 信道容量和信道带宽的归一化分析'
+      line_hint: 1196
+    end:
+      snippet: '---'
+      line_hint: 1237
+  tags:
+  - 归一化容量
+  - 归一化带宽
+  - Eb/N0
+- id: ch04-source-coding-concept
+  name: 4.5.1 信源编码的概念与目的
+  range:
+    start:
+      snippet: '### 4.5.1 信源编码的概念与目的'
+      line_hint: 1243
+    end:
+      snippet: 反之，若输出的各符号间有一定的相关性，则其为一种**有记忆**的信源。有记忆的信源经过处理后，有可能变为一种无记忆的信源（例如经理想的、完全去除冗余的压缩编码后
+      line_hint: 1266
+  tags:
+  - 信源编码
+  - 冗余度
+  - DMS
+- id: ch04-source-coding-decoding
+  name: 4.5.2 离散无记忆信源编码与译码
+  range:
+    start:
+      snippet: '### 4.5.2 离散无记忆信源编码与译码'
+      line_hint: 1268
+    end:
+      snippet: $$
+      line_hint: 1336
+  tags:
+  - 唯一可译码
+  - 编码速率
+  - 编码效率
+  - 定义4.5.1
+- id: ch04-variable-length-coding
+  name: 4.5.3 不等长编码的基本概念
+  range:
+    start:
+      snippet: '### 4.5.3 不等长编码的基本概念'
+      line_hint: 1338
+    end:
+      snippet: '> **可见效率明显提高**（0.811 → 0.961）：把多个符号合成一组再编码，能逼近熵下限。'
+      line_hint: 1453
+  tags:
+  - 异字头码
+  - 前缀码
+  - 平均码长
+  - 不等长编码定理
+- id: ch04-huffman-coding
+  name: 4.5.4 霍夫曼（Huffman）编码
+  range:
+    start:
+      snippet: '### 4.5.4 霍夫曼（Huffman）编码'
+      line_hint: 1455
+    end:
+      snippet: '---'
+      line_hint: 1624
+  tags:
+  - Huffman
+  - 最佳编码
+  - 编码步骤
+  - 码长方差
+- id: ch04-channel-coding-model
+  name: 4.6.1 基本模型与转移/后验概率矩阵
+  range:
+    start:
+      snippet: '### 4.6.1 基本模型与转移/后验概率矩阵'
+      line_hint: 1630
+    end:
+      snippet: '- 对不同的信道特性，应选择不同的译码规则。'
+      line_hint: 1737
+  tags:
+  - 信道编码
+  - 转移矩阵
+  - 后验概率
+  - 译码规则
+- id: ch04-map-decoding
+  name: 4.6.2 最大后验概率译码准则（MAP）
+  range:
+    start:
+      snippet: '### 4.6.2 最大后验概率译码准则（MAP）'
+      line_hint: 1739
+    end:
+      snippet: '> **结论（课件 p153）**：采用后验概率译码准则，无论哪一种情形，总是可以取得最佳效果（本例均为 0.2）—— MAP 会「自动适应」信道倒置。'
+      line_hint: 1825
+  tags:
+  - MAP
+  - 译码准则
+  - 误码率
+  - argmax
+- id: ch04-ml-decoding
+  name: 4.6.3 最大似然译码准则（ML）
+  range:
+    start:
+      snippet: '### 4.6.3 最大似然译码准则（ML）'
+      line_hint: 1827
+    end:
+      snippet: 此时**直接可根据转移概率矩阵进行最佳判决**，无需先算 $p(r_j)$（这就是 ML 比 MAP 好用的地方）。
+      line_hint: 1853
+  tags:
+  - 最大似然
+  - 先验等概
+  - DMC
+- id: ch04-fano-inequality
+  name: 4.6.4 费诺不等式
+  range:
+    start:
+      snippet: '### 4.6.4 费诺不等式'
+      line_hint: 1855
+    end:
+      snippet: '**含义**：$H(C/R)$ 的大小主要由**判决不确定性**及**判决错误导致信息的丢失**的多少限定。平均每个符号判决错误导致信息的丢失小于等于
+        $\lo'
+      line_hint: 1887
+  tags:
+  - 费诺不等式
+  - 疑义度
+  - 误码率
+- id: ch04-channel-coding-theorem
+  name: 4.6.5 信道编码定理
+  range:
+    start:
+      snippet: '### 4.6.5 信道编码定理'
+      line_hint: 1889
+    end:
+      snippet: '---'
+      line_hint: 2056
+  tags:
+  - 信道编码定理
+  - 典型序列
+  - 可达速率
+  - 纠错
+- id: ch04-rate-distortion-tradeoff
+  name: 4.7.1 实际系统中的权衡
+  range:
+    start:
+      snippet: '### 4.7.1 实际系统中的权衡'
+      line_hint: 2060
+    end:
+      snippet: '- 彩色视频信号的每个基色的每个像素点通常采用 8 bit 量化。'
+      line_hint: 2066
+  tags:
+  - 率失真
+  - 量化位数
+  - 权衡
+- id: ch04-distortion-function
+  name: 4.7.2 失真的概念
+  range:
+    start:
+      snippet: '### 4.7.2 失真的概念'
+      line_hint: 2068
+    end:
+      snippet: 研究限定失真条件下信源的编码和信息传输的方法：分析在允许一定失真的条件下，要重构信源的符号，**至少应获得多少信源的信息量**。
+      line_hint: 2098
+  tags:
+  - 失真函数
+  - 汉明失真
+- id: ch04-average-distortion
+  name: 4.7.3 参数与平均失真度
+  range:
+    start:
+      snippet: '### 4.7.3 参数与平均失真度'
+      line_hint: 2100
+    end:
+      snippet: $$
+      line_hint: 2139
+  tags:
+  - 平均失真度
+  - 失真矩阵
+- id: ch04-rate-distortion-function
+  name: 4.7.4 率失真函数 R(D)
+  range:
+    start:
+      snippet: '### 4.7.4 率失真函数 R(D)'
+      line_hint: 2141
+    end:
+      snippet: 即：**在汉明失真度下，平均失真度就是传输差错概率** —— 失真是由传输出错所致。
+      line_hint: 2261
+  tags:
+  - 率失真函数
+  - R(D)
+  - 凸函数
+  - 汉明失真

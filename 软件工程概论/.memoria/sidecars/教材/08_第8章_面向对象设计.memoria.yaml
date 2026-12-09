@@ -1,0 +1,346 @@
+schema_version: 1
+file: 教材/08_第8章_面向对象设计.md
+knowledge_points:
+- id: oo-design-process-principles
+  name: 8.1 面向对象设计过程与准则
+  range:
+    start:
+      snippet: '## 8.1 面向对象设计过程与准则'
+      line_hint: 5
+    end:
+      snippet: '## 8.1 面向对象设计过程与准则'
+      line_hint: 5
+- id: object-oriented-design-process
+  name: 8.1.1 面向对象设计过程
+  range:
+    start:
+      snippet: '### 8.1.1 面向对象设计过程'
+      line_hint: 7
+    end:
+      snippet: 对象设计以问题领域的对象设计为核心，其结果是一个详细的对象模型。对象设计过程包括[[object-design-with-patterns|使用模式设计对象]]、接口规格说明、对象模型重构、对象模型优化活动。
+      line_hint: 53
+- id: object-oriented-design-principles
+  name: 8.1.2 面向对象设计准则
+  range:
+    start:
+      snippet: '### 8.1.2 面向对象设计准则'
+      line_hint: 55
+    end:
+      snippet: 软件重用是提高软件开发生产率和目标系统质量的重要途径。重用基本上从设计阶段开始。重用有两方面的含义：一是尽量使用已有的类（包括开发环境提供的类库，及以往开发类似系统时创建的类），二是如果确实需要创建新类，则在设计这些新类的协议时，[[\h|应该考虑将来的可重复使用性]]。
+      line_hint: 89
+- id: architecture-modules-dependencies
+  name: 8.2 体系结构模块及依赖性
+  range:
+    start:
+      snippet: '## 8.2 体系结构模块及依赖性'
+      line_hint: 91
+    end:
+      snippet: 在面向对象软件中，常见的软件模块有类、接口、包、构件。在设计阶段我们往往关注类、接口和包，而在实现阶段则关注构件。
+      line_hint: 106
+- id: class-dependencies
+  name: 8.2.1 类及其依赖性
+  range:
+    start:
+      snippet: '### 8.2.1 类及其依赖性'
+      line_hint: 108
+    end:
+      snippet: 有时也将图 8-4 所示的方法依赖性称为委托方法的依赖性。委托是指一个对象将要做的工作委托给另一个对象去完成。消息传递采用客户和服务提供者之间同步通信的形式实现，来自客户对象的一条消息要求提供者对象提供一种服务（方法），消息的解释和执行方式由提供者对象来确定。
+      line_hint: 207
+- id: interface-dependencies
+  name: 8.2.2 接口及其依赖性
+  range:
+    start:
+      snippet: '### 8.2.2 接口及其依赖性'
+      line_hint: 209
+    end:
+      snippet: 成功地使用接口可以降低代码中的依赖性。使用接口编程，客户对象不需要知道所使用对象的类详细说明和这些接口的实现细节。要使软件可复用、可维护和可扩展，面向[[object-design|对象设计]]的一条最重要的原则是：面向接口编程，而不要面向实现编程。
+      line_hint: 268
+- id: package-dependencies
+  name: 8.2.3 包及其依赖性
+  range:
+    start:
+      snippet: '### 8.2.3 包及其依赖性'
+      line_hint: 270
+    end:
+      snippet: 图 8-9 消除包之间的循环依赖性
+      line_hint: 356
+- id: component-dependencies
+  name: 8.2.4 构件及其依赖性
+  range:
+    start:
+      snippet: '### 8.2.4 构件及其依赖性'
+      line_hint: 358
+    end:
+      snippet: 图 8-10 构件之间的依赖关系
+      line_hint: 412
+- id: system-decomposition
+  name: 8.3 系统分解
+  range:
+    start:
+      snippet: '## 8.3 系统分解'
+      line_hint: 414
+    end:
+      snippet: 面向对象的系统设计的主要活动是进行子**系统分解**，并在此基础上定义子系统/构件之间的接口。为此，首先根据子系统可提供的服务来定义子系统，然后对子系统细化，建立层次结构。要求对系统的分解尽可能做到高内聚、低耦合。
+      line_hint: 416
+- id: subsystems-and-classes
+  name: 8.3.1 子系统和类
+  range:
+    start:
+      snippet: '### 8.3.1 子系统和类'
+      line_hint: 418
+    end:
+      snippet: 图8-11 系统结构的类图
+      line_hint: 443
+- id: service-subsystem-interface
+  name: 8.3.2 服务和子系统接口
+  range:
+    start:
+      snippet: '### 8.3.2 服务和子系统接口'
+      line_hint: 445
+    end:
+      snippet: 供其他子系统调用的某个子系统的操作集合就是子系统的接口。子系统的接口包括操作名、操作参数类型及返回值。面向对象的系统设计主要关注每个子系统提供服务的定义，即枚举所有的操作、操作参数和行为。因此，当编写子系统接口的文档时，应不涉及子系统实现的细节，其目的是减少子系统之间的依赖性，希望一旦需要修改子系统实现时，降低由于子系统变更而造成的影响。
+      line_hint: 449
+- id: subsystem-layering-partitioning
+  name: 8.3.3 子系统分层和划分
+  range:
+    start:
+      snippet: '### 8.3.3 子系统分层和划分'
+      line_hint: 451
+    end:
+      snippet: 分解子系统时，首先进行划分，将系统分成几个高层的子系统，每个子系统负责一种功能，或运行在某特定的硬件节点上。再将各子系统分层处理，分解成层次更低的小子系统。过度分解会导致子系统之间接口的复杂化。
+      line_hint: 517
+- id: coad-yourdon-design-model
+  name: 8.3.4 Coad & Yourdon 的面向对象设计模型
+  range:
+    start:
+      snippet: '### 8.3.4 Coad & Yourdon 的面向对象设计模型'
+      line_hint: 519
+    end:
+      snippet: 图 8-15 典型的面向对象设计模型
+      line_hint: 543
+- id: subsystem-interaction-modes
+  name: 8.3.5 子系统之间的两种交互方式
+  range:
+    start:
+      snippet: '### 8.3.5 子系统之间的两种交互方式'
+      line_hint: 545
+    end:
+      snippet: 总的说来，单向交互比双向交互更容易理解，也更容易设计和修改，[[\h|因此，应该尽量使用客户-供应商关系]]。
+      line_hint: 552
+- id: system-organization-schemes
+  name: 8.3.6 组织系统的两种方案
+  range:
+    start:
+      snippet: '### 8.3.6 组织系统的两种方案'
+      line_hint: 554
+    end:
+      snippet: 混合使用层次结构和块状结构，可以成功地由多个子系统组成一个完整的软件系统。当混合使用层次结构和块状结构时，同一层次可以由若干块组成，而同一块也可以分为若干层。
+      line_hint: 561
+- id: problem-domain-design
+  name: 8.4 问题域部分的设计
+  range:
+    start:
+      snippet: '## 8.4 问题域部分的设计'
+      line_hint: 563
+    end:
+      snippet: 通常的做法是，每个对象将自己传送给数据管理部分，让数据管理部分来存储对象本身。
+      line_hint: 651
+- id: human-computer-interaction-design
+  name: 8.5 人机交互部分的设计
+  range:
+    start:
+      snippet: '## 8.5 人机交互部分的设计'
+      line_hint: 653
+    end:
+      snippet: 在 4.4.2 节已经介绍了用户界面应具有的特性、用户分类、界面设计类型及交互设计的准则。这些内容同样也适合面向对象系统的界面设计。本节主要从面向对象及
+        Web 应用系统的角度介绍人机交互与界面设计。
+      line_hint: 657
+- id: user-interface-design-steps
+  name: 8.5.1 用户界面设计步骤
+  range:
+    start:
+      snippet: '### 8.5.1 用户界面设计步骤'
+      line_hint: 659
+    end:
+      snippet: 当设计者满意地认为已经定义了所有的重要对象和动作时，就可以开始进行屏幕布局。和其他界面设计活动一样，屏幕布局是一个交互过程，其中包括：图符的图形设计和放置、描述性屏幕文字的定义、窗口的规格说明和标题，以及各类主要和次要菜单项的定义等。
+      line_hint: 672
+- id: web-application-interface-design
+  name: 8.5.2 Web 应用系统的界面设计
+  range:
+    start:
+      snippet: '### 8.5.2 Web 应用系统的界面设计'
+      line_hint: 674
+    end:
+      snippet: 11）优化和评审界面设计模型。界面的评审应该以可用性为重点。
+      line_hint: 713
+- id: task-management-design
+  name: 8.6 任务管理部分的设计
+  range:
+    start:
+      snippet: '## 8.6 任务管理部分的设计'
+      line_hint: 715
+    end:
+      snippet: 3）定义每个任务如何通信，任务从哪里取数据及往哪里送数据。
+      line_hint: 756
+- id: data-management-design
+  name: 8.7 数据管理部分的设计
+  range:
+    start:
+      snippet: '## 8.7 数据管理部分的设计'
+      line_hint: 758
+    end:
+      snippet: '- 所有类表继承：将基类映射到一张表，每个子类都映射为一张表。在基类对应的表中定义主键，而在子类对应的表中定义外键。'
+      line_hint: 776
+- id: object-design
+  name: 8.8 对象设计
+  range:
+    start:
+      snippet: '## 8.8 对象设计'
+      line_hint: 778
+    end:
+      snippet: 对象设计过程并不是顺序进行的，虽然每一种活动都解决了一种特定的对象设计问题，但这些活动通常是并发进行的。
+      line_hint: 789
+- id: object-design-with-patterns
+  name: 8.8.1 使用模式设计对象
+  range:
+    start:
+      snippet: '### 8.8.1 使用模式设计对象'
+      line_hint: 791
+    end:
+      snippet: 图 8-21 使用适配器设计模式解决 MySet 问题
+      line_hint: 914
+- id: interface-specification-design
+  name: 8.8.2 接口规格说明设计
+  range:
+    start:
+      snippet: '### 8.8.2 接口规格说明设计'
+      line_hint: 916
+    end:
+      snippet: 3）后置条件：是在调用操作之后必须为真的谓词。后置条件与某个特定操作有关，用来说明类实现者和类扩展者在调用操作之后必须满足的约束。
+      line_hint: 962
+- id: refactoring-object-design-model
+  name: 8.8.3 重构对象设计模型
+  range:
+    start:
+      snippet: '### 8.8.3 重构对象设计模型'
+      line_hint: 964
+    end:
+      snippet: '- 重新组合类和操作，增加封装性和继承性。'
+      line_hint: 974
+- id: object-design-model-optimization
+  name: 8.9 优化对象设计模型
+  range:
+    start:
+      snippet: '## 8.9 优化对象设计模型'
+      line_hint: 976
+    end:
+      snippet: '# PART FOUR 第四部分 软件实现与测试'
+      line_hint: 1056
+links:
+- anchor_text: architecture-design
+  occurrence: 0
+  targets:
+  - architecture-design
+  edge_type: reference
+  instances:
+  - line: 39
+    wrapped: true
+  - line: 93
+    wrapped: true
+  source_id: object-oriented-design-process
+- anchor_text: object-design-with-patterns
+  occurrence: 0
+  targets:
+  - object-design-with-patterns
+  edge_type: reference
+  instances:
+  - line: 53
+    wrapped: true
+  - line: 782
+    wrapped: true
+  source_id: object-oriented-design-process
+- anchor_text: object-oriented-method
+  occurrence: 0
+  targets:
+  - object-oriented-method
+  edge_type: reference
+  instances:
+  - line: 61
+    wrapped: true
+  - line: 372
+    wrapped: true
+  - line: 760
+    wrapped: true
+  - line: 1042
+    wrapped: true
+  source_id: object-oriented-design-principles
+- anchor_text: object-design
+  occurrence: 0
+  targets:
+  - object-design
+  edge_type: reference
+  instances:
+  - line: 268
+    wrapped: true
+  - line: 567
+    wrapped: true
+  - line: 754
+    wrapped: true
+  - line: 760
+    wrapped: true
+  - line: 804
+    wrapped: true
+  - line: 918
+    wrapped: true
+  source_id: interface-dependencies
+- anchor_text: system-decomposition
+  occurrence: 0
+  targets:
+  - system-decomposition
+  edge_type: reference
+  instances:
+  - line: 420
+    wrapped: true
+  - line: 455
+    wrapped: true
+  source_id: subsystems-and-classes
+- anchor_text: object-oriented-design-process
+  occurrence: 0
+  targets:
+  - object-oriented-design-process
+  edge_type: reference
+  instances:
+  - line: 569
+    wrapped: true
+  - line: 793
+    wrapped: true
+  - line: 984
+    wrapped: true
+  source_id: problem-domain-design
+- anchor_text: human-computer-interface
+  occurrence: 0
+  targets:
+  - human-computer-interface
+  edge_type: reference
+  instances:
+  - line: 655
+    wrapped: true
+  source_id: human-computer-interaction-design
+- anchor_text: structured-design
+  occurrence: 0
+  targets:
+  - structured-design
+  edge_type: reference
+  instances:
+  - line: 762
+    wrapped: true
+  source_id: data-management-design
+- anchor_text: database-design
+  occurrence: 0
+  targets:
+  - database-design
+  edge_type: reference
+  instances:
+  - line: 1054
+    wrapped: true
+  source_id: object-design-model-optimization

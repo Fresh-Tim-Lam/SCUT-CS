@@ -1,0 +1,127 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.9438,
+                "bbox": [
+                    300,
+                    22,
+                    702,
+                    62
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9546,
+                "bbox": [
+                    199,
+                    106,
+                    785,
+                    188
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7911,
+                "bbox": [
+                    268,
+                    226,
+                    711,
+                    261
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7735,
+                "bbox": [
+                    268,
+                    271,
+                    714,
+                    307
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9613,
+                "bbox": [
+                    165,
+                    340,
+                    824,
+                    432
+                ],
+                "index": 5,
+                "latex": "\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { \\ } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { \\prime } ( t ) + b _ { 0 } x ( t ) } } \\end{array}"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    301,
+                    21,
+                    700,
+                    62
+                ],
+                "score": 0.994,
+                "text": "1. 连续LTI系统的时域描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    210,
+                    108,
+                    777,
+                    137
+                ],
+                "score": 1.0,
+                "text": "描述不同连续时间系统的数学模型是相似的，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    207,
+                    156,
+                    776,
+                    181
+                ],
+                "score": 1.0,
+                "text": "其输入-输出关系都可利用微分方程进行描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    268,
+                    225,
+                    710,
+                    260
+                ],
+                "score": 1.0,
+                "text": "连续时间LTI系统的输入-输出关系"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    268,
+                    270,
+                    713,
+                    306
+                ],
+                "score": 1.0,
+                "text": "可由线性常系数微分方程进行描述"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

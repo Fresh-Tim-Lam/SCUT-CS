@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "txid": "20261020T065354Z-01",
+ "session_id": "manual-force",
+ "ts": 1792479234229,
+ "plugin": null,
+ "tool_id": "force_save",
+ "files": [
+  {
+   "rel_path": "教材/02_第2章_软件生存期模型.md",
+   "existed": true,
+   "sha256": "1ec51a694d954a56c1c5731be561c0d04a567f7076aca31e53a39a917d581a1b",
+   "bytes": 41804
+  }
+ ]
+}

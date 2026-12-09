@@ -1,0 +1,118 @@
+[
+    [
+        {
+            "type": "paragraph_title",
+            "bbox": [
+                0.283,
+                0.046,
+                0.717,
+                0.126
+            ],
+            "angle": 0,
+            "content": "连续LTI系统响应的时域分析"
+        },
+        {
+            "type": "image",
+            "bbox": [
+                0.147,
+                0.301,
+                0.806,
+                0.495
+            ],
+            "angle": 0,
+            "content": "",
+            "sub_type": "flowchart"
+        },
+        {
+            "type": "list",
+            "bbox": [
+                0.231,
+                0.626,
+                0.736,
+                0.927
+            ],
+            "angle": 0,
+            "content": null
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.231,
+                0.626,
+                0.735,
+                0.7
+            ],
+            "angle": 0,
+            "content": "\\(\\spadesuit\\) 基于求解线性常系数微分方程的方法",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.231,
+                0.749,
+                0.735,
+                0.82
+            ],
+            "angle": 0,
+            "content": "\\(\\spadesuit\\) 基于零输入响应与零状态响应的方法",
+            "merge_prev": false
+        },
+        {
+            "type": "text",
+            "bbox": [
+                0.231,
+                0.856,
+                0.735,
+                0.927
+            ],
+            "angle": 0,
+            "content": "\\(\\diamond\\) 连续LTI系统的时域特性—冲激响应",
+            "merge_prev": false
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.282,
+                0.043,
+                0.717,
+                0.126
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.229,
+                0.621,
+                0.735,
+                0.698
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.231,
+                0.751,
+                0.733,
+                0.815
+            ],
+            "text": "",
+            "score": 1.0
+        },
+        {
+            "type": "ocr_text",
+            "bbox": [
+                0.231,
+                0.854,
+                0.734,
+                0.925
+            ],
+            "text": "",
+            "score": 1.0
+        }
+    ]
+]

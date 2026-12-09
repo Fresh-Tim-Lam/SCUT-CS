@@ -1,0 +1,170 @@
+{
+  "file": "13_第13章_软件项目管理.md",
+  "kps": [
+    {
+      "line": 5,
+      "name": "13.1 软件项目管理概述",
+      "id": "software-project-management-overview"
+    },
+    {
+      "line": 7,
+      "name": "13.1.1 软件项目管理的目标",
+      "id": "software-project-management-goals"
+    },
+    {
+      "line": 18,
+      "name": "13.1.2 软件项目管理涉及的几个方面",
+      "id": "software-project-management-aspects"
+    },
+    {
+      "line": 80,
+      "name": "13.2 项目估算",
+      "id": "project-estimation"
+    },
+    {
+      "line": 84,
+      "name": "13.2.1 项目策划与项目估算",
+      "id": "project-planning-and-estimation"
+    },
+    {
+      "line": 117,
+      "name": "13.2.2 软件规模估算的功能点方法",
+      "id": "function-point-method"
+    },
+    {
+      "line": 382,
+      "name": "13.2.3 软件开发成本估算",
+      "id": "software-cost-estimation"
+    },
+    {
+      "line": 649,
+      "name": "13.3 风险管理",
+      "id": "risk-management"
+    },
+    {
+      "line": 657,
+      "name": "13.3.1 什么是软件风险",
+      "id": "software-risk-definition"
+    },
+    {
+      "line": 716,
+      "name": "13.3.2 风险管理的任务",
+      "id": "risk-management-tasks"
+    },
+    {
+      "line": 812,
+      "name": "13.3.3 风险评估",
+      "id": "risk-assessment"
+    },
+    {
+      "line": 924,
+      "name": "13.3.4 风险控制",
+      "id": "risk-control"
+    },
+    {
+      "line": 993,
+      "name": "13.3.5 做好风险管理的建议",
+      "id": "risk-management-recommendations"
+    },
+    {
+      "line": 1019,
+      "name": "13.4 进度管理",
+      "id": "schedule-management"
+    },
+    {
+      "line": 1021,
+      "name": "13.4.1 进度控制问题",
+      "id": "schedule-control-problems"
+    },
+    {
+      "line": 1116,
+      "name": "13.4.2 甘特图",
+      "id": "gantt-chart"
+    },
+    {
+      "line": 1150,
+      "name": "13.4.3 时标网状图",
+      "id": "time-scaled-network-diagram"
+    },
+    {
+      "line": 1178,
+      "name": "13.4.4 PERT图",
+      "id": "pert-chart"
+    },
+    {
+      "line": 1283,
+      "name": "13.5 需求管理",
+      "id": "requirements-management"
+    },
+    {
+      "line": 1291,
+      "name": "13.5.1 系统需求与软件需求",
+      "id": "system-and-software-requirements"
+    },
+    {
+      "line": 1398,
+      "name": "13.5.2 需求工程",
+      "id": "requirements-engineering"
+    },
+    {
+      "line": 1468,
+      "name": "13.5.3 需求变更",
+      "id": "requirements-change"
+    },
+    {
+      "line": 1585,
+      "name": "13.5.4 需求变更控制",
+      "id": "requirements-change-control"
+    },
+    {
+      "line": 1818,
+      "name": "13.5.5 可追溯性管理",
+      "id": "traceability-management"
+    },
+    {
+      "line": 1882,
+      "name": "13.6 配置管理",
+      "id": "configuration-management"
+    },
+    {
+      "line": 1886,
+      "name": "13.6.1 什么是软件配置管理",
+      "id": "software-configuration-management"
+    },
+    {
+      "line": 1923,
+      "name": "13.6.2 软件配置标识",
+      "id": "software-configuration-identification"
+    },
+    {
+      "line": 2013,
+      "name": "13.6.3 变更管理",
+      "id": "change-management"
+    },
+    {
+      "line": 2199,
+      "name": "13.6.4 版本控制",
+      "id": "version-control"
+    },
+    {
+      "line": 2284,
+      "name": "13.6.5 系统建立",
+      "id": "system-build"
+    },
+    {
+      "line": 2304,
+      "name": "13.6.6 配置审核",
+      "id": "configuration-audit"
+    },
+    {
+      "line": 2325,
+      "name": "13.6.7 配置状态报告",
+      "id": "configuration-status-reporting"
+    },
+    {
+      "line": 2358,
+      "name": "13.7 质量管理",
+      "id": "quality-management"
+    }
+  ]
+}

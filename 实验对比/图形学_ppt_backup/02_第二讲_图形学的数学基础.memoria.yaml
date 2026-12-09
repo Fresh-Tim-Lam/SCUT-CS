@@ -1,0 +1,372 @@
+schema_version: 1
+file: ppt/02_第二讲_图形学的数学基础.md
+knowledge_points:
+- id: ppt-l2-01-计算机图形学与虚拟现实
+  name: 计算机图形学与虚拟现实
+  range:
+    start:
+      snippet: '## 计算机图形学与虚拟现实'
+      line_hint: 6
+    end:
+      snippet: 华南理工大学计算机科学与工程学院 | 2026 年秋季学期
+      line_hint: 12
+- id: ppt-l2-02-今天要建立的数学工具箱
+  name: 今天要建立的数学工具箱
+  range:
+    start:
+      snippet: '## 今天要建立的数学工具箱'
+      line_hint: 14
+    end:
+      snippet: 贯穿问题给定一组点，怎样表示方向、估计结构，并构造连续函数？
+      line_hint: 20
+- id: ppt-l2-03-一张路线图-数学怎样进入图形学
+  name: 一张路线图：数学怎样进入图形学？
+  range:
+    start:
+      snippet: '## 一张路线图：数学怎样进入图形学？'
+      line_hint: 22
+    end:
+      snippet: 公式不是终点：每个公式都要对应一个几何动作或数值问题
+      line_hint: 26
+- id: ppt-l2-04-点-向量与法向-长得相似-语义不同
+  name: 点、向量与法向：长得相似，语义不同
+  range:
+    start:
+      snippet: '## 点、向量与法向：长得相似，语义不同'
+      line_hint: 28
+    end:
+      snippet: 两个点直接相加通常没有几何意义。
+      line_hint: 44
+- id: ppt-l2-05-向量运算-线性组合是共同语言
+  name: 向量运算：线性组合是共同语言
+  range:
+    start:
+      snippet: '## 向量运算：线性组合是共同语言'
+      line_hint: 46
+    end:
+      snippet: '- ▶ 动画：姿态与关键帧混合'
+      line_hint: 60
+- id: ppt-l2-06-长度与归一化-把大小和方向分开
+  name: 长度与归一化：把大小和方向分开
+  range:
+    start:
+      snippet: '## 长度与归一化：把大小和方向分开'
+      line_hint: 62
+    end:
+      snippet: 零向量不能归一化；程序中需要先检查长度阈值。
+      line_hint: 76
+- id: ppt-l2-07-点积-测量夹角-也完成投影
+  name: 点积：测量夹角，也完成投影
+  range:
+    start:
+      snippet: '## 点积：测量夹角，也完成投影'
+      line_hint: 78
+    end:
+      snippet: 应用漫反射、背面判断、投影长度
+      line_hint: 94
+- id: ppt-l2-08-叉积-构造垂直方向与朝向测试
+  name: 叉积：构造垂直方向与朝向测试
+  range:
+    start:
+      snippet: '## 叉积：构造垂直方向与朝向测试'
+      line_hint: 96
+    end:
+      snippet: '- ▶ 局部坐标系：从两个方向构造第三轴'
+      line_hint: 110
+- id: ppt-l2-09-正交归一基-用三个方向描述局部世界
+  name: 正交归一基：用三个方向描述局部世界
+  range:
+    start:
+      snippet: '## 正交归一基：用三个方向描述局部世界'
+      line_hint: 112
+    end:
+      snippet: 例相机坐标系、切线空间、骨骼局部坐标
+      line_hint: 124
+- id: ppt-l2-10-换基-向量不变-坐标会变
+  name: 换基：向量不变，坐标会变
+  range:
+    start:
+      snippet: '## 换基：向量不变，坐标会变'
+      line_hint: 126
+    end:
+      snippet: 变换向量和变换坐标系常使用互逆矩阵；先明确“谁在动”。
+      line_hint: 142
+- id: ppt-l2-11-矩阵不是数字表-它是一组基向量的去向
+  name: 矩阵不是数字表：它是一组基向量的去向
+  range:
+    start:
+      snippet: '## 矩阵不是数字表：它是一组基向量的去向'
+      line_hint: 144
+    end:
+      snippet: 加法与数乘保持
+      line_hint: 160
+- id: ppt-l2-12-常见二维线性变换
+  name: 常见二维线性变换
+  range:
+    start:
+      snippet: '## 常见二维线性变换'
+      line_hint: 162
+    end:
+      snippet: 原形
+      line_hint: 171
+- id: ppt-l2-13-矩阵乘法-组合顺序从右向左执行
+  name: 矩阵乘法：组合顺序从右向左执行
+  range:
+    start:
+      snippet: '## 矩阵乘法：组合顺序从右向左执行'
+      line_hint: 179
+    end:
+      snippet: 可预先合并静态变换。
+      line_hint: 201
+- id: ppt-l2-14-转置-逆与正交矩阵
+  name: 转置、逆与正交矩阵
+  range:
+    start:
+      snippet: '## 转置、逆与正交矩阵'
+      line_hint: 203
+    end:
+      snippet: 保持长度与夹角。
+      line_hint: 227
+- id: ppt-l2-15-齐次坐标-让平移也进入矩阵乘法
+  name: 齐次坐标：让平移也进入矩阵乘法
+  range:
+    start:
+      snippet: '## 齐次坐标：让平移也进入矩阵乘法'
+      line_hint: 231
+    end:
+      snippet: 3D 图形学使用 4 4 齐次矩阵。
+      line_hint: 249
+- id: ppt-l2-16-为什么法线不能总跟着位置一起变
+  name: 为什么法线不能总跟着位置一起变？
+  range:
+    start:
+      snippet: '## 为什么法线不能总跟着位置一起变？'
+      line_hint: 251
+    end:
+      snippet: 纯旋转或均匀缩放时方向一致；非均匀缩放下必须使用逆转置并重新归一化。
+      line_hint: 269
+- id: ppt-l2-17-线性方程-求一个恰好满足约束的解
+  name: 线性方程：求一个恰好满足约束的解
+  range:
+    start:
+      snippet: '## 线性方程：求一个恰好满足约束的解'
+      line_hint: 271
+    end:
+      snippet: 测量点、像素值和扫描数据很少恰好满足一个模型，于是需要“最接近”的解。
+      line_hint: 283
+- id: ppt-l2-18-最小二乘-把无解问题改成距离最小
+  name: 最小二乘：把无解问题改成距离最小
+  range:
+    start:
+      snippet: '## 最小二乘：把无解问题改成距离最小'
+      line_hint: 285
+    end:
+      snippet: 法方程便于推导，但实际求解常优先 QR或 SVD，以减少条件数恶化。
+      line_hint: 301
+- id: ppt-l2-19-特征向量-变换后方向不变的轴
+  name: 特征向量：变换后方向不变的轴
+  range:
+    start:
+      snippet: '## 特征向量：变换后方向不变的轴'
+      line_hint: 303
+    end:
+      snippet: 伏笔 PCA 将寻找协方差矩阵的主特征向量
+      line_hint: 321
+- id: ppt-l2-20-SVD-任意矩阵都能拆成旋转-缩放-旋转
+  name: SVD：任意矩阵都能拆成旋转、缩放、旋转
+  range:
+    start:
+      snippet: '## SVD：任意矩阵都能拆成旋转、缩放、旋转'
+      line_hint: 323
+    end:
+      snippet: 低秩近似保留最大的若干奇异值，得到最优的压缩近似。
+      line_hint: 329
+- id: ppt-l2-21-伪逆-SVD-把最小二乘写成可解释的形式
+  name: 伪逆：SVD 把最小二乘写成可解释的形式
+  range:
+    start:
+      snippet: '## 伪逆：SVD 把最小二乘写成可解释的形式'
+      line_hint: 331
+    end:
+      snippet: 代价通常比直接分解更贵，但更稳健
+      line_hint: 356
+- id: ppt-l2-22-PCA-的问题-哪一个方向最能解释数据
+  name: PCA 的问题：哪一个方向最能解释数据？
+  range:
+    start:
+      snippet: '## PCA 的问题：哪一个方向最能解释数据？'
+      line_hint: 358
+    end:
+      snippet: Analysis
+      line_hint: 370
+- id: ppt-l2-23-PCA-第一步-中心化-再构造协方差
+  name: PCA 第一步：中心化，再构造协方差
+  range:
+    start:
+      snippet: '## PCA 第一步：中心化，再构造协方差'
+      line_hint: 372
+    end:
+      snippet: '- ▶ 非对角项描述坐标共同变化'
+      line_hint: 394
+- id: ppt-l2-24-PCA-推导-最大投影方差变成特征值问题
+  name: PCA 推导：最大投影方差变成特征值问题
+  range:
+    start:
+      snippet: '## PCA 推导：最大投影方差变成特征值问题'
+      line_hint: 396
+    end:
+      snippet: '### 特征值就是该主方向上的方差'
+      line_hint: 424
+- id: ppt-l2-25-投影与重建-用-k个数近似-d-维样本
+  name: 投影与重建：用 k个数近似 d 维样本
+  range:
+    start:
+      snippet: '## 投影与重建：用 k个数近似 d 维样本'
+      line_hint: 426
+    end:
+      snippet: \frac {\sum_ {i = 1} ^ {k} \lambda_ {i}}{\sum_ {i = 1} ^ {d} \lambda_ {i}}
+      line_hint: 447
+- id: ppt-l2-26-图形学应用-用局部-PCA-估计点云法向
+  name: 图形学应用：用局部 PCA 估计点云法向
+  range:
+    start:
+      snippet: '## 图形学应用：用局部 PCA 估计点云法向'
+      line_hint: 450
+    end:
+      snippet: 法向仍有正负二义性，需要额外的朝向传播或视点约束。
+      line_hint: 463
+- id: ppt-l2-27-常见局限
+  name: 常见局限
+  range:
+    start:
+      snippet: '## 常见局限'
+      line_hint: 467
+    end:
+      snippet: 对策局部 PCA、核方法、流形学习、自编码器
+      line_hint: 474
+- id: ppt-l2-28-插值与拟合-两种不同的承诺
+  name: 插值与拟合：两种不同的承诺
+  range:
+    start:
+      snippet: '## 插值与拟合：两种不同的承诺'
+      line_hint: 476
+    end:
+      snippet: 用整体误差换取平滑、简洁与抗噪声。
+      line_hint: 488
+- id: ppt-l2-29-线性插值-最基本的加权平均
+  name: 线性插值：最基本的加权平均
+  range:
+    start:
+      snippet: '## 线性插值：最基本的加权平均'
+      line_hint: 492
+    end:
+      snippet: 应用关键帧、颜色、深度、纹理坐标
+      line_hint: 504
+- id: ppt-l2-30-重心坐标-把线性插值推广到三角形
+  name: 重心坐标：把线性插值推广到三角形
+  range:
+    start:
+      snippet: '## 重心坐标：把线性插值推广到三角形'
+      line_hint: 506
+    end:
+      snippet: 屏幕空间的线性插值通常需要做透视校正。
+      line_hint: 524
+- id: ppt-l2-31-双线性与三线性插值-逐轴组合-lerp
+  name: 双线性与三线性插值：逐轴组合 lerp
+  range:
+    start:
+      snippet: '## 双线性与三线性插值：逐轴组合 lerp'
+      line_hint: 526
+    end:
+      snippet: '- 纹理过滤中“三线性”也常指两个mip 层之间再做一次 lerp'
+      line_hint: 544
+- id: ppt-l2-32-连续性-位置连续还不等于运动平滑
+  name: 连续性：位置连续还不等于运动平滑
+  range:
+    start:
+      snippet: '## 连续性：位置连续还不等于运动平滑'
+      line_hint: 546
+    end:
+      snippet: 动画常关注速度连续，几何造型还可能关注曲率连续
+      line_hint: 568
+- id: ppt-l2-33-三次-Hermite-插值-端点位置加端点切向
+  name: 三次 Hermite 插值：端点位置加端点切向
+  range:
+    start:
+      snippet: '## 三次 Hermite 插值：端点位置加端点切向'
+      line_hint: 570
+    end:
+      snippet: 一段只依赖两个端点及其切向，适合拼接成$C ^ { 1 }$ 曲线。
+      line_hint: 592
+- id: ppt-l2-34-高次多项式不一定更好-Runge-现象与样条
+  name: 高次多项式不一定更好：Runge 现象与样条
+  range:
+    start:
+      snippet: '## 高次多项式不一定更好：Runge 现象与样条'
+      line_hint: 594
+    end:
+      snippet: '- ▶ 三次样条可达到 $C ^ { 2 }$'
+      line_hint: 606
+- id: ppt-l2-35-直线与多项式拟合-从模型写出设计矩阵
+  name: 直线与多项式拟合：从模型写出设计矩阵
+  range:
+    start:
+      snippet: '## 直线与多项式拟合：从模型写出设计矩阵'
+      line_hint: 608
+    end:
+      snippet: 最小化所有竖直残差的平方和
+      line_hint: 618
+- id: ppt-l2-36-最小二乘求解-公式简单-算法选择很重要
+  name: 最小二乘求解：公式简单，算法选择很重要
+  range:
+    start:
+      snippet: '## 最小二乘求解：公式简单，算法选择很重要'
+      line_hint: 620
+    end:
+      snippet: 当列向量近似线性相关时，小数据噪声可能造成大参数变化。缩放坐标、换用正交基或加入正则项都能改善问题。
+      line_hint: 648
+- id: ppt-l2-37-噪声-过拟合与离群点-三种不同问题
+  name: 噪声、过拟合与离群点：三种不同问题
+  range:
+    start:
+      snippet: '## 噪声、过拟合与离群点：三种不同问题'
+      line_hint: 650
+    end:
+      snippet: 辨析正则化防复杂，权重表达置信度，RANSAC 对抗大离群点
+      line_hint: 675
+- id: ppt-l2-38-同一组点-四个问题-四种答案
+  name: 同一组点，四个问题，四种答案
+  range:
+    start:
+      snippet: '## 同一组点，四个问题，四种答案'
+      line_hint: 677
+    end:
+      snippet: 数据是否可信？结果是否必须经过样本？模型应当全局还是局部？需要保留什么结构？
+      line_hint: 688
+- id: ppt-l2-39-课堂练习-从二维点集到局部几何
+  name: 课堂练习：从二维点集到局部几何
+  range:
+    start:
+      snippet: '## 课堂练习：从二维点集到局部几何'
+      line_hint: 690
+    end:
+      snippet: '- 5. 插值与拟合承诺不同。插值经过样本，拟合平衡误差、复杂度与鲁棒性。'
+      line_hint: 716
+- id: ppt-l2-40-表示变换分解近似
+  name: 表示变换分解近似
+  range:
+    start:
+      snippet: '## 表示变换分解近似'
+      line_hint: 718
+    end:
+      snippet: '- 6. Gene H. Golub and Charles F. Van Loan, Matrix Computations, 4th ed., Johns Hopkins University Press.'
+      line_hint: 725
+- id: ppt-l2-41-Q-A
+  name: Q & A
+  range:
+    start:
+      snippet: '## Q & A'
+      line_hint: 727
+    end:
+      snippet: chhxian@scut.edu.cn
+      line_hint: 729

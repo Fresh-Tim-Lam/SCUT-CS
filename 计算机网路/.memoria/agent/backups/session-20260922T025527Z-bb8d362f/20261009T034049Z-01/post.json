@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "txid": "20261009T034049Z-01",
+ "files": {
+  "教材/02_第2章.md": {
+   "existed": true,
+   "sha256": "f73cf5b462ddd8440894a2f6a6c53dc022c06f041d3f5a44066d1d40d06fafff",
+   "bytes": 171725
+  },
+  ".memoria/sidecars/教材/02_第2章.memoria.yaml": {
+   "existed": true,
+   "sha256": "ff6568f212c398d1fce7eb6265aa5ade40032c5d3918c66d8bcaf0acf7abaea0",
+   "bytes": 657
+  },
+  "教材/04_第4章.md": {
+   "existed": true,
+   "sha256": "d9faf9d14525ff2b8c5684b7fbf905fd267ed3366090d3c339bba5ff5a0eeb40",
+   "bytes": 169441
+  },
+  ".memoria/sidecars/教材/04_第4章.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/annotation-style.md": {
+   "existed": true,
+   "sha256": "365ddf3ccc352280808698cafa9879795f6f2b65cca6bd994d6283980dabee47",
+   "bytes": 5053
+  },
+  ".memoria/sidecars/notes/annotation-style.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "cf5c307f8f8c00165281195efa3cc3513e6139ba8b811b0550539e13ad9cfe72",
+   "bytes": 4039
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "bb1fe8132770de458ebe57db6eea003c68bde05848e0e9bc0749c817d6118cc4",
+   "bytes": 1231334
+  }
+ }
+}

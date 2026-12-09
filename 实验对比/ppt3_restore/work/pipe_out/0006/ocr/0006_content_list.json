@@ -1,0 +1,60 @@
+[
+    {
+        "type": "text",
+        "text": "1. 连续LTI系统的时域描述",
+        "text_level": 2,
+        "bbox": [
+            299,
+            39,
+            698,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "描述不同连续时间系统的数学模型是相似的，其输入-输出关系都可利用微分方程进行描述",
+        "bbox": [
+            196,
+            214,
+            781,
+            378
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "连续时间LTI系统的输入-输出关系",
+        "bbox": [
+            265,
+            457,
+            706,
+            525
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "可由线性常系数微分方程进行描述",
+        "bbox": [
+            265,
+            548,
+            711,
+            621
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/109141afb980b719cfbc0155d127ce21b10fe6ca48af16ca29d05f54e312cd37.jpg",
+        "text": "$$\n\\begin{array} { c } { { y ^ { ( n ) } ( t ) + a _ { n - 1 } y ^ { ( n - 1 ) } ( t ) + \\cdots + a _ { 1 } y ^ { \\prime } ( t ) + a _ { 0 } y ( t ) } } \\\\ { { \\ } } \\\\ { { = b _ { m } x ^ { ( m ) } ( t ) + b _ { m - 1 } x ^ { ( m - 1 ) } ( t ) + \\cdots + b _ { 1 } x ^ { \\prime } ( t ) + b _ { 0 } x ( t ) } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            163,
+            689,
+            819,
+            875
+        ],
+        "page_idx": 0
+    }
+]

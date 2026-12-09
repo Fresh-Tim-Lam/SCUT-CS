@@ -1,0 +1,775 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9296,
+                    "bbox": [
+                        108,
+                        7,
+                        252,
+                        22
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 连续LTI系统的时域描述",
+                                    "score": 0.993
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.8968,
+                    "bbox": [
+                        61,
+                        38,
+                        294,
+                        51
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                38,
+                                294,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        38,
+                                        294,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统具有线性特性和非时变特性，因此有：",
+                                    "score": 0.983
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9277,
+                    "bbox": [
+                        60,
+                        65,
+                        122,
+                        78
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                60,
+                                64,
+                                123,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        64,
+                                        123,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "微分特性",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8816,
+                    "bbox": [
+                        59,
+                        86,
+                        142,
+                        102
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                84,
+                                141,
+                                103
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        84,
+                                        73,
+                                        103
+                                    ],
+                                    "type": "text",
+                                    "content": "若",
+                                    "score": 0.996
+                                },
+                                {
+                                    "bbox": [
+                                        73,
+                                        87,
+                                        141,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x ( t ) \\longrightarrow y ( t )",
+                                    "score": 0.5958
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9355,
+                    "bbox": [
+                        60,
+                        118,
+                        122,
+                        131
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                60,
+                                117,
+                                122,
+                                131
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        117,
+                                        122,
+                                        131
+                                    ],
+                                    "type": "text",
+                                    "content": "积分特性",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8569,
+                    "bbox": [
+                        59,
+                        141,
+                        142,
+                        156
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                139,
+                                141,
+                                158
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        139,
+                                        72,
+                                        158
+                                    ],
+                                    "type": "text",
+                                    "content": "若",
+                                    "score": 0.984
+                                },
+                                {
+                                    "bbox": [
+                                        73,
+                                        141,
+                                        141,
+                                        156
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x ( t ) \\longrightarrow y ( t )",
+                                    "score": 0.5442
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.8564,
+                    "bbox": [
+                        165,
+                        88,
+                        189,
+                        101
+                    ],
+                    "index": 8,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                164,
+                                86,
+                                190,
+                                102
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        164,
+                                        86,
+                                        190,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": "则有",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.7754,
+                    "bbox": [
+                        198,
+                        80,
+                        284,
+                        111
+                    ],
+                    "index": 9,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                198,
+                                80,
+                                284,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        198,
+                                        80,
+                                        284,
+                                        111
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\frac { \\mathrm { d } x ( t ) } { \\mathrm { d } t } \\longrightarrow \\frac { \\mathrm { d } y ( t ) } { \\mathrm { d } t }",
+                                    "image_path": "a20937de3c2aad132ba87fd56cc78951801b6ef9f1de569b53a04007068b9593.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.5364,
+                    "bbox": [
+                        166,
+                        135,
+                        314,
+                        157
+                    ],
+                    "index": 10,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                164,
+                                135,
+                                314,
+                                158
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        164,
+                                        137,
+                                        192,
+                                        158
+                                    ],
+                                    "type": "text",
+                                    "content": "则有",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        200,
+                                        135,
+                                        314,
+                                        156
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\int _ { - \\infty } ^ { t } x ( \\tau ) \\mathrm { d } \\tau \\longrightarrow \\int _ { - \\infty } ^ { t } y ( \\tau ) \\mathrm { d } \\tau",
+                                    "score": 0.6486
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [
+                {
+                    "score": 0.4994,
+                    "bbox": [
+                        23,
+                        167,
+                        79,
+                        177
+                    ],
+                    "index": 1,
+                    "type": "footer",
+                    "lines": [
+                        {
+                            "bbox": [
+                                23,
+                                167,
+                                79,
+                                177
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        23,
+                                        167,
+                                        79,
+                                        177
+                                    ],
+                                    "type": "text",
+                                    "content": "④②②⑥②",
+                                    "score": 0.62
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "para_blocks": [
+                {
+                    "score": 0.9296,
+                    "bbox": [
+                        108,
+                        7,
+                        252,
+                        22
+                    ],
+                    "index": 2,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "1. 连续LTI系统的时域描述",
+                                    "score": 0.993
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.8968,
+                    "bbox": [
+                        61,
+                        38,
+                        294,
+                        51
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                61,
+                                38,
+                                294,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        61,
+                                        38,
+                                        294,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统具有线性特性和非时变特性，因此有：",
+                                    "score": 0.983
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        61,
+                        38,
+                        294,
+                        51
+                    ]
+                },
+                {
+                    "score": 0.9277,
+                    "bbox": [
+                        60,
+                        65,
+                        122,
+                        78
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                60,
+                                64,
+                                123,
+                                78
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        64,
+                                        123,
+                                        78
+                                    ],
+                                    "type": "text",
+                                    "content": "微分特性",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        60,
+                        64,
+                        123,
+                        78
+                    ]
+                },
+                {
+                    "score": 0.8816,
+                    "bbox": [
+                        59,
+                        86,
+                        142,
+                        102
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                84,
+                                141,
+                                103
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        84,
+                                        73,
+                                        103
+                                    ],
+                                    "type": "text",
+                                    "content": "若",
+                                    "score": 0.996
+                                },
+                                {
+                                    "bbox": [
+                                        73,
+                                        87,
+                                        141,
+                                        101
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x ( t ) \\longrightarrow y ( t )",
+                                    "score": 0.5958
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        57,
+                        84,
+                        141,
+                        103
+                    ]
+                },
+                {
+                    "score": 0.9355,
+                    "bbox": [
+                        60,
+                        118,
+                        122,
+                        131
+                    ],
+                    "index": 6,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                60,
+                                117,
+                                122,
+                                131
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        60,
+                                        117,
+                                        122,
+                                        131
+                                    ],
+                                    "type": "text",
+                                    "content": "积分特性",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        60,
+                        117,
+                        122,
+                        131
+                    ]
+                },
+                {
+                    "score": 0.8569,
+                    "bbox": [
+                        59,
+                        141,
+                        142,
+                        156
+                    ],
+                    "index": 7,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                139,
+                                141,
+                                158
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        139,
+                                        72,
+                                        158
+                                    ],
+                                    "type": "text",
+                                    "content": "若",
+                                    "score": 0.984
+                                },
+                                {
+                                    "bbox": [
+                                        73,
+                                        141,
+                                        141,
+                                        156
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x ( t ) \\longrightarrow y ( t )",
+                                    "score": 0.5442
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        57,
+                        139,
+                        141,
+                        158
+                    ]
+                },
+                {
+                    "score": 0.8564,
+                    "bbox": [
+                        165,
+                        88,
+                        189,
+                        101
+                    ],
+                    "index": 8,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                164,
+                                86,
+                                190,
+                                102
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        164,
+                                        86,
+                                        190,
+                                        102
+                                    ],
+                                    "type": "text",
+                                    "content": "则有",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        164,
+                        86,
+                        190,
+                        102
+                    ]
+                },
+                {
+                    "score": 0.7754,
+                    "bbox": [
+                        198,
+                        80,
+                        284,
+                        111
+                    ],
+                    "index": 9,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                198,
+                                80,
+                                284,
+                                111
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        198,
+                                        80,
+                                        284,
+                                        111
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\frac { \\mathrm { d } x ( t ) } { \\mathrm { d } t } \\longrightarrow \\frac { \\mathrm { d } y ( t ) } { \\mathrm { d } t }",
+                                    "image_path": "a20937de3c2aad132ba87fd56cc78951801b6ef9f1de569b53a04007068b9593.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.5364,
+                    "bbox": [
+                        166,
+                        135,
+                        314,
+                        157
+                    ],
+                    "index": 10,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                164,
+                                135,
+                                314,
+                                158
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        164,
+                                        137,
+                                        192,
+                                        158
+                                    ],
+                                    "type": "text",
+                                    "content": "则有",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        200,
+                                        135,
+                                        314,
+                                        156
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "\\int _ { - \\infty } ^ { t } x ( \\tau ) \\mathrm { d } \\tau \\longrightarrow \\int _ { - \\infty } ^ { t } y ( \\tau ) \\mathrm { d } \\tau",
+                                    "score": 0.6486
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        164,
+                        135,
+                        314,
+                        158
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

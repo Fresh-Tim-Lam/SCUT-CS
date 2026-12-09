@@ -1,0 +1,372 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.8402,
+                    "bbox": [
+                        107,
+                        7,
+                        252,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 离散LTI系统的时域描述",
+                                    "score": 0.988
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9563,
+                    "bbox": [
+                        55,
+                        38,
+                        262,
+                        51
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                38,
+                                262,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        38,
+                                        262,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "离散LTI系统一般用线性常系数差分方程描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9652,
+                    "bbox": [
+                        53,
+                        62,
+                        299,
+                        94
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                62,
+                                299,
+                                94
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        62,
+                                        299,
+                                        94
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array} { l } { { a _ { 0 } y [ k ] + a _ { 1 } y [ k - 1 ] + \\dots + a _ { n - 1 } y [ k - n + 1 ] + a _ { n } y [ k - n ] } } \\\\ { { \\ } } \\\\ { { = b _ { 0 } x [ k ] + b _ { 1 } x [ k - 1 ] + \\dots + b _ { m - 1 } x [ k - m + 1 ] + b _ { m } x [ k - m ] } } \\end{array}",
+                                    "image_path": "e42dc3bbe8cd988ca2c89b7f75468602f1c47e8472cacbec15084112e5318d05.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.907,
+                    "bbox": [
+                        53,
+                        115,
+                        97,
+                        128
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                113,
+                                98,
+                                129
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        113,
+                                        98,
+                                        129
+                                    ],
+                                    "type": "text",
+                                    "content": "或简写成",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9649,
+                    "bbox": [
+                        120,
+                        105,
+                        252,
+                        137
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                120,
+                                105,
+                                252,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        120,
+                                        105,
+                                        252,
+                                        137
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\sum _ { i = 0 } ^ { n } a _ { i } y [ k - i ] = \\sum _ { j = 0 } ^ { m } b _ { j } x [ k - j ]",
+                                    "image_path": "3848d6a95c61c858c5ae93d6a336a9d80b8a49cc00463741ac2fda08555eb793.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.8402,
+                    "bbox": [
+                        107,
+                        7,
+                        252,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                108,
+                                7,
+                                252,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        108,
+                                        7,
+                                        252,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2. 离散LTI系统的时域描述",
+                                    "score": 0.988
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9563,
+                    "bbox": [
+                        55,
+                        38,
+                        262,
+                        51
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                55,
+                                38,
+                                262,
+                                51
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        55,
+                                        38,
+                                        262,
+                                        51
+                                    ],
+                                    "type": "text",
+                                    "content": "离散LTI系统一般用线性常系数差分方程描述",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        55,
+                        38,
+                        262,
+                        51
+                    ]
+                },
+                {
+                    "score": 0.9652,
+                    "bbox": [
+                        53,
+                        62,
+                        299,
+                        94
+                    ],
+                    "index": 3,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                53,
+                                62,
+                                299,
+                                94
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        53,
+                                        62,
+                                        299,
+                                        94
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\begin{array} { l } { { a _ { 0 } y [ k ] + a _ { 1 } y [ k - 1 ] + \\dots + a _ { n - 1 } y [ k - n + 1 ] + a _ { n } y [ k - n ] } } \\\\ { { \\ } } \\\\ { { = b _ { 0 } x [ k ] + b _ { 1 } x [ k - 1 ] + \\dots + b _ { m - 1 } x [ k - m + 1 ] + b _ { m } x [ k - m ] } } \\end{array}",
+                                    "image_path": "e42dc3bbe8cd988ca2c89b7f75468602f1c47e8472cacbec15084112e5318d05.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.907,
+                    "bbox": [
+                        53,
+                        115,
+                        97,
+                        128
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                52,
+                                113,
+                                98,
+                                129
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        52,
+                                        113,
+                                        98,
+                                        129
+                                    ],
+                                    "type": "text",
+                                    "content": "或简写成",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        52,
+                        113,
+                        98,
+                        129
+                    ]
+                },
+                {
+                    "score": 0.9649,
+                    "bbox": [
+                        120,
+                        105,
+                        252,
+                        137
+                    ],
+                    "index": 5,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                120,
+                                105,
+                                252,
+                                137
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        120,
+                                        105,
+                                        252,
+                                        137
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "\\sum _ { i = 0 } ^ { n } a _ { i } y [ k - i ] = \\sum _ { j = 0 } ^ { m } b _ { j } x [ k - j ]",
+                                    "image_path": "3848d6a95c61c858c5ae93d6a336a9d80b8a49cc00463741ac2fda08555eb793.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

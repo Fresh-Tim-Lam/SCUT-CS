@@ -1,0 +1,34 @@
+{
+ "v": 1,
+ "txid": "20261029T040237Z-01",
+ "session_id": "session-20261027T011706Z-0cb419b6",
+ "ts": 1793246557448,
+ "plugin": null,
+ "tool_id": null,
+ "files": [
+  {
+   "rel_path": "教材/03_第3章_模拟信号的数字编码.md",
+   "existed": true,
+   "sha256": "e9f200cbebf72504da0ce36d8d74d3fcf1432ab29a3c443b445c4b1068449ca3",
+   "bytes": 190262
+  },
+  {
+   "rel_path": ".memoria/sidecars/教材/03_第3章_模拟信号的数字编码.memoria.yaml",
+   "existed": true,
+   "sha256": "32f80a24c05adf2b88798536988b8582b2f39d6b83a4f6cd531507f27819fa77",
+   "bytes": 14706
+  },
+  {
+   "rel_path": ".memoria/manifest.yaml",
+   "existed": true,
+   "sha256": "db899a4af04724303d118ac52a7769e054573302dd11e44903328ae171ad2543",
+   "bytes": 7421
+  },
+  {
+   "rel_path": ".memoria/pending.json",
+   "existed": true,
+   "sha256": "3bc837fd6d1c341642b2ecff8d6fecf003d317005347259e9ee60336f48b4f5e",
+   "bytes": 1013320
+  }
+ ]
+}

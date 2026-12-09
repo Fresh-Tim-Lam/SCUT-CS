@@ -1,0 +1,70 @@
+{
+ "v": 1,
+ "txid": "20260922T011646Z-01",
+ "session_id": "session-20260920T073446Z-56cb175d",
+ "ts": 1790039808607,
+ "plugin": null,
+ "tool_id": null,
+ "files": [
+  {
+   "rel_path": "animation/boonie-bears-history.md",
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  {
+   "rel_path": ".memoria/sidecars/animation/boonie-bears-history.memoria.yaml",
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  {
+   "rel_path": "animation/boonie-bears.md",
+   "existed": true,
+   "sha256": "030fea3b9ec60040eaef4131365398a5d45834c7f9d0ae7e0596477dd94ae970",
+   "bytes": 1231
+  },
+  {
+   "rel_path": ".memoria/sidecars/animation/boonie-bears.memoria.yaml",
+   "existed": true,
+   "sha256": "ffc24a53ab0c57cd707610fa99edf94b01184422a2e0b0c12060acb2b9563aef",
+   "bytes": 2373
+  },
+  {
+   "rel_path": "animation/boonie-bears-characters.md",
+   "existed": true,
+   "sha256": "c24e15853b272a5ee47c9caee6ad5023279f6fd8c80bf478052ca003f52534dd",
+   "bytes": 967
+  },
+  {
+   "rel_path": ".memoria/sidecars/animation/boonie-bears-characters.memoria.yaml",
+   "existed": true,
+   "sha256": "ef8c9da3dbc43f615925790bdaa6ab64399dac7567f5baad014958ad255a4bc8",
+   "bytes": 2304
+  },
+  {
+   "rel_path": "animation/boonie-bears-movies.md",
+   "existed": true,
+   "sha256": "8297a01535331c55180861dce30aadb386dc39085671144b10d433bf1aa4c257",
+   "bytes": 1086
+  },
+  {
+   "rel_path": ".memoria/sidecars/animation/boonie-bears-movies.memoria.yaml",
+   "existed": true,
+   "sha256": "d672aa6289100f907554603ba04b24af528bedef5a088eaf17c7310346ca56a0",
+   "bytes": 1089
+  },
+  {
+   "rel_path": ".memoria/manifest.yaml",
+   "existed": true,
+   "sha256": "9e883b3c0cd54e2a4593c386b5f6c83c7f122c7dc91df90b4ccf6bd1009247f9",
+   "bytes": 3017
+  },
+  {
+   "rel_path": ".memoria/pending.json",
+   "existed": true,
+   "sha256": "ccce1a5945ab8529c6f6549ae8763082cd88fded2e5dbaeeba9ee48b602e344f",
+   "bytes": 1209634
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6679,
+                "bbox": [
+                    319,
+                    11,
+                    482,
+                    39
+                ],
+                "index": 1,
+                "latex": "\\cdot x _ { 1 } ( t ) { = } \\mathrm { u } ( t ) { - } \\mathrm { u } ( t { - } 1 )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9754,
+                "bbox": [
+                    157,
+                    9,
+                    890,
+                    78
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8569,
+                "bbox": [
+                    216,
+                    46,
+                    421,
+                    76
+                ],
+                "index": 3,
+                "latex": "y _ { 1 } ( t ) = 8 ( t - 1 ) - 8 ( t - 2 )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8874,
+                "bbox": [
+                    592,
+                    48,
+                    634,
+                    76
+                ],
+                "index": 4,
+                "latex": "x _ { 2 } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9074,
+                "bbox": [
+                    829,
+                    48,
+                    871,
+                    76
+                ],
+                "index": 5,
+                "latex": "y _ { 2 } ( t )"
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9648,
+                "bbox": [
+                    191,
+                    102,
+                    375,
+                    232
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9624,
+                "bbox": [
+                    400,
+                    102,
+                    625,
+                    232
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9647,
+                "bbox": [
+                    651,
+                    102,
+                    888,
+                    231
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9406,
+                "bbox": [
+                    183,
+                    284,
+                    594,
+                    342
+                ],
+                "index": 9,
+                "latex": "x _ { 2 } ( t ) = x _ { 1 } ^ { { \\scriptscriptstyle ( - 1 ) } } ( t - 1 ) = \\int _ { - \\infty } ^ { t - 1 } \\ x _ { 1 } ( \\tau ) \\mathrm { d } \\tau"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5388,
+                "bbox": [
+                    103,
+                    282,
+                    805,
+                    464
+                ],
+                "index": 10
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.5101,
+                "bbox": [
+                    179,
+                    348,
+                    803,
+                    405
+                ],
+                "index": 11,
+                "latex": "y _ { 2 } ( t ) = y _ { 1 } ^ { ( - 1 ) } ( t - 1 ) = \\int _ { - \\infty } ^ { t - 1 } y _ { 1 } ( \\tau ) \\mathrm { d } \\tau = \\mathbf { u } ( t - 2 ) - \\mathbf { u } ( t - 3 )"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    158,
+                    9,
+                    318,
+                    41
+                ],
+                "score": 1.0,
+                "text": "【例】已知信号"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    483,
+                    10,
+                    862,
+                    38
+                ],
+                "score": 1.0,
+                "text": "通过某连续LTI系统的零状态响应为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    422,
+                    47,
+                    591,
+                    76
+                ],
+                "score": 0.996,
+                "text": "，试求该系统在"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    635,
+                    47,
+                    828,
+                    75
+                ],
+                "score": 1.0,
+                "text": "激励下产生的响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    103,
+                    291,
+                    155,
+                    334
+                ],
+                "score": 0.759,
+                "text": "解："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    174,
+                    422,
+                    280,
+                    463
+                ],
+                "score": 0.929,
+                "text": "y3(t)=?"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

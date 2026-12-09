@@ -1,0 +1,172 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8449,
+                "bbox": [
+                    283,
+                    21,
+                    720,
+                    63
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6405,
+                "bbox": [
+                    147,
+                    158,
+                    274,
+                    190
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6961,
+                "bbox": [
+                    685,
+                    156,
+                    812,
+                    188
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.6488,
+                "bbox": [
+                    405,
+                    186,
+                    575,
+                    225
+                ],
+                "index": 4
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.7818,
+                "bbox": [
+                    230,
+                    309,
+                    739,
+                    347
+                ],
+                "index": 5
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8173,
+                "bbox": [
+                    230,
+                    368,
+                    738,
+                    405
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8708,
+                "bbox": [
+                    231,
+                    421,
+                    738,
+                    458
+                ],
+                "index": 7
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    283,
+                    21,
+                    718,
+                    62
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统响应的时域分析"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    145,
+                    155,
+                    273,
+                    192
+                ],
+                "score": 1.0,
+                "text": "输入信号x(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    683,
+                    153,
+                    813,
+                    190
+                ],
+                "score": 0.957,
+                "text": "输出信号y(t)"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    402,
+                    184,
+                    576,
+                    226
+                ],
+                "score": 1.0,
+                "text": "连续LTI系统"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    229,
+                    308,
+                    739,
+                    345
+                ],
+                "score": 1.0,
+                "text": "基于求解线性常系数微分方程的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    231,
+                    367,
+                    737,
+                    404
+                ],
+                "score": 1.0,
+                "text": "基于零输入响应与零状态响应的方法"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    232,
+                    420,
+                    736,
+                    457
+                ],
+                "score": 0.97,
+                "text": "连续LTI系统的时域特性—冲激响应"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

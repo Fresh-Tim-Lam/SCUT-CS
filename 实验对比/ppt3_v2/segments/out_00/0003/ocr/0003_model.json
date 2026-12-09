@@ -1,0 +1,69 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.8262,
+                "bbox": [
+                    292,
+                    21,
+                    710,
+                    64
+                ],
+                "index": 1
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8702,
+                "bbox": [
+                    282,
+                    121,
+                    706,
+                    319
+                ],
+                "index": 2
+            },
+            {
+                "cls_id": 24,
+                "label": "vision_footnote",
+                "score": 0.5824,
+                "bbox": [
+                    189,
+                    388,
+                    811,
+                    425
+                ],
+                "index": 3
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    297,
+                    22,
+                    707,
+                    60
+                ],
+                "score": 1.0,
+                "text": "线性非时变系统的时域描述"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    190,
+                    387,
+                    810,
+                    424
+                ],
+                "score": 0.999,
+                "text": "时域描述：建立系统输出与输入之间的约束关系"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

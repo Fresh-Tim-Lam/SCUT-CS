@@ -1,0 +1,420 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.8095,
+                    "bbox": [
+                        123,
+                        7,
+                        237,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                123,
+                                7,
+                                236,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        123,
+                                        7,
+                                        236,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的计算",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.6053,
+                    "bbox": [
+                        42,
+                        43,
+                        92,
+                        56
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                42,
+                                91,
+                                56
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        42,
+                                        91,
+                                        56
+                                    ],
+                                    "type": "text",
+                                    "content": "解析方法：",
+                                    "score": 0.921
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9509,
+                    "bbox": [
+                        86,
+                        62,
+                        258,
+                        75
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                86,
+                                61,
+                                258,
+                                75
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        61,
+                                        258,
+                                        75
+                                    ],
+                                    "type": "text",
+                                    "content": "直接按照卷积积分的表达式进行计算",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9395,
+                    "bbox": [
+                        87,
+                        88,
+                        256,
+                        108
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                88,
+                                256,
+                                108
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        88,
+                                        256,
+                                        108
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ( \\iota ) = \\widehat { \\vert x ( \\iota ) \\vert } ^ { * } h ( \\iota ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( \\iota - \\tau ) \\mathrm { d } \\tau",
+                                    "image_path": "e7a9e83a8e74fdbabd062fd90d2bc29f51401c38a7571b9909f931efdcfb48d9.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9506,
+                    "bbox": [
+                        83,
+                        119,
+                        262,
+                        154
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                83,
+                                120,
+                                256,
+                                135
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        120,
+                                        256,
+                                        135
+                                    ],
+                                    "type": "text",
+                                    "content": "若信号x(t)与h(t)可用解析函数式表达，",
+                                    "score": 0.98
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                83,
+                                141,
+                                261,
+                                153
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        141,
+                                        261,
+                                        153
+                                    ],
+                                    "type": "text",
+                                    "content": "则可以利用解析方法来计算卷积积分。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.8095,
+                    "bbox": [
+                        123,
+                        7,
+                        237,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                123,
+                                7,
+                                236,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        123,
+                                        7,
+                                        236,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的计算",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.6053,
+                    "bbox": [
+                        42,
+                        43,
+                        92,
+                        56
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                42,
+                                42,
+                                91,
+                                56
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        42,
+                                        42,
+                                        91,
+                                        56
+                                    ],
+                                    "type": "text",
+                                    "content": "解析方法：",
+                                    "score": 0.921
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        42,
+                        42,
+                        91,
+                        56
+                    ]
+                },
+                {
+                    "score": 0.9509,
+                    "bbox": [
+                        86,
+                        62,
+                        258,
+                        75
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                86,
+                                61,
+                                258,
+                                75
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        61,
+                                        258,
+                                        75
+                                    ],
+                                    "type": "text",
+                                    "content": "直接按照卷积积分的表达式进行计算",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        86,
+                        61,
+                        258,
+                        75
+                    ]
+                },
+                {
+                    "score": 0.9395,
+                    "bbox": [
+                        87,
+                        88,
+                        256,
+                        108
+                    ],
+                    "index": 4,
+                    "type": "interline_equation",
+                    "lines": [
+                        {
+                            "bbox": [
+                                87,
+                                88,
+                                256,
+                                108
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        87,
+                                        88,
+                                        256,
+                                        108
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "y ( \\iota ) = \\widehat { \\vert x ( \\iota ) \\vert } ^ { * } h ( \\iota ) = \\int _ { - \\infty } ^ { \\infty } x ( \\tau ) h ( \\iota - \\tau ) \\mathrm { d } \\tau",
+                                    "image_path": "e7a9e83a8e74fdbabd062fd90d2bc29f51401c38a7571b9909f931efdcfb48d9.jpg"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9506,
+                    "bbox": [
+                        83,
+                        119,
+                        262,
+                        154
+                    ],
+                    "index": 5,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                83,
+                                120,
+                                256,
+                                135
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        120,
+                                        256,
+                                        135
+                                    ],
+                                    "type": "text",
+                                    "content": "若信号x(t)与h(t)可用解析函数式表达，",
+                                    "score": 0.98
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                83,
+                                141,
+                                261,
+                                153
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        83,
+                                        141,
+                                        261,
+                                        153
+                                    ],
+                                    "type": "text",
+                                    "content": "则可以利用解析方法来计算卷积积分。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        83,
+                        120,
+                        261,
+                        153
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

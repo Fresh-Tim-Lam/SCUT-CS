@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "txid": "20261125T071825Z-01",
+ "session_id": "session-20261020T060427Z-03f56c81",
+ "plain": true,
+ "files": {
+  "assignments/作业.md": {
+   "existed": true,
+   "sha256": "7569c0960c93988bd9e35df611c8c4b488c0658457afbf108664a2173fe931a8",
+   "bytes": 16683
+  },
+  ".memoria/sidecars/assignments/作业.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "78adc0373a1be1524f86aa49cfed40333ea27243c1f4a8cce8be381a373f859b",
+   "bytes": 9952
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "ab94c21274f9ba29608804dd3c53d258351df8d3b31bdb099481c1e7d101cf3a",
+   "bytes": 2401662
+  }
+ }
+}

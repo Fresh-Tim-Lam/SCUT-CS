@@ -1,0 +1,624 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "bbox": [
+                        124,
+                        8,
+                        236,
+                        21
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                124,
+                                8,
+                                236,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        124,
+                                        8,
+                                        236,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的性质"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        35,
+                        31,
+                        312,
+                        55
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                31,
+                                312,
+                                55
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        31,
+                                        312,
+                                        55
+                                    ],
+                                    "type": "text",
+                                    "content": "※ 等效特性: \\( x_{1}(t)*x_{2}(t)=x_{1}^{(-1)}\\(\\times\\)等效特性:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        35,
+                        60,
+                        94,
+                        71
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                60,
+                                94,
+                                71
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        60,
+                                        94,
+                                        71
+                                    ],
+                                    "type": "text",
+                                    "content": "※ 微分特性:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        74,
+                        77,
+                        314,
+                        94
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                77,
+                                314,
+                                94
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        77,
+                                        314,
+                                        94
+                                    ],
+                                    "type": "text",
+                                    "content": "若 \\(x(t)*h'(t) = y'(t)\\) ，则 \\(x^{\\prime}(t)*h(t)则"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        107,
+                        95,
+                        287,
+                        107
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                107,
+                                95,
+                                287,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        107,
+                                        95,
+                                        287,
+                                        107
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x (t) * \\delta (t) = x (t) \\longrightarrow x (t) * \\delta^ \\prime",
+                                    "image_path": "b0daf90775e5184ca3aeaffe97c81f629a18595bce1364d3e6292e50c3bfad8f.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "bbox": [
+                        38,
+                        114,
+                        97,
+                        125
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                114,
+                                97,
+                                125
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        114,
+                                        97,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": "※ 积分特性:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        56,
+                        126,
+                        322,
+                        147
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                126,
+                                322,
+                                147
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        126,
+                                        322,
+                                        147
+                                    ],
+                                    "type": "text",
+                                    "content": "若 "
+                                },
+                                {
+                                    "bbox": [
+                                        56,
+                                        126,
+                                        322,
+                                        147
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x(t)*h(t) = y(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        56,
+                                        126,
+                                        322,
+                                        147
+                                    ],
+                                    "type": "text",
+                                    "content": " ，则 "
+                                },
+                                {
+                                    "bbox": [
+                                        56,
+                                        126,
+                                        322,
+                                        147
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x^{(-1)}(t)*h(t) = y(t) = 1"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        72,
+                        148,
+                        314,
+                        167
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                148,
+                                314,
+                                167
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        148,
+                                        314,
+                                        167
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x (t) * \\delta (t) = x (t) \\quad \\longrightarrow x (t) * \\mathrm{u} \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (\\tau) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow \\tau (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow",
+                                    "image_path": "d4a604f235fa48fce91a99364bac934311ce125b598de32a8df908286d086b8d.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                }
+            ],
+            "discarded_blocks": [],
+            "page_size": [
+                361,
+                177
+            ],
+            "page_idx": 0,
+            "para_blocks": [
+                {
+                    "bbox": [
+                        124,
+                        8,
+                        236,
+                        21
+                    ],
+                    "type": "title",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                124,
+                                8,
+                                236,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        124,
+                                        8,
+                                        236,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的性质"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 0,
+                    "level": 2
+                },
+                {
+                    "bbox": [
+                        35,
+                        31,
+                        312,
+                        55
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                31,
+                                312,
+                                55
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        31,
+                                        312,
+                                        55
+                                    ],
+                                    "type": "text",
+                                    "content": "※ 等效特性: \\( x_{1}(t)*x_{2}(t)=x_{1}^{(-1)}\\(\\times\\)等效特性:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 1,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        35,
+                        60,
+                        94,
+                        71
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                35,
+                                60,
+                                94,
+                                71
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        35,
+                                        60,
+                                        94,
+                                        71
+                                    ],
+                                    "type": "text",
+                                    "content": "※ 微分特性:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 2,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        74,
+                        77,
+                        314,
+                        94
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                77,
+                                314,
+                                94
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        77,
+                                        314,
+                                        94
+                                    ],
+                                    "type": "text",
+                                    "content": "若 \\(x(t)*h'(t) = y'(t)\\) ，则 \\(x^{\\prime}(t)*h(t)则"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        107,
+                        95,
+                        287,
+                        107
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                107,
+                                95,
+                                287,
+                                107
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        107,
+                                        95,
+                                        287,
+                                        107
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x (t) * \\delta (t) = x (t) \\longrightarrow x (t) * \\delta^ \\prime",
+                                    "image_path": "b0daf90775e5184ca3aeaffe97c81f629a18595bce1364d3e6292e50c3bfad8f.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 4
+                },
+                {
+                    "bbox": [
+                        38,
+                        114,
+                        97,
+                        125
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                38,
+                                114,
+                                97,
+                                125
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        38,
+                                        114,
+                                        97,
+                                        125
+                                    ],
+                                    "type": "text",
+                                    "content": "※ 积分特性:"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 5,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        56,
+                        126,
+                        322,
+                        147
+                    ],
+                    "type": "text",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                56,
+                                126,
+                                322,
+                                147
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        56,
+                                        126,
+                                        322,
+                                        147
+                                    ],
+                                    "type": "text",
+                                    "content": "若 "
+                                },
+                                {
+                                    "bbox": [
+                                        56,
+                                        126,
+                                        322,
+                                        147
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x(t)*h(t) = y(t)"
+                                },
+                                {
+                                    "bbox": [
+                                        56,
+                                        126,
+                                        322,
+                                        147
+                                    ],
+                                    "type": "text",
+                                    "content": " ，则 "
+                                },
+                                {
+                                    "bbox": [
+                                        56,
+                                        126,
+                                        322,
+                                        147
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x^{(-1)}(t)*h(t) = y(t) = 1"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 6,
+                    "merge_prev": false
+                },
+                {
+                    "bbox": [
+                        72,
+                        148,
+                        314,
+                        167
+                    ],
+                    "type": "interline_equation",
+                    "angle": 0,
+                    "lines": [
+                        {
+                            "bbox": [
+                                72,
+                                148,
+                                314,
+                                167
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        72,
+                                        148,
+                                        314,
+                                        167
+                                    ],
+                                    "type": "interline_equation",
+                                    "content": "x (t) * \\delta (t) = x (t) \\quad \\longrightarrow x (t) * \\mathrm{u} \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (\\tau) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow \\tau (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow x (t) \\rightarrow",
+                                    "image_path": "d4a604f235fa48fce91a99364bac934311ce125b598de32a8df908286d086b8d.jpg"
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 7
+                }
+            ]
+        }
+    ],
+    "_backend": "hybrid",
+    "_effort": "high",
+    "_ocr_enable": true,
+    "_version_name": "3.4.5"
+}

@@ -1,0 +1,59 @@
+schema_version: 1
+file: notes/why-mac-decides-lan.md
+knowledge_points:
+- id: mac-decides-lan
+  name: 为什么介质访问控制方法是决定局域网性质的最重要技术
+  range:
+    start:
+      snippet: '# 为什么介质访问控制方法是决定局域网性质的最重要技术'
+      line_hint: 1
+    end:
+      snippet: <!-- ⚠ 来源待核实：第 4 节的归纳与「最重要」这一措辞为本文件整理时所加，教材未出现该表述；其余各节结论所引原文均出自教材正文，出处已逐条标注。
+        -->
+      line_hint: 50
+  tags:
+  - 局域网
+  - 介质访问控制
+  - MAC
+  - LLC
+  - 广播信道
+  - CSMA/CD
+  - CSMA/CA
+  - 令牌环
+links:
+- anchor_text: mac-throughput-formulas
+  occurrence: 0
+  targets:
+  - mac-throughput-formulas
+  edge_type: reference
+  instances:
+  - line: 41
+    wrapped: true
+  source_id: mac-decides-lan
+- anchor_text: arq-par
+  occurrence: 0
+  targets:
+  - arq-par
+  edge_type: reference
+  instances:
+  - line: 41
+    wrapped: true
+  source_id: mac-decides-lan
+- anchor_text: received-vs-processed
+  occurrence: 0
+  targets:
+  - received-vs-processed
+  edge_type: reference
+  instances:
+  - line: 43
+    wrapped: true
+  source_id: mac-decides-lan
+- anchor_text: ethernet-shared-vs-switched
+  occurrence: 0
+  targets:
+  - ethernet-shared-vs-switched
+  edge_type: reference
+  instances:
+  - line: 44
+    wrapped: true
+  source_id: mac-decides-lan

@@ -1,0 +1,415 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.91,
+                    "bbox": [
+                        113,
+                        7,
+                        246,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                7,
+                                246,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        7,
+                                        246,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9681,
+                    "bbox": [
+                        63,
+                        39,
+                        293,
+                        69
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                65,
+                                40,
+                                281,
+                                49
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        65,
+                                        40,
+                                        281,
+                                        49
+                                    ],
+                                    "type": "text",
+                                    "content": "在系统初始状态为零的条件下，以冲激信号δ(t)激励系统",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                64,
+                                57,
+                                292,
+                                68
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        64,
+                                        57,
+                                        292,
+                                        68
+                                    ],
+                                    "type": "text",
+                                    "content": "所产生的输出响应，称为系统的冲激响应，以符号h(t)表示。",
+                                    "score": 0.998
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        86,
+                        88,
+                        262,
+                        129
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9521,
+                            "bbox": [
+                                86,
+                                88,
+                                262,
+                                129
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        88,
+                                        262,
+                                        129
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                86,
+                                                88,
+                                                262,
+                                                129
+                                            ],
+                                            "type": "image",
+                                            "image_path": "68d17d38aa0c54f03ad42822ea92f3b3a7471b086f94a34bd364f68b3866aded.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.9521
+                },
+                {
+                    "score": 0.5569,
+                    "bbox": [
+                        71,
+                        136,
+                        288,
+                        164
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                137,
+                                268,
+                                146
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        137,
+                                        268,
+                                        146
+                                    ],
+                                    "type": "text",
+                                    "content": "系统的冲激响应h(t)反映了连续LTI系统的时域特性。",
+                                    "score": 0.996
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                73,
+                                153,
+                                286,
+                                162
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        153,
+                                        286,
+                                        162
+                                    ],
+                                    "type": "text",
+                                    "content": "其只与系统本身特性有关，而与系统的输入和输出无关。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.91,
+                    "bbox": [
+                        113,
+                        7,
+                        246,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                113,
+                                7,
+                                246,
+                                22
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        113,
+                                        7,
+                                        246,
+                                        22
+                                    ],
+                                    "type": "text",
+                                    "content": "连续LTI系统的冲激响应",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9681,
+                    "bbox": [
+                        63,
+                        39,
+                        293,
+                        69
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                65,
+                                40,
+                                281,
+                                49
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        65,
+                                        40,
+                                        281,
+                                        49
+                                    ],
+                                    "type": "text",
+                                    "content": "在系统初始状态为零的条件下，以冲激信号δ(t)激励系统",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                64,
+                                57,
+                                292,
+                                68
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        64,
+                                        57,
+                                        292,
+                                        68
+                                    ],
+                                    "type": "text",
+                                    "content": "所产生的输出响应，称为系统的冲激响应，以符号h(t)表示。",
+                                    "score": 0.998
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        64,
+                        40,
+                        292,
+                        68
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        86,
+                        88,
+                        262,
+                        129
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.9521,
+                            "bbox": [
+                                86,
+                                88,
+                                262,
+                                129
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        86,
+                                        88,
+                                        262,
+                                        129
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                86,
+                                                88,
+                                                262,
+                                                129
+                                            ],
+                                            "type": "image",
+                                            "image_path": "68d17d38aa0c54f03ad42822ea92f3b3a7471b086f94a34bd364f68b3866aded.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.9521
+                },
+                {
+                    "score": 0.5569,
+                    "bbox": [
+                        71,
+                        136,
+                        288,
+                        164
+                    ],
+                    "index": 4,
+                    "type": "list",
+                    "lines": [
+                        {
+                            "bbox": [
+                                73,
+                                137,
+                                268,
+                                146
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        137,
+                                        268,
+                                        146
+                                    ],
+                                    "type": "text",
+                                    "content": "系统的冲激响应h(t)反映了连续LTI系统的时域特性。",
+                                    "score": 0.996
+                                }
+                            ],
+                            "is_list_end_line": true
+                        },
+                        {
+                            "bbox": [
+                                73,
+                                153,
+                                286,
+                                162
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        73,
+                                        153,
+                                        286,
+                                        162
+                                    ],
+                                    "type": "text",
+                                    "content": "其只与系统本身特性有关，而与系统的输入和输出无关。",
+                                    "score": 1.0
+                                }
+                            ],
+                            "is_list_start_line": true,
+                            "is_list_end_line": true
+                        }
+                    ],
+                    "bbox_fs": [
+                        73,
+                        137,
+                        286,
+                        162
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

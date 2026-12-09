@@ -1,0 +1,121 @@
+[
+    [
+        {
+            "type": "title",
+            "content": {
+                "title_content": [
+                    {
+                        "type": "text",
+                        "content": "信号卷积积分的性质"
+                    }
+                ],
+                "level": 2
+            },
+            "bbox": [
+                340,
+                39,
+                653,
+                124
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "平移特性："
+                    }
+                ]
+            },
+            "bbox": [
+                91,
+                203,
+                260,
+                271
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "若"
+                    }
+                ]
+            },
+            "bbox": [
+                232,
+                299,
+                268,
+                367
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "则"
+                    }
+                ]
+            },
+            "bbox": [
+                238,
+                395,
+                268,
+                463
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x _ { 1 } ( \\iota ) \\ast x _ { 2 } ( \\iota ) = y ( \\iota )",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/08c2d7b2e844fade7e05e315f4910566342e316da9b465b2f8eeb452c79d910c.jpg"
+                }
+            },
+            "bbox": [
+                351,
+                305,
+                545,
+                372
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x _ { 1 } ( t \\underset {  } { - } t _ { 1 } ) ^ { * } x _ { 2 } ( t \\underset {  } { - } t _ { 2 } ) { = } \\big \\langle \\underset {  } { - } ( t { - } t _ { 1 } { - } t _ { 2 } ) \\big \\rangle",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/4498eb49fa8c0140bbdd3b2479e9f07a02675696a84ff8c74f4844c930cd1136.jpg"
+                }
+            },
+            "bbox": [
+                282,
+                378,
+                642,
+                514
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "x _ { 1 } ( t - 2 ) \\div x _ { 2 } ( t - 2 ) \\neq y ( t - 2 )",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/d65e9dec69c79cbec2848e75fea2cb1b2a6b9ae688b548a51bc3e1bce51a23c0.jpg"
+                }
+            },
+            "bbox": [
+                307,
+                531,
+                650,
+                610
+            ]
+        }
+    ]
+]

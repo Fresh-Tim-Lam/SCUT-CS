@@ -1,0 +1,33 @@
+{
+  "file": "07_第7章_软件体系结构与设计模式.md",
+  "kps": [
+    {"line": 9, "name": "7.1 软件体系结构的基本概念", "id": "software-architecture-concepts"},
+    {"line": 11, "name": "7.1.1 什么是体系结构", "id": "what-is-architecture"},
+    {"line": 31, "name": "7.1.2 体系结构模式、风格和框架的概念", "id": "architecture-pattern-style-framework"},
+    {"line": 70, "name": "7.1.3 体系结构的重要作用", "id": "architecture-importance"},
+    {"line": 82, "name": "7.2 典型的体系结构风格", "id": "typical-architecture-styles"},
+    {"line": 84, "name": "7.2.1 数据流风格", "id": "data-flow-style"},
+    {"line": 114, "name": "7.2.2 调用/返回风格", "id": "call-return-style"},
+    {"line": 208, "name": "7.2.3 仓库风格", "id": "repository-style"},
+    {"line": 270, "name": "7.3 特定领域的软件体系结构", "id": "domain-specific-architecture"},
+    {"line": 276, "name": "7.3.1 类属模型", "id": "generic-model"},
+    {"line": 342, "name": "7.3.2 参考模型", "id": "reference-model"},
+    {"line": 386, "name": "7.4 分布式系统结构", "id": "distributed-system-architecture"},
+    {"line": 406, "name": "7.4.1 多处理器体系结构", "id": "multiprocessor-architecture"},
+    {"line": 412, "name": "7.4.2 客户机/服务器体系结构", "id": "client-server-architecture"},
+    {"line": 601, "name": "7.4.3 分布式对象体系结构", "id": "distributed-object-architecture"},
+    {"line": 638, "name": "7.4.4 代理", "id": "broker-pattern"},
+    {"line": 674, "name": "7.5 体系结构框架", "id": "architecture-frameworks"},
+    {"line": 676, "name": "7.5.1 模型-视图-控制器", "id": "mvc-pattern"},
+    {"line": 705, "name": "7.5.2 J2EE体系结构框架", "id": "j2ee-architecture-framework"},
+    {"line": 738, "name": "7.5.3 PCMEF 与 PCBMER 框架", "id": "pcmef-pcbmer-frameworks"},
+    {"line": 810, "name": "7.6 设计模式", "id": "design-patterns"},
+    {"line": 834, "name": "7.6.1 抽象工厂", "id": "abstract-factory"},
+    {"line": 937, "name": "7.6.2 单件", "id": "singleton-pattern"},
+    {"line": 993, "name": "7.6.3 外观", "id": "facade-pattern"},
+    {"line": 1142, "name": "7.6.4 适配器", "id": "adapter-pattern"},
+    {"line": 1239, "name": "7.6.5 职责链", "id": "chain-of-responsibility"},
+    {"line": 1334, "name": "7.6.6 中介者", "id": "mediator-pattern"},
+    {"line": 1470, "name": "7.6.7 观察者", "id": "observer-pattern"}
+  ]
+}

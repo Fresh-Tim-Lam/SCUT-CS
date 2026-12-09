@@ -1,0 +1,116 @@
+[
+    [
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/b7520687029672975913e057c1203a1ec89ad805ebaca35af373fdc19fccbe4b.jpg"
+                },
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "三角波"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                196,
+                203,
+                404,
+                440
+            ]
+        },
+        {
+            "type": "image",
+            "content": {
+                "image_source": {
+                    "path": "images/3337eef3c9ca256a696c547da4dac58ff81f03ca652ae96f4c5f568653885835.jpg"
+                },
+                "image_caption": [
+                    {
+                        "type": "text",
+                        "content": "周期冲激串信号"
+                    }
+                ],
+                "image_footnote": []
+            },
+            "bbox": [
+                462,
+                186,
+                844,
+                457
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解： 周期冲激串信号 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\tilde { x } _ { 2 } ( \\iota ) = \\cdots + \\delta ( \\iota + T ) + \\delta ( \\iota ) + \\delta ( \\iota - T ) + \\cdots"
+                    },
+                    {
+                        "type": "text",
+                        "content": "利用卷积的平移特性 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x ( t ) \\ast \\delta \\left( t - T \\right) = \\underline { { x ( t - T ) } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "求出三角波分别与 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "\\widetilde { x } _ { 2 } ( t )"
+                    },
+                    {
+                        "type": "text",
+                        "content": "中各冲激信号的卷积，利用卷积分配律将各个卷积结果相加即可。"
+                    }
+                ]
+            },
+            "bbox": [
+                113,
+                598,
+                817,
+                932
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": []
+            },
+            "bbox": [
+                72,
+                5,
+                141,
+                135
+            ]
+        },
+        {
+            "type": "page_header",
+            "content": {
+                "page_header_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】计算信号x1(t)与x2(t)当T=2和T=1时的卷积。"
+                    }
+                ]
+            },
+            "bbox": [
+                171,
+                39,
+                803,
+                112
+            ]
+        }
+    ]
+]

@@ -1,0 +1,480 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.9498,
+                    "bbox": [
+                        74,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2.基于零输入响应与零状态响应的方法",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9798,
+                    "bbox": [
+                        35,
+                        42,
+                        306,
+                        71
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                42,
+                                304,
+                                53
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        42,
+                                        304,
+                                        53
+                                    ],
+                                    "type": "text",
+                                    "content": "根据LTI系统的线性特性，将系统响应看作是由系统的",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                37,
+                                59,
+                                303,
+                                69
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        59,
+                                        303,
+                                        69
+                                    ],
+                                    "type": "text",
+                                    "content": "初始状态与输入信号分别作用于系统而产生的响应之叠加。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        57,
+                        91,
+                        301,
+                        125
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8776,
+                            "bbox": [
+                                57,
+                                91,
+                                301,
+                                125
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        91,
+                                        301,
+                                        125
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                57,
+                                                91,
+                                                301,
+                                                125
+                                            ],
+                                            "type": "image",
+                                            "image_path": "42a10490411914152f07bbbb126b0f4a3ed4ac02bffd84ecd0af1e6dd0333760.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.8776
+                },
+                {
+                    "score": 0.8334,
+                    "bbox": [
+                        59,
+                        144,
+                        294,
+                        157
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                58,
+                                143,
+                                293,
+                                158
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        143,
+                                        104,
+                                        158
+                                    ],
+                                    "type": "text",
+                                    "content": "完全响应",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        104,
+                                        145,
+                                        163,
+                                        156
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ( 1 ) = \\sum \\limits _ { k = 4 } ^ { \\infty } \\frac { 1 } { n ! } \\lambda",
+                                    "score": 0.6179
+                                },
+                                {
+                                    "bbox": [
+                                        164,
+                                        143,
+                                        186,
+                                        158
+                                    ],
+                                    "type": "text",
+                                    "content": "响应",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        186,
+                                        146,
+                                        207,
+                                        157
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t )",
+                                    "score": 0.8227
+                                },
+                                {
+                                    "bbox": [
+                                        207,
+                                        144,
+                                        271,
+                                        157
+                                    ],
+                                    "type": "text",
+                                    "content": "+零状态响应",
+                                    "score": 0.976
+                                },
+                                {
+                                    "bbox": [
+                                        271,
+                                        145,
+                                        293,
+                                        156
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { _ \\mathrm { / s } } ( t )",
+                                    "score": 0.8648
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.9498,
+                    "bbox": [
+                        74,
+                        7,
+                        286,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                74,
+                                7,
+                                285,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        74,
+                                        7,
+                                        285,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "2.基于零输入响应与零状态响应的方法",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9798,
+                    "bbox": [
+                        35,
+                        42,
+                        306,
+                        71
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                57,
+                                42,
+                                304,
+                                53
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        42,
+                                        304,
+                                        53
+                                    ],
+                                    "type": "text",
+                                    "content": "根据LTI系统的线性特性，将系统响应看作是由系统的",
+                                    "score": 1.0
+                                }
+                            ]
+                        },
+                        {
+                            "bbox": [
+                                37,
+                                59,
+                                303,
+                                69
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        37,
+                                        59,
+                                        303,
+                                        69
+                                    ],
+                                    "type": "text",
+                                    "content": "初始状态与输入信号分别作用于系统而产生的响应之叠加。",
+                                    "score": 1.0
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        37,
+                        42,
+                        304,
+                        69
+                    ]
+                },
+                {
+                    "type": "image",
+                    "bbox": [
+                        57,
+                        91,
+                        301,
+                        125
+                    ],
+                    "blocks": [
+                        {
+                            "score": 0.8776,
+                            "bbox": [
+                                57,
+                                91,
+                                301,
+                                125
+                            ],
+                            "index": 3,
+                            "type": "image_body",
+                            "lines": [
+                                {
+                                    "bbox": [
+                                        57,
+                                        91,
+                                        301,
+                                        125
+                                    ],
+                                    "spans": [
+                                        {
+                                            "bbox": [
+                                                57,
+                                                91,
+                                                301,
+                                                125
+                                            ],
+                                            "type": "image",
+                                            "image_path": "42a10490411914152f07bbbb126b0f4a3ed4ac02bffd84ecd0af1e6dd0333760.jpg"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "index": 3,
+                    "score": 0.8776
+                },
+                {
+                    "score": 0.8334,
+                    "bbox": [
+                        59,
+                        144,
+                        294,
+                        157
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                58,
+                                143,
+                                293,
+                                158
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        58,
+                                        143,
+                                        104,
+                                        158
+                                    ],
+                                    "type": "text",
+                                    "content": "完全响应",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        104,
+                                        145,
+                                        163,
+                                        156
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y ( 1 ) = \\sum \\limits _ { k = 4 } ^ { \\infty } \\frac { 1 } { n ! } \\lambda",
+                                    "score": 0.6179
+                                },
+                                {
+                                    "bbox": [
+                                        164,
+                                        143,
+                                        186,
+                                        158
+                                    ],
+                                    "type": "text",
+                                    "content": "响应",
+                                    "score": 1.0
+                                },
+                                {
+                                    "bbox": [
+                                        186,
+                                        146,
+                                        207,
+                                        157
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { \\mathrm { z i } } ( t )",
+                                    "score": 0.8227
+                                },
+                                {
+                                    "bbox": [
+                                        207,
+                                        144,
+                                        271,
+                                        157
+                                    ],
+                                    "type": "text",
+                                    "content": "+零状态响应",
+                                    "score": 0.976
+                                },
+                                {
+                                    "bbox": [
+                                        271,
+                                        145,
+                                        293,
+                                        156
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "y _ { _ \\mathrm { / s } } ( t )",
+                                    "score": 0.8648
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        58,
+                        143,
+                        293,
+                        158
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

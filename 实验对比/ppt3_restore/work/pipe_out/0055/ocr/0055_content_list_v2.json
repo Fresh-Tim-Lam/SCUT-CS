@@ -1,0 +1,78 @@
+[
+    [
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "【例】计算 "
+                    },
+                    {
+                        "type": "equation_inline",
+                        "content": "x ( t ) \\ast h ( t ) , x ( t ) = \\underbrace { 2 \\mathrm { e } ^ { - 2 t } \\mathrm { u } \\left( t \\right) } _ { \\mathrm { ~ } } h ( t ) = \\underbrace { 3 \\mathrm { e } ^ { - t } \\mathrm { u } } _ { \\mathrm { ~ } }"
+                    },
+                    {
+                        "type": "text",
+                        "content": "(t)"
+                    }
+                ]
+            },
+            "bbox": [
+                163,
+                39,
+                864,
+                135
+            ]
+        },
+        {
+            "type": "paragraph",
+            "content": {
+                "paragraph_content": [
+                    {
+                        "type": "text",
+                        "content": "解:"
+                    }
+                ]
+            },
+            "bbox": [
+                152,
+                192,
+                196,
+                265
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\begin{array}{c} \\begin{array} { r l } { { } } & { { 2 } \\mathrm { e } ^ { - 2 \\tau } \\mathrm { u } \\left( t \\right) \\ast 3 \\mathrm { e } ^ { - \\tau } \\mathrm { u } \\left( t \\right) } \\\\ { } & { { } = \\displaystyle \\int _ { - \\infty } ^ { + \\infty } 2 \\mathrm { e } ^ { - 2 \\tau } \\mathrm { u } \\left( \\tau \\right) \\cdot 3 \\mathrm { e } ^ { - ( t - \\tau ) } \\mathrm { u } \\left( t - \\tau \\right) \\mathrm { d } \\tau } \\\\ { } & { { } = \\displaystyle \\left. 6 \\int _ { 0 } ^ { t } \\mathrm { e } ^ { - 2 \\tau } \\mathrm { e } ^ { - ( t - \\tau ) } \\mathrm { d } \\tau , \\quad t > 0 \\right.} \\\\ { } & { { } \\quad t < 0 } \\end{array}   \\end{array}",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/02d6d6924654addb817c36d43e064c4c39eb555925310d4b9a7ceeaf961442ff.jpg"
+                }
+            },
+            "bbox": [
+                224,
+                186,
+                800,
+                587
+            ]
+        },
+        {
+            "type": "equation_interline",
+            "content": {
+                "math_content": "\\overbrace { \\int ^ { \\alpha t } \\mathbf { u } ( t ) \\ast \\mathrm { e } ^ { \\beta t } \\mathbf { u } ( t ) } ^ { \\left( \\alpha t \\right) } = \\left\\{ \\begin{array} { l l } { \\displaystyle \\frac { 1 } { \\beta - \\alpha } ( \\mathrm { e } ^ { \\beta t } - \\mathrm { e } ^ { \\alpha t } ) \\mathrm { u } ( t ) , } & { \\alpha \\neq \\beta } \\\\ { t \\mathrm { e } ^ { \\alpha t } \\mathrm { u } ( t ) , } & { \\alpha = \\beta } \\end{array} \\right.",
+                "math_type": "latex",
+                "image_source": {
+                    "path": "images/b44dce2d69500d8c55b37218b194dc85e9351ce8c33b29d9bdd7ab169d0ecbe2.jpg"
+                }
+            },
+            "bbox": [
+                149,
+                655,
+                803,
+                909
+            ]
+        }
+    ]
+]

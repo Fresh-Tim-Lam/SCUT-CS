@@ -1,0 +1,405 @@
+[
+    {
+        "layout_dets": [
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.7448,
+                "bbox": [
+                    481,
+                    12,
+                    524,
+                    39
+                ],
+                "index": 1,
+                "latex": "x _ { 1 } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6197,
+                "bbox": [
+                    742,
+                    11,
+                    786,
+                    40
+                ],
+                "index": 2,
+                "latex": "y _ { 1 } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9707,
+                "bbox": [
+                    185,
+                    9,
+                    803,
+                    77
+                ],
+                "index": 3
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.8861,
+                "bbox": [
+                    395,
+                    48,
+                    438,
+                    76
+                ],
+                "index": 4,
+                "latex": "x _ { 2 } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.891,
+                "bbox": [
+                    631,
+                    48,
+                    672,
+                    76
+                ],
+                "index": 5,
+                "latex": "y _ { 2 } ( t )"
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9131,
+                "bbox": [
+                    112,
+                    85,
+                    336,
+                    247
+                ],
+                "index": 6
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.8733,
+                "bbox": [
+                    342,
+                    89,
+                    591,
+                    247
+                ],
+                "index": 7
+            },
+            {
+                "cls_id": 14,
+                "label": "image",
+                "score": 0.9479,
+                "bbox": [
+                    637,
+                    87,
+                    914,
+                    247
+                ],
+                "index": 8
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.6998,
+                "bbox": [
+                    178,
+                    253,
+                    244,
+                    281
+                ],
+                "index": 9,
+                "latex": "\\mathcal { N } x _ { 1 } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9128,
+                "bbox": [
+                    265,
+                    254,
+                    311,
+                    281
+                ],
+                "index": 10,
+                "latex": "| x _ { 2 } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9647,
+                "bbox": [
+                    104,
+                    252,
+                    761,
+                    284
+                ],
+                "index": 11
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9306,
+                "bbox": [
+                    502,
+                    255,
+                    547,
+                    281
+                ],
+                "index": 12,
+                "latex": "x _ { 2 } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9088,
+                "bbox": [
+                    570,
+                    254,
+                    613,
+                    281
+                ],
+                "index": 13,
+                "latex": "x _ { 1 } ( t )"
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.9618,
+                "bbox": [
+                    292,
+                    295,
+                    643,
+                    349
+                ],
+                "index": 14,
+                "latex": "x _ { 2 } ( t ) = x _ { 1 } ^ { \\scriptscriptstyle ( - 1 ) } ( t ) = \\int _ { - \\infty } ^ { t } x _ { 1 } ( \\tau ) \\mathrm { d } \\tau"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.9324,
+                "bbox": [
+                    254,
+                    366,
+                    309,
+                    398
+                ],
+                "index": 15,
+                "latex": "y _ { 2 } ( t )"
+            },
+            {
+                "cls_id": 15,
+                "label": "inline_formula",
+                "score": 0.657,
+                "bbox": [
+                    339,
+                    366,
+                    389,
+                    398
+                ],
+                "index": 16,
+                "latex": "y _ { 1 } ( t )"
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9365,
+                "bbox": [
+                    168,
+                    363,
+                    683,
+                    400
+                ],
+                "index": 17
+            },
+            {
+                "cls_id": 5,
+                "label": "display_formula",
+                "score": 0.925,
+                "bbox": [
+                    204,
+                    417,
+                    504,
+                    470
+                ],
+                "index": 18,
+                "latex": "y _ { 2 } ( t ) = y _ { 1 } ^ { ( - 1 ) } ( t ) = \\int _ { \\bar { y } - \\infty } ^ { t } y _ { 1 } ( \\tau ) \\mathrm { d } \\tau"
+            },
+            {
+                "cls_id": 8,
+                "label": "footer",
+                "score": 0.7331,
+                "bbox": [
+                    66,
+                    466,
+                    219,
+                    492
+                ],
+                "index": 19
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    187,
+                    9,
+                    480,
+                    38
+                ],
+                "score": 1.0,
+                "text": "【例】已知某连续LTI系统在"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    525,
+                    9,
+                    741,
+                    38
+                ],
+                "score": 1.0,
+                "text": "激励下产生的响应为"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    246,
+                    47,
+                    394,
+                    76
+                ],
+                "score": 1.0,
+                "text": "试求该系统在"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    439,
+                    47,
+                    630,
+                    76
+                ],
+                "score": 1.0,
+                "text": "激励下产生的响应"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    681,
+                    62,
+                    686,
+                    69
+                ],
+                "score": 0.954,
+                "text": "C"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    102,
+                    249,
+                    155,
+                    286
+                ],
+                "score": 0.928,
+                "text": "解："
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    245,
+                    252,
+                    264,
+                    282
+                ],
+                "score": 0.992,
+                "text": "和"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    312,
+                    252,
+                    501,
+                    283
+                ],
+                "score": 0.998,
+                "text": "图形可以看得出，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    548,
+                    252,
+                    569,
+                    283
+                ],
+                "score": 1.0,
+                "text": "与"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    614,
+                    249,
+                    762,
+                    284
+                ],
+                "score": 1.0,
+                "text": "存在以下关系"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    165,
+                    359,
+                    253,
+                    403
+                ],
+                "score": 1.0,
+                "text": "因此，"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    310,
+                    361,
+                    338,
+                    402
+                ],
+                "score": 1.0,
+                "text": "与"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    390,
+                    361,
+                    682,
+                    401
+                ],
+                "score": 1.0,
+                "text": "之间也存在同样的关系"
+            },
+            {
+                "label": "ocr_text",
+                "bbox": [
+                    64,
+                    464,
+                    220,
+                    494
+                ],
+                "score": 0.577,
+                "text": "②②④⑥②②"
+            }
+        ],
+        "page_info": {
+            "page_no": 0,
+            "width": 1003,
+            "height": 493
+        }
+    }
+]

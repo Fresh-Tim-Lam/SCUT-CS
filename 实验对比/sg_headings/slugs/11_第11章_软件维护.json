@@ -1,0 +1,120 @@
+{
+  "file": "11_第11章_软件维护.md",
+  "kps": [
+    {
+      "line": 5,
+      "name": "11.1 软件维护的概念",
+      "id": "software-maintenance-concepts"
+    },
+    {
+      "line": 7,
+      "name": "11.1.1 软件维护的定义",
+      "id": "software-maintenance-definition"
+    },
+    {
+      "line": 59,
+      "name": "11.1.2 影响维护工作量的因素",
+      "id": "maintenance-workload-factors"
+    },
+    {
+      "line": 65,
+      "name": "11.1.3 软件维护的策略",
+      "id": "software-maintenance-strategies"
+    },
+    {
+      "line": 101,
+      "name": "11.2 软件维护活动",
+      "id": "software-maintenance-activities"
+    },
+    {
+      "line": 105,
+      "name": "11.2.1 软件维护申请报告",
+      "id": "maintenance-request-report"
+    },
+    {
+      "line": 118,
+      "name": "11.2.2 软件维护工作流程",
+      "id": "maintenance-workflow"
+    },
+    {
+      "line": 165,
+      "name": "11.2.3 维护档案记录",
+      "id": "maintenance-records"
+    },
+    {
+      "line": 169,
+      "name": "11.2.4 维护评价",
+      "id": "maintenance-evaluation"
+    },
+    {
+      "line": 183,
+      "name": "11.3 逆向工程",
+      "id": "reverse-engineering"
+    },
+    {
+      "line": 193,
+      "name": "11.4 重构",
+      "id": "code-refactoring"
+    },
+    {
+      "line": 231,
+      "name": "11.5 程序修改的步骤和修改的副作用",
+      "id": "program-modification-side-effects"
+    },
+    {
+      "line": 235,
+      "name": "11.5.1 分析和理解程序",
+      "id": "program-analysis-understanding"
+    },
+    {
+      "line": 277,
+      "name": "11.5.2 修改程序",
+      "id": "program-modification"
+    },
+    {
+      "line": 330,
+      "name": "11.5.3 修改程序的副作用及其控制",
+      "id": "modification-side-effects-control"
+    },
+    {
+      "line": 354,
+      "name": "11.5.4 重新验证程序",
+      "id": "program-revalidation"
+    },
+    {
+      "line": 389,
+      "name": "11.6 软件的维护性",
+      "id": "software-maintainability"
+    },
+    {
+      "line": 393,
+      "name": "11.6.1 软件维护性定义",
+      "id": "maintainability-definition"
+    },
+    {
+      "line": 429,
+      "name": "11.6.2 软件维护性度量",
+      "id": "maintainability-metrics"
+    },
+    {
+      "line": 473,
+      "name": "11.7 提高软件维护性的方法",
+      "id": "improving-software-maintainability"
+    },
+    {
+      "line": 481,
+      "name": "11.7.1 使用提高软件维护性的开发技术和工具",
+      "id": "maintainability-techniques-tools"
+    },
+    {
+      "line": 503,
+      "name": "11.7.2 实施开发阶段产品的维护性审查",
+      "id": "maintainability-review"
+    },
+    {
+      "line": 564,
+      "name": "11.7.3 改进文档",
+      "id": "documentation-improvement"
+    }
+  ]
+}

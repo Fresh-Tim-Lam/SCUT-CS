@@ -1,0 +1,217 @@
+schema_version: 1
+file: 教材/02_第2章_软件生存期模型.md
+knowledge_points:
+- id: waterfall-model
+  name: 2.1 瀑布模型
+  range:
+    start:
+      snippet: '## 2.1 瀑布模型'
+      line_hint: 5
+    end:
+      snippet: '- 瀑布模型只适用于[[\h|项目开始时需求已确定]]的情况。'
+      line_hint: 120
+- id: rapid-prototyping-model
+  name: 2.2 快速原型模型
+  range:
+    start:
+      snippet: '## 2.2 快速原型模型'
+      line_hint: 121
+    end:
+      snippet: \- 快速原型的本质是“快速”。开发人员应该尽可能快地建造出原型系统，以加速软件开发过程，节约软件开发成本。原型的用途是获知用户的真正需求，一旦需求确定了，原型就可以抛弃，当然也可以在原型的基础上进行开发。
+      line_hint: 156
+- id: incremental-model
+  name: 2.3 增量模型
+  range:
+    start:
+      snippet: '## 2.3 增量模型'
+      line_hint: 158
+    end:
+      snippet: 因此，采用增量模型比采用瀑布模型和[[rapid-prototyping-model|快速原型模型]]更需要精心的设计。
+      line_hint: 234
+- id: spiral-model
+  name: 2.4 螺旋模型
+  range:
+    start:
+      snippet: '## 2.4 螺旋模型'
+      line_hint: 236
+    end:
+      snippet: 螺旋模型是风险驱动的，因此要求软件开发人员必须具有丰富的风险评估经验和这方面的专门知识，否则将出现真正的风险——当项目实际上正在走向灾难时，开发人员可能还以为一切正常。
+      line_hint: 295
+- id: fountain-model
+  name: 2.5 喷泉模型
+  range:
+    start:
+      snippet: '## 2.5 喷泉模型'
+      line_hint: 297
+    end:
+      snippet: 图 2-9 **喷泉模型**
+      line_hint: 320
+- id: unified-process
+  name: 2.6 统一过程
+  range:
+    start:
+      snippet: '## 2.6 统一过程'
+      line_hint: 322
+    end:
+      snippet: 4）移交阶段。移交阶段以发布完整的系统而终止，其目标是确保系统真正满足客户的需求。
+      line_hint: 395
+- id: component-based-development-model
+  name: 2.7 基于构件的开发模型
+  range:
+    start:
+      snippet: '## 2.7 基于构件的开发模型'
+      line_hint: 397
+    end:
+      snippet: 构件技术的研究和实践，能够积累和共享相关知识，使软件在灵活性和标准化等方面均得到改善，有助于实现软件开发的工程化、工业化和产业化。
+      line_hint: 452
+- id: agile-process
+  name: 2.8 敏捷过程
+  range:
+    start:
+      snippet: '## 2.8 敏捷过程'
+      line_hint: 454
+    end:
+      snippet: '## 结构化分析与设计方法'
+      line_hint: 660
+links:
+- anchor_text: software-life-cycle
+  occurrence: 0
+  targets:
+  - software-life-cycle
+  edge_type: reference
+  instances:
+  - line: 7
+    wrapped: true
+  source_id: waterfall-model
+- anchor_text: \h
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 20
+    wrapped: true
+  - line: 22
+    wrapped: true
+  - line: 37
+    wrapped: true
+  - line: 39
+    wrapped: true
+  - line: 114
+    wrapped: true
+  - line: 119
+    wrapped: true
+  - line: 120
+    wrapped: true
+  - line: 129
+    wrapped: true
+  - line: 132
+    wrapped: true
+  - line: 133
+    wrapped: true
+  - line: 160
+    wrapped: true
+  - line: 191
+    wrapped: true
+  - line: 240
+    wrapped: true
+  - line: 285
+    wrapped: true
+  - line: 324
+    wrapped: true
+  - line: 565
+    wrapped: true
+  - line: 601
+    wrapped: true
+  - line: 615
+    wrapped: true
+  source_id: waterfall-model
+- anchor_text: waterfall-model
+  occurrence: 0
+  targets:
+  - waterfall-model
+  edge_type: reference
+  instances:
+  - line: 187
+    wrapped: true
+  - line: 265
+    wrapped: true
+  - line: 642
+    wrapped: true
+  source_id: incremental-model
+- anchor_text: rapid-prototyping-model
+  occurrence: 0
+  targets:
+  - rapid-prototyping-model
+  edge_type: reference
+  instances:
+  - line: 234
+    wrapped: true
+  - line: 240
+    wrapped: true
+  - line: 642
+    wrapped: true
+  source_id: incremental-model
+- anchor_text: programming-language
+  occurrence: 0
+  targets:
+  - programming-language
+  edge_type: reference
+  instances:
+  - line: 285
+    wrapped: true
+  source_id: spiral-model
+- anchor_text: object-oriented-method
+  occurrence: 0
+  targets:
+  - object-oriented-method
+  edge_type: reference
+  instances:
+  - line: 299
+    wrapped: true
+  - line: 508
+    wrapped: true
+  source_id: fountain-model
+- anchor_text: \u
+  occurrence: 0
+  targets: []
+  edge_type: reference
+  instances:
+  - line: 403
+    wrapped: true
+  source_id: component-based-development-model
+- anchor_text: unified-process
+  occurrence: 0
+  targets:
+  - unified-process
+  edge_type: reference
+  instances:
+  - line: 575
+    wrapped: true
+  source_id: agile-process
+- anchor_text: incremental-model
+  occurrence: 0
+  targets:
+  - incremental-model
+  edge_type: reference
+  instances:
+  - line: 642
+    wrapped: true
+  source_id: agile-process
+- anchor_text: spiral-model
+  occurrence: 0
+  targets:
+  - spiral-model
+  edge_type: reference
+  instances:
+  - line: 642
+    wrapped: true
+  source_id: agile-process
+- anchor_text: fountain-model
+  occurrence: 0
+  targets:
+  - fountain-model
+  edge_type: reference
+  instances:
+  - line: 645
+    wrapped: true
+  source_id: agile-process

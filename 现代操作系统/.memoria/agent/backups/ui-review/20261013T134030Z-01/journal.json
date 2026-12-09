@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "txid": "20261013T134030Z-01",
+ "session_id": "ui-review",
+ "ts": 1791898830366,
+ "plugin": null,
+ "tool_id": "review.grade.ui",
+ "files": [
+  {
+   "rel_path": ".memoria/agent/review/progress.json",
+   "existed": true,
+   "sha256": "f54d0a7d2b8b5b1da8254f646121369b6249c8181cedb1d59d42cbdba401521f",
+   "bytes": 986
+  }
+ ]
+}

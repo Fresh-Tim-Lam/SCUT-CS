@@ -1,0 +1,376 @@
+{
+    "pdf_info": [
+        {
+            "preproc_blocks": [
+                {
+                    "score": 0.7996,
+                    "bbox": [
+                        123,
+                        7,
+                        236,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                123,
+                                7,
+                                236,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        123,
+                                        7,
+                                        236,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的性质",
+                                    "score": 0.997
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9534,
+                    "bbox": [
+                        39,
+                        58,
+                        212,
+                        77
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                57,
+                                211,
+                                76
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        57,
+                                        95,
+                                        73
+                                    ],
+                                    "type": "text",
+                                    "content": "(1) 交换律：",
+                                    "score": 0.914
+                                },
+                                {
+                                    "bbox": [
+                                        102,
+                                        59,
+                                        211,
+                                        76
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } ( t ) \\ast x _ { 2 } ( t ) = \\underline { { x _ { 2 } ( t ) } } \\ast \\underline { { x _ { 1 } ( t ) } }",
+                                    "score": 0.9395
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9658,
+                    "bbox": [
+                        39,
+                        86,
+                        314,
+                        99
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                85,
+                                313,
+                                99
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        85,
+                                        94,
+                                        99
+                                    ],
+                                    "type": "text",
+                                    "content": "(2)分配律：",
+                                    "score": 0.952
+                                },
+                                {
+                                    "bbox": [
+                                        103,
+                                        86,
+                                        313,
+                                        99
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "[ x _ { 1 } ( t ) + x _ { 2 } ( t ) ~ ] ^ { * } x _ { 3 } ( t ) = x _ { 1 } ( t ) ^ { * } x _ { 3 } ( t ) + x _ { 2 } ( t ) ^ { * } x _ { 3 } ( t )",
+                                    "score": 0.9501
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "score": 0.9684,
+                    "bbox": [
+                        39,
+                        113,
+                        297,
+                        127
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                113,
+                                296,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        113,
+                                        96,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "(3)结合律：",
+                                    "score": 0.998
+                                },
+                                {
+                                    "bbox": [
+                                        102,
+                                        114,
+                                        296,
+                                        127
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "[ x _ { 1 } ( t ) ^ { * } x _ { 2 } ( t ) \\ : ] ^ { * } x _ { 3 } ( t ) = x _ { 1 } ( t ) ^ { * } [ \\ : x _ { 2 } ( t ) ^ { * } \\ : x _ { 3 } ( t ) \\ : ]",
+                                    "score": 0.9554
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "page_idx": 0,
+            "page_size": [
+                361,
+                177
+            ],
+            "discarded_blocks": [],
+            "para_blocks": [
+                {
+                    "score": 0.7996,
+                    "bbox": [
+                        123,
+                        7,
+                        236,
+                        22
+                    ],
+                    "index": 1,
+                    "type": "title",
+                    "lines": [
+                        {
+                            "bbox": [
+                                123,
+                                7,
+                                236,
+                                21
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        123,
+                                        7,
+                                        236,
+                                        21
+                                    ],
+                                    "type": "text",
+                                    "content": "信号卷积积分的性质",
+                                    "score": 0.997
+                                }
+                            ]
+                        }
+                    ],
+                    "level": 2
+                },
+                {
+                    "score": 0.9534,
+                    "bbox": [
+                        39,
+                        58,
+                        212,
+                        77
+                    ],
+                    "index": 2,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                57,
+                                211,
+                                76
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        57,
+                                        95,
+                                        73
+                                    ],
+                                    "type": "text",
+                                    "content": "(1) 交换律：",
+                                    "score": 0.914
+                                },
+                                {
+                                    "bbox": [
+                                        102,
+                                        59,
+                                        211,
+                                        76
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "x _ { 1 } ( t ) \\ast x _ { 2 } ( t ) = \\underline { { x _ { 2 } ( t ) } } \\ast \\underline { { x _ { 1 } ( t ) } }",
+                                    "score": 0.9395
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        39,
+                        57,
+                        211,
+                        76
+                    ]
+                },
+                {
+                    "score": 0.9658,
+                    "bbox": [
+                        39,
+                        86,
+                        314,
+                        99
+                    ],
+                    "index": 3,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                85,
+                                313,
+                                99
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        85,
+                                        94,
+                                        99
+                                    ],
+                                    "type": "text",
+                                    "content": "(2)分配律：",
+                                    "score": 0.952
+                                },
+                                {
+                                    "bbox": [
+                                        103,
+                                        86,
+                                        313,
+                                        99
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "[ x _ { 1 } ( t ) + x _ { 2 } ( t ) ~ ] ^ { * } x _ { 3 } ( t ) = x _ { 1 } ( t ) ^ { * } x _ { 3 } ( t ) + x _ { 2 } ( t ) ^ { * } x _ { 3 } ( t )",
+                                    "score": 0.9501
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        39,
+                        85,
+                        313,
+                        99
+                    ]
+                },
+                {
+                    "score": 0.9684,
+                    "bbox": [
+                        39,
+                        113,
+                        297,
+                        127
+                    ],
+                    "index": 4,
+                    "type": "text",
+                    "lines": [
+                        {
+                            "bbox": [
+                                39,
+                                113,
+                                296,
+                                127
+                            ],
+                            "spans": [
+                                {
+                                    "bbox": [
+                                        39,
+                                        113,
+                                        96,
+                                        127
+                                    ],
+                                    "type": "text",
+                                    "content": "(3)结合律：",
+                                    "score": 0.998
+                                },
+                                {
+                                    "bbox": [
+                                        102,
+                                        114,
+                                        296,
+                                        127
+                                    ],
+                                    "type": "inline_equation",
+                                    "content": "[ x _ { 1 } ( t ) ^ { * } x _ { 2 } ( t ) \\ : ] ^ { * } x _ { 3 } ( t ) = x _ { 1 } ( t ) ^ { * } [ \\ : x _ { 2 } ( t ) ^ { * } \\ : x _ { 3 } ( t ) \\ : ]",
+                                    "score": 0.9554
+                                }
+                            ]
+                        }
+                    ],
+                    "bbox_fs": [
+                        39,
+                        113,
+                        296,
+                        127
+                    ]
+                }
+            ]
+        }
+    ],
+    "_backend": "pipeline",
+    "_version_name": "3.4.5"
+}

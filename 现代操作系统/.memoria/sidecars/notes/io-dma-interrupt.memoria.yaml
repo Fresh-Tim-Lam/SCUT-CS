@@ -1,0 +1,182 @@
+schema_version: 1
+file: notes/io-dma-interrupt.md
+knowledge_points:
+- id: io-dma-motivation
+  name: 为什么需要 DMA
+  range:
+    start:
+      snippet: '## 为什么需要 DMA'
+      line_hint: 7
+    end:
+      snippet: DMA 的硬件前提很硬：[[\h:#DFF0D8:#1E5B2A|只有硬件存在 DMA 控制器，操作系统才能使用 DMA]]，而大多数系统都有（`教材/05_第
+      line_hint: 11
+  tags:
+  - I/O
+  - DMA
+  - 硬件
+- id: io-dma-controller
+  name: DMA 控制器
+  range:
+    start:
+      snippet: '## DMA 控制器'
+      line_hint: 13
+    end:
+      snippet: 这三者的分工，就是后面「步增地址、步减计数」循环的全部状态。
+      line_hint: 21
+  tags:
+  - I/O
+  - DMA
+  - 控制器
+- id: io-dma-transfer-cycle
+  name: 一次 DMA 读盘的四个总线动作
+  range:
+    start:
+      snippet: '## 一次 DMA 读盘的四个总线动作'
+      line_hint: 23
+    end:
+      snippet: 多通路的控制器每通道一组寄存器，每传一个字后要决定下一次服务哪个设备 —— 可用轮转，也可用优先级；能分辨应答信号时，多个设备可以同时挂起请求，所以总线上常为每
+      line_hint: 36
+  tags:
+  - I/O
+  - DMA
+  - 总线
+  - 周期
+- id: io-dma-modes
+  name: 传送模式：周期窃取与突发模式
+  range:
+    start:
+      snippet: '## 传送模式：周期窃取与突发模式'
+      line_hint: 38
+    end:
+      snippet: （`教材/05_第5章.md:138`）
+      line_hint: 45
+  tags:
+  - I/O
+  - DMA
+  - 模式
+- id: io-dma-flyby-addressing
+  name: 飞越模式与两种地址
+  range:
+    start:
+      snippet: '## 飞越模式与两种地址'
+      line_hint: 47
+    end:
+      snippet: 地址方面：[[\h:#DFF0D8:#1E5B2A|大多数 DMA 控制器使用物理地址]]，所以 OS 必须把缓冲区的虚拟地址翻译成物理地址再写进地址寄存器；少
+      line_hint: 51
+  tags:
+  - I/O
+  - DMA
+  - MMU
+  - 地址
+- id: io-dma-buffer-rationale
+  name: 为什么磁盘控制器非要内部缓冲区
+  range:
+    start:
+      snippet: '## 为什么磁盘控制器非要内部缓冲区'
+      line_hint: 53
+    end:
+      snippet: 2. **抹平速率差**：磁盘数据以固定速率到达，不管控制器是否准备好。若直接写内存，每个字都得抢一次总线；总线忙（比如别人在突发）就只能等，前一个字还没存好下
+      line_hint: 58
+  tags:
+  - I/O
+  - DMA
+  - 缓冲区
+- id: io-dma-tradeoff
+  name: 不用 DMA 的理由
+  range:
+    start:
+      snippet: '## 不用 DMA 的理由'
+      line_hint: 60
+    end:
+      snippet: '[[\h:#FDE8CF:#8A4B00|不是所有计算机都用 DMA]]：主 CPU 通常比 DMA 控制器快得多，若瓶颈不在 I/O
+        设备，CPU 自己做反而'
+      line_hint: 62
+  tags:
+  - I/O
+  - DMA
+  - 权衡
+- id: io-interrupt-hardware-path
+  name: 中断的硬件路径
+  range:
+    start:
+      snippet: '## 中断的硬件路径'
+      line_hint: 64
+    end:
+      snippet: 服务程序一开始就要[[\h:#FFF3CD:#B22222|应答]]：往中断控制器的某个 I/O 端口写一个确定的值，告诉它可以再发中断。[[\h:#DFF0D
+      line_hint: 70
+  tags:
+  - I/O
+  - 中断
+  - 硬件
+- id: io-interrupt-context-save
+  name: 保存现场：存哪儿，用谁的栈
+  range:
+    start:
+      snippet: '## 保存现场：存哪儿，用谁的栈'
+      line_hint: 72
+    end:
+      snippet: '> <!-- ⚠ 来源待核实：本段把第 5 章中断栈切换与第 3 章 MMU/TLB 串联起来，是笔记的归纳，非教材原文。 -->'
+      line_hint: 82
+  tags:
+  - I/O
+  - 中断
+  - MMU
+  - TLB
+- id: precise-interrupt
+  name: 精确中断
+  range:
+    start:
+      snippet: '## 精确中断'
+      line_hint: 84
+    end:
+      snippet: 注意第 3 条[[\h:#D6E9F8:#0B4A6F|并不禁止后面的指令开始执行]]，只要求中断前撤销它们对寄存器或内存的修改；若中断是
+        I/O 中断，PC
+      line_hint: 95
+  tags:
+  - 中断
+  - 流水线
+  - 超标量
+- id: imprecise-interrupt
+  name: 不精确中断
+  range:
+    start:
+      snippet: '## 不精确中断'
+      line_hint: 97
+    end:
+      snippet: x86 为向后兼容选择精确中断，[[\h:#F8D7DA:#8B1E24|代价不在时间上，而在芯片面积和设计复杂度]] —— 那块面积本可以做更大的片上高速缓存
+      line_hint: 103
+  tags:
+  - 中断
+  - 超标量
+  - 权衡
+links:
+- anchor_text: 内存映射 I/O
+  occurrence: 0
+  targets:
+  - io-memory-mapped-io
+  edge_type: reference
+  target_edges:
+    io-memory-mapped-io:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 9
+    wrapped: true
+  excluded: []
+  pool:
+  - io-memory-mapped-io
+- anchor_text: TLB
+  occurrence: 0
+  targets:
+  - tlb-paging-acceleration
+  edge_type: reference
+  target_edges:
+    tlb-paging-acceleration:
+      edge_type: reference
+      relevance: 0.7
+  instances:
+  - line: 81
+    wrapped: true
+  excluded: []
+  pool:
+  - tlb-paging-acceleration
