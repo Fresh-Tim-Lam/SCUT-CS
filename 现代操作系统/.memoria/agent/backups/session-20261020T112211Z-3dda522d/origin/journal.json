@@ -62,6 +62,16 @@
    "existed": false,
    "sha256": null,
    "bytes": 0
+  },
+  "notes/fs-directory.md": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  ".memoria/sidecars/notes/fs-directory.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
   }
  }
 }

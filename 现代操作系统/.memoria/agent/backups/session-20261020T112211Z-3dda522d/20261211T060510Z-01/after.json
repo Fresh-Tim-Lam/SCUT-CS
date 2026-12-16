@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "txid": "20261211T060510Z-01",
+ "session_id": "session-20261020T112211Z-3dda522d",
+ "plain": true,
+ "files": {
+  "notes/fs-directory.md": {
+   "existed": true,
+   "sha256": "3db1f58ebbf81186583973907af6a24ac188ea3021fe1755bdb587d8312f584c",
+   "bytes": 8862
+  },
+  ".memoria/sidecars/notes/fs-directory.memoria.yaml": {
+   "existed": false,
+   "sha256": null,
+   "bytes": 0
+  },
+  "notes/fs-file-access.md": {
+   "existed": true,
+   "sha256": "2e58a2daba379eb46ae5627dc17ce592f32fa4d500eddd4d9beb0ef7da5e0b19",
+   "bytes": 12656
+  },
+  ".memoria/sidecars/notes/fs-file-access.memoria.yaml": {
+   "existed": true,
+   "sha256": "cfda1192ff88cf4cf40c5f71514b269793aecdf5c915d35ececedc0d22ad233a",
+   "bytes": 1805
+  },
+  ".memoria/manifest.yaml": {
+   "existed": true,
+   "sha256": "211eeee738a5801c0d3d8f359ae74befe7cfa073d48ffebe14ae1c2a9f572fdb",
+   "bytes": 5581
+  },
+  ".memoria/pending.json": {
+   "existed": true,
+   "sha256": "36d960d033f64ae138f6fe3d1d692bea9d5318bce9ebfdd2939363e0e3570d87",
+   "bytes": 2322241
+  }
+ }
+}

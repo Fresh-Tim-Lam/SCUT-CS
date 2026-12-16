@@ -1,0 +1,74 @@
+schema_version: 1
+file: notes/fs-directory.md
+knowledge_points:
+- id: directory-single-level
+  name: 一级目录系统：极简也能活很久
+  range:
+    start:
+      snippet: '## 一级目录系统：极简也能活很久'
+      line_hint: 7
+    end:
+      snippet: 它的优势是**只有一个地方要查**，因此定位很快（`教材/04_第4章.md:259`）。所以它今天仍然活在电话、数码相机、便携音乐播放器这类简单嵌入式装置里（
+      line_hint: 13
+  tags:
+  - 文件系统
+  - 目录
+  - 第4章
+- id: directory-hierarchy
+  name: 层次目录系统：文件多到不能共处一室
+  range:
+    start:
+      snippet: '## 层次目录系统：文件多到不能共处一室'
+      line_hint: 15
+    end:
+      snippet: '[[\h:#DFF0D8:#1E5B2A|用户可以创建任意数量的子目录]]，这为用户组织工作提供了强大的结构化工具，所以[[\h:#DFF0D8:#1E5B2A'
+      line_hint: 21
+  tags:
+  - 文件系统
+  - 目录
+  - 目录树
+  - 第4章
+- id: pathname-absolute-relative
+  name: 路径名：绝对、相对与工作目录
+  range:
+    start:
+      snippet: '## 路径名：绝对、相对与工作目录'
+      line_hint: 23
+    end:
+      snippet: '[[\h:#DFF0D8:#1E5B2A|四种写法做的是同一件事]]：`../lib/dictionary .`、`/usr/lib/dictionary
+        .`'
+      line_hint: 39
+  tags:
+  - 文件系统
+  - 路径名
+  - 工作目录
+  - 第4章
+- id: directory-operations
+  name: 目录操作：八个系统调用
+  range:
+    start:
+      snippet: '## 目录操作：八个系统调用'
+      line_hint: 41
+    end:
+      snippet: '**`delete` 的「空」有严格定义**：只含 `.` 与 `..` 的目录算空目录，而这两项通常不能删（`教材/04_第4章.md:381`）。'
+      line_hint: 58
+  tags:
+  - 文件系统
+  - 系统调用
+  - 目录
+  - 第4章
+- id: hard-link-symlink
+  name: 硬链接与符号链接：两个名字，两种做法
+  range:
+    start:
+      snippet: '## 硬链接与符号链接：两个名字，两种做法'
+      line_hint: 60
+    end:
+      snippet: '[[\h:#FDE8CF:#8A4B00|两者是明确的权衡]]：符号链接能跨越磁盘边界，甚至可以命名远程机器上的文件，代价是[[\h:#FDE8CF:#8A4B'
+      line_hint: 68
+  tags:
+  - 文件系统
+  - 链接
+  - 硬链接
+  - 符号链接
+  - 第4章

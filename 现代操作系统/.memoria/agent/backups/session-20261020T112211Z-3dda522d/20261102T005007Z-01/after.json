@@ -2,7 +2,7 @@
  "v": 1,
  "txid": "20261102T005007Z-01",
  "session_id": "session-20261020T112211Z-3dda522d",
- "plain": true,
+ "plain": false,
  "files": {
   "notes/fs-file-access.md": {
    "existed": true,

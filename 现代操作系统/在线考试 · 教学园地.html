@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<!-- saved from url=(0034)https://edu.internet3.com.cn/exam/ -->
+<html lang="zh-CN" class="layout-active" style="--exam-paper: #faf4e4; --exam-ink: #1c1c1c; --exam-ff: SimSun, 宋体, serif; --exam-fs: 12pt; --exam-lh: 1.75; --exam-title-size: 22pt; --exam-sec-size: 14pt;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>在线考试 · 教学园地</title>
+<!-- exam-ui v1.58.0：成绩页新增「个人存档版 PDF」入口（精简答案+电子/纸质签名位）；v1.57.0：个人信息确认字段按试卷排版统一绑定配置动态渲染；v1.56.0：开考前个人信息确认(系统预填)+交卷前未答自检(返回再答题/坚持提交)+交卷前个人信息再确认，绑定到答卷与PDF；v1.54.0 答题页与 PDF 共用「试卷排版」 -->
+<style>
+  :root{--pri:#2f6bff;--bd:#e5e9f2;--tx:#1f2430;--mut:#7b8398;--bg:#f5f7fb;--ok:#1e7b45;--warn:#b26b00;--bad:#b03a2e;
+        --exam-paper:#fff;--exam-ink:#1f2430;--exam-ff:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;--exam-fs:14.5px;--exam-lh:1.75;--exam-title-size:22pt;--exam-sec-size:12pt}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  /* v1.54.0 排版一致性：进入答题后按试卷绑定的 layout.style 覆盖观感，与 PDF 同源 */
+  html.layout-active body{background:var(--exam-paper);color:var(--exam-ink)}
+  html.layout-active .exam-head,html.layout-active .q,html.layout-active .nav,html.layout-active .opt,html.layout-active .fill input,html.layout-active .subj textarea,html.layout-active .result{background:var(--exam-paper);color:var(--exam-ink);border-color:var(--bd)}
+  html.layout-active .q .title{font-family:var(--exam-ff);font-size:var(--exam-fs);line-height:var(--exam-lh)}
+  .exam-sheet{max-width:1080px;margin:0 auto;padding:18px 16px 0;text-align:center;font-family:var(--exam-ff);color:var(--exam-ink)}
+  .exam-sheet .honor{color:#b23a2e;font-weight:700;font-size:11.5pt;letter-spacing:1px;margin-bottom:8px}
+  .exam-sheet .school{font-size:var(--exam-title-size);font-weight:700;letter-spacing:2px;line-height:1.4;white-space:pre-wrap}
+  .exam-sheet .sub{font-size:var(--exam-sec-size);margin-top:6px;white-space:pre-wrap}
+  .exam-sheet .rule{height:2px;background:var(--exam-ink);margin:10px 0 0}
+  .exam-sheet .rule.double{border-bottom:1px solid var(--exam-ink);height:5px;background:none;border-top:2px solid var(--exam-ink)}
+  .exam-sheet .notices{text-align:left;font-size:12.5px;line-height:var(--exam-lh);margin:12px 0 4px;white-space:pre-wrap}
+  .sec-title{font-family:var(--exam-ff);font-size:var(--exam-sec-size);font-weight:700;line-height:1.6;margin:14px 0 2px;color:var(--exam-ink)}
+  .opts.cols-2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .opts.cols-3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .opts.cols-4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  @media(max-width:760px){.opts.cols-2,.opts.cols-3,.opts.cols-4{grid-template-columns:1fr}}
+  a{color:var(--pri);text-decoration:none}
+  .top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--bd);padding:12px 18px;display:flex;align-items:center;gap:12px}
+  .top .logo{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,#2f6bff,#7c3aed);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+  .top h1{font-size:16px;margin:0;font-weight:600}
+  .top .sub{font-size:12px;color:var(--mut)}
+  .top .sp{flex:1}
+  .top .who{font-size:12px;color:var(--mut)}
+  .wrap{max-width:980px;margin:0 auto;padding:18px 16px 60px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+  .xcard{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+  .xcard h3{margin:0;font-size:15px;line-height:1.5}
+  .xmeta{font-size:12.5px;color:var(--mut);display:flex;flex-wrap:wrap;gap:6px 12px}
+  .chip{display:inline-block;font-size:11px;padding:2px 8px;border-radius:20px;background:#eef3ff;color:#2b55a8}
+  .chip.g{background:#e8f7ee;color:#1e7b45}.chip.y{background:#fff5e5;color:#a86500}.chip.n{background:#f2f4f8;color:#6b7385}.chip.r{background:#fdecea;color:#b03a2e}
+  .todo-bar{background:linear-gradient(100deg,#fff6e8,#fffaf2);border:1px solid #f3d9a8;border-radius:12px;padding:12px 16px;margin-bottom:14px;display:flex;align-items:center;gap:10px;font-size:13.5px;color:#8a5a00}
+  .todo-bar b{font-size:18px;color:#c47a00}
+  .todo-bar .dot{width:8px;height:8px;border-radius:50%;background:#e59a1a;flex:0 0 auto;box-shadow:0 0 0 4px rgba(229,154,26,.16)}
+  .xcard.todo{border-color:#f0cf94;box-shadow:0 2px 12px rgba(196,122,0,.08)}
+  .tabbar{display:flex;gap:6px;margin-bottom:12px}
+  .tabbar button{border:1px solid var(--bd);background:#fff;border-radius:20px;padding:5px 14px;font-size:12.5px;color:#5b6478;cursor:pointer}
+  .tabbar button.on{background:var(--pri);border-color:var(--pri);color:#fff}
+  .btn{border:1px solid var(--bd);background:#fff;color:#33405c;border-radius:9px;padding:9px 16px;font-size:14px;cursor:pointer}
+  .btn.pri{background:var(--pri);border-color:var(--pri);color:#fff}
+  .btn.pri:disabled{opacity:.5;cursor:not-allowed}
+  .btn.ghost{background:transparent}
+  .empty{background:#fff;border:1px dashed var(--bd);border-radius:14px;padding:46px 20px;text-align:center;color:var(--mut);font-size:14px;line-height:1.9}
+  /* 答题布局 */
+  .exam-head{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--bd);padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .exam-head .t{font-size:14px;font-weight:600;max-width:46vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:16px;color:#1f2430;background:#f1f4fa;border-radius:8px;padding:5px 10px}
+  .timer.warn{background:#fff3e0;color:#a86500}
+  .timer.danger{background:#fdecea;color:#b03a2e;animation:pulse 1.2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+  .saveState{font-size:12px;color:var(--mut)}
+  .exam-body{display:grid;grid-template-columns:190px 1fr;gap:16px;max-width:1080px;margin:0 auto;padding:16px}
+  .nav{position:sticky;top:66px;align-self:start;background:#fff;border:1px solid var(--bd);border-radius:12px;padding:12px}
+  .nav h4{margin:0 0 8px;font-size:12px;color:var(--mut);font-weight:500}
+  .nav .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+  .nav .grid button{aspect-ratio:1;border:1px solid var(--bd);background:#fff;border-radius:7px;font-size:12px;cursor:pointer;color:#44506a;padding:0}
+  .nav .grid button.done{background:#eef3ff;border-color:#c9dbff;color:#2b55a8}
+  .nav .grid button.cur{outline:2px solid var(--pri);outline-offset:1px}
+  .qlist{display:flex;flex-direction:column;gap:14px}
+  .q{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:16px 18px;scroll-margin-top:80px}
+  .q .qh{display:flex;gap:8px;align-items:flex-start;margin-bottom:10px}
+  .q .idx{flex:0 0 auto;background:#eef3ff;color:#2b55a8;font-size:12px;font-weight:600;border-radius:6px;padding:2px 7px}
+  .q .title{font-size:14.5px;line-height:1.75;white-space:pre-wrap}
+  .q .score{margin-left:auto;font-size:12px;color:var(--mut);white-space:nowrap}
+  .opts{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+  .opt{display:flex;gap:9px;align-items:flex-start;border:1px solid var(--bd);border-radius:9px;padding:9px 11px;cursor:pointer;font-size:13.5px;line-height:1.6;background:#fff}
+  .opt:hover{border-color:#c9d2e4}
+  .opt.sel{border-color:var(--pri);background:#f5f8ff}
+  .opt input{margin-top:2px}
+  .opt .k{font-weight:600;color:#44506a}
+  .fill{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+  .fill input,.subj textarea{border:1px solid var(--bd);border-radius:9px;padding:10px 11px;font-size:14px;font-family:inherit;width:100%}
+  .subj textarea{min-height:120px;resize:vertical;line-height:1.75}
+  .qfoot{margin-top:10px;font-size:12px;color:var(--mut)}
+  .result{background:#fff;border:1px solid var(--bd);border-radius:16px;padding:22px;margin-bottom:16px}
+  .result .big{font-size:38px;font-weight:700;line-height:1.1}
+  .result .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:14px}
+  .result .row div{background:#f8faff;border:1px solid #e6edff;border-radius:10px;padding:10px 12px}
+  .result .row span{display:block;font-size:12px;color:var(--mut)}
+  .result .row b{font-size:16px}
+  .qres{font-size:12.5px;color:#44506a;margin-top:8px;line-height:1.8;background:#f8faff;border:1px solid #e6edff;border-radius:9px;padding:9px 11px}
+  .qres .ok{color:var(--ok);font-weight:600}.qres .no{color:var(--bad);font-weight:600}
+  .gate{max-width:420px;margin:80px auto;background:#fff;border:1px solid var(--bd);border-radius:16px;padding:26px;text-align:center}
+  .gate h2{font-size:17px;margin:0 0 8px}
+  .gate p{font-size:13px;color:var(--mut);line-height:1.8}
+  .toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:99;background:#1f2430;color:#fff;font-size:13px;padding:9px 16px;border-radius:8px;opacity:0;transition:.2s;pointer-events:none}
+  .toast.on{opacity:.95}
+  /* v1.62.0 页内确认弹层：替代原生 confirm（移动端原生弹窗常被浏览器拦截或样式割裂） */
+  .ask-mask{position:fixed;inset:0;z-index:120;background:rgba(17,22,34,.48);display:flex;align-items:center;justify-content:center;padding:20px}
+  .ask-box{width:100%;max-width:360px;background:#fff;border-radius:14px;padding:20px;box-shadow:0 18px 50px rgba(17,22,34,.24)}
+  .ask-box p{margin:0 0 16px;font-size:14px;line-height:1.75;color:#2a3142}
+  .ask-btns{display:flex;gap:10px;justify-content:flex-end}
+  .ask-btns .btn{min-width:82px}
+  /* v1.56.0 开考/交卷前个人信息确认 */
+  .pf-box{max-width:420px}
+  .pf-title{margin:0 0 8px;font-size:16px;font-weight:600;color:#1f2430}
+  .pf-tip{margin:0 0 14px;font-size:12.5px;line-height:1.7;color:#5b6478}
+  .pf-note{margin:0 0 12px;padding:8px 10px;border-radius:8px;background:#fff6e5;color:#8a5a00;font-size:12.5px;line-height:1.6}
+  .pf-form{display:grid;gap:10px;margin-bottom:16px}
+  .pf-row{display:grid;grid-template-columns:72px 1fr;align-items:center;gap:8px}
+  .pf-row span{font-size:13px;color:#5b6478;text-align:right}
+  .pf-in{width:100%;border:1px solid #d9dfec;border-radius:9px;padding:9px 11px;font-size:14px;font-family:inherit;color:#1f2430}
+  .pf-in:focus{outline:none;border-color:var(--pri);box-shadow:0 0 0 2px rgba(47,107,255,.14)}
+  @media(max-width:760px){
+    .exam-body{grid-template-columns:1fr;padding:12px}
+    .nav{position:static;order:-1}
+    .nav .grid{grid-template-columns:repeat(8,1fr)}
+    .wrap{padding:12px 12px 50px}
+  }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="logo">考</div>
+  <div><h1>在线考试</h1><div class="sub">教学园地 · 学生端</div></div>
+  <span class="sp"></span>
+  <span class="who" id="who">林天佑</span>
+  <a class="btn ghost" href="https://edu.internet3.com.cn/edu/" style="padding:6px 12px;font-size:13px">返回课程</a>
+</div>
+<div id="app"><div class="exam-sheet"><div class="school">华南理工大学/计算机科学与工程学院　操作系统期末考试-模拟考试2</div><div class="sub">2026～2027第一学期　《操作系统》　A卷</div><div class="rule double"></div></div><div class="exam-head"><span class="t" title="操作系统复习模拟测试 · 试卷一">操作系统复习模拟测试 · 试卷一</span><span class="timer" id="timer">18:30</span><span class="saveState" id="saveState">已保存 19:52:19</span><span style="flex:1"></span><button class="btn pri" id="submitBtn" onclick="EX.submit()">交卷</button></div><div class="exam-body"><aside class="nav"><h4>答题卡</h4><div class="grid" id="navGrid"><button data-i="0" onclick="EX.jump(0)" class="done">1</button><button data-i="1" onclick="EX.jump(1)" class="done">2</button><button data-i="2" onclick="EX.jump(2)" class="done">3</button><button data-i="3" onclick="EX.jump(3)" class="done">4</button><button data-i="4" onclick="EX.jump(4)" class="done">5</button><button data-i="5" onclick="EX.jump(5)" class="done">6</button><button data-i="6" onclick="EX.jump(6)" class="done">7</button><button data-i="7" onclick="EX.jump(7)" class="done">8</button><button data-i="8" onclick="EX.jump(8)" class="done">9</button><button data-i="9" onclick="EX.jump(9)" class="done">10</button><button data-i="10" onclick="EX.jump(10)" class="done">11</button><button data-i="11" onclick="EX.jump(11)" class="done">12</button><button data-i="12" onclick="EX.jump(12)" class="done">13</button><button data-i="13" onclick="EX.jump(13)" class="done">14</button><button data-i="14" onclick="EX.jump(14)" class="done">15</button><button data-i="15" onclick="EX.jump(15)" class="done">16</button><button data-i="16" onclick="EX.jump(16)" class="done">17</button><button data-i="17" onclick="EX.jump(17)" class="done">18</button><button data-i="18" onclick="EX.jump(18)" class="done">19</button><button data-i="19" onclick="EX.jump(19)" class="done">20</button><button data-i="20" onclick="EX.jump(20)" class="done">21</button><button data-i="21" onclick="EX.jump(21)" class="done">22</button><button data-i="22" onclick="EX.jump(22)" class="done">23</button><button data-i="23" onclick="EX.jump(23)" class="done">24</button><button data-i="24" onclick="EX.jump(24)" class="done">25</button><button data-i="25" onclick="EX.jump(25)" class="done">26</button><button data-i="26" onclick="EX.jump(26)" class="done">27</button><button data-i="27" onclick="EX.jump(27)" class="done">28</button><button data-i="28" onclick="EX.jump(28)" class="done">29</button><button data-i="29" onclick="EX.jump(29)" class="done">30</button><button data-i="30" onclick="EX.jump(30)" class="done">31</button><button data-i="31" onclick="EX.jump(31)" class="done">32</button><button data-i="32" onclick="EX.jump(32)" class="done">33</button><button data-i="33" onclick="EX.jump(33)" class="done">34</button><button data-i="34" onclick="EX.jump(34)" class="">35</button><button data-i="35" onclick="EX.jump(35)">36</button><button data-i="36" onclick="EX.jump(36)">37</button><button data-i="37" onclick="EX.jump(37)">38</button></div><div style="margin-top:10px;font-size:12px;color:var(--mut)" id="navStat">已作答 34 / 38</div></aside><main class="qlist"><h3 class="sec-title">一、单选：共 15 题，每题 2 分，共 30 分</h3><section class="q" id="q_0" data-i="0"><div class="qh"><span class="idx">第 1 题</span><span class="title">某进程在运行过程中因等待I/O完成而放弃CPU，此时该进程的状态变为？</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q333" value="A" onchange="EX.pick('Q333','A',this)"><span class="k">A.</span><span>就绪态</span></label><label class="opt"><input type="radio" name="q_Q333" value="B" onchange="EX.pick('Q333','B',this)"><span class="k">B.</span><span>运行态</span></label><label class="opt sel"><input type="radio" name="q_Q333" value="C" onchange="EX.pick('Q333','C',this)"><span class="k">C.</span><span>阻塞态</span></label><label class="opt"><input type="radio" name="q_Q333" value="D" onchange="EX.pick('Q333','D',this)"><span class="k">D.</span><span>终止态</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_1" data-i="1"><div class="qh"><span class="idx">第 2 题</span><span class="title">某文件系统采用混合索引结构，每个文件索引节点有直接索引10项，一级间接索引1项，二级间接索引1项。若盘块大小为1KB，盘块地址占4字节，则单个文件最大长度约为？</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="radio" name="q_Q336" value="A" onchange="EX.pick('Q336','A',this)"><span class="k">A.</span><span>10KB + 256KB + 64MB</span></label><label class="opt"><input type="radio" name="q_Q336" value="B" onchange="EX.pick('Q336','B',this)"><span class="k">B.</span><span>10KB + 256KB + 256MB</span></label><label class="opt"><input type="radio" name="q_Q336" value="C" onchange="EX.pick('Q336','C',this)"><span class="k">C.</span><span>10KB + 1MB + 1GB</span></label><label class="opt"><input type="radio" name="q_Q336" value="D" onchange="EX.pick('Q336','D',this)"><span class="k">D.</span><span>10KB + 128KB + 128MB</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_2" data-i="2"><div class="qh"><span class="idx">第 3 题</span><span class="title">在I/O与磁盘调度管理中，SCAN磁盘调度算法因磁头移动方式类似电梯运行而得名。以下关于SCAN算法的描述，正确的是（ ）。</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="radio" name="q_Q340" value="A" onchange="EX.pick('Q340','A',this)"><span class="k">A.</span><span>SCAN算法又称电梯调度算法，磁头沿一个方向扫描直至尽头再反向</span></label><label class="opt"><input type="radio" name="q_Q340" value="B" onchange="EX.pick('Q340','B',this)"><span class="k">B.</span><span>SCAN算法总是优先处理当前磁头位置最近的请求（SSTF）</span></label><label class="opt"><input type="radio" name="q_Q340" value="C" onchange="EX.pick('Q340','C',this)"><span class="k">C.</span><span>SCAN算法即先来先服务（FCFS）</span></label><label class="opt"><input type="radio" name="q_Q340" value="D" onchange="EX.pick('Q340','D',this)"><span class="k">D.</span><span>C-SCAN是SCAN的简化版，只单向扫描不反向</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_3" data-i="3"><div class="qh"><span class="idx">第 4 题</span><span class="title">下列磁盘调度算法中，总是选择当前磁头移动距离最近的请求进行服务的是？</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q335" value="A" onchange="EX.pick('Q335','A',this)"><span class="k">A.</span><span>FCFS（先来先服务）</span></label><label class="opt sel"><input type="radio" name="q_Q335" value="B" onchange="EX.pick('Q335','B',this)"><span class="k">B.</span><span>SSTF（最短寻道时间优先）</span></label><label class="opt"><input type="radio" name="q_Q335" value="C" onchange="EX.pick('Q335','C',this)"><span class="k">C.</span><span>SCAN（扫描算法）</span></label><label class="opt"><input type="radio" name="q_Q335" value="D" onchange="EX.pick('Q335','D',this)"><span class="k">D.</span><span>C-SCAN（循环扫描）</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_4" data-i="4"><div class="qh"><span class="idx">第 5 题</span><span class="title">假设内存访问时间为100ns，TLB查找时间为10ns，TLB命中率为95%。采用快表时，若命中只需访问TLB和内存一次，未命中需访问TLB、页表内存和数据内存。则平均内存访问时间约为？</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q334" value="A" onchange="EX.pick('Q334','A',this)"><span class="k">A.</span><span>105ns</span></label><label class="opt sel"><input type="radio" name="q_Q334" value="B" onchange="EX.pick('Q334','B',this)"><span class="k">B.</span><span>115ns</span></label><label class="opt"><input type="radio" name="q_Q334" value="C" onchange="EX.pick('Q334','C',this)"><span class="k">C.</span><span>120ns</span></label><label class="opt"><input type="radio" name="q_Q334" value="D" onchange="EX.pick('Q334','D',this)"><span class="k">D.</span><span>205ns</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_5" data-i="5"><div class="qh"><span class="idx">第 6 题</span><span class="title">在UNIX/Linux文件系统中，为了统一处理外设与文件，将外部设备视为一种特殊类型的文件，这类文件称为（ ）。</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q355" value="A" onchange="EX.pick('Q355','A',this)"><span class="k">A.</span><span>普通文件</span></label><label class="opt"><input type="radio" name="q_Q355" value="B" onchange="EX.pick('Q355','B',this)"><span class="k">B.</span><span>目录文件</span></label><label class="opt sel"><input type="radio" name="q_Q355" value="C" onchange="EX.pick('Q355','C',this)"><span class="k">C.</span><span>设备（特殊）文件</span></label><label class="opt"><input type="radio" name="q_Q355" value="D" onchange="EX.pick('Q355','D',this)"><span class="k">D.</span><span>符号链接文件</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_6" data-i="6"><div class="qh"><span class="idx">第 7 题</span><span class="title">在UNIX系统中，下列文件中哪一类用于表示设备？</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q350" value="A" onchange="EX.pick('Q350','A',this)"><span class="k">A.</span><span>普通文件</span></label><label class="opt"><input type="radio" name="q_Q350" value="B" onchange="EX.pick('Q350','B',this)"><span class="k">B.</span><span>目录文件</span></label><label class="opt sel"><input type="radio" name="q_Q350" value="C" onchange="EX.pick('Q350','C',this)"><span class="k">C.</span><span>设备（特殊）文件</span></label><label class="opt"><input type="radio" name="q_Q350" value="D" onchange="EX.pick('Q350','D',this)"><span class="k">D.</span><span>符号链接文件</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_7" data-i="7"><div class="qh"><span class="idx">第 8 题</span><span class="title">在操作系统概述中，用户程序请求操作系统服务（如读写文件）时，通常通过下列哪种方式从用户态陷入内核态？</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q342" value="A" onchange="EX.pick('Q342','A',this)"><span class="k">A.</span><span>执行特权指令</span></label><label class="opt sel"><input type="radio" name="q_Q342" value="B" onchange="EX.pick('Q342','B',this)"><span class="k">B.</span><span>执行trap陷阱指令</span></label><label class="opt"><input type="radio" name="q_Q342" value="C" onchange="EX.pick('Q342','C',this)"><span class="k">C.</span><span>直接访问内核内存</span></label><label class="opt"><input type="radio" name="q_Q342" value="D" onchange="EX.pick('Q342','D',this)"><span class="k">D.</span><span>发起外部中断</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_8" data-i="8"><div class="qh"><span class="idx">第 9 题</span><span class="title">在操作系统概述中，用户程序通过系统调用请求服务时需要从用户态陷入内核态。下列关于处理器状态与指令权限的描述，正确的是（ ）。</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q337" value="A" onchange="EX.pick('Q337','A',this)"><span class="k">A.</span><span>用户态下可以执行所有的机器指令</span></label><label class="opt"><input type="radio" name="q_Q337" value="B" onchange="EX.pick('Q337','B',this)"><span class="k">B.</span><span>内核态下不能执行特权指令</span></label><label class="opt sel"><input type="radio" name="q_Q337" value="C" onchange="EX.pick('Q337','C',this)"><span class="k">C.</span><span>关闭中断（关中断）属于特权指令，只能在内核态执行</span></label><label class="opt"><input type="radio" name="q_Q337" value="D" onchange="EX.pick('Q337','D',this)"><span class="k">D.</span><span>陷阱指令（trap）用于在内核态切换到用户态</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_9" data-i="9"><div class="qh"><span class="idx">第 10 题</span><span class="title">在操作系统概述中，用户程序通过系统调用请求操作系统服务时，通常使用什么机制从用户态进入内核态？</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q332" value="A" onchange="EX.pick('Q332','A',this)"><span class="k">A.</span><span>普通函数调用</span></label><label class="opt sel"><input type="radio" name="q_Q332" value="B" onchange="EX.pick('Q332','B',this)"><span class="k">B.</span><span>trap陷阱指令</span></label><label class="opt"><input type="radio" name="q_Q332" value="C" onchange="EX.pick('Q332','C',this)"><span class="k">C.</span><span>中断向量表跳转</span></label><label class="opt"><input type="radio" name="q_Q332" value="D" onchange="EX.pick('Q332','D',this)"><span class="k">D.</span><span>直接内存访问</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_10" data-i="10"><div class="qh"><span class="idx">第 11 题</span><span class="title">在进程管理里，操作系统为了描述和控制进程的运行，为每个进程定义了一个数据结构。该数据结构是操作系统感知进程存在的唯一实体，它是（ ）。</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q338" value="A" onchange="EX.pick('Q338','A',this)"><span class="k">A.</span><span>程序代码段</span></label><label class="opt sel"><input type="radio" name="q_Q338" value="B" onchange="EX.pick('Q338','B',this)"><span class="k">B.</span><span>进程控制块（PCB）</span></label><label class="opt"><input type="radio" name="q_Q338" value="C" onchange="EX.pick('Q338','C',this)"><span class="k">C.</span><span>用户栈</span></label><label class="opt"><input type="radio" name="q_Q338" value="D" onchange="EX.pick('Q338','D',this)"><span class="k">D.</span><span>全局变量区</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_11" data-i="11"><div class="qh"><span class="idx">第 12 题</span><span class="title">操作系统感知进程存在的唯一实体是？</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q347" value="A" onchange="EX.pick('Q347','A',this)"><span class="k">A.</span><span>程序代码</span></label><label class="opt"><input type="radio" name="q_Q347" value="B" onchange="EX.pick('Q347','B',this)"><span class="k">B.</span><span>数据集合</span></label><label class="opt sel"><input type="radio" name="q_Q347" value="C" onchange="EX.pick('Q347','C',this)"><span class="k">C.</span><span>进程控制块(PCB)</span></label><label class="opt"><input type="radio" name="q_Q347" value="D" onchange="EX.pick('Q347','D',this)"><span class="k">D.</span><span>用户堆栈</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_12" data-i="12"><div class="qh"><span class="idx">第 13 题</span><span class="title">在进程的三态模型（就绪、运行、阻塞）中，当一个就绪态的进程被进程调度程序选中并获得CPU时，其状态变为（ ）。</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q352" value="A" onchange="EX.pick('Q352','A',this)"><span class="k">A.</span><span>阻塞态</span></label><label class="opt"><input type="radio" name="q_Q352" value="B" onchange="EX.pick('Q352','B',this)"><span class="k">B.</span><span>终止态</span></label><label class="opt sel"><input type="radio" name="q_Q352" value="C" onchange="EX.pick('Q352','C',this)"><span class="k">C.</span><span>运行态</span></label><label class="opt"><input type="radio" name="q_Q352" value="D" onchange="EX.pick('Q352','D',this)"><span class="k">D.</span><span>挂起态</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_13" data-i="13"><div class="qh"><span class="idx">第 14 题</span><span class="title">SPOOLing技术的主要作用是什么？</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q349" value="A" onchange="EX.pick('Q349','A',this)"><span class="k">A.</span><span>提高CPU利用率通过多道程序</span></label><label class="opt sel"><input type="radio" name="q_Q349" value="B" onchange="EX.pick('Q349','B',this)"><span class="k">B.</span><span>将独占设备虚拟为共享设备</span></label><label class="opt"><input type="radio" name="q_Q349" value="C" onchange="EX.pick('Q349','C',this)"><span class="k">C.</span><span>加快磁盘旋转速度</span></label><label class="opt"><input type="radio" name="q_Q349" value="D" onchange="EX.pick('Q349','D',this)"><span class="k">D.</span><span>减少中断处理时间</span></label></div><div class="qfoot">单选</div></section><section class="q" id="q_14" data-i="14"><div class="qh"><span class="idx">第 15 题</span><span class="title">某分页存储系统，内存访问时间为100ns，TLB（快表）访问时间可忽略。若TLB命中率为90%，页表项全部驻留内存。则CPU访问一个逻辑地址的平均访问时间是（ ）。</span><span class="score">2 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q339" value="A" onchange="EX.pick('Q339','A',this)"><span class="k">A.</span><span>100ns</span></label><label class="opt sel"><input type="radio" name="q_Q339" value="B" onchange="EX.pick('Q339','B',this)"><span class="k">B.</span><span>110ns</span></label><label class="opt"><input type="radio" name="q_Q339" value="C" onchange="EX.pick('Q339','C',this)"><span class="k">C.</span><span>190ns</span></label><label class="opt"><input type="radio" name="q_Q339" value="D" onchange="EX.pick('Q339','D',this)"><span class="k">D.</span><span>200ns</span></label></div><div class="qfoot">单选</div></section><h3 class="sec-title">二、多选：共 5 题，每题 3 分，共 15 分</h3><section class="q" id="q_15" data-i="15"><div class="qh"><span class="idx">第 16 题</span><span class="title">关于文件系统与UNIX文件分类，以下说法正确的有（ ）。</span><span class="score">3 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="checkbox" value="A" onchange="EX.pickMulti('Q365','A',this.checked,this)"><span class="k">A.</span><span>open系统调用将文件控制块FCB从外存读入内存，为后续读写做准备</span></label><label class="opt"><input type="checkbox" value="B" onchange="EX.pickMulti('Q365','B',this.checked,this)"><span class="k">B.</span><span>采用直接索引、一级间接、二级间接索引时，最大文件长度取决于索引块大小和磁盘块大小</span></label><label class="opt sel"><input type="checkbox" value="C" onchange="EX.pickMulti('Q365','C',this.checked,this)"><span class="k">C.</span><span>UNIX系统将文件分为普通文件、目录文件和设备（特殊）文件三类</span></label><label class="opt"><input type="checkbox" value="D" onchange="EX.pickMulti('Q365','D',this.checked,this)"><span class="k">D.</span><span>树形目录结构不能解决文件重名问题，但支持路径名定位</span></label></div><div class="qfoot">多选（少选按比例给分，错选不得分）</div></section><section class="q" id="q_16" data-i="16"><div class="qh"><span class="idx">第 17 题</span><span class="title">在请求分页存储管理中，关于快表（TLB）与地址变换，正确的有（ ）。</span><span class="score">3 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="checkbox" value="A" onchange="EX.pickMulti('Q363','A',this.checked,this)"><span class="k">A.</span><span>TLB缓存页表项，命中时可避免访问内存中的页表，直接得到物理页框号</span></label><label class="opt sel"><input type="checkbox" value="B" onchange="EX.pickMulti('Q363','B',this.checked,this)"><span class="k">B.</span><span>若TLB未命中，则需要访问内存页表，此时有效访问时间等于内存访问时间+页表访问时间</span></label><label class="opt sel"><input type="checkbox" value="C" onchange="EX.pickMulti('Q363','C',this.checked,this)"><span class="k">C.</span><span>设置TLB的依据是程序执行的局部性原理</span></label><label class="opt"><input type="checkbox" value="D" onchange="EX.pickMulti('Q363','D',this.checked,this)"><span class="k">D.</span><span>在分页系统中，逻辑地址到物理地址的变换是由操作系统在每次访问时软件完成的，与硬件无关</span></label></div><div class="qfoot">多选（少选按比例给分，错选不得分）</div></section><section class="q" id="q_17" data-i="17"><div class="qh"><span class="idx">第 18 题</span><span class="title">关于死锁与银行家算法，下列表述正确的是（ ）。</span><span class="score">3 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="checkbox" value="A" onchange="EX.pickMulti('Q362','A',this.checked,this)"><span class="k">A.</span><span>死锁的四个必要条件包括互斥、请求和保持、不可剥夺、循环等待</span></label><label class="opt"><input type="checkbox" value="B" onchange="EX.pickMulti('Q362','B',this.checked,this)"><span class="k">B.</span><span>银行家算法通过安全性检查避免死锁，若系统处于不安全状态则必然发生死锁</span></label><label class="opt sel"><input type="checkbox" value="C" onchange="EX.pickMulti('Q362','C',this.checked,this)"><span class="k">C.</span><span>资源分配图中每类资源仅一个实例且存在环路，则可判定发生死锁</span></label><label class="opt sel"><input type="checkbox" value="D" onchange="EX.pickMulti('Q362','D',this.checked,this)"><span class="k">D.</span><span>安全状态是指存在一个进程执行序列使所有进程都能顺利完成</span></label></div><div class="qfoot">多选（少选按比例给分，错选不得分）</div></section><section class="q" id="q_18" data-i="18"><div class="qh"><span class="idx">第 19 题</span><span class="title">关于操作系统概述中的系统调用与处理器状态，以下说法正确的有（ ）。</span><span class="score">3 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="checkbox" value="A" onchange="EX.pickMulti('Q361','A',this.checked,this)"><span class="k">A.</span><span>系统调用是用户程序请求操作系统服务的接口，通过trap指令陷入内核态</span></label><label class="opt"><input type="checkbox" value="B" onchange="EX.pickMulti('Q361','B',this.checked,this)"><span class="k">B.</span><span>用户态下可以执行所有指令包括特权指令</span></label><label class="opt sel"><input type="checkbox" value="C" onchange="EX.pickMulti('Q361','C',this.checked,this)"><span class="k">C.</span><span>批处理系统旨在提高CPU利用率，分时系统强调交互性与及时响应</span></label><label class="opt sel"><input type="checkbox" value="D" onchange="EX.pickMulti('Q361','D',this.checked,this)"><span class="k">D.</span><span>通道是专门负责设备I/O的独立处理机，属于操作系统内核态的一部分</span></label></div><div class="qfoot">多选（少选按比例给分，错选不得分）</div></section><section class="q" id="q_19" data-i="19"><div class="qh"><span class="idx">第 20 题</span><span class="title">关于操作系统用户态与内核态以及系统调用，下列说法哪些是正确的？</span><span class="score">3 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="checkbox" value="A" onchange="EX.pickMulti('Q366','A',this.checked,this)"><span class="k">A.</span><span>用户程序通过执行 trap 指令从用户态陷入内核态来请求操作系统服务</span></label><label class="opt sel"><input type="checkbox" value="B" onchange="EX.pickMulti('Q366','B',this.checked,this)"><span class="k">B.</span><span>处理器处于用户态时执行特权指令将导致非法指令异常，特权指令只能在内核态执行</span></label><label class="opt"><input type="checkbox" value="C" onchange="EX.pickMulti('Q366','C',this.checked,this)"><span class="k">C.</span><span>批处理系统采用分时调度策略以提升交互响应性能</span></label><label class="opt sel"><input type="checkbox" value="D" onchange="EX.pickMulti('Q366','D',this.checked,this)"><span class="k">D.</span><span>系统调用的执行过程包含从用户态到内核态的切换，并在服务完成后返回用户态</span></label></div><div class="qfoot">多选（少选按比例给分，错选不得分）</div></section><h3 class="sec-title">三、判断：共 5 题，每题 1 分，共 5 分</h3><section class="q" id="q_20" data-i="20"><div class="qh"><span class="idx">第 21 题</span><span class="title">在分页存储管理中，若TLB命中，则地址变换时无需访问内存页表，从发出访问请求到取到数据只需一次内存访问。</span><span class="score">1 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="radio" name="q_Q375" value="对" onchange="EX.pick('Q375','对',this)"><span class="k">对.</span><span>正确</span></label><label class="opt"><input type="radio" name="q_Q375" value="错" onchange="EX.pick('Q375','错',this)"><span class="k">错.</span><span>错误</span></label></div><div class="qfoot">判断</div></section><section class="q" id="q_21" data-i="21"><div class="qh"><span class="idx">第 22 题</span><span class="title">树形目录结构能够解决文件重名问题，并支持通过绝对路径或相对路径名来定位文件。</span><span class="score">1 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="radio" name="q_Q374" value="对" onchange="EX.pick('Q374','对',this)"><span class="k">对.</span><span>正确</span></label><label class="opt"><input type="radio" name="q_Q374" value="错" onchange="EX.pick('Q374','错',this)"><span class="k">错.</span><span>错误</span></label></div><div class="qfoot">判断</div></section><section class="q" id="q_22" data-i="22"><div class="qh"><span class="idx">第 23 题</span><span class="title">系统调用是用户程序通过trap陷阱指令从用户态陷入内核态请求操作系统服务，服务完成后再返回用户态继续执行。</span><span class="score">1 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="radio" name="q_Q371" value="对" onchange="EX.pick('Q371','对',this)"><span class="k">对.</span><span>正确</span></label><label class="opt"><input type="radio" name="q_Q371" value="错" onchange="EX.pick('Q371','错',this)"><span class="k">错.</span><span>错误</span></label></div><div class="qfoot">判断</div></section><section class="q" id="q_23" data-i="23"><div class="qh"><span class="idx">第 24 题</span><span class="title">在资源分配图中，只要存在环路，系统就一定发生了死锁。</span><span class="score">1 分</span></div><div class="opts cols-2"><label class="opt sel"><input type="radio" name="q_Q373" value="对" onchange="EX.pick('Q373','对',this)"><span class="k">对.</span><span>正确</span></label><label class="opt"><input type="radio" name="q_Q373" value="错" onchange="EX.pick('Q373','错',this)"><span class="k">错.</span><span>错误</span></label></div><div class="qfoot">判断</div></section><section class="q" id="q_24" data-i="24"><div class="qh"><span class="idx">第 25 题</span><span class="title">就绪态的进程是指进程已经获得了除CPU之外的所有必需资源，一旦被调度分配CPU即可运行。</span><span class="score">1 分</span></div><div class="opts cols-2"><label class="opt"><input type="radio" name="q_Q372" value="对" onchange="EX.pick('Q372','对',this)"><span class="k">对.</span><span>正确</span></label><label class="opt sel"><input type="radio" name="q_Q372" value="错" onchange="EX.pick('Q372','错',this)"><span class="k">错.</span><span>错误</span></label></div><div class="qfoot">判断</div></section><h3 class="sec-title">四、填空：共 5 题，每题 2 分，共 10 分</h3><section class="q" id="q_25" data-i="25"><div class="qh"><span class="idx">第 26 题</span><span class="title">进程控制块（PCB）是操作系统感知进程存在的 ______ 实体，它记录了进程的全部状态信息。</span><span class="score">2 分</span></div><div class="fill"><input type="text" placeholder="第 1 空" value="" oninput="EX.pickFill('Q392',0,this.value)"></div><div class="qfoot">填空</div></section><section class="q" id="q_26" data-i="26"><div class="qh"><span class="idx">第 27 题</span><span class="title">用户程序在用户态下需要请求操作系统内核服务时，必须通过执行 ______ 指令（如trap）主动陷入内核态。</span><span class="score">2 分</span></div><div class="fill"><input type="text" placeholder="第 1 空" value="" oninput="EX.pickFill('Q391',0,this.value)"></div><div class="qfoot">填空</div></section><section class="q" id="q_27" data-i="27"><div class="qh"><span class="idx">第 28 题</span><span class="title">在UNIX文件系统中，除了普通文件和目录文件外，还将外部设备当作文件处理，这类文件被称为 ______ 文件。</span><span class="score">2 分</span></div><div class="fill"><input type="text" placeholder="第 1 空" value="" oninput="EX.pickFill('Q395',0,this.value)"></div><div class="qfoot">填空</div></section><section class="q" id="q_28" data-i="28"><div class="qh"><span class="idx">第 29 题</span><span class="title">在操作系统中，______是进程存在的唯一实体，操作系统通过它来感知和控制进程。</span><span class="score">2 分</span></div><div class="fill"><input type="text" placeholder="第 1 空" value="" oninput="EX.pickFill('Q407',0,this.value)"></div><div class="qfoot">填空</div></section><section class="q" id="q_29" data-i="29"><div class="qh"><span class="idx">第 30 题</span><span class="title">在分页存储管理系统中，为了减少访问内存的次数，通常在CPU中配备一个高速缓存硬件 ______ （快表）来存放最近使用的页表项。</span><span class="score">2 分</span></div><div class="fill"><input type="text" placeholder="第 1 空" value="" oninput="EX.pickFill('Q393',0,this.value)"></div><div class="qfoot">填空</div></section><h3 class="sec-title">五、简答：共 6 题，每题 5 分，共 30 分</h3><section class="q" id="q_30" data-i="30"><div class="qh"><span class="idx">第 31 题</span><span class="title">UNIX系统将文件分为哪三类？并说明树形目录结构如何解决不同用户文件重名问题。</span><span class="score">5 分</span></div><div class="subj"><textarea placeholder="请在此作答，支持换行；系统会自动保存" oninput="EX.pickText('Q415',this.value)"></textarea></div><div class="qfoot">简答</div></section><section class="q" id="q_31" data-i="31"><div class="qh"><span class="idx">第 32 题</span><span class="title">什么是SPOOLing技术？简述它如何利用磁盘空间将独占设备（如打印机）虚拟为共享设备。</span><span class="score">5 分</span></div><div class="subj"><textarea placeholder="请在此作答，支持换行；系统会自动保存" oninput="EX.pickText('Q414',this.value)"></textarea></div><div class="qfoot">简答</div></section><section class="q" id="q_32" data-i="32"><div class="qh"><span class="idx">第 33 题</span><span class="title">什么是SPOOLing技术？它如何将独占设备虚拟为共享设备？说明其主要组成部分。</span><span class="score">5 分</span></div><div class="subj"><textarea placeholder="请在此作答，支持换行；系统会自动保存" oninput="EX.pickText('Q419',this.value)"></textarea></div><div class="qfoot">简答</div></section><section class="q" id="q_33" data-i="33"><div class="qh"><span class="idx">第 34 题</span><span class="title">在分页存储管理中，说明逻辑地址到物理地址的变换过程，并写出考虑TLB命中率h、TLB访问时间ε、内存访问时间t的有效平均访问时间公式（假设TLB未命中时需访问页表）。</span><span class="score">5 分</span></div><div class="subj"><textarea placeholder="请在此作答，支持换行；系统会自动保存" oninput="EX.pickText('Q413',this.value)"></textarea></div><div class="qfoot">简答</div></section><section class="q" id="q_34" data-i="34"><div class="qh"><span class="idx">第 35 题</span><span class="title">简述用户程序执行系统调用从用户态陷入内核态的过程，并说明为何特权指令只能在内核态执行。</span><span class="score">5 分</span></div><div class="subj"><textarea placeholder="请在此作答，支持换行；系统会自动保存" oninput="EX.pickText('Q411',this.value)"></textarea></div><div class="qfoot">简答</div></section><section class="q" id="q_35" data-i="35"><div class="qh"><span class="idx">第 36 题</span><span class="title">列举死锁的四个必要条件，并简要说明银行家算法如何判断系统处于安全状态以避免死锁。</span><span class="score">5 分</span></div><div class="subj"><textarea placeholder="请在此作答，支持换行；系统会自动保存" oninput="EX.pickText('Q412',this.value)"></textarea></div><div class="qfoot">简答</div></section><h3 class="sec-title">六、计算：共 2 题，每题 5 分，共 10 分</h3><section class="q" id="q_36" data-i="36"><div class="qh"><span class="idx">第 37 题</span><span class="title">设有四个作业J1、J2、J3、J4，它们到达系统的时间分别为0、1、2、3时刻，所需的CPU运行时间分别为4、3、2、1时间单位。若采用非抢占式短作业优先（SJF）调度算法，请计算所有作业完成的平均周转时间和平均带权周转时间（保留两位小数）。</span><span class="score">5 分</span></div><div class="subj"><textarea placeholder="请在此作答，支持换行；系统会自动保存" oninput="EX.pickText('Q421',this.value)"></textarea></div><div class="qfoot">计算</div></section><section class="q" id="q_37" data-i="37"><div class="qh"><span class="idx">第 38 题</span><span class="title">某系统内存访问时间为100ns，TLB快表查找时间为20ns，TLB命中率为98%，假设访问时先查TLB，若命中则直接通过物理地址访问内存，若未命中则需先访问内存中的页表获取物理地址再访问内存数据（忽略缺页）。请计算该系统的有效访问时间（单位ns）。</span><span class="score">5 分</span></div><div class="subj"><textarea placeholder="请在此作答，支持换行；系统会自动保存" oninput="EX.pickText('Q422',this.value)"></textarea></div><div class="qfoot">计算</div></section></main></div></div>
+<div class="toast" id="toast">检测到离开考试页面，已记录</div>
+<script>
+(function () {
+  'use strict';
+  var token = localStorage.getItem('edu_token') || '';
+  var user = null;
+  try { user = JSON.parse(localStorage.getItem('edu_user') || 'null'); } catch (e) { user = null; }
+  var state = { exams: [], pending: 0, tab: 'all', rec: null, answers: {}, saveTimer: null, clock: null, skew: 0, submitting: false };
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function toast(m) { var t = $('toast'); t.textContent = m; t.classList.add('on'); clearTimeout(t.__t); t.__t = setTimeout(function () { t.classList.remove('on'); }, 2400); }
+  function api(path, opts) {
+    opts = opts || {};
+    opts.headers = Object.assign({ 'Content-Type': 'application/json' }, token ? { Authorization: 'Bearer ' + token } : {}, opts.headers || {});
+    return fetch(path, opts).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (d) {
+        if (!r.ok) { var e = new Error(d.error || ('请求失败 ' + r.status)); e.status = r.status; throw e; }
+        return d;
+      });
+    });
+  }
+  function pad(n) { return String(n).padStart(2, '0'); }
+  /* v1.50.16 时区统一：考试时间一律按北京时间（Asia/Shanghai, UTC+8）显示并标注，
+     不依赖浏览器本地时区，保证全球考生看到的考试时间一致。 */
+  function examTimeMs(s) {
+    if (s == null || s === '') return NaN;
+    var t = String(s).trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(t)) t += 'T00:00:00+08:00';
+    else if (/^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(:\d{2}(\.\d{1,3})?)?$/.test(t)) t = t.replace(' ', 'T') + '+08:00';
+    return Date.parse(t);
+  }
+  function tzParts(ms) {
+    try {
+      var p = {};
+      new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' })
+        .formatToParts(new Date(ms)).forEach(function (x) { if (x.type !== 'literal') p[x.type] = x.value; });
+      if (p.year && p.hour) return { y: p.year, m: p.month, d: p.day, H: p.hour, M: p.minute, S: p.second };
+    } catch (e) { /* 回退固定 +8 */ }
+    var d = new Date(ms + 8 * 3600000);
+    return { y: String(d.getUTCFullYear()), m: pad(d.getUTCMonth() + 1), d: pad(d.getUTCDate()), H: pad(d.getUTCHours()), M: pad(d.getUTCMinutes()), S: pad(d.getUTCSeconds()) };
+  }
+  function fmtTime(s) {
+    var ms = examTimeMs(s); if (isNaN(ms)) return '';
+    var p = tzParts(ms);
+    return Number(p.m) + '-' + p.d + ' ' + p.H + ':' + p.M;
+  }
+  function fmtFullTime(s) {
+    var ms = examTimeMs(s); if (isNaN(ms)) return '';
+    var p = tzParts(ms);
+    return p.y + '-' + p.m + '-' + p.d + ' ' + p.H + ':' + p.M + ':' + p.S;
+  }
+  function fmtLeft(ms) {
+    if (ms < 0) ms = 0;
+    var s = Math.floor(ms / 1000), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), ss = s % 60;
+    return (h ? pad(h) + ':' : '') + pad(m) + ':' + pad(ss);
+  }
+
+  function gate() {
+    $('app').innerHTML = '<div class="gate"><h2>请先登录教学园地</h2><p>在线考试使用教学园地账号。登录后回到本页即可看到你的考试。</p>'
+      + '<a class="btn pri" href="/edu/" style="display:inline-block;margin-top:8px">去登录 / 返回课程</a></div>';
+  }
+  function who() {
+    $('who').textContent = user ? (user.nickname || user.username || '') : '';
+  }
+
+  /* ---------------- 列表 ---------------- */
+  function loadExams() {
+    $('app').innerHTML = '<div class="wrap"><div class="empty">加载中…</div></div>';
+    api('/api/exam/my-exams').then(function (r) {
+      state.exams = r.exams || [];
+      state.pending = r.pending != null ? r.pending : state.exams.filter(function (x) { return x.canStart || (x.record && x.record.status === 'ongoing'); }).length;
+      renderList();
+    }).catch(function (e) {
+      if (e.status === 401) return gate();
+      $('app').innerHTML = '<div class="wrap"><div class="empty">加载失败：' + esc(e.message) + '<br><a href="javascript:location.reload()">重试</a></div></div>';
+    });
+  }
+  function isTodo(x) { return x.canStart || (x.record && x.record.status === 'ongoing'); }
+  function renderList() {
+    document.documentElement.classList.remove('layout-active');   /* 回到列表恢复常规UI */
+    var all = state.exams;
+    var list = state.tab === 'todo' ? all.filter(isTodo) : state.tab === 'done' ? all.filter(function (x) { return !isTodo(x) && x.record; }) : all;
+    var html = '<div class="wrap"><div style="display:flex;align-items:center;margin-bottom:12px"><h2 style="font-size:17px;margin:0">我的考试</h2><span style="flex:1"></span><span style="font-size:12px;color:var(--mut)">共 ' + all.length + ' 场</span></div>';
+    if (state.pending > 0) {
+      html += '<div class="todo-bar"><span class="dot"></span><div style="flex:1">你有 <b>' + state.pending + '</b> 场考试尚未完成，请及时作答并提交。</div></div>';
+    }
+    html += '<div class="tabbar">'
+      + '<button class="' + (state.tab === 'all' ? 'on' : '') + '" onclick="EX.tab(\'all\')">全部 ' + all.length + '</button>'
+      + '<button class="' + (state.tab === 'todo' ? 'on' : '') + '" onclick="EX.tab(\'todo\')">待完成 ' + state.pending + '</button>'
+      + '<button class="' + (state.tab === 'done' ? 'on' : '') + '" onclick="EX.tab(\'done\')">已完成</button>'
+      + '</div>';
+    if (!list.length) {
+      html += '<div class="empty">' + (state.tab === 'todo' ? '太好了，当前没有待完成的考试。' : state.tab === 'done' ? '还没有已完成的考试。' : '目前没有分配给你的考试。<br>教师发布并绑定教学班后，这里会自动出现。') + '</div>';
+    } else {
+      html += '<div class="cards">' + list.map(function (x) {
+        var todo = isTodo(x);
+        var badge = x.record && x.record.status === 'ongoing' ? '<span class="chip r">进行中</span>' : x.canStart ? '<span class="chip y">待完成</span>' : x.status === 'closed' ? '<span class="chip n">已结束</span>' : x.record ? '<span class="chip g">已完成</span>' : '<span class="chip n">未开始</span>';
+        var btn = '';
+        if (x.record && x.record.status === 'ongoing') btn = '<button class="btn pri" onclick="EX.resume(' + x.record.id + ')">继续作答</button>';
+        else if (x.canStart) btn = '<button class="btn pri" onclick="EX.start(' + x.id + ')">开始考试</button>';
+        else if (x.record) btn = '<button class="btn" onclick="EX.result(' + x.record.id + ')">查看成绩</button>';
+        else btn = '<button class="btn" disabled>不可作答</button>';
+        var audTag = x.audience && x.audience.mode === 'groups' ? '<span class="chip">👥 指定教学班' + (x.audience.groupNames && x.audience.groupNames.length ? '：' + esc(x.audience.groupNames.join('、')) : '') + '</span>' : '';
+        return '<div class="xcard' + (todo ? ' todo' : '') + '"><div style="display:flex;gap:8px;align-items:flex-start"><h3 style="flex:1">' + esc(x.title) + '</h3>' + badge + '</div>'
+          + '<div class="xmeta"><span>' + esc(x.courseName) + '</span>' + audTag + '<span>' + x.questionCount + ' 题</span><span>' + x.totalScore + ' 分</span><span>' + x.duration + ' 分钟</span></div>'
+          + '<div class="xmeta">' + (x.startAt || x.endAt ? '考试时间（北京时间 UTC+8）：' + (x.startAt ? fmtTime(x.startAt) : '即时') + ' ~ ' + (x.endAt ? fmtTime(x.endAt) : '不限') : '不限时间窗口') + '</div>'
+          + (x.record && x.record.status !== 'ongoing' ? '<div class="xmeta">已交卷：<b style="color:#1f2430">' + (x.record.totalScore == null ? '待阅' : x.record.totalScore + ' 分') + '</b>' + (x.record.pendingCount ? '（' + x.record.pendingCount + ' 道主观题待阅）' : '') + '</div>' : '')
+          + '<div style="margin-top:auto;display:flex;justify-content:flex-end">' + btn + '</div></div>';
+      }).join('') + '</div>';
+    }
+    html += '</div>';
+    $('app').innerHTML = html;
+  }
+
+  /* ---------------- 开始 / 继续 ---------------- */
+  /* v1.62.0：页内确认，避免原生 confirm 在移动端被拦截、也不阻塞页面渲染 */
+  function ask(msg) {
+    return new Promise(function (resolve) {
+      var mask = document.createElement('div');
+      mask.className = 'ask-mask';
+      mask.innerHTML = '<div class="ask-box"><p>' + esc(msg) + '</p><div class="ask-btns">'
+        + '<button class="btn" data-v="0">取消</button><button class="btn pri" data-v="1">确认</button></div></div>';
+      mask.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-v]');
+        if (!b && e.target !== mask) return;
+        var v = b ? b.getAttribute('data-v') === '1' : false;
+        mask.remove(); resolve(v);
+      });
+      document.body.appendChild(mask);
+      var hot = mask.querySelector('[data-v="1"]'); if (hot) hot.focus();
+    });
+  }
+
+  /* v1.57.0 个人信息确认弹层：字段与默认值来自后台「试卷排版」的 profileFields 统一配置（账号字段/固定标量） */
+  var PROFILE_FIELDS = [
+    { key: 'school', label: '学校' },
+    { key: 'college', label: '学院/系' },
+    { key: 'className', label: '班级' },
+    { key: 'grade', label: '年级' },
+    { key: 'name', label: '姓名' },
+    { key: 'studentNo', label: '学号' }
+  ];
+  function askProfile(profile, opts, fields) {
+    opts = opts || {};
+    profile = profile || {};
+    var flist = (fields && fields.length) ? fields : PROFILE_FIELDS;
+    return new Promise(function (resolve) {
+      var mask = document.createElement('div');
+      mask.className = 'ask-mask';
+      var rows = flist.map(function (f) {
+        return '<label class="pf-row"><span>' + esc(f.label) + '</span><input class="pf-in" data-pk="' + f.key + '" value="' + esc(profile[f.key] || '') + '" placeholder="请填写' + esc(f.label) + '"></label>';
+      }).join('');
+      mask.innerHTML = '<div class="ask-box pf-box"><h3 class="pf-title">' + esc(opts.title || '确认个人信息') + '</h3>'
+        + '<p class="pf-tip">以下信息已由系统根据你的账号自动填写，请核对确认。确认后将绑定到你的个人答卷 PDF。</p>'
+        + (opts.note ? '<div class="pf-note">' + esc(opts.note) + '</div>' : '')
+        + '<div class="pf-form">' + rows + '</div><div class="ask-btns">'
+        + '<button class="btn" data-v="0">取消</button><button class="btn pri" data-v="1">' + esc(opts.okText || '确认信息') + '</button></div></div>';
+      mask.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-v]');
+        if (!b && e.target !== mask) return;
+        if (b && b.getAttribute('data-v') === '1') {
+          var out = {};
+          Array.prototype.forEach.call(mask.querySelectorAll('.pf-in'), function (inp) { out[inp.getAttribute('data-pk')] = String(inp.value || '').trim(); });
+          mask.remove(); resolve(out);
+        } else {
+          mask.remove(); resolve(null);
+        }
+      });
+      document.body.appendChild(mask);
+      var hot = mask.querySelector('[data-v="1"]'); if (hot) hot.focus();
+    });
+  }
+
+  function startExam(paperId) {
+    api('/api/exam/profile?paperId=' + encodeURIComponent(paperId)).then(function (r) {
+      return askProfile(r.profile || {}, { title: '开考前确认个人信息', okText: '确认信息并开始考试', note: '确认后计时立即生效，中途离开不会暂停。' }, r.fields);
+    }).then(function (prof) {
+      if (!prof) return;
+      return api('/api/exam/papers/' + paperId + '/start', { method: 'POST', body: JSON.stringify({ profile: prof }) }).then(function (r) {
+        if (r && r.record) r.record.studentProfile = r.record.studentProfile || prof;
+        openRecord(r.record);
+      });
+    }).catch(function (e) { toast(e.message); });
+  }
+  function resume(rid) {
+    api('/api/exam/records/' + rid).then(function (r) {
+      if (r.record.status !== 'ongoing') { renderResult(r.record); return; }
+      openRecord(r.record);
+    }).catch(function (e) { toast(e.message); });
+  }
+  function result(rid) { api('/api/exam/records/' + rid).then(function (r) { renderResult(r.record); }).catch(function (e) { toast(e.message); }); }
+
+  function openRecord(rec) {
+    state.rec = rec;
+    state.answers = {};
+    (rec.questions || []).forEach(function (q) { if (q.my != null) state.answers[q.qid] = q.my; });
+    state.skew = Date.parse(rec.serverNow) - Date.now();
+    state.submitting = false;
+    applyLayout(rec);
+    renderExam();
+    startClock();
+    window.scrollTo(0, 0);
+  }
+
+  /* v1.54.0 按试卷绑定的排版渲染学生答题页：与 /exam/paper.html 的 PDF 视图同源 */
+  function setCss(name, value) { document.documentElement.style.setProperty(name, value); }
+  function applyLayout(rec) {
+    if (!rec || !rec.layout) { document.documentElement.classList.remove('layout-active'); return; }
+    var s = rec.style || {};
+    document.documentElement.classList.add('layout-active');
+    setCss('--exam-paper', s.paperColor || '#fff');
+    setCss('--exam-ink', s.inkColor || '#1f2430');
+    setCss('--exam-ff', s.fontFamily || 'SimSun,宋体,serif');
+    setCss('--exam-fs', (s.bodySize || 12) + 'pt');
+    setCss('--exam-lh', s.lineHeight || 1.75);
+    setCss('--exam-title-size', (s.titleSize || 22) + 'pt');
+    setCss('--exam-sec-size', (s.subtitleSize || 14) + 'pt');
+  }
+  function examSheetHtml(rec) {
+    var h = rec.header || {};
+    if (!h.honorLine && !h.school && !h.examType && !(h.notices || []).length && !h.term && !h.subject) return '';
+    var html = '<div class="exam-sheet">';
+    if (h.honorLine) html += '<div class="honor">' + esc(h.honorLine) + '</div>';
+    var title = h.school || h.examType ? ((h.school || '') + (h.examType ? '　' + h.examType : '')) : (rec.paperTitle || '考试');
+    html += '<div class="school">' + esc(title) + '</div>';
+    var sub = [h.term, h.subject ? '《' + h.subject + '》' : '', h.paperLabel || rec.paperTitle, h.subtitle].filter(Boolean).map(esc).join('　');
+    if (sub) html += '<div class="sub">' + sub + '</div>';
+    html += '<div class="rule' + (rec.style && rec.style.doubleLineTitle ? ' double' : '') + '"></div>';
+    if ((h.notices || []).length) html += '<div class="notices">' + h.notices.map(function (n) { return '<div>' + esc(n) + '</div>'; }).join('') + '</div>';
+    return html + '</div>';
+  }
+  /* 按 layout.sections 展示大题标题；题目顺序已由后端按同一排版重排 */
+  function questionsBySections(rec) {
+    var qs = rec.questions || [], idx = 0, html = '';
+    (rec.sections || []).forEach(function (sec) {
+      var n = Math.min(Number(sec.count) || 0, qs.length - idx);
+      if (n <= 0) return;
+      var per = n ? (Math.round(sec.subtotal / n * 10) / 10) : 0;
+      var uniform = qs.slice(idx, idx + n).every(function (q) { return Math.abs((q.score || 0) - per) < 0.01; });
+      html += '<h3 class="sec-title">' + esc(sec.cnIndex + '、' + sec.title) + '：共 ' + n + ' 题' + (uniform ? ('，每题 ' + per + ' 分') : '') + '，共 ' + sec.subtotal + ' 分</h3>';
+      for (var k = 0; k < n; k++) html += qHtml(qs[idx + k], idx + k);
+      idx += n;
+    });
+    while (idx < qs.length) { html += qHtml(qs[idx], idx); idx++; }
+    return html;
+  }
+
+  function renderExam() {
+    var rec = state.rec;
+    var html = examSheetHtml(rec)
+      + '<div class="exam-head"><span class="t" title="' + esc(rec.paperTitle) + '">' + esc(rec.paperTitle) + '</span>'
+      + '<span class="timer" id="timer">--:--</span><span class="saveState" id="saveState">答案自动保存</span>'
+      + '<span style="flex:1"></span><button class="btn pri" id="submitBtn" onclick="EX.submit()">交卷</button></div>'
+      + '<div class="exam-body">'
+      + '<aside class="nav"><h4>答题卡</h4><div class="grid" id="navGrid">'
+      + rec.questions.map(function (q, i) { return '<button data-i="' + i + '" onclick="EX.jump(' + i + ')">' + (i + 1) + '</button>'; }).join('')
+      + '</div><div style="margin-top:10px;font-size:12px;color:var(--mut)" id="navStat"></div></aside>'
+      + '<main class="qlist">' + questionsBySections(rec) + '</main></div>';
+    $('app').innerHTML = html;
+    updateNav();
+    /* 防作弊：切屏计数（只记录，不打断作答） */
+    document.addEventListener('visibilitychange', onVisibility);
+    window.addEventListener('beforeunload', onBeforeUnload);
+  }
+  function qHtml(q, i) {
+    var v = state.answers[q.qid];
+    var s = (state.rec && state.rec.style) || {};
+    var cols = [1, 2, 3, 4].indexOf(Number(s.optionColumns || 2)) >= 0 ? Number(s.optionColumns || 2) : 2;
+    var optsCls = 'opts cols-' + cols;
+    var showPoints = s.showPoints !== false;
+    var body = '';
+    if (q.type === 'single' || q.type === 'judge') {
+      var opts = q.type === 'judge' ? [{ key: '对', text: '正确' }, { key: '错', text: '错误' }] : q.options;
+      body = '<div class="' + optsCls + '">' + opts.map(function (o) {
+        var sel = String(v || '') === String(o.key);
+        return '<label class="opt' + (sel ? ' sel' : '') + '"><input type="radio" name="q_' + esc(q.qid) + '" value="' + esc(o.key) + '"' + (sel ? ' checked' : '') + ' onchange="EX.pick(\'' + q.qid + '\',\'' + esc(o.key) + '\',this)"><span class="k">' + esc(o.key) + '.</span><span>' + esc(o.text) + '</span></label>';
+      }).join('') + '</div>';
+    } else if (q.type === 'multi') {
+      var arr = Array.isArray(v) ? v : [];
+      body = '<div class="' + optsCls + '">' + q.options.map(function (o) {
+        var sel = arr.indexOf(o.key) >= 0;
+        return '<label class="opt' + (sel ? ' sel' : '') + '"><input type="checkbox" value="' + esc(o.key) + '"' + (sel ? ' checked' : '') + ' onchange="EX.pickMulti(\'' + q.qid + '\',\'' + esc(o.key) + '\',this.checked,this)"><span class="k">' + esc(o.key) + '.</span><span>' + esc(o.text) + '</span></label>';
+      }).join('') + '</div>';
+    } else if (q.type === 'fill') {
+      var n = q.blanks || 1, vals = Array.isArray(v) ? v : (v ? [v] : []);
+      body = '<div class="fill">' + Array.from({ length: n }).map(function (_, k) {
+        return '<input type="text" placeholder="第 ' + (k + 1) + ' 空" value="' + esc(vals[k] || '') + '" oninput="EX.pickFill(\'' + q.qid + '\',' + k + ',this.value)">';
+      }).join('') + '</div>';
+    } else {
+      body = '<div class="subj"><textarea placeholder="请在此作答，支持换行；系统会自动保存" oninput="EX.pickText(\'' + q.qid + '\',this.value)">' + esc(v || '') + '</textarea></div>';
+    }
+    return '<section class="q" id="q_' + i + '" data-i="' + i + '"><div class="qh"><span class="idx">第 ' + (i + 1) + ' 题</span>'
+      + '<span class="title">' + esc(q.title) + '</span>' + (showPoints ? '<span class="score">' + q.score + ' 分</span>' : '') + '</div>' + body
+      + '<div class="qfoot">' + ({ single: '单选', multi: '多选（少选按比例给分，错选不得分）', judge: '判断', fill: '填空', short: '简答', calc: '计算', essay: '论述' }[q.type] || '') + '</div></section>';
+  }
+  function updateNav() {
+    var rec = state.rec; if (!rec) return;
+    var done = 0;
+    rec.questions.forEach(function (q, i) {
+      var v = state.answers[q.qid];
+      var has = Array.isArray(v) ? v.filter(function (x) { return String(x || '').trim(); }).length > 0 : String(v == null ? '' : v).trim() !== '';
+      if (has) done++;
+      var b = document.querySelector('#navGrid button[data-i="' + i + '"]');
+      if (b) b.classList.toggle('done', has);
+    });
+    var st = $('navStat'); if (st) st.textContent = '已作答 ' + done + ' / ' + rec.questions.length;
+  }
+  function pick(qid, val, el) {
+    state.answers[qid] = val;
+    var sec = el ? el.closest('section') : null;
+    if (sec) sec.querySelectorAll('.opt').forEach(function (o) { var i = o.querySelector('input'); o.classList.toggle('sel', i === el); });
+    updateNav(); scheduleSave();
+  }
+  function pickMulti(qid, key, on, el) {
+    var arr = Array.isArray(state.answers[qid]) ? state.answers[qid].slice() : [];
+    var i = arr.indexOf(key);
+    if (on && i < 0) arr.push(key); if (!on && i >= 0) arr.splice(i, 1);
+    state.answers[qid] = arr.sort();
+    if (el) el.closest('.opt').classList.toggle('sel', !!on);
+    updateNav(); scheduleSave();
+  }
+  function pickFill(qid, idx, val) {
+    var arr = Array.isArray(state.answers[qid]) ? state.answers[qid].slice() : [];
+    arr[idx] = val; state.answers[qid] = arr; updateNav(); scheduleSave();
+  }
+  function pickText(qid, val) { state.answers[qid] = val; updateNav(); scheduleSave(); }
+
+  var savePending = false;
+  function scheduleSave() {
+    var st = $('saveState'); if (st) st.textContent = '待保存…';
+    clearTimeout(state.saveTimer);
+    state.saveTimer = setTimeout(doSave, 900);
+  }
+  function doSave() {
+    if (!state.rec || state.rec.status !== 'ongoing' || savePending) return;
+    savePending = true;
+    api('/api/exam/records/' + state.rec.id + '/save', { method: 'POST', body: JSON.stringify({ answers: state.answers }) })
+      .then(function () { var st = $('saveState'); if (st) st.textContent = '已保存 ' + new Date().toLocaleTimeString('zh-CN', { hour12: false }); })
+      .catch(function (e) { var st = $('saveState'); if (st) st.textContent = '保存失败：' + e.message; })
+      .then(function () { savePending = false; });
+  }
+
+  function startClock() {
+    stopClock();
+    tick();
+    state.clock = setInterval(tick, 1000);
+  }
+  function stopClock() { if (state.clock) { clearInterval(state.clock); state.clock = null; } }
+  function tick() {
+    var rec = state.rec; if (!rec || rec.status !== 'ongoing') return;
+    var left = Date.parse(rec.deadline) - (Date.now() + state.skew);
+    var el = $('timer'); if (!el) return;
+    el.textContent = fmtLeft(left);
+    el.classList.toggle('warn', left <= 5 * 60000 && left > 60000);
+    el.classList.toggle('danger', left <= 60000);
+    if (left <= 0 && !state.submitting) { toast('考试时间已到，系统自动交卷'); doSubmit(true); }
+  }
+
+  function onVisibility() {
+    if (!state.rec || state.rec.status !== 'ongoing') return;
+    var type = document.hidden ? 'blur' : 'focus';
+    api('/api/exam/records/' + state.rec.id + '/event', { method: 'POST', body: JSON.stringify({ type: type }) }).catch(function () { });
+    if (document.hidden) toast('检测到离开考试页面，已记录');
+  }
+  function onBeforeUnload(e) {
+    if (state.rec && state.rec.status === 'ongoing') { e.preventDefault(); e.returnValue = '考试尚未交卷，离开页面前请先交卷。'; return e.returnValue; }
+  }
+
+  /* v1.56.0 交卷前自检：未作答题目提示「返回再答题」或「坚持提交」 */
+  function isAnswered(v) {
+    return Array.isArray(v) ? v.filter(function (x) { return String(x || '').trim(); }).length > 0 : String(v == null ? '' : v).trim() !== '';
+  }
+  function askUnanswered(unIdx) {
+    return new Promise(function (resolve) {
+      var mask = document.createElement('div');
+      mask.className = 'ask-mask';
+      var nums = unIdx.slice(0, 15).map(function (i) { return '第 ' + (i + 1) + ' 题'; }).join('、');
+      if (unIdx.length > 15) nums += ' 等';
+      mask.innerHTML = '<div class="ask-box"><h3 class="pf-title">还有 ' + unIdx.length + ' 道题未作答</h3>'
+        + '<p class="pf-tip">系统检测到以下题目尚未作答：' + esc(nums) + '。<br>建议返回继续作答；如确定放弃这些题目，可选择「坚持提交」。</p>'
+        + '<div class="ask-btns"><button class="btn" data-v="1">坚持提交</button><button class="btn pri" data-v="0">返回再答题</button></div></div>';
+      mask.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-v]');
+        if (!b && e.target !== mask) return;
+        var stay = b ? b.getAttribute('data-v') === '0' : true;
+        mask.remove();
+        if (stay) { try { jump(unIdx[0]); } catch (err) {} }
+        resolve(!stay);
+      });
+      document.body.appendChild(mask);
+      var hot = mask.querySelector('[data-v="0"]'); if (hot) hot.focus();
+    });
+  }
+
+  function submit() {
+    var rec = state.rec, unIdx = [];
+    rec.questions.forEach(function (q, i) { if (!isAnswered(state.answers[q.qid])) unIdx.push(i); });
+    var flow = unIdx.length ? askUnanswered(unIdx) : Promise.resolve(true);
+    flow.then(function (proceed) {
+      if (!proceed) return null;
+      var pfields = null;
+      var pre = api('/api/exam/profile?paperId=' + encodeURIComponent(rec.paperId || '')).then(function (r) {
+        pfields = r.fields || null;
+        var base = Object.assign({}, r.profile || {}, rec.studentProfile || {});
+        return base;
+      }).catch(function () { return rec.studentProfile || {}; });
+      return pre.then(function (p) {
+        return askProfile(p, { title: '交卷前确认个人信息', okText: '确认信息并交卷', note: '交卷后不能修改，请核对个人信息。' }, pfields);
+      });
+    }).then(function (prof) {
+      if (!prof) return;
+      rec.studentProfile = prof;
+      doSubmit(false, prof);
+    }).catch(function (e) { toast(e.message); });
+  }
+  function doSubmit(auto, profile) {
+    if (state.submitting) return;
+    state.submitting = true;
+    var btn = $('submitBtn'); if (btn) { btn.disabled = true; btn.textContent = '交卷中…'; }
+    stopClock();
+    var payload = { answers: state.answers };
+    var prof = profile || (state.rec && state.rec.studentProfile);
+    if (prof) payload.profile = prof;
+    api('/api/exam/records/' + state.rec.id + '/submit', { method: 'POST', body: JSON.stringify(payload) })
+      .then(function (r) { renderResult(r.record); })
+      .catch(function (e) {
+        state.submitting = false;
+        if (btn) { btn.disabled = false; btn.textContent = '交卷'; }
+        toast('交卷失败：' + e.message);
+        startClock();
+      });
+  }
+
+  /* ---------------- 成绩与解析 ---------------- */
+  function renderResult(rec) {
+    state.rec = rec;
+    stopClock();
+    document.removeEventListener('visibilitychange', onVisibility);
+    window.removeEventListener('beforeunload', onBeforeUnload);
+    var rate = rec.fullScore ? rec.totalScore / rec.fullScore : 0;
+    var html = '<div class="wrap"><div style="margin-bottom:12px"><a href="javascript:EX.home()" style="font-size:13px">← 返回我的考试</a></div>'
+      + '<div class="result"><div style="display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap">'
+      + '<div><div style="font-size:12px;color:var(--mut);margin-bottom:4px">' + esc(rec.paperTitle) + '</div>'
+      + '<div class="big">' + rec.totalScore + '<span style="font-size:16px;color:var(--mut);font-weight:400"> / ' + rec.fullScore + '</span></div></div>'
+      + '<span style="flex:1"></span><span class="chip ' + (rate >= 0.85 ? 'g' : rate >= 0.6 ? '' : 'r') + '">' + (rate >= 0.85 ? '优秀' : rate >= 0.6 ? '达标' : '需加强') + ' · 得分率 ' + Math.round(rate * 1000) / 10 + '%</span></div>'
+      + '<div class="row"><div><span>客观题</span><b>' + rec.objectiveScore + '</b></div><div><span>主观题</span><b>' + rec.subjectiveScore + (rec.pendingCount ? '（待阅 ' + rec.pendingCount + '）' : '') + '</b></div>'
+      + '<div><span>及格线</span><b>' + (rec.passScore || '-') + '</b></div><div><span>用时</span><b>' + usedTime(rec) + '</b></div></div>'
+      + (rec.status === 'submitted' ? '<div class="qres" style="margin-top:14px">主观题已提交，教师阅卷后最终成绩会更新。客观题得分已即时计算。</div>' : '')
+      + (rec.submittedAt ? '<div class="qres" style="margin-top:14px">交卷时间：<b>' + esc(fmtFullTime(rec.submittedAt)) + '</b>（北京时间 UTC+8）</div>' : '')
+      + (rec.autoSubmitted ? '<div class="qres" style="margin-top:14px">本次为超时自动交卷，已保存交卷前的答案。</div>' : '')
+      + '<div style="margin-top:14px"><a class="btn pri" href="/exam/paper.html?record=' + encodeURIComponent(rec.id) + '&mode=record" target="_blank" style="display:inline-block;text-decoration:none">📄 生成纸质试卷 PDF</a> <a class="btn" href="/exam/paper.html?record=' + encodeURIComponent(rec.id) + '&mode=archive" target="_blank" style="display:inline-block;text-decoration:none;margin-left:8px">🗂 个人存档版 PDF</a> <span style="font-size:12px;color:var(--mut);margin-left:8px">传统纸质风格 · 可另存为 PDF</span></div>'
+      + '</div>'
+      + '<div class="qlist">' + rec.questions.map(function (q, i) {
+        var mine = Array.isArray(q.my) ? q.my.join('；') : (q.my == null ? '' : q.my);
+        var right = q.got != null && q.got >= q.score;
+        return '<section class="q"><div class="qh"><span class="idx">第 ' + (i + 1) + ' 题</span><span class="title">' + esc(q.title) + '</span>'
+          + '<span class="score"><b style="color:' + (q.got == null ? 'var(--warn)' : right ? 'var(--ok)' : 'var(--bad)') + '">' + (q.got == null ? '待阅' : q.got) + '</b> / ' + q.score + '</span></div>'
+          + (q.options || []).map(function (o) { return '<div class="opt" style="cursor:default;border-color:' + (String(q.answer) === o.key ? '#bfe3cc' : '#e5e9f2') + ';background:' + (String(q.answer) === o.key ? '#f4fbf6' : '#fff') + '"><span class="k">' + esc(o.key) + '.</span><span>' + esc(o.text) + '</span></div>'; }).join('')
+          + '<div class="qres">你的作答：<b>' + (esc(mine) || '<span style="color:var(--bad)">未作答</span>') + '</b>'
+          + (q.answer != null ? '<br>参考答案：<b>' + esc(Array.isArray(q.answer) ? q.answer.join('；') : q.answer) + '</b>' : '')
+          + (q.comment ? '<br>教师评语：' + esc(q.comment) : '')
+          + (q.analysis ? '<br>解析：' + esc(q.analysis) : '')
+          + '</div></section>';
+      }).join('') + '</div></div>';
+    $('app').innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+  function usedTime(rec) {
+    var a = Date.parse(rec.startedAt), b = rec.submittedAt ? Date.parse(rec.submittedAt) : Date.now();
+    if (isNaN(a) || isNaN(b)) return '-';
+    var m = Math.max(0, Math.round((b - a) / 60000));
+    return m + ' 分钟';
+  }
+
+  function jump(i) {
+    var el = $('q_' + i); if (!el) return;
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    document.querySelectorAll('#navGrid button').forEach(function (b) { b.classList.toggle('cur', Number(b.dataset.i) === i); });
+  }
+
+  window.EX = { start: startExam, resume: resume, result: result, pick: pick, pickMulti: pickMulti, pickFill: pickFill, pickText: pickText, submit: submit, jump: jump, home: loadExams, tab: function (t) { state.tab = t; renderList(); } };
+
+  /* 启动 */
+  who();
+  if (!token) { gate(); return; }
+  api('/api/auth/me').then(function (r) {
+    if (r && r.user) { user = r.user; localStorage.setItem('edu_user', JSON.stringify(user)); who(); }
+  }).catch(function () { });
+  loadExams();
+})();
+</script>
+
+
+</body></html>

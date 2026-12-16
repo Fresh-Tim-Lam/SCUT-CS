@@ -1,5 +1,5 @@
 schema_version: 1
-updated_at: '2026-11-02T00:52:02.855808+00:00'
+updated_at: '2026-12-11T06:38:42.994885+00:00'
 files:
 - path: notes/address-space.md
   md_mtime: 1791899060.4315393
@@ -7,10 +7,16 @@ files:
   md_sha256: e282c0f278b39b04cd44eb73009c857173c91b177167e60b5c3ff78639c8e1da
   sidecar_mtime: 1791899060.4048066
   sidecar_sha256: d0def9d7fd5ea5407cc368293bdeb63eee09b25a59c059cd52dff4ed77475b50
+- path: notes/fs-directory.md
+  md_mtime: 1796969110.9873068
+  md_size: 8862
+  md_sha256: 3db1f58ebbf81186583973907af6a24ac188ea3021fe1755bdb587d8312f584c
+  sidecar_mtime: 1796969154.3989043
+  sidecar_sha256: bffaa886f0241e9686d5a18c700428362fc1726c96920944880c03bcd4285356
 - path: notes/fs-file-access.md
-  md_mtime: 1793580607.1202898
-  md_size: 12348
-  md_sha256: b66725134be443fa7319bb35b88037da9e627b61d58119689c5e5baf09532e44
+  md_mtime: 1796969111.0395086
+  md_size: 12656
+  md_sha256: 2e58a2daba379eb46ae5627dc17ce592f32fa4d500eddd4d9beb0ef7da5e0b19
   sidecar_mtime: 1793580636.5479293
   sidecar_sha256: cfda1192ff88cf4cf40c5f71514b269793aecdf5c915d35ececedc0d22ad233a
 - path: notes/fs-files.md
@@ -74,9 +80,9 @@ files:
   sidecar_mtime: 1791899058.9943354
   sidecar_sha256: aff6718b423e6898c6483ccc0067e6d9a769e2a7ee2f1bd5d66f93cad50fecb3
 - path: 教材/04_第4章.md
-  md_mtime: 1793580719.8326204
-  md_size: 183141
-  md_sha256: 77e7f2b0893b42f33a9d5c02b957fc287ad00848df869bca903e4459d4293f45
+  md_mtime: 1796971119.9460945
+  md_size: 183095
+  md_sha256: fa23aefb56ed0f1ffe4e57b5793d74fcc335d224b793a8255696ad9c35c9c7b9
   sidecar_mtime: null
   sidecar_sha256: null
 - path: 教材/05_第5章.md
