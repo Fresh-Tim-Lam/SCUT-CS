@@ -1,0 +1,434 @@
+[
+  {
+    "folder": "2026-09-01第9-11节",
+    "total": 37,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_023.jpg",
+        "mean": 188,
+        "std": 75
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_016.jpg",
+        "mean": 181,
+        "std": 74
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_014.jpg",
+        "mean": 194,
+        "std": 67
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_020.jpg",
+        "mean": 212,
+        "std": 59
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_008.jpg",
+        "mean": 207,
+        "std": 58
+      }
+    ]
+  },
+  {
+    "folder": "2026-09-08第9-11节",
+    "total": 24,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_002.jpg",
+        "mean": 214,
+        "std": 56
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_023.jpg",
+        "mean": 217,
+        "std": 55
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_021.jpg",
+        "mean": 217,
+        "std": 55
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_012.jpg",
+        "mean": 219,
+        "std": 51
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_013.jpg",
+        "mean": 220,
+        "std": 49
+      }
+    ]
+  },
+  {
+    "folder": "2026-09-10第9-11节",
+    "total": 67,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_047.jpg",
+        "mean": 214,
+        "std": 57
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_022.jpg",
+        "mean": 214,
+        "std": 57
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_003.jpg",
+        "mean": 216,
+        "std": 56
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_036.jpg",
+        "mean": 214,
+        "std": 55
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_002.jpg",
+        "mean": 218,
+        "std": 54
+      }
+    ]
+  },
+  {
+    "folder": "2026-09-15第9-11节",
+    "total": 42,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_016.jpg",
+        "mean": 210,
+        "std": 63
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_020.jpg",
+        "mean": 214,
+        "std": 59
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_022.jpg",
+        "mean": 207,
+        "std": 59
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_015.jpg",
+        "mean": 214,
+        "std": 57
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_028.jpg",
+        "mean": 217,
+        "std": 54
+      }
+    ]
+  },
+  {
+    "folder": "2026-09-17第9-11节",
+    "total": 31,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_009.jpg",
+        "mean": 212,
+        "std": 56
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_008.jpg",
+        "mean": 210,
+        "std": 55
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_010.jpg",
+        "mean": 216,
+        "std": 52
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_030.jpg",
+        "mean": 206,
+        "std": 54
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_005.jpg",
+        "mean": 200,
+        "std": 56
+      }
+    ]
+  },
+  {
+    "folder": "2026-09-20第9-11节",
+    "total": 63,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_061.jpg",
+        "mean": 172,
+        "std": 78
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_013.jpg",
+        "mean": 201,
+        "std": 65
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_049.jpg",
+        "mean": 194,
+        "std": 66
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_060.jpg",
+        "mean": 193,
+        "std": 65
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_050.jpg",
+        "mean": 199,
+        "std": 62
+      }
+    ]
+  },
+  {
+    "folder": "2026-09-24第9-11节",
+    "total": 52,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_047.jpg",
+        "mean": 186,
+        "std": 85
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_035.jpg",
+        "mean": 213,
+        "std": 60
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_051.jpg",
+        "mean": 214,
+        "std": 55
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_045.jpg",
+        "mean": 216,
+        "std": 54
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_043.jpg",
+        "mean": 216,
+        "std": 54
+      }
+    ]
+  },
+  {
+    "folder": "2026-10-08第9-11节",
+    "total": 39,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_039.jpg",
+        "mean": 208,
+        "std": 66
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_025.jpg",
+        "mean": 213,
+        "std": 60
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_035.jpg",
+        "mean": 209,
+        "std": 61
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_028.jpg",
+        "mean": 215,
+        "std": 56
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_023.jpg",
+        "mean": 217,
+        "std": 54
+      }
+    ]
+  },
+  {
+    "folder": "2026-10-13第9-11节",
+    "total": 46,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_015.jpg",
+        "mean": 207,
+        "std": 62
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_004.jpg",
+        "mean": 212,
+        "std": 59
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_009.jpg",
+        "mean": 213,
+        "std": 58
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_003.jpg",
+        "mean": 213,
+        "std": 57
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_021.jpg",
+        "mean": 212,
+        "std": 56
+      }
+    ]
+  },
+  {
+    "folder": "2026-10-15第9-11节",
+    "total": 57,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_047.jpg",
+        "mean": 191,
+        "std": 72
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_056.jpg",
+        "mean": 211,
+        "std": 56
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_036.jpg",
+        "mean": 212,
+        "std": 55
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_030.jpg",
+        "mean": 206,
+        "std": 57
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_034.jpg",
+        "mean": 217,
+        "std": 54
+      }
+    ]
+  },
+  {
+    "folder": "2026-10-20第9-11节",
+    "total": 18,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_014.jpg",
+        "mean": 194,
+        "std": 72
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_010.jpg",
+        "mean": 211,
+        "std": 61
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_005.jpg",
+        "mean": 213,
+        "std": 59
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_015.jpg",
+        "mean": 169,
+        "std": 74
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_017.jpg",
+        "mean": 213,
+        "std": 57
+      }
+    ]
+  },
+  {
+    "folder": "2026-10-22第9-11节",
+    "total": 20,
+    "key_slides": [
+      {
+        "rank": 1,
+        "file": "2026_01_page_012.jpg",
+        "mean": 205,
+        "std": 67
+      },
+      {
+        "rank": 2,
+        "file": "2026_02_page_020.jpg",
+        "mean": 208,
+        "std": 57
+      },
+      {
+        "rank": 3,
+        "file": "2026_03_page_011.jpg",
+        "mean": 216,
+        "std": 55
+      },
+      {
+        "rank": 4,
+        "file": "2026_04_page_019.jpg",
+        "mean": 208,
+        "std": 57
+      },
+      {
+        "rank": 5,
+        "file": "2026_05_page_004.jpg",
+        "mean": 209,
+        "std": 56
+      }
+    ]
+  }
+]

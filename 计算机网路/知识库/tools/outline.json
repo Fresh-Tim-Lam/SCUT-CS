@@ -1,0 +1,1942 @@
+[
+ {
+  "ch": 1,
+  "file": "01_第1章.md",
+  "lines": 1766,
+  "sections": [
+   {
+    "num": "1.1",
+    "title": "1.1 计算机网络与互联网",
+    "name": "计算机网络与互联网",
+    "line": 1,
+    "end_line": 4,
+    "preamble_chars": 94,
+    "subs": [
+     {
+      "num": "1.1.1",
+      "title": "1.1.1 什么是计算机网络",
+      "name": "什么是计算机网络",
+      "line": 5,
+      "end_line": 276,
+      "chars": 9608,
+      "imgs": 12,
+      "has_children": true
+     },
+     {
+      "num": "1.1.2",
+      "title": "1.1.2 互联网和万维网",
+      "name": "互联网和万维网",
+      "line": 277,
+      "end_line": 368,
+      "chars": 3014,
+      "imgs": 1,
+      "has_children": true
+     },
+     {
+      "num": "1.2.1",
+      "title": "1.2.1 网络应用",
+      "name": "网络应用",
+      "line": 369,
+      "end_line": 424,
+      "chars": 2906,
+      "imgs": 2,
+      "has_children": false
+     },
+     {
+      "num": "1.2.2",
+      "title": "1.2.2 网络终端和接入网络",
+      "name": "网络终端和接入网络",
+      "line": 425,
+      "end_line": 477,
+      "chars": 1987,
+      "imgs": 3,
+      "has_children": false
+     },
+     {
+      "num": "1.2.3",
+      "title": "1.2.3 影响用户上网体验的指标",
+      "name": "影响用户上网体验的指标",
+      "line": 478,
+      "end_line": 4,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "1.3",
+    "title": "1.3 计算机网络的发展历史",
+    "name": "计算机网络的发展历史",
+    "line": 716,
+    "end_line": 719,
+    "preamble_chars": 159,
+    "subs": [
+     {
+      "num": "1.3.1",
+      "title": "1.3.1 计算机网络的发展史",
+      "name": "计算机网络的发展史",
+      "line": 720,
+      "end_line": 922,
+      "chars": 11793,
+      "imgs": 7,
+      "has_children": true
+     },
+     {
+      "num": "1.3.2",
+      "title": "1.3.2 中国互联网的发展史",
+      "name": "中国互联网的发展史",
+      "line": 923,
+      "end_line": 719,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "1.4",
+    "title": "1.4 计算机网络的体系结构",
+    "name": "计算机网络的体系结构",
+    "line": 1106,
+    "end_line": 1107,
+    "preamble_chars": 0,
+    "subs": [
+     {
+      "num": "1.4.1",
+      "title": "1.4.1 计算机网络的体系结构概述",
+      "name": "计算机网络的体系结构概述",
+      "line": 1108,
+      "end_line": 1239,
+      "chars": 4366,
+      "imgs": 5,
+      "has_children": false
+     },
+     {
+      "num": "1.4.2",
+      "title": "1.4.2 OSI 参考模型",
+      "name": "OSI 参考模型",
+      "line": 1240,
+      "end_line": 1355,
+      "chars": 4007,
+      "imgs": 3,
+      "has_children": false
+     },
+     {
+      "num": "1.4.3",
+      "title": "1.4.3 TCP/IP 参考模型",
+      "name": "TCP/IP 参考模型",
+      "line": 1356,
+      "end_line": 1462,
+      "chars": 3788,
+      "imgs": 4,
+      "has_children": false
+     },
+     {
+      "num": "1.4.4",
+      "title": "1.4.4 TCP/IP 参考模型和 OSI 参考模型的比较",
+      "name": "TCP/IP 参考模型和 OSI 参考模型的比较",
+      "line": 1463,
+      "end_line": 1476,
+      "chars": 754,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "1.4.5",
+      "title": "1.4.5 本书使用的参考模型和内容组织",
+      "name": "本书使用的参考模型和内容组织",
+      "line": 1477,
+      "end_line": 1107,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "1.5",
+    "title": "1.5 相关标准",
+    "name": "相关标准",
+    "line": 1532,
+    "end_line": 1639,
+    "preamble_chars": 561,
+    "subs": [
+     {
+      "num": "1.5.1",
+      "title": "1.5.1 互联网标准组织及标准",
+      "name": "互联网标准组织及标准",
+      "line": 1548,
+      "end_line": 1601,
+      "chars": 2790,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "1.5.2",
+      "title": "1.5.2 其他相关标准组织及标准",
+      "name": "其他相关标准组织及标准",
+      "line": 1602,
+      "end_line": 1639,
+      "chars": 2574,
+      "imgs": 0,
+      "has_children": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ch": 2,
+  "file": "02_第2章.md",
+  "lines": 2414,
+  "sections": [
+   {
+    "num": "2.1",
+    "title": "2.1 数据通信基础",
+    "name": "数据通信基础",
+    "line": 1,
+    "end_line": 4,
+    "preamble_chars": 134,
+    "subs": [
+     {
+      "num": "2.1.1",
+      "title": "2.1.1 常见的数据通信概念",
+      "name": "常见的数据通信概念",
+      "line": 5,
+      "end_line": 122,
+      "chars": 4465,
+      "imgs": 7,
+      "has_children": true
+     },
+     {
+      "num": "2.1.2",
+      "title": "2.1.2 信号的傅里叶分析",
+      "name": "信号的傅里叶分析",
+      "line": 123,
+      "end_line": 158,
+      "chars": 1892,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "2.1.3",
+      "title": "2.1.3 信道的最大数字带宽",
+      "name": "信道的最大数字带宽",
+      "line": 159,
+      "end_line": 4,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "2.2",
+    "title": "2.2 信号的传输技术",
+    "name": "信号的传输技术",
+    "line": 199,
+    "end_line": 204,
+    "preamble_chars": 263,
+    "subs": [
+     {
+      "num": "2.2.1",
+      "title": "2.2.1 线路编码",
+      "name": "线路编码",
+      "line": 205,
+      "end_line": 248,
+      "chars": 1580,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "2.2.2",
+      "title": "2.2.2 调制技术",
+      "name": "调制技术",
+      "line": 249,
+      "end_line": 302,
+      "chars": 1865,
+      "imgs": 2,
+      "has_children": false
+     },
+     {
+      "num": "2.2.3",
+      "title": "2.2.3 复用技术",
+      "name": "复用技术",
+      "line": 303,
+      "end_line": 204,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "2.3",
+    "title": "2.3 传输介质",
+    "name": "传输介质",
+    "line": 703,
+    "end_line": 706,
+    "preamble_chars": 9580,
+    "subs": [
+     {
+      "num": "2.3.2",
+      "title": "2.3.2 非导引性传输介质",
+      "name": "非导引性传输介质",
+      "line": 997,
+      "end_line": 706,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "2.4",
+    "title": "2.4 接入网络",
+    "name": "接入网络",
+    "line": 1139,
+    "end_line": 1148,
+    "preamble_chars": 409,
+    "subs": [
+     {
+      "num": "2.4.1",
+      "title": "2.4.1 公共交换电话网络",
+      "name": "公共交换电话网络",
+      "line": 1149,
+      "end_line": 1686,
+      "chars": 16054,
+      "imgs": 4,
+      "has_children": true
+     },
+     {
+      "num": "2.4.2",
+      "title": "2.4.2 蜂窝移动网络",
+      "name": "蜂窝移动网络",
+      "line": 1687,
+      "end_line": 1956,
+      "chars": 7578,
+      "imgs": 5,
+      "has_children": true
+     },
+     {
+      "num": "2.4.3",
+      "title": "2.4.3 有线电视网络",
+      "name": "有线电视网络",
+      "line": 1957,
+      "end_line": 2007,
+      "chars": 2711,
+      "imgs": 2,
+      "has_children": false
+     },
+     {
+      "num": "2.4.4",
+      "title": "2.4.4 卫星通信网络",
+      "name": "卫星通信网络",
+      "line": 2008,
+      "end_line": 1148,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "2.5",
+    "title": "2.5 物理层的设备",
+    "name": "物理层的设备",
+    "line": 2081,
+    "end_line": 2219,
+    "preamble_chars": 1133,
+    "subs": [
+     {
+      "num": "2.5.2",
+      "title": "2.5.2 中继器",
+      "name": "中继器",
+      "line": 2124,
+      "end_line": 2185,
+      "chars": 2485,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "2.5.3",
+      "title": "2.5.3 集线器",
+      "name": "集线器",
+      "line": 2186,
+      "end_line": 2219,
+      "chars": 1423,
+      "imgs": 1,
+      "has_children": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ch": 3,
+  "file": "03_第3章.md",
+  "lines": 1305,
+  "sections": [
+   {
+    "num": "3.1",
+    "title": "3.1 数据链路层的主要功能",
+    "name": "数据链路层的主要功能",
+    "line": 1,
+    "end_line": 28,
+    "preamble_chars": 981,
+    "subs": []
+   },
+   {
+    "num": "3.2",
+    "title": "3.2 成帧的方法",
+    "name": "成帧的方法",
+    "line": 29,
+    "end_line": 86,
+    "preamble_chars": 1074,
+    "subs": [
+     {
+      "num": "3.2.1",
+      "title": "3.2.1 字节计数法",
+      "name": "字节计数法",
+      "line": 87,
+      "end_line": 129,
+      "chars": 547,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "3.2.2",
+      "title": "3.2.2 带字节填充的字节标志法",
+      "name": "带字节填充的字节标志法",
+      "line": 130,
+      "end_line": 179,
+      "chars": 1588,
+      "imgs": 2,
+      "has_children": false
+     },
+     {
+      "num": "3.2.3",
+      "title": "3.2.3 带位填充的位标志法",
+      "name": "带位填充的位标志法",
+      "line": 180,
+      "end_line": 189,
+      "chars": 396,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "3.2.4",
+      "title": "3.2.4 物理层编码违例法",
+      "name": "物理层编码违例法",
+      "line": 190,
+      "end_line": 86,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "3.3",
+    "title": "3.3 检错和纠错",
+    "name": "检错和纠错",
+    "line": 196,
+    "end_line": 209,
+    "preamble_chars": 790,
+    "subs": [
+     {
+      "num": "3.3.1",
+      "title": "3.3.1 检错",
+      "name": "检错",
+      "line": 210,
+      "end_line": 300,
+      "chars": 4067,
+      "imgs": 2,
+      "has_children": true
+     },
+     {
+      "num": "3.3.2",
+      "title": "3.3.2 纠错",
+      "name": "纠错",
+      "line": 301,
+      "end_line": 209,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "3.4",
+    "title": "3.4 可靠传输数据帧的技术",
+    "name": "可靠传输数据帧的技术",
+    "line": 515,
+    "end_line": 526,
+    "preamble_chars": 591,
+    "subs": [
+     {
+      "num": "3.4.1",
+      "title": "3.4.1 流量控制",
+      "name": "流量控制",
+      "line": 527,
+      "end_line": 561,
+      "chars": 1225,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "3.4.2",
+      "title": "3.4.2 肯定确认与重传",
+      "name": "肯定确认与重传",
+      "line": 562,
+      "end_line": 697,
+      "chars": 4999,
+      "imgs": 5,
+      "has_children": false
+     },
+     {
+      "num": "3.4.4",
+      "title": "3.4.4 滑动窗口协议",
+      "name": "滑动窗口协议",
+      "line": 698,
+      "end_line": 809,
+      "chars": 2920,
+      "imgs": 5,
+      "has_children": false
+     },
+     {
+      "num": "3.4.5",
+      "title": "3.4.5 滑动窗口与帧号",
+      "name": "滑动窗口与帧号",
+      "line": 810,
+      "end_line": 526,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "3.5",
+    "title": "3.5 典型 DLL 协议实例",
+    "name": "典型 DLL 协议实例",
+    "line": 1014,
+    "end_line": 1220,
+    "preamble_chars": 99,
+    "subs": [
+     {
+      "num": "3.5.1",
+      "title": "3.5.1 HDLC 协议",
+      "name": "HDLC 协议",
+      "line": 1018,
+      "end_line": 1055,
+      "chars": 1568,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "3.5.2",
+      "title": "3.5.2 PPP",
+      "name": "PPP",
+      "line": 1056,
+      "end_line": 1126,
+      "chars": 2897,
+      "imgs": 2,
+      "has_children": false
+     },
+     {
+      "num": "3.5.3",
+      "title": "3.5.3 PPPoE",
+      "name": "PPPoE",
+      "line": 1127,
+      "end_line": 1220,
+      "chars": 3663,
+      "imgs": 3,
+      "has_children": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ch": 4,
+  "file": "04_第4章.md",
+  "lines": 2346,
+  "sections": [
+   {
+    "num": "4.1",
+    "title": "4.1 局域网概述",
+    "name": "局域网概述",
+    "line": 1,
+    "end_line": 99,
+    "preamble_chars": 2615,
+    "subs": []
+   },
+   {
+    "num": "4.2",
+    "title": "4.2 介质访问控制",
+    "name": "介质访问控制",
+    "line": 100,
+    "end_line": 105,
+    "preamble_chars": 245,
+    "subs": [
+     {
+      "num": "4.2.1",
+      "title": "4.2.1 信道的静态分配",
+      "name": "信道的静态分配",
+      "line": 106,
+      "end_line": 133,
+      "chars": 1105,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "4.2.2",
+      "title": "4.2.2 多路访问协议",
+      "name": "多路访问协议",
+      "line": 134,
+      "end_line": 105,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "4.3",
+    "title": "4.3 以太网",
+    "name": "以太网",
+    "line": 628,
+    "end_line": 658,
+    "preamble_chars": 1445,
+    "subs": [
+     {
+      "num": "4.3.1",
+      "title": "4.3.1 经典以太网和交换式以太网",
+      "name": "经典以太网和交换式以太网",
+      "line": 659,
+      "end_line": 802,
+      "chars": 5297,
+      "imgs": 6,
+      "has_children": true
+     },
+     {
+      "num": "4.3.2",
+      "title": "4.3.2 以太网数据帧的格式",
+      "name": "以太网数据帧的格式",
+      "line": 803,
+      "end_line": 1035,
+      "chars": 8108,
+      "imgs": 5,
+      "has_children": true
+     },
+     {
+      "num": "4.3.3",
+      "title": "4.3.3 越来越快的以太网",
+      "name": "越来越快的以太网",
+      "line": 1036,
+      "end_line": 1176,
+      "chars": 5788,
+      "imgs": 1,
+      "has_children": true
+     },
+     {
+      "num": "4.4.1",
+      "title": "4.4.1 数据链路层交换",
+      "name": "数据链路层交换",
+      "line": 1177,
+      "end_line": 1283,
+      "chars": 3466,
+      "imgs": 4,
+      "has_children": false
+     },
+     {
+      "num": "4.4.2",
+      "title": "4.4.2 交换机",
+      "name": "交换机",
+      "line": 1284,
+      "end_line": 658,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "4.5",
+    "title": "4.5 虚拟局域网和生成树协议",
+    "name": "虚拟局域网和生成树协议",
+    "line": 1322,
+    "end_line": 1325,
+    "preamble_chars": 74,
+    "subs": [
+     {
+      "num": "4.5.1",
+      "title": "4.5.1 虚拟局域网",
+      "name": "虚拟局域网",
+      "line": 1326,
+      "end_line": 1462,
+      "chars": 4304,
+      "imgs": 4,
+      "has_children": false
+     },
+     {
+      "num": "4.5.2",
+      "title": "4.5.2 生成树协议",
+      "name": "生成树协议",
+      "line": 1463,
+      "end_line": 1325,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "4.6",
+    "title": "4.6 无线局域网",
+    "name": "无线局域网",
+    "line": 1530,
+    "end_line": 1541,
+    "preamble_chars": 803,
+    "subs": [
+     {
+      "num": "4.6.1",
+      "title": "4.6.1 无线局域网的物理构成",
+      "name": "无线局域网的物理构成",
+      "line": 1542,
+      "end_line": 1663,
+      "chars": 6041,
+      "imgs": 3,
+      "has_children": false
+     },
+     {
+      "num": "4.6.2",
+      "title": "4.6.2 无线局域网的介质访问控制",
+      "name": "无线局域网的介质访问控制",
+      "line": 1664,
+      "end_line": 1824,
+      "chars": 6067,
+      "imgs": 5,
+      "has_children": false
+     },
+     {
+      "num": "4.6.3",
+      "title": "4.6.3 IEEE 802.11 数据帧格式",
+      "name": "IEEE 802.11 数据帧格式",
+      "line": 1825,
+      "end_line": 1541,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "4.7",
+    "title": "4.7 蓝牙",
+    "name": "蓝牙",
+    "line": 1900,
+    "end_line": 2189,
+    "preamble_chars": 1321,
+    "subs": [
+     {
+      "num": "4.7.1",
+      "title": "4.7.1 蓝牙网络的物理构成",
+      "name": "蓝牙网络的物理构成",
+      "line": 1931,
+      "end_line": 1967,
+      "chars": 978,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "4.7.2",
+      "title": "4.7.2 蓝牙协议的体系结构",
+      "name": "蓝牙协议的体系结构",
+      "line": 1968,
+      "end_line": 2042,
+      "chars": 2739,
+      "imgs": 1,
+      "has_children": true
+     },
+     {
+      "num": "4.7.3",
+      "title": "4.7.3 蓝牙数据帧的格式",
+      "name": "蓝牙数据帧的格式",
+      "line": 2043,
+      "end_line": 2121,
+      "chars": 2341,
+      "imgs": 3,
+      "has_children": false
+     },
+     {
+      "num": "4.7.4",
+      "title": "4.7.4 蓝牙应用与其他无线网络技术",
+      "name": "蓝牙应用与其他无线网络技术",
+      "line": 2122,
+      "end_line": 2189,
+      "chars": 3560,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ch": 5,
+  "file": "05_第5章.md",
+  "lines": 5703,
+  "sections": [
+   {
+    "num": "5.1",
+    "title": "5.1 通信网络及提供的服务",
+    "name": "通信网络及提供的服务",
+    "line": 1,
+    "end_line": 24,
+    "preamble_chars": 939,
+    "subs": [
+     {
+      "num": "5.1.1",
+      "title": "5.1.1 无连接的服务",
+      "name": "无连接的服务",
+      "line": 25,
+      "end_line": 132,
+      "chars": 3228,
+      "imgs": 2,
+      "has_children": false
+     },
+     {
+      "num": "5.1.2",
+      "title": "5.1.2 面向连接的服务",
+      "name": "面向连接的服务",
+      "line": 133,
+      "end_line": 24,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "5.2",
+    "title": "5.2 IPv4 协议",
+    "name": "IPv4 协议",
+    "line": 186,
+    "end_line": 188,
+    "preamble_chars": 185,
+    "subs": [
+     {
+      "num": "5.2.1",
+      "title": "5.2.1 IPv4 分组",
+      "name": "IPv4 分组",
+      "line": 189,
+      "end_line": 458,
+      "chars": 8579,
+      "imgs": 5,
+      "has_children": true
+     },
+     {
+      "num": "5.2.2",
+      "title": "5.2.2 IPv4 地址",
+      "name": "IPv4 地址",
+      "line": 459,
+      "end_line": 731,
+      "chars": 9084,
+      "imgs": 9,
+      "has_children": true
+     },
+     {
+      "num": "5.2.3",
+      "title": "5.2.3 子网划分",
+      "name": "子网划分",
+      "line": 732,
+      "end_line": 934,
+      "chars": 7683,
+      "imgs": 5,
+      "has_children": true
+     },
+     {
+      "num": "5.2.4",
+      "title": "5.2.4 IP 地址的获取",
+      "name": "IP 地址的获取",
+      "line": 935,
+      "end_line": 1002,
+      "chars": 3104,
+      "imgs": 1,
+      "has_children": true
+     },
+     {
+      "num": "5.2.5",
+      "title": "5.2.5 IP 寻址和 MAC 寻址",
+      "name": "IP 寻址和 MAC 寻址",
+      "line": 1003,
+      "end_line": 1115,
+      "chars": 3764,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "5.2.6",
+      "title": "5.2.6 无类域间路由(CIDR)",
+      "name": "无类域间路由(CIDR)",
+      "line": 1116,
+      "end_line": 188,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "5.3",
+    "title": "5.3 与 IP 有关的其他协议或技术",
+    "name": "与 IP 有关的其他协议或技术",
+    "line": 1382,
+    "end_line": 1383,
+    "preamble_chars": 0,
+    "subs": [
+     {
+      "num": "5.3.1",
+      "title": "5.3.1 地址解析协议(ARP)",
+      "name": "地址解析协议(ARP)",
+      "line": 1384,
+      "end_line": 1561,
+      "chars": 7343,
+      "imgs": 3,
+      "has_children": true
+     },
+     {
+      "num": "5.3.2",
+      "title": "5.3.2 互联网控制消息协议(ICMP)",
+      "name": "互联网控制消息协议(ICMP)",
+      "line": 1562,
+      "end_line": 1830,
+      "chars": 8475,
+      "imgs": 6,
+      "has_children": true
+     },
+     {
+      "num": "5.3.3",
+      "title": "5.3.3 网络地址转换(NAT)",
+      "name": "网络地址转换(NAT)",
+      "line": 1831,
+      "end_line": 1383,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "5.4",
+    "title": "5.4 IPv6 协议",
+    "name": "IPv6 协议",
+    "line": 1929,
+    "end_line": 1946,
+    "preamble_chars": 958,
+    "subs": [
+     {
+      "num": "5.4.1",
+      "title": "5.4.1 IPv6 分组",
+      "name": "IPv6 分组",
+      "line": 1947,
+      "end_line": 2340,
+      "chars": 11338,
+      "imgs": 11,
+      "has_children": true
+     },
+     {
+      "num": "5.4.2",
+      "title": "5.4.2 IPv6 地址",
+      "name": "IPv6 地址",
+      "line": 2341,
+      "end_line": 2630,
+      "chars": 10393,
+      "imgs": 8,
+      "has_children": true
+     },
+     {
+      "num": "5.4.3",
+      "title": "5.4.3 ICMPv6",
+      "name": "ICMPv6",
+      "line": 2631,
+      "end_line": 2684,
+      "chars": 1928,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "5.4.4",
+      "title": "5.4.4 邻居发现(ND)",
+      "name": "邻居发现(ND)",
+      "line": 2685,
+      "end_line": 3079,
+      "chars": 10981,
+      "imgs": 7,
+      "has_children": true
+     },
+     {
+      "num": "5.4.5",
+      "title": "5.4.5 IPv6 过渡技术",
+      "name": "IPv6 过渡技术",
+      "line": 3080,
+      "end_line": 1946,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "5.5",
+    "title": "5.5 路由选择协议",
+    "name": "路由选择协议",
+    "line": 3246,
+    "end_line": 3253,
+    "preamble_chars": 324,
+    "subs": [
+     {
+      "num": "5.5.1",
+      "title": "5.5.1 路由选择的基础",
+      "name": "路由选择的基础",
+      "line": 3254,
+      "end_line": 3417,
+      "chars": 6655,
+      "imgs": 4,
+      "has_children": true
+     },
+     {
+      "num": "5.5.2",
+      "title": "5.5.2 距离矢量路由协议",
+      "name": "距离矢量路由协议",
+      "line": 3418,
+      "end_line": 3715,
+      "chars": 12494,
+      "imgs": 9,
+      "has_children": true
+     },
+     {
+      "num": "5.5.3",
+      "title": "5.5.3 链路状态路由协议",
+      "name": "链路状态路由协议",
+      "line": 3716,
+      "end_line": 3999,
+      "chars": 14789,
+      "imgs": 8,
+      "has_children": true
+     },
+     {
+      "num": "5.5.4",
+      "title": "5.5.4 边界网关协议(BGP)",
+      "name": "边界网关协议(BGP)",
+      "line": 4000,
+      "end_line": 4241,
+      "chars": 10369,
+      "imgs": 5,
+      "has_children": true
+     },
+     {
+      "num": "5.5.5",
+      "title": "5.5.5 IP 组播",
+      "name": "IP 组播",
+      "line": 4242,
+      "end_line": 4846,
+      "chars": 23313,
+      "imgs": 13,
+      "has_children": true
+     },
+     {
+      "num": "5.5.6",
+      "title": "5.5.6 路由器",
+      "name": "路由器",
+      "line": 4847,
+      "end_line": 3253,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "5.6",
+    "title": "5.6 服务质量",
+    "name": "服务质量",
+    "line": 4967,
+    "end_line": 5406,
+    "preamble_chars": 1057,
+    "subs": [
+     {
+      "num": "5.6.1",
+      "title": "5.6.1 综合服务模型",
+      "name": "综合服务模型",
+      "line": 4998,
+      "end_line": 5014,
+      "chars": 1222,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "5.6.2",
+      "title": "5.6.2 区分服务模型",
+      "name": "区分服务模型",
+      "line": 5015,
+      "end_line": 5221,
+      "chars": 9038,
+      "imgs": 5,
+      "has_children": true
+     },
+     {
+      "num": "5.6.3",
+      "title": "5.6.3 多协议标签交换技术",
+      "name": "多协议标签交换技术",
+      "line": 5222,
+      "end_line": 5406,
+      "chars": 8950,
+      "imgs": 5,
+      "has_children": true
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ch": 6,
+  "file": "06_第6章.md",
+  "lines": 1553,
+  "sections": [
+   {
+    "num": "6.1",
+    "title": "6.1 传输协议概述",
+    "name": "传输协议概述",
+    "line": 1,
+    "end_line": 6,
+    "preamble_chars": 339,
+    "subs": [
+     {
+      "num": "6.1.1",
+      "title": "6.1.1 多路复用/分用",
+      "name": "多路复用/分用",
+      "line": 7,
+      "end_line": 63,
+      "chars": 1129,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "6.1.2",
+      "title": "6.1.2 端到端、进程到进程通信",
+      "name": "端到端、进程到进程通信",
+      "line": 64,
+      "end_line": 6,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "6.2",
+    "title": "6.2 UDP",
+    "name": "UDP",
+    "line": 145,
+    "end_line": 162,
+    "preamble_chars": 1649,
+    "subs": [
+     {
+      "num": "6.2.1",
+      "title": "6.2.1 UDP 数据段格式",
+      "name": "UDP 数据段格式",
+      "line": 163,
+      "end_line": 246,
+      "chars": 2474,
+      "imgs": 3,
+      "has_children": false
+     },
+     {
+      "num": "6.2.2",
+      "title": "6.2.2 UDP 的典型应用",
+      "name": "UDP 的典型应用",
+      "line": 247,
+      "end_line": 162,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "6.3",
+    "title": "6.3 TCP 概述",
+    "name": "TCP 概述",
+    "line": 357,
+    "end_line": 369,
+    "preamble_chars": 641,
+    "subs": [
+     {
+      "num": "6.3.1",
+      "title": "6.3.1 TCP 数据段格式",
+      "name": "TCP 数据段格式",
+      "line": 370,
+      "end_line": 474,
+      "chars": 3791,
+      "imgs": 2,
+      "has_children": false
+     },
+     {
+      "num": "6.3.2",
+      "title": "6.3.2 TCP可靠数据传输机制",
+      "name": "TCP可靠数据传输机制",
+      "line": 475,
+      "end_line": 499,
+      "chars": 1505,
+      "imgs": 0,
+      "has_children": true
+     },
+     {
+      "num": "6.3.3",
+      "title": "6.3.3 TCP 基于滑动窗口的流量控制",
+      "name": "TCP 基于滑动窗口的流量控制",
+      "line": 500,
+      "end_line": 369,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "6.4",
+    "title": "6.4 TCP 连接管理",
+    "name": "TCP 连接管理",
+    "line": 680,
+    "end_line": 685,
+    "preamble_chars": 136,
+    "subs": [
+     {
+      "num": "6.4.1",
+      "title": "6.4.1 TCP 的连接建立",
+      "name": "TCP 的连接建立",
+      "line": 686,
+      "end_line": 729,
+      "chars": 1837,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "6.4.2",
+      "title": "6.4.2 TCP 的连接释放",
+      "name": "TCP 的连接释放",
+      "line": 730,
+      "end_line": 793,
+      "chars": 2359,
+      "imgs": 2,
+      "has_children": false
+     },
+     {
+      "num": "6.4.3",
+      "title": "6.4.3 TCP 连接管理状态机",
+      "name": "TCP 连接管理状态机",
+      "line": 794,
+      "end_line": 685,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "6.5",
+    "title": "6.5 TCP 计时器管理",
+    "name": "TCP 计时器管理",
+    "line": 872,
+    "end_line": 884,
+    "preamble_chars": 361,
+    "subs": []
+   },
+   {
+    "num": "6.6",
+    "title": "6.6 拥塞控制",
+    "name": "拥塞控制",
+    "line": 933,
+    "end_line": 934,
+    "preamble_chars": 0,
+    "subs": [
+     {
+      "num": "6.6.1",
+      "title": "6.6.1 拥塞控制原理",
+      "name": "拥塞控制原理",
+      "line": 935,
+      "end_line": 968,
+      "chars": 1744,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "6.6.2",
+      "title": "6.6.2 拥塞控制机制",
+      "name": "拥塞控制机制",
+      "line": 969,
+      "end_line": 1034,
+      "chars": 3226,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "6.6.3",
+      "title": "6.6.3 公平性",
+      "name": "公平性",
+      "line": 1035,
+      "end_line": 934,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "6.7",
+    "title": "6.7 新型传输协议——QUIC",
+    "name": "新型传输协议——QUIC",
+    "line": 1069,
+    "end_line": 1394,
+    "preamble_chars": 1912,
+    "subs": [
+     {
+      "num": "6.7.1",
+      "title": "6.7.1 报文格式",
+      "name": "报文格式",
+      "line": 1125,
+      "end_line": 1275,
+      "chars": 4698,
+      "imgs": 6,
+      "has_children": false
+     },
+     {
+      "num": "6.7.2",
+      "title": "6.7.2 多流复用",
+      "name": "多流复用",
+      "line": 1276,
+      "end_line": 1325,
+      "chars": 1478,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "6.7.3",
+      "title": "6.7.3 连接管理",
+      "name": "连接管理",
+      "line": 1326,
+      "end_line": 1351,
+      "chars": 1563,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "6.7.4",
+      "title": "6.7.4 DCCP 和 SCTP",
+      "name": "DCCP 和 SCTP",
+      "line": 1352,
+      "end_line": 1394,
+      "chars": 2010,
+      "imgs": 1,
+      "has_children": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ch": 7,
+  "file": "07_第7章.md",
+  "lines": 2342,
+  "sections": [
+   {
+    "num": "7.1",
+    "title": "7.1 应用层协议概述",
+    "name": "应用层协议概述",
+    "line": 1,
+    "end_line": 6,
+    "preamble_chars": 297,
+    "subs": [
+     {
+      "num": "7.1.1",
+      "title": "7.1.1 客户/服务器模型",
+      "name": "客户/服务器模型",
+      "line": 7,
+      "end_line": 6,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "7.2",
+    "title": "7.2 域名系统",
+    "name": "域名系统",
+    "line": 343,
+    "end_line": 344,
+    "preamble_chars": 0,
+    "subs": [
+     {
+      "num": "7.2.1",
+      "title": "7.2.1 域名系统概述",
+      "name": "域名系统概述",
+      "line": 345,
+      "end_line": 384,
+      "chars": 1217,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "7.2.2",
+      "title": "7.2.2 域名结构",
+      "name": "域名结构",
+      "line": 385,
+      "end_line": 442,
+      "chars": 1933,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "7.2.3",
+      "title": "7.2.3 域名服务器",
+      "name": "域名服务器",
+      "line": 443,
+      "end_line": 458,
+      "chars": 1077,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "7.2.4",
+      "title": "7.2.4 DNS 数据流格式和域名解析",
+      "name": "DNS 数据流格式和域名解析",
+      "line": 459,
+      "end_line": 344,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "7.3",
+    "title": "7.3 应用层典型应用",
+    "name": "应用层典型应用",
+    "line": 671,
+    "end_line": 674,
+    "preamble_chars": 89,
+    "subs": [
+     {
+      "num": "7.3.1",
+      "title": "7.3.1 文件传输",
+      "name": "文件传输",
+      "line": 675,
+      "end_line": 750,
+      "chars": 2868,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "7.3.2",
+      "title": "7.3.2 远程登录",
+      "name": "远程登录",
+      "line": 751,
+      "end_line": 845,
+      "chars": 2740,
+      "imgs": 4,
+      "has_children": false
+     },
+     {
+      "num": "7.3.3",
+      "title": "7.3.3 电子邮件",
+      "name": "电子邮件",
+      "line": 846,
+      "end_line": 674,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "7.4",
+    "title": "7.4 万维网",
+    "name": "万维网",
+    "line": 996,
+    "end_line": 997,
+    "preamble_chars": 0,
+    "subs": [
+     {
+      "num": "7.4.1",
+      "title": "7.4.1 万维网体系结构概述",
+      "name": "万维网体系结构概述",
+      "line": 998,
+      "end_line": 1056,
+      "chars": 2220,
+      "imgs": 2,
+      "has_children": false
+     },
+     {
+      "num": "7.4.2",
+      "title": "7.4.2 Web 页面",
+      "name": "Web 页面",
+      "line": 1057,
+      "end_line": 1105,
+      "chars": 2308,
+      "imgs": 1,
+      "has_children": true
+     },
+     {
+      "num": "7.4.3",
+      "title": "7.4.3 超文本传输协议(HTTP)",
+      "name": "超文本传输协议(HTTP)",
+      "line": 1106,
+      "end_line": 1329,
+      "chars": 5902,
+      "imgs": 5,
+      "has_children": false
+     },
+     {
+      "num": "7.4.4",
+      "title": "7.4.4 Web缓存",
+      "name": "Web缓存",
+      "line": 1330,
+      "end_line": 1357,
+      "chars": 905,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "7.4.5",
+      "title": "7.4.5 Web 安全与隐私",
+      "name": "Web 安全与隐私",
+      "line": 1358,
+      "end_line": 997,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "7.5",
+    "title": "7.5 多媒体网络应用",
+    "name": "多媒体网络应用",
+    "line": 1392,
+    "end_line": 1393,
+    "preamble_chars": 0,
+    "subs": [
+     {
+      "num": "7.5.1",
+      "title": "7.5.1 流媒体概述",
+      "name": "流媒体概述",
+      "line": 1394,
+      "end_line": 1407,
+      "chars": 652,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "7.5.2",
+      "title": "7.5.2 数字化音频与视频",
+      "name": "数字化音频与视频",
+      "line": 1408,
+      "end_line": 1530,
+      "chars": 4816,
+      "imgs": 2,
+      "has_children": true
+     },
+     {
+      "num": "7.5.3",
+      "title": "7.5.3 流式存储音频/视频",
+      "name": "流式存储音频/视频",
+      "line": 1531,
+      "end_line": 1626,
+      "chars": 2802,
+      "imgs": 4,
+      "has_children": false
+     },
+     {
+      "num": "7.5.4",
+      "title": "7.5.4 流式直播音频/视频",
+      "name": "流式直播音频/视频",
+      "line": 1627,
+      "end_line": 1638,
+      "chars": 826,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "7.5.5",
+      "title": "7.5.5 交互式音频/视频",
+      "name": "交互式音频/视频",
+      "line": 1639,
+      "end_line": 1738,
+      "chars": 3219,
+      "imgs": 4,
+      "has_children": false
+     },
+     {
+      "num": "7.5.6",
+      "title": "7.5.6 内容分发网络",
+      "name": "内容分发网络",
+      "line": 1739,
+      "end_line": 1393,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "7.6",
+    "title": "7.6 P2P 应用",
+    "name": "P2P 应用",
+    "line": 1839,
+    "end_line": 1982,
+    "preamble_chars": 0,
+    "subs": [
+     {
+      "num": "7.6.1",
+      "title": "7.6.1 P2P 应用体系结构",
+      "name": "P2P 应用体系结构",
+      "line": 1841,
+      "end_line": 1848,
+      "chars": 289,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "7.6.2",
+      "title": "7.6.2 P2P 应用工作机制",
+      "name": "P2P 应用工作机制",
+      "line": 1849,
+      "end_line": 1966,
+      "chars": 3208,
+      "imgs": 3,
+      "has_children": true
+     },
+     {
+      "num": "7.6.3",
+      "title": "7.6.3 分布式散列表",
+      "name": "分布式散列表",
+      "line": 1967,
+      "end_line": 1982,
+      "chars": 1416,
+      "imgs": 1,
+      "has_children": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ch": 8,
+  "file": "08_第8章.md",
+  "lines": 625,
+  "sections": [
+   {
+    "num": "8.1",
+    "title": "8.1 物联网",
+    "name": "物联网",
+    "line": 1,
+    "end_line": 4,
+    "preamble_chars": 240,
+    "subs": [
+     {
+      "num": "8.1.1",
+      "title": "8.1.1 物联网概述",
+      "name": "物联网概述",
+      "line": 5,
+      "end_line": 30,
+      "chars": 1373,
+      "imgs": 0,
+      "has_children": true
+     },
+     {
+      "num": "8.1.2",
+      "title": "8.1.2 物联网关键技术",
+      "name": "物联网关键技术",
+      "line": 31,
+      "end_line": 4,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "8.2",
+    "title": "8.2 工业互联网",
+    "name": "工业互联网",
+    "line": 141,
+    "end_line": 146,
+    "preamble_chars": 208,
+    "subs": [
+     {
+      "num": "8.2.1",
+      "title": "8.2.1 工业互联网概述",
+      "name": "工业互联网概述",
+      "line": 147,
+      "end_line": 156,
+      "chars": 525,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "8.2.2",
+      "title": "8.2.2 工业互联网体系架构与主要技术",
+      "name": "工业互联网体系架构与主要技术",
+      "line": 157,
+      "end_line": 342,
+      "chars": 4041,
+      "imgs": 3,
+      "has_children": true
+     },
+     {
+      "num": "8.2.3",
+      "title": "8.2.3 工业互联网在中国的发展",
+      "name": "工业互联网在中国的发展",
+      "line": 343,
+      "end_line": 146,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "8.3",
+    "title": "8.3 软件定义网络",
+    "name": "软件定义网络",
+    "line": 359,
+    "end_line": 554,
+    "preamble_chars": 174,
+    "subs": [
+     {
+      "num": "8.3.1",
+      "title": "8.3.1 软件定义网络概述",
+      "name": "软件定义网络概述",
+      "line": 363,
+      "end_line": 382,
+      "chars": 767,
+      "imgs": 0,
+      "has_children": true
+     },
+     {
+      "num": "8.3.2",
+      "title": "8.3.2 软件定义网络架构",
+      "name": "软件定义网络架构",
+      "line": 383,
+      "end_line": 430,
+      "chars": 1232,
+      "imgs": 1,
+      "has_children": false
+     },
+     {
+      "num": "8.3.3",
+      "title": "8.3.3 软件定义网络关键技术",
+      "name": "软件定义网络关键技术",
+      "line": 431,
+      "end_line": 526,
+      "chars": 3056,
+      "imgs": 2,
+      "has_children": true
+     },
+     {
+      "num": "8.3.4",
+      "title": "8.3.4 软件定义网络的挑战与发展",
+      "name": "软件定义网络的挑战与发展",
+      "line": 527,
+      "end_line": 554,
+      "chars": 1876,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "ch": 9,
+  "file": "09_第9章.md",
+  "lines": 3277,
+  "sections": [
+   {
+    "num": "9.1",
+    "title": "9.1 网络管理",
+    "name": "网络管理",
+    "line": 1,
+    "end_line": 6,
+    "preamble_chars": 268,
+    "subs": [
+     {
+      "num": "9.1.1",
+      "title": "9.1.1 网络管理的内容和挑战",
+      "name": "网络管理的内容和挑战",
+      "line": 7,
+      "end_line": 25,
+      "chars": 1404,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "9.1.2",
+      "title": "9.1.2 TCP/IP 网络管理框架",
+      "name": "TCP/IP 网络管理框架",
+      "line": 26,
+      "end_line": 178,
+      "chars": 4023,
+      "imgs": 3,
+      "has_children": true
+     },
+     {
+      "num": "9.1.3",
+      "title": "9.1.3 管理信息结构(SMI)",
+      "name": "管理信息结构(SMI)",
+      "line": 179,
+      "end_line": 425,
+      "chars": 9100,
+      "imgs": 6,
+      "has_children": true
+     },
+     {
+      "num": "9.1.4",
+      "title": "9.1.4 管理信息库(MIB)",
+      "name": "管理信息库(MIB)",
+      "line": 426,
+      "end_line": 988,
+      "chars": 19737,
+      "imgs": 11,
+      "has_children": true
+     },
+     {
+      "num": "9.1.6",
+      "title": "9.1.6 远程网络监视(RMON)",
+      "name": "远程网络监视(RMON)",
+      "line": 989,
+      "end_line": 6,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "9.2",
+    "title": "9.2 数据中心网络",
+    "name": "数据中心网络",
+    "line": 1062,
+    "end_line": 1069,
+    "preamble_chars": 511,
+    "subs": [
+     {
+      "num": "9.2.1",
+      "title": "9.2.1 数据中心网络的物理拓扑",
+      "name": "数据中心网络的物理拓扑",
+      "line": 1070,
+      "end_line": 1178,
+      "chars": 3558,
+      "imgs": 4,
+      "has_children": false
+     },
+     {
+      "num": "9.2.2",
+      "title": "9.2.2 数据中心网络的协议",
+      "name": "数据中心网络的协议",
+      "line": 1179,
+      "end_line": 1198,
+      "chars": 1159,
+      "imgs": 0,
+      "has_children": false
+     },
+     {
+      "num": "9.2.3",
+      "title": "9.2.3 数据中心网络的管理",
+      "name": "数据中心网络的管理",
+      "line": 1199,
+      "end_line": 1069,
+      "chars": 0,
+      "imgs": 0,
+      "has_children": false
+     }
+    ]
+   },
+   {
+    "num": "9.3",
+    "title": "9.3 网络安全",
+    "name": "网络安全",
+    "line": 1250,
+    "end_line": 3194,
+    "preamble_chars": 165,
+    "subs": [
+     {
+      "num": "9.3.1",
+      "title": "9.3.1 网络安全威胁",
+      "name": "网络安全威胁",
+      "line": 1256,
+      "end_line": 1356,
+      "chars": 4899,
+      "imgs": 3,
+      "has_children": false
+     },
+     {
+      "num": "9.3.2",
+      "title": "9.3.2 密码学基础",
+      "name": "密码学基础",
+      "line": 1357,
+      "end_line": 1698,
+      "chars": 13709,
+      "imgs": 7,
+      "has_children": true
+     },
+     {
+      "num": "9.3.3",
+      "title": "9.3.3 密钥管理和数字证书",
+      "name": "密钥管理和数字证书",
+      "line": 1699,
+      "end_line": 1894,
+      "chars": 6933,
+      "imgs": 4,
+      "has_children": true
+     },
+     {
+      "num": "9.3.4",
+      "title": "9.3.4 报文认证和身份认证",
+      "name": "报文认证和身份认证",
+      "line": 1895,
+      "end_line": 2219,
+      "chars": 9932,
+      "imgs": 7,
+      "has_children": true
+     },
+     {
+      "num": "9.3.5",
+      "title": "9.3.5 通信安全协议",
+      "name": "通信安全协议",
+      "line": 2220,
+      "end_line": 3038,
+      "chars": 30268,
+      "imgs": 20,
+      "has_children": true
+     },
+     {
+      "num": "9.3.6",
+      "title": "9.3.6 防火墙和入侵检测",
+      "name": "防火墙和入侵检测",
+      "line": 3039,
+      "end_line": 3194,
+      "chars": 6819,
+      "imgs": 2,
+      "has_children": true
+     }
+    ]
+   }
+  ]
+ }
+]

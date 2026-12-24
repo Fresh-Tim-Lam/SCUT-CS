@@ -1,0 +1,3910 @@
+{
+ "chapters": [
+  {
+   "no": 1,
+   "title": "第1章 绪论",
+   "name": "绪论",
+   "file": "01_第1章.md",
+   "sections": [
+    {
+     "id": "1.1",
+     "title": "1.1 计算机网络与互联网",
+     "name": "计算机网络与互联网"
+    },
+    {
+     "id": "1.3",
+     "title": "1.3 计算机网络的发展历史",
+     "name": "计算机网络的发展历史"
+    },
+    {
+     "id": "1.4",
+     "title": "1.4 计算机网络的体系结构",
+     "name": "计算机网络的体系结构"
+    },
+    {
+     "id": "1.5",
+     "title": "1.5 相关标准",
+     "name": "相关标准"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "第2章 物理层",
+   "name": "物理层",
+   "file": "02_第2章.md",
+   "sections": [
+    {
+     "id": "2.1",
+     "title": "2.1 数据通信基础",
+     "name": "数据通信基础"
+    },
+    {
+     "id": "2.2",
+     "title": "2.2 信号的传输技术",
+     "name": "信号的传输技术"
+    },
+    {
+     "id": "2.3",
+     "title": "2.3 传输介质",
+     "name": "传输介质"
+    },
+    {
+     "id": "2.4",
+     "title": "2.4 接入网络",
+     "name": "接入网络"
+    },
+    {
+     "id": "2.5",
+     "title": "2.5 物理层的设备",
+     "name": "物理层的设备"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "第3章 数据链路层",
+   "name": "数据链路层",
+   "file": "03_第3章.md",
+   "sections": [
+    {
+     "id": "3.1",
+     "title": "3.1 数据链路层的主要功能",
+     "name": "数据链路层的主要功能"
+    },
+    {
+     "id": "3.2",
+     "title": "3.2 成帧的方法",
+     "name": "成帧的方法"
+    },
+    {
+     "id": "3.3",
+     "title": "3.3 检错和纠错",
+     "name": "检错和纠错"
+    },
+    {
+     "id": "3.4",
+     "title": "3.4 可靠传输数据帧的技术",
+     "name": "可靠传输数据帧的技术"
+    },
+    {
+     "id": "3.5",
+     "title": "3.5 典型 DLL 协议实例",
+     "name": "典型 DLL 协议实例"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "第4章 介质访问控制和局域网",
+   "name": "介质访问控制和局域网",
+   "file": "04_第4章.md",
+   "sections": [
+    {
+     "id": "4.1",
+     "title": "4.1 局域网概述",
+     "name": "局域网概述"
+    },
+    {
+     "id": "4.2",
+     "title": "4.2 介质访问控制",
+     "name": "介质访问控制"
+    },
+    {
+     "id": "4.3",
+     "title": "4.3 以太网",
+     "name": "以太网"
+    },
+    {
+     "id": "4.5",
+     "title": "4.5 虚拟局域网和生成树协议",
+     "name": "虚拟局域网和生成树协议"
+    },
+    {
+     "id": "4.6",
+     "title": "4.6 无线局域网",
+     "name": "无线局域网"
+    },
+    {
+     "id": "4.7",
+     "title": "4.7 蓝牙",
+     "name": "蓝牙"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "第5章 网络层",
+   "name": "网络层",
+   "file": "05_第5章.md",
+   "sections": [
+    {
+     "id": "5.1",
+     "title": "5.1 通信网络及提供的服务",
+     "name": "通信网络及提供的服务"
+    },
+    {
+     "id": "5.2",
+     "title": "5.2 IPv4 协议",
+     "name": "IPv4 协议"
+    },
+    {
+     "id": "5.3",
+     "title": "5.3 与 IP 有关的其他协议或技术",
+     "name": "与 IP 有关的其他协议或技术"
+    },
+    {
+     "id": "5.4",
+     "title": "5.4 IPv6 协议",
+     "name": "IPv6 协议"
+    },
+    {
+     "id": "5.5",
+     "title": "5.5 路由选择协议",
+     "name": "路由选择协议"
+    },
+    {
+     "id": "5.6",
+     "title": "5.6 服务质量",
+     "name": "服务质量"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "title": "第6章 传输层",
+   "name": "传输层",
+   "file": "06_第6章.md",
+   "sections": [
+    {
+     "id": "6.1",
+     "title": "6.1 传输协议概述",
+     "name": "传输协议概述"
+    },
+    {
+     "id": "6.2",
+     "title": "6.2 UDP",
+     "name": "UDP"
+    },
+    {
+     "id": "6.3",
+     "title": "6.3 TCP 概述",
+     "name": "TCP 概述"
+    },
+    {
+     "id": "6.4",
+     "title": "6.4 TCP 连接管理",
+     "name": "TCP 连接管理"
+    },
+    {
+     "id": "6.5",
+     "title": "6.5 TCP 计时器管理",
+     "name": "TCP 计时器管理"
+    },
+    {
+     "id": "6.6",
+     "title": "6.6 拥塞控制",
+     "name": "拥塞控制"
+    },
+    {
+     "id": "6.7",
+     "title": "6.7 新型传输协议——QUIC",
+     "name": "新型传输协议——QUIC"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "title": "第7章 应用层",
+   "name": "应用层",
+   "file": "07_第7章.md",
+   "sections": [
+    {
+     "id": "7.1",
+     "title": "7.1 应用层协议概述",
+     "name": "应用层协议概述"
+    },
+    {
+     "id": "7.2",
+     "title": "7.2 域名系统",
+     "name": "域名系统"
+    },
+    {
+     "id": "7.3",
+     "title": "7.3 应用层典型应用",
+     "name": "应用层典型应用"
+    },
+    {
+     "id": "7.4",
+     "title": "7.4 万维网",
+     "name": "万维网"
+    },
+    {
+     "id": "7.5",
+     "title": "7.5 多媒体网络应用",
+     "name": "多媒体网络应用"
+    },
+    {
+     "id": "7.6",
+     "title": "7.6 P2P 应用",
+     "name": "P2P 应用"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "title": "第8章 新型网络",
+   "name": "新型网络",
+   "file": "08_第8章.md",
+   "sections": [
+    {
+     "id": "8.1",
+     "title": "8.1 物联网",
+     "name": "物联网"
+    },
+    {
+     "id": "8.2",
+     "title": "8.2 工业互联网",
+     "name": "工业互联网"
+    },
+    {
+     "id": "8.3",
+     "title": "8.3 软件定义网络",
+     "name": "软件定义网络"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "title": "第9章 网络管理和网络安全",
+   "name": "网络管理和网络安全",
+   "file": "09_第9章.md",
+   "sections": [
+    {
+     "id": "9.1",
+     "title": "9.1 网络管理",
+     "name": "网络管理"
+    },
+    {
+     "id": "9.2",
+     "title": "9.2 数据中心网络",
+     "name": "数据中心网络"
+    },
+    {
+     "id": "9.3",
+     "title": "9.3 网络安全",
+     "name": "网络安全"
+    }
+   ]
+  }
+ ],
+ "kps": [
+  {
+   "id": "1.1.1",
+   "title": "1.1.1 什么是计算机网络",
+   "name": "什么是计算机网络",
+   "chapter": 1,
+   "section": "1.1",
+   "section_title": "1.1 计算机网络与互联网",
+   "file": "source_kps\\ch1\\1.1.1.md",
+   "chars": 7528,
+   "imgs": [
+    "411568efe49eacbd7887209c1f8975ef08bb8bc002a6969481701311218ed89d.jpg",
+    "1ad7810c1948d4670affb46065d1a7f5ad172dcd4b1237682bfd392c49f55a99.jpg",
+    "213be6448adaa54646d449595f91412c021c083d994b5561dd44add6e3f2598c.jpg",
+    "c7246d93e268a7e8f973d4259d53cdb40ecb5cb6b5875a21c44123b828d768ef.jpg",
+    "3aec7fc6a717dfca4b619ed0a362c4ae4e9d62a724a1dc9acbfdfa144016f138.jpg",
+    "80e29cf4f27704b3b12dce15ead2fa36b1beae64a52fff77679bcd008eb0fd61.jpg",
+    "646bc3f9d36b8f606c1ee121c548637f7fa645d8b657622aaec1bb288f77690e.jpg",
+    "c88126560c41bb7b0c74d6b2ef0636b66050df2828d1981f5497dcbc1013333b.jpg",
+    "eba6e063c23bba0a672edd90745ec4035f4b2922742d18b779b36a97169c027f.jpg",
+    "665b61ec2a237c669373945f5bdb94402fdd902ed2a12e65d8c2c0f42c4217e6.jpg",
+    "47242d0e82649ddace19daa5b25007c370f237924672c13d73bbe2d0591b5fbc.jpg",
+    "2bb874bde4ae8623da3b9a93bc6832ab4de7b72895ac874263c0ead49120410a.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    5,
+    276
+   ]
+  },
+  {
+   "id": "1.1.2",
+   "title": "1.1.2 互联网和万维网",
+   "name": "互联网和万维网",
+   "chapter": 1,
+   "section": "1.1",
+   "section_title": "1.1 计算机网络与互联网",
+   "file": "source_kps\\ch1\\1.1.2.md",
+   "chars": 2609,
+   "imgs": [
+    "20eeea701b7cf28eca5c3b9c21b755acad9bafbe1b1a06082e5167a5eadc9ced.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    277,
+    368
+   ]
+  },
+  {
+   "id": "1.2.1",
+   "title": "1.2.1 网络应用",
+   "name": "网络应用",
+   "chapter": 1,
+   "section": "1.1",
+   "section_title": "1.1 计算机网络与互联网",
+   "file": "source_kps\\ch1\\1.2.1.md",
+   "chars": 2521,
+   "imgs": [
+    "f593459940eb817408573ddf35c303f86dbbdf5be18236f1d23da3621a25d908.jpg",
+    "6bea98704074ca9233418cb1df476655b0233d0022c2d0c13dba0f7dc040e04a.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    369,
+    424
+   ]
+  },
+  {
+   "id": "1.2.2",
+   "title": "1.2.2 网络终端和接入网络",
+   "name": "网络终端和接入网络",
+   "chapter": 1,
+   "section": "1.1",
+   "section_title": "1.1 计算机网络与互联网",
+   "file": "source_kps\\ch1\\1.2.2.md",
+   "chars": 1411,
+   "imgs": [
+    "df875d7ae0bf12137c2e207bc826d59d094c37f63e24d36ec17c44e0b2358a86.jpg",
+    "5fd02ff70108a0dd407f4824dcfff967e0f6bbe5518fca4539810068efbf33ba.jpg",
+    "78b104057dc73d4f75e30ed21da96232f04a13b7eb24683ee6615877b8fb5f22.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    425,
+    477
+   ]
+  },
+  {
+   "id": "1.2.3",
+   "title": "1.2.3 影响用户上网体验的指标",
+   "name": "影响用户上网体验的指标",
+   "chapter": 1,
+   "section": "1.1",
+   "section_title": "1.1 计算机网络与互联网",
+   "file": "source_kps\\ch1\\1.2.3.md",
+   "chars": 7257,
+   "imgs": [
+    "1a0794cfaae368dd2077e5e3fe3fd628520401168f8cad25e8449a9b8d7e3a00.jpg",
+    "5a7d82780cab59d8c965f7b212bfc536f95d728257368be2d406becb535779bd.jpg",
+    "9c38c3237a6c4a6e75747f3407381fc81e32340a4d82fc6e1e30ccb7f217f9af.jpg",
+    "a012eaa5d6323e4222cd9a818486fe7766bff151ac7c74cf7de213ffd18d41e8.jpg",
+    "626aed7ee97786c93519bb4006fa3a79913590b2b8bc0f586a0788b7736a5424.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    478,
+    715
+   ]
+  },
+  {
+   "id": "1.3.1",
+   "title": "1.3.1 计算机网络的发展史",
+   "name": "计算机网络的发展史",
+   "chapter": 1,
+   "section": "1.3",
+   "section_title": "1.3 计算机网络的发展历史",
+   "file": "source_kps\\ch1\\1.3.1.md",
+   "chars": 10762,
+   "imgs": [
+    "f30d099768609bc3888a1186e3cff50f1e795ea3ae0be751947321111079873e.jpg",
+    "90bdd8a29a3680b7604b98d408dfcfa89872a0a14587e3347edcfc742f5ad95b.jpg",
+    "625c8dfc9e65c24de17d0888baed765ee4890db9cfc2f4b0abc0371008e732e3.jpg",
+    "135f0bc91c3144b7ba3578037c7a76692b26e05ac873d82f94c6e2a9c3e48497.jpg",
+    "01dd093110abffb2ec32158e29fd03ff411fc8e35814d8fe81a3b69d8583ba1d.jpg",
+    "ecf59c94336aad81358d6a98cca9a444e750513e3de53c721239fd938d74b02e.jpg",
+    "9fc19e82f60a54bb30e41b2f3ba4cc3fba8bcb8111710c5636dff4c888327639.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    720,
+    922
+   ]
+  },
+  {
+   "id": "1.3.2",
+   "title": "1.3.2 中国互联网的发展史",
+   "name": "中国互联网的发展史",
+   "chapter": 1,
+   "section": "1.3",
+   "section_title": "1.3 计算机网络的发展历史",
+   "file": "source_kps\\ch1\\1.3.2.md",
+   "chars": 4068,
+   "imgs": [
+    "8aa857adbc70b6b7a30ed25beb58ad0fae972086a40ee480890a3ebd82df686c.jpg",
+    "636d55d69abdee64366ea4801ea238abb6068ac3c4e766bc633f2aaaa010786c.jpg",
+    "2a143e5d98493ca0126b5e9133c1d9699df2504ae4dd498458b7ff669ab4da36.jpg",
+    "c1bf9fed5ab8a968a68fbff64ca42d6e2b31064b469a46b517d030fd1ba6049d.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    923,
+    1105
+   ]
+  },
+  {
+   "id": "1.4.1",
+   "title": "1.4.1 计算机网络的体系结构概述",
+   "name": "计算机网络的体系结构概述",
+   "chapter": 1,
+   "section": "1.4",
+   "section_title": "1.4 计算机网络的体系结构",
+   "file": "source_kps\\ch1\\1.4.1.md",
+   "chars": 3118,
+   "imgs": [
+    "1b7e38443c127c245ba872b33f1f5026c4ece08f796785ed2f7fdf6adba9e699.jpg",
+    "b003ef334ec592ddb696e7fb2a2a28b46b06dca410e27504a25a64537890540d.jpg",
+    "4f89c6fd6a67aaec45ef490297fa2d5ecb6a9a74778aee8221ff807d08d1eec2.jpg",
+    "27aadb07fc623a5c9b984f8c7088714152f5ce624f7d6acaf996ddc78924a6cc.jpg",
+    "d01b69091bbca45451e94b1b86ff62edf857bb6059da2e064ca820bff56c5b54.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1108,
+    1239
+   ]
+  },
+  {
+   "id": "1.4.2",
+   "title": "1.4.2 OSI 参考模型",
+   "name": "OSI 参考模型",
+   "chapter": 1,
+   "section": "1.4",
+   "section_title": "1.4 计算机网络的体系结构",
+   "file": "source_kps\\ch1\\1.4.2.md",
+   "chars": 3141,
+   "imgs": [
+    "0e0107cdee6fe2adcd36a1dbeaccb4dab961dfa795a9f74c3c4bf2f1b15b1be4.jpg",
+    "7b54c783f9ab8f1c99b1ce480d25dfa2ee46d6cb380e408173879c4ebb9bfc18.jpg",
+    "ed206b49ba8fce06b9c8e2342d18341792f5cd3e7d634eb32303ef3e0d1f5e31.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1240,
+    1355
+   ]
+  },
+  {
+   "id": "1.4.3",
+   "title": "1.4.3 TCP/IP 参考模型",
+   "name": "TCP/IP 参考模型",
+   "chapter": 1,
+   "section": "1.4",
+   "section_title": "1.4 计算机网络的体系结构",
+   "file": "source_kps\\ch1\\1.4.3.md",
+   "chars": 3186,
+   "imgs": [
+    "7cbfd245cc9c12563aec887bd86966e0caef4279f8db4f9553bf2946bbf5732b.jpg",
+    "c287ba7d0c0ddc43caf7b9e4404ef9f0bc3651c543526f554d8cc470c34b022d.jpg",
+    "252008feb8634870a2c0ee450f21a6aae830f329e0b403c5cf90c8279fa16a40.jpg",
+    "957ce550bc5c1a09ab34c2dcb293354cd1a0329192e049d53d7317dc0c04032f.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1356,
+    1462
+   ]
+  },
+  {
+   "id": "1.4.4",
+   "title": "1.4.4 TCP/IP 参考模型和 OSI 参考模型的比较",
+   "name": "TCP/IP 参考模型和 OSI 参考模型的比较",
+   "chapter": 1,
+   "section": "1.4",
+   "section_title": "1.4 计算机网络的体系结构",
+   "file": "source_kps\\ch1\\1.4.4.md",
+   "chars": 754,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    1463,
+    1476
+   ]
+  },
+  {
+   "id": "1.4.5",
+   "title": "1.4.5 本书使用的参考模型和内容组织",
+   "name": "本书使用的参考模型和内容组织",
+   "chapter": 1,
+   "section": "1.4",
+   "section_title": "1.4 计算机网络的体系结构",
+   "file": "source_kps\\ch1\\1.4.5.md",
+   "chars": 672,
+   "imgs": [
+    "b224d9caf1062f5cd13bacd5938e84dd3f736bc1b500af07e56ba11dbd88ac9d.jpg",
+    "a54ffa8f60404d7d4cd0012ad6e5c58691f69885dda1a338523caba8b8d6b16d.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1477,
+    1531
+   ]
+  },
+  {
+   "id": "1.5.1",
+   "title": "1.5.1 互联网标准组织及标准",
+   "name": "互联网标准组织及标准",
+   "chapter": 1,
+   "section": "1.5",
+   "section_title": "1.5 相关标准",
+   "file": "source_kps\\ch1\\1.5.1.md",
+   "chars": 2491,
+   "imgs": [
+    "8d6b2e2dc30266f131bb8a1f6a79680ebb9eed0bc5a02ab7bfe80c7905b5527e.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1548,
+    1601
+   ]
+  },
+  {
+   "id": "1.5.2",
+   "title": "1.5.2 其他相关标准组织及标准",
+   "name": "其他相关标准组织及标准",
+   "chapter": 1,
+   "section": "1.5",
+   "section_title": "1.5 相关标准",
+   "file": "source_kps\\ch1\\1.5.2.md",
+   "chars": 2574,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    1602,
+    1639
+   ]
+  },
+  {
+   "id": "2.1.1",
+   "title": "2.1.1 常见的数据通信概念",
+   "name": "常见的数据通信概念",
+   "chapter": 2,
+   "section": "2.1",
+   "section_title": "2.1 数据通信基础",
+   "file": "source_kps\\ch2\\2.1.1.md",
+   "chars": 4091,
+   "imgs": [
+    "acc0820ce5d91144110a7e785d6f6d9c31b0d576602940e55ff2dc558172393a.jpg",
+    "155f91916dc271fa98bc65907cebea58e445f74f8e81a8af6b0a9f159d8c8f32.jpg",
+    "d410ed563e92d3b1f6eb1dfd35d473535537e674b6ddc7a0ae3581f5e0102842.jpg",
+    "ac380b39bcadc01c89c8d27551730210027a71658d0243dec2e3b12f27a4af45.jpg",
+    "7732549fd9398236af9eb1976a159c1f0cbea0b207fb80b3a3aa063810b42783.jpg",
+    "7078a84848f549feb848d2f71d14b5c4d0aad1b29e9bb293d390f98f26e0233c.jpg",
+    "6e07ba5f3522ea3aa740315424c403989a831b5d5a725bfe596bfeb4664d4261.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    5,
+    122
+   ]
+  },
+  {
+   "id": "2.1.2",
+   "title": "2.1.2 信号的傅里叶分析",
+   "name": "信号的傅里叶分析",
+   "chapter": 2,
+   "section": "2.1",
+   "section_title": "2.1 数据通信基础",
+   "file": "source_kps\\ch2\\2.1.2.md",
+   "chars": 1892,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    123,
+    158
+   ]
+  },
+  {
+   "id": "2.1.3",
+   "title": "2.1.3 信道的最大数字带宽",
+   "name": "信道的最大数字带宽",
+   "chapter": 2,
+   "section": "2.1",
+   "section_title": "2.1 数据通信基础",
+   "file": "source_kps\\ch2\\2.1.3.md",
+   "chars": 1347,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    159,
+    198
+   ]
+  },
+  {
+   "id": "2.2.1",
+   "title": "2.2.1 线路编码",
+   "name": "线路编码",
+   "chapter": 2,
+   "section": "2.2",
+   "section_title": "2.2 信号的传输技术",
+   "file": "source_kps\\ch2\\2.2.1.md",
+   "chars": 1479,
+   "imgs": [
+    "9b264c9499a8f1d75c70b31cde188b252def8f012eb6b413b8690f40e36cd389.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    205,
+    248
+   ]
+  },
+  {
+   "id": "2.2.2",
+   "title": "2.2.2 调制技术",
+   "name": "调制技术",
+   "chapter": 2,
+   "section": "2.2",
+   "section_title": "2.2 信号的传输技术",
+   "file": "source_kps\\ch2\\2.2.2.md",
+   "chars": 1646,
+   "imgs": [
+    "32efc99094c680a62f13a941e2588a2a9dec4b09d00444ad0c8040c88db5b799.jpg",
+    "6c91a3899e1aac7099be91faa704ca22c06096b1125377cd294cbc599c075004.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    249,
+    302
+   ]
+  },
+  {
+   "id": "2.2.3",
+   "title": "2.2.3 复用技术",
+   "name": "复用技术",
+   "chapter": 2,
+   "section": "2.2",
+   "section_title": "2.2 信号的传输技术",
+   "file": "source_kps\\ch2\\2.2.3.md",
+   "chars": 8686,
+   "imgs": [
+    "1fe1112bd503afafc6fb37d4e14519814e3dd2f044381c1161d4636e808846fb.jpg",
+    "aea88d800b6136f427d28c6e5765f2137be92e3861ceafe9ae673120e18b1725.jpg",
+    "f6133071d4d6f73dcbcb83a1a12702c48b5b6f1c86ffafb8d8f20e2fb6ccbbdb.jpg",
+    "ef35eb6c066d0c2eca40946c1028c436e23beae81371064afce2957eec6bb21c.jpg",
+    "534f95bdd6b0535bee4d9877e8793dc3b1876a88910995ce0de3f258b1c93c20.jpg",
+    "a009601f411216d20eb629fce3844a3b7cdb3a9b6c4a6b8275c4559f638616be.jpg",
+    "ed63452109e4c067a664b4e38bfcd76e12df58db55852339fb03194cfc1f780c.jpg",
+    "732520f0d8241cfa0114538a0714aad73d52737b6ad189d4b337949cc21a594f.jpg",
+    "7b7c4f1699624747d7fcdcce00d9d157be6fb1e5890e4c11d141d35a6d5a3023.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    303,
+    702
+   ]
+  },
+  {
+   "id": "2.3.1",
+   "title": "2.3.1 导引性传输介质",
+   "name": "导引性传输介质",
+   "chapter": 2,
+   "section": "2.3",
+   "section_title": "2.3 传输介质",
+   "file": "source_kps\\ch2\\2.3.1.md",
+   "chars": 8919,
+   "imgs": [
+    "5e8eaeeabd2553e56d1371c48ce580acc07843efc931bde593a8ce189cbca31e.jpg",
+    "d5b3d3d7e7dc47b6849b6484dd7c14e333811778ab616458f2a705ac8816e484.jpg",
+    "b45b5868446f3792945586c958ef8d784a2ce90187443ef509ea4d8c2c9bc537.jpg",
+    "0c0d3d08b19a008af93f9040269e8efd5c1fbe9bffbe695633af1f9ed7a54f61.jpg",
+    "367d2e39ed9de5067165530b0053b36e64ee14fff15fc0f491eabf59e25295b7.jpg",
+    "a1363b93eee1d7d504ec7d8e44ad027e83feac9f8c9d417180a3a00b92e022d9.jpg",
+    "7e6b20318224bf00b9095ef36634a56c5334313f81f47180a3a4ccd4b69d50ed.jpg",
+    "dee7295d6f80b30a42a2091bb2731a7dbf3f3bdb9946f1752ca05646cabc246a.jpg",
+    "1f6cefe25e3d80ecb5c9c6cba906c512f83d430c8ff28ebad72e7cd7e1317dd4.jpg",
+    "9e24040c82104f990488cd7108039abc8caca80dfdc42b7d97c909903ac69081.jpg",
+    "f86312449ac43f2902e28b835f5a66064a668f4a7f86b72f8ffb65557f5e9d0e.jpg",
+    "17c1d5e933839e00577eadd36daf6e62d9c66838a274c88650cc4c8b571f8a77.jpg"
+   ],
+   "virtual_heading": true,
+   "source_lines": [
+    703,
+    996
+   ]
+  },
+  {
+   "id": "2.3.2",
+   "title": "2.3.2 非导引性传输介质",
+   "name": "非导引性传输介质",
+   "chapter": 2,
+   "section": "2.3",
+   "section_title": "2.3 传输介质",
+   "file": "source_kps\\ch2\\2.3.2.md",
+   "chars": 4795,
+   "imgs": [
+    "752f4b1333ae573a9e97182bc9fefe9efd7001b9e74b739c4d07706e9d2d3751.jpg",
+    "d026e14f6fb6fbcc48608e010ee9f9585639f1beda1e73d4a3c0240ab867e5af.jpg",
+    "c9d71c15b7735442e752e9d831ad9bbc84d16084a6731a56dd32b51b14899d07.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    997,
+    1138
+   ]
+  },
+  {
+   "id": "2.4.1",
+   "title": "2.4.1 公共交换电话网络",
+   "name": "公共交换电话网络",
+   "chapter": 2,
+   "section": "2.4",
+   "section_title": "2.4 接入网络",
+   "file": "source_kps\\ch2\\2.4.1.md",
+   "chars": 9650,
+   "imgs": [
+    "073e5f65f7d21278bf7399f0ca7fc4bd01431834a5b5af2468dad19e2d456dde.jpg",
+    "2cccdef131274e2aa27eea6b1af0f7130036db3977e277fd465df641defe24a8.jpg",
+    "abcb6d018dc0e135484235d891ef59bba1c6f2f680de05946ee0b1819b72223f.jpg",
+    "c01f8e9a1fe512ebf7b6d29c6f92ecc26a3a8424d0ded51e87cae461b987e780.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1149,
+    1686
+   ]
+  },
+  {
+   "id": "2.4.2",
+   "title": "2.4.2 蜂窝移动网络",
+   "name": "蜂窝移动网络",
+   "chapter": 2,
+   "section": "2.4",
+   "section_title": "2.4 接入网络",
+   "file": "source_kps\\ch2\\2.4.2.md",
+   "chars": 6768,
+   "imgs": [
+    "5cb0744a06850c48694b796f18495f92d5eeedcdbd7c89c35fb18af27da66c85.jpg",
+    "74fe96f0d05798abc8594f4fe0c566739646a204d562f29e47097b36fd5620c5.jpg",
+    "3f629017df51523e1865809a48bbb774457063aa5fbdf79ad0bb59cce90a5d01.jpg",
+    "19806b6fa34e34512cd1e6483345de0178cdb0be5c387273c0dc2dd5bafe1552.jpg",
+    "94bade698f8ffe3b7b7731429f1fe46bc26e3d05f9c0d584ffb28abf4fe4c968.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1687,
+    1956
+   ]
+  },
+  {
+   "id": "2.4.3",
+   "title": "2.4.3 有线电视网络",
+   "name": "有线电视网络",
+   "chapter": 2,
+   "section": "2.4",
+   "section_title": "2.4 接入网络",
+   "file": "source_kps\\ch2\\2.4.3.md",
+   "chars": 2300,
+   "imgs": [
+    "715498ca7ea0eb3eb65012fe2bc6d4aac33077d482cb0110bc427a6b08f6472e.jpg",
+    "6d5af08eedd507cad486bb454cded836a8154e97150444b580e32f39ebe18dc9.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1957,
+    2007
+   ]
+  },
+  {
+   "id": "2.4.4",
+   "title": "2.4.4 卫星通信网络",
+   "name": "卫星通信网络",
+   "chapter": 2,
+   "section": "2.4",
+   "section_title": "2.4 接入网络",
+   "file": "source_kps\\ch2\\2.4.4.md",
+   "chars": 4583,
+   "imgs": [
+    "3a390a82e841acf6c8959e307d88b113fdaedd5313f7d2033640884014ad07db.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    2008,
+    2080
+   ]
+  },
+  {
+   "id": "2.5.1",
+   "title": "2.5.1 收发器",
+   "name": "收发器",
+   "chapter": 2,
+   "section": "2.5",
+   "section_title": "2.5 物理层的设备",
+   "file": "source_kps\\ch2\\2.5.1.md",
+   "chars": 923,
+   "imgs": [
+    "8e28c7e7dc0fb4b0304dc98648e96940d3488d6d522bccb9b6e345b81f97a6b6.jpg",
+    "469b3de80f985252135ac75a61306557eeb38c35cb80a52e310ddb2977f77901.jpg",
+    "0e7cd04af27cf4553e32c8f9e2d8931c5e3650b949cfb4bdaea87eb59a282bb4.jpg"
+   ],
+   "virtual_heading": true,
+   "source_lines": [
+    2081,
+    2123
+   ]
+  },
+  {
+   "id": "2.5.2",
+   "title": "2.5.2 中继器",
+   "name": "中继器",
+   "chapter": 2,
+   "section": "2.5",
+   "section_title": "2.5 物理层的设备",
+   "file": "source_kps\\ch2\\2.5.2.md",
+   "chars": 2045,
+   "imgs": [
+    "d4b8dcb224e50d856b1ade5f7c42c059c0fefeb7b280a76ee4693e2e9f3e0819.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    2124,
+    2185
+   ]
+  },
+  {
+   "id": "2.5.3",
+   "title": "2.5.3 集线器",
+   "name": "集线器",
+   "chapter": 2,
+   "section": "2.5",
+   "section_title": "2.5 物理层的设备",
+   "file": "source_kps\\ch2\\2.5.3.md",
+   "chars": 1075,
+   "imgs": [
+    "0bde269eb3eb5f90debdd7e938fc14ba2ced735710fa842ef9c395695ec2200f.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    2186,
+    2219
+   ]
+  },
+  {
+   "id": "3.1",
+   "title": "3.1 数据链路层的主要功能",
+   "name": "数据链路层的主要功能",
+   "chapter": 3,
+   "section": "3.1",
+   "section_title": "3.1 数据链路层的主要功能",
+   "file": "source_kps\\ch3\\3.1.md",
+   "chars": 996,
+   "imgs": [
+    "cee3787d6964ff2ce6097c64c6882cb06a93e7b49a064faa6270277125039edc.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1,
+    28
+   ]
+  },
+  {
+   "id": "3.2.1",
+   "title": "3.2.1 字节计数法",
+   "name": "字节计数法",
+   "chapter": 3,
+   "section": "3.2",
+   "section_title": "3.2 成帧的方法",
+   "file": "source_kps\\ch3\\3.2.1.md",
+   "chars": 394,
+   "imgs": [
+    "6ed66ace1e71e48c733f94aa8a598f95e21631ae63cd13ad385b3ff90bc65070.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    87,
+    129
+   ]
+  },
+  {
+   "id": "3.2.2",
+   "title": "3.2.2 带字节填充的字节标志法",
+   "name": "带字节填充的字节标志法",
+   "chapter": 3,
+   "section": "3.2",
+   "section_title": "3.2 成帧的方法",
+   "file": "source_kps\\ch3\\3.2.2.md",
+   "chars": 1099,
+   "imgs": [
+    "56d0722eb799ea25fb7abf55b709b44466cedc622160081651084dd73cd322e9.jpg",
+    "52977ddb3f5321e0dc0e7c52cb5d40d85249ccfd16732db9fce0543675af7000.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    130,
+    179
+   ]
+  },
+  {
+   "id": "3.2.3",
+   "title": "3.2.3 带位填充的位标志法",
+   "name": "带位填充的位标志法",
+   "chapter": 3,
+   "section": "3.2",
+   "section_title": "3.2 成帧的方法",
+   "file": "source_kps\\ch3\\3.2.3.md",
+   "chars": 396,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    180,
+    189
+   ]
+  },
+  {
+   "id": "3.2.4",
+   "title": "3.2.4 物理层编码违例法",
+   "name": "物理层编码违例法",
+   "chapter": 3,
+   "section": "3.2",
+   "section_title": "3.2 成帧的方法",
+   "file": "source_kps\\ch3\\3.2.4.md",
+   "chars": 383,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    190,
+    195
+   ]
+  },
+  {
+   "id": "3.3.1",
+   "title": "3.3.1 检错",
+   "name": "检错",
+   "chapter": 3,
+   "section": "3.3",
+   "section_title": "3.3 检错和纠错",
+   "file": "source_kps\\ch3\\3.3.1.md",
+   "chars": 3747,
+   "imgs": [
+    "f6d5176f56ae214de57c78265ad1fa4304dfd7f0b49cc2225521def8d4e8c69a.jpg",
+    "7294ba3c4d068cd8fc7ec980e673c93fada27ac0efa1d5e2001ff327f4f6c8fe.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    210,
+    300
+   ]
+  },
+  {
+   "id": "3.3.2",
+   "title": "3.3.2 纠错",
+   "name": "纠错",
+   "chapter": 3,
+   "section": "3.3",
+   "section_title": "3.3 检错和纠错",
+   "file": "source_kps\\ch3\\3.3.2.md",
+   "chars": 6242,
+   "imgs": [
+    "f279e2e708b5136de558f4249192a0974bfcf8e993228f77d85bfc5848c29847.jpg",
+    "0ab9966e23df59bbf3a09984c5463f4b059def1cb35a8d3c92e651bb91ec751c.jpg",
+    "05fafea4b36ce8bc8159a253bb350ad3416f4c19e0c150b353525c5482758148.jpg",
+    "c57762d091f5992c538dbb59bdf156aec4296cf9e2d3aad6e807b933ff0c9950.jpg",
+    "78b52c0de01bcc9a2105bc48921611fefbe9f8826281425d6ffdc74fbca42ac1.jpg",
+    "a07be0708932ca263bde9646d2c7daff8b476a1cd721fc0783909d43c57ef7d7.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    301,
+    514
+   ]
+  },
+  {
+   "id": "3.4.1",
+   "title": "3.4.1 流量控制",
+   "name": "流量控制",
+   "chapter": 3,
+   "section": "3.4",
+   "section_title": "3.4 可靠传输数据帧的技术",
+   "file": "source_kps\\ch3\\3.4.1.md",
+   "chars": 1216,
+   "imgs": [
+    "e47f226675edf83a7e6a4d6c72eeb26e9fa0de8b1b6483804ce71b6271035d54.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    527,
+    561
+   ]
+  },
+  {
+   "id": "3.4.2",
+   "title": "3.4.2 肯定确认与重传",
+   "name": "肯定确认与重传",
+   "chapter": 3,
+   "section": "3.4",
+   "section_title": "3.4 可靠传输数据帧的技术",
+   "file": "source_kps\\ch3\\3.4.2.md",
+   "chars": 4726,
+   "imgs": [
+    "87b61e49e6146465db273603269d986c779f8405b4336b96b44d48af4b4a76ad.jpg",
+    "46bedfd9a0ddfe4c8f5c207e722671f6786364f9cebd5f36a0439da5f0d8bbca.jpg",
+    "481e985a41c035ece9af0619449d6c6746b179050e127d4d87f0c878e0151fb1.jpg",
+    "e6d45d4040da9aae631b3913fb74a7a0faf0a38ce0ca993c5ebe9f0ecf69fda9.jpg",
+    "d1f91bd37e7a7fbcd6643fb51809e6952a6fea0639a9fbdd36cec4a29fb8915d.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    562,
+    697
+   ]
+  },
+  {
+   "id": "3.4.4",
+   "title": "3.4.4 滑动窗口协议",
+   "name": "滑动窗口协议",
+   "chapter": 3,
+   "section": "3.4",
+   "section_title": "3.4 可靠传输数据帧的技术",
+   "file": "source_kps\\ch3\\3.4.4.md",
+   "chars": 2875,
+   "imgs": [
+    "d633351ce2cce39890847378e2444be284f2cd4c3c70ff40dff30fef95384016.jpg",
+    "dc1be130d94b2acc26665656d4ae60cb960fe8ce945cb00d41a2f4940161b35f.jpg",
+    "3fa634b821b090d4175205024f597363258c1a2312ad91bfb7995f3fcc442520.jpg",
+    "1dce7c3e8b202aa68c94242fa001f7ba748d25623ccb42b0ff10241a21620e4f.jpg",
+    "77d3ec931acfaa8d714027fb46924fc2f3aae297858d3fc69b660fb5da4a1fb5.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    698,
+    809
+   ]
+  },
+  {
+   "id": "3.4.5",
+   "title": "3.4.5 滑动窗口与帧号",
+   "name": "滑动窗口与帧号",
+   "chapter": 3,
+   "section": "3.4",
+   "section_title": "3.4 可靠传输数据帧的技术",
+   "file": "source_kps\\ch3\\3.4.5.md",
+   "chars": 2467,
+   "imgs": [
+    "9693c7472431d99234cb953791c92cd90b38e0110663cbe4dd2835255ac950d4.jpg",
+    "cb36d0d12664ebd7d8aa887544b6dd93d46b36dfff58ce9fa51d5fe51a678fad.jpg",
+    "cc175afdcc592c6e185ea9511699d44deb7879a50b2411da13da93e492fe3d45.jpg",
+    "54a1e0070bbd035ac44bcfc7c80534e831b9e969d30d64aa461aa300e9a9d445.jpg",
+    "488606702e9be424ca5548e27b9ee7da33a10ca7085e6ad80a6f15aa370256ac.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    810,
+    1013
+   ]
+  },
+  {
+   "id": "3.5.1",
+   "title": "3.5.1 HDLC 协议",
+   "name": "HDLC 协议",
+   "chapter": 3,
+   "section": "3.5",
+   "section_title": "3.5 典型 DLL 协议实例",
+   "file": "source_kps\\ch3\\3.5.1.md",
+   "chars": 1355,
+   "imgs": [
+    "8bcffc0c25208afb2bf20a34ff2a07474b49977430841f8273726d74a612bfa6.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1018,
+    1055
+   ]
+  },
+  {
+   "id": "3.5.2",
+   "title": "3.5.2 PPP",
+   "name": "PPP",
+   "chapter": 3,
+   "section": "3.5",
+   "section_title": "3.5 典型 DLL 协议实例",
+   "file": "source_kps\\ch3\\3.5.2.md",
+   "chars": 2518,
+   "imgs": [
+    "b0bcb061da4c05499afc9c9ba5200bedd21ecb31621a85f0acf6332806de30f4.jpg",
+    "5835676d7b457412fd019e0904b8cb0637e93724343305eaac56072c7bb502a5.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1056,
+    1126
+   ]
+  },
+  {
+   "id": "3.5.3",
+   "title": "3.5.3 PPPoE",
+   "name": "PPPoE",
+   "chapter": 3,
+   "section": "3.5",
+   "section_title": "3.5 典型 DLL 协议实例",
+   "file": "source_kps\\ch3\\3.5.3.md",
+   "chars": 3049,
+   "imgs": [
+    "48c656aff191f7f9cf08625398ad3cb26da0c7226d406358d2375eb3c3630cd9.jpg",
+    "4fcd4856e30c5afbee0910b2a8606849ca169e4e70701f12a101d66fdbe10c55.jpg",
+    "786794c30d17ce8b77024fb81b134cc93d4a39007adf3f7d3db6d37d4491d443.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1127,
+    1220
+   ]
+  },
+  {
+   "id": "4.1",
+   "title": "4.1 局域网概述",
+   "name": "局域网概述",
+   "chapter": 4,
+   "section": "4.1",
+   "section_title": "4.1 局域网概述",
+   "file": "source_kps\\ch4\\4.1.md",
+   "chars": 1895,
+   "imgs": [
+    "17ee343c4a7f4c0707d664c2d2b2c22b446af0e555172e72f3bedb00df6a353c.jpg",
+    "853962f48e38dce612db7b47c6281e987cf9c14bed59afd63f6ab80a8e54fecf.jpg",
+    "966acb661c41b5d1ce10aebf83fa0bf3f1ccc6b8ab2d70b581e5586e9d0ff552.jpg",
+    "4db9af34d80d6112bc56509e935f7996f461e25b5636a0d3146b3c438ec4bec4.jpg",
+    "d462a7f73aede3c787ca6fc73075b28377c60492f5f728da9b6b619d7c40d84a.jpg",
+    "002913d79064b2024e75502a5ed79e0a0aeeaf52c11a1bd70b41ffff4d586b3f.jpg",
+    "06e82d93cccb25cf8ef9c9bc847d2e9daade9c28977ec823f422861b540e0803.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1,
+    99
+   ]
+  },
+  {
+   "id": "4.2.1",
+   "title": "4.2.1 信道的静态分配",
+   "name": "信道的静态分配",
+   "chapter": 4,
+   "section": "4.2",
+   "section_title": "4.2 介质访问控制",
+   "file": "source_kps\\ch4\\4.2.1.md",
+   "chars": 1067,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    106,
+    133
+   ]
+  },
+  {
+   "id": "4.2.2",
+   "title": "4.2.2 多路访问协议",
+   "name": "多路访问协议",
+   "chapter": 4,
+   "section": "4.2",
+   "section_title": "4.2 介质访问控制",
+   "file": "source_kps\\ch4\\4.2.2.md",
+   "chars": 12202,
+   "imgs": [
+    "95e46bc9f62aa5f1f6563e07314d8eb3abd30c5a73a9d4d8d8b728f2198787cc.jpg",
+    "2d771577e497eac7f784fd3f60fbb712194688a667d418cb4b92455884e16d5a.jpg",
+    "4d2a2a7723ca060f6380503752f8a99744b822699e49da93de2c6fa1030ae80f.jpg",
+    "5196b64d61851c7f9f6d213513cbc92d375165ead92387747e2f3d0bb75502c9.jpg",
+    "8a1bcad4dc5305f2b38218875684bb8d0889d2536ac8a3164a2130b1dea52519.jpg",
+    "2d101d1c533821595da91705339b8dfc425739a130374778fd483edbbbcc09db.jpg",
+    "0f6f188cb5ae0f076543452ff94bb792380e9f766601c227713416e772302e23.jpg",
+    "e9b665f5ad59f405a821fa21d1f52030f8b53130c68610cd280df28c0896a550.jpg",
+    "f94b7093bb03e804334420ed35e9c1b56fa7b107b0670270412e6a1e8f4becea.jpg",
+    "3678cf89d578f03fbe80a6f0954a0bd3acd0f215dd25d44264516b73af95724a.jpg",
+    "4a93b636812bce0aa7fd9fb855d1898a292ef976ab12769dec2bae3c49a2b150.jpg",
+    "4a604179dafeebfcad27be905622d4dd8050967bc68ec9e2340815e220f82c2d.jpg",
+    "d9f9fc08f151791aee1075f13ac65b2979868e5124b2198c08511edc6b7aa3c1.jpg",
+    "9886e7c7b5a4ff59690bf088a8d0dc47751390752e0772103ee22cbe74fb94ca.jpg",
+    "38b80ac720a2ff6b1af59660b893cc6ca9d53f6bc2f75ea765e403b5ed2b365f.jpg",
+    "aae39191dd6c005eaa51c3f4e1d8003392cdbb67c005e1f19ccf4b2567b528fa.jpg",
+    "daa7335f50d78e5b09fe3250f76f5e9a3218a010f4e03f383981966229f50f72.jpg",
+    "469e203bd04b0bd8206e3604e7506e0dac0c4febf1c0980308a8a7d445360e95.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    134,
+    627
+   ]
+  },
+  {
+   "id": "4.3.1",
+   "title": "4.3.1 经典以太网和交换式以太网",
+   "name": "经典以太网和交换式以太网",
+   "chapter": 4,
+   "section": "4.3",
+   "section_title": "4.3 以太网",
+   "file": "source_kps\\ch4\\4.3.1.md",
+   "chars": 4459,
+   "imgs": [
+    "9e8725c5818a736421f441b888fd25d0c73f50bde18c68886db2c6597ae0c2e6.jpg",
+    "76a9d2cbdcc6536a16901bdc2981967cd9b144851bc56629b724b97fe0294075.jpg",
+    "fe8029c4b39ff1f0c0e1f7f34d8f6b02f74aec21b140900c6c2912e99a66bf62.jpg",
+    "16ebc3ce8df6da6ee3786e9be31a2d41f3fa51c1a11ec9dabdca0626a4919839.jpg",
+    "9b2e49a6933a87d58c156b2ffe9cae086308d4b7518a3d6ae0555406c53ee730.jpg",
+    "3401bf54966acbdcc04989749dc1d2bfebe3b468a2876781df2cfc9786f1c43b.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    659,
+    802
+   ]
+  },
+  {
+   "id": "4.3.2",
+   "title": "4.3.2 以太网数据帧的格式",
+   "name": "以太网数据帧的格式",
+   "chapter": 4,
+   "section": "4.3",
+   "section_title": "4.3 以太网",
+   "file": "source_kps\\ch4\\4.3.2.md",
+   "chars": 5293,
+   "imgs": [
+    "4b446e5a72a22b987733c460693f320fe4fe8ebe24bea7e8e28a646350dfc7b8.jpg",
+    "1c93fc6e9503ff5ef3e8f0bff7b1572da29f321657764995ce76ba4d63fab65a.jpg",
+    "873017731dfed8efea2e3273c37f620ece8e8680ad3e8b04a06afb10fb1f3b63.jpg",
+    "04e625cb2f65b82cf2a7deecee6d947d58cecbe442547857e649542c60eb4f43.jpg",
+    "78103d7a8a2d63dac91cd07e55c9eeac365874c915854e2bf5fa64ec1a8e8bfd.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    803,
+    1035
+   ]
+  },
+  {
+   "id": "4.3.3",
+   "title": "4.3.3 越来越快的以太网",
+   "name": "越来越快的以太网",
+   "chapter": 4,
+   "section": "4.3",
+   "section_title": "4.3 以太网",
+   "file": "source_kps\\ch4\\4.3.3.md",
+   "chars": 5366,
+   "imgs": [
+    "100ded180045ff2840ac74f83405eea1f63fa78e781a3679586297ab7e3717d7.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1036,
+    1176
+   ]
+  },
+  {
+   "id": "4.4.1",
+   "title": "4.4.1 数据链路层交换",
+   "name": "数据链路层交换",
+   "chapter": 4,
+   "section": "4.3",
+   "section_title": "4.3 以太网",
+   "file": "source_kps\\ch4\\4.4.1.md",
+   "chars": 2690,
+   "imgs": [
+    "0f4a30bad6a4957774a0cb36274e297298c195468607d4a17b3bc0b6dc42dd49.jpg",
+    "f641dfef554bfe2e3c75110e744347a4b567d612fcba0d73fae30ead33099f58.jpg",
+    "dafc423dd361bc3b988f7cd6636ce6e53fbde611156def7dec553171c9032958.jpg",
+    "cac24373dd71a44ba3558e78d0ab3afc23057df0628513b4569c072f5e2d61d7.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1177,
+    1283
+   ]
+  },
+  {
+   "id": "4.4.2",
+   "title": "4.4.2 交换机",
+   "name": "交换机",
+   "chapter": 4,
+   "section": "4.3",
+   "section_title": "4.3 以太网",
+   "file": "source_kps\\ch4\\4.4.2.md",
+   "chars": 1437,
+   "imgs": [
+    "5f6629098f9ea19920268e4c3673b8e7cedf0939f3b8e14b9d82495c49d44866.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1284,
+    1321
+   ]
+  },
+  {
+   "id": "4.5.1",
+   "title": "4.5.1 虚拟局域网",
+   "name": "虚拟局域网",
+   "chapter": 4,
+   "section": "4.5",
+   "section_title": "4.5 虚拟局域网和生成树协议",
+   "file": "source_kps\\ch4\\4.5.1.md",
+   "chars": 3337,
+   "imgs": [
+    "4876c800128e5050f0b47b11851e82c265b5f6a63db97f64d9920018a2b195e9.jpg",
+    "2821b13892b9f0518d2fb00fe7150281a43d18c424574bdca0930b1add3e9388.jpg",
+    "5f272aa5b30fe4d4644034e3243878bd59d7f0953dee7233d0ec6c2da1bd4c1e.jpg",
+    "1d7d30fa753a35287775e4c2236eb3feb9e78c0e194ab32d0aa27c7a5966c4bb.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1326,
+    1462
+   ]
+  },
+  {
+   "id": "4.5.2",
+   "title": "4.5.2 生成树协议",
+   "name": "生成树协议",
+   "chapter": 4,
+   "section": "4.5",
+   "section_title": "4.5 虚拟局域网和生成树协议",
+   "file": "source_kps\\ch4\\4.5.2.md",
+   "chars": 2276,
+   "imgs": [
+    "19fb13b4ea55e5311a0163a54012e5589b17dacbb5666328a8f4e94936cb255e.jpg",
+    "c3ef08623c42fedb540e47fe8063a13afa79c3f740c0b881a14a04b0648a57f7.jpg",
+    "ba695a267caa5625190b2cd128ee1cea165573da6c627324dd4d64cff6a67cda.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1463,
+    1529
+   ]
+  },
+  {
+   "id": "4.6.1",
+   "title": "4.6.1 无线局域网的物理构成",
+   "name": "无线局域网的物理构成",
+   "chapter": 4,
+   "section": "4.6",
+   "section_title": "4.6 无线局域网",
+   "file": "source_kps\\ch4\\4.6.1.md",
+   "chars": 5035,
+   "imgs": [
+    "655ecd2e34ffadd2dbc416627e422df8f74fd5515bd995623f1d84b325ebc7a0.jpg",
+    "3797c2eebf9dd901d155391e75afbf9567ceb417909b2c4873bfd9372a7b38fb.jpg",
+    "6389ea4deaa030e36c6f013bf3cbe5760263bf0668ec2698fa59853f2008048e.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1542,
+    1663
+   ]
+  },
+  {
+   "id": "4.6.2",
+   "title": "4.6.2 无线局域网的介质访问控制",
+   "name": "无线局域网的介质访问控制",
+   "chapter": 4,
+   "section": "4.6",
+   "section_title": "4.6 无线局域网",
+   "file": "source_kps\\ch4\\4.6.2.md",
+   "chars": 3898,
+   "imgs": [
+    "af498d89516a17ec4b9a03685a8a3c47ef1f0a7b3ac8335d26cca3c2c50a520d.jpg",
+    "3eee1f10b0bc7ce21622088566ccd19fcdd9eb2cc584e2558241a460368e7edd.jpg",
+    "36b5faf1b911525f51dea41d00b39eae49ad92d7d961584f36541c855f14a3f4.jpg",
+    "2223b21722ac73f8f7d197b328f0e46310321becdc44e9365a210c904eaafb5f.jpg",
+    "cbfa9f55141a3d36268fd391dd34653f6797b75610e5582ad0c361f380b0928e.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1664,
+    1824
+   ]
+  },
+  {
+   "id": "4.6.3",
+   "title": "4.6.3 IEEE 802.11 数据帧格式",
+   "name": "IEEE 802.11 数据帧格式",
+   "chapter": 4,
+   "section": "4.6",
+   "section_title": "4.6 无线局域网",
+   "file": "source_kps\\ch4\\4.6.3.md",
+   "chars": 3880,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    1825,
+    1899
+   ]
+  },
+  {
+   "id": "4.7.1",
+   "title": "4.7.1 蓝牙网络的物理构成",
+   "name": "蓝牙网络的物理构成",
+   "chapter": 4,
+   "section": "4.7",
+   "section_title": "4.7 蓝牙",
+   "file": "source_kps\\ch4\\4.7.1.md",
+   "chars": 676,
+   "imgs": [
+    "360241d9947bf0bcca263324a1a7db18947bec00ae4959d352bd709d9cd2a08b.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1931,
+    1967
+   ]
+  },
+  {
+   "id": "4.7.2",
+   "title": "4.7.2 蓝牙协议的体系结构",
+   "name": "蓝牙协议的体系结构",
+   "chapter": 4,
+   "section": "4.7",
+   "section_title": "4.7 蓝牙",
+   "file": "source_kps\\ch4\\4.7.2.md",
+   "chars": 2432,
+   "imgs": [
+    "08177ecc16506eeb3d20f353417ad49a4cc0b8aa491f068722ee2828f940f24c.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1968,
+    2042
+   ]
+  },
+  {
+   "id": "4.7.3",
+   "title": "4.7.3 蓝牙数据帧的格式",
+   "name": "蓝牙数据帧的格式",
+   "chapter": 4,
+   "section": "4.7",
+   "section_title": "4.7 蓝牙",
+   "file": "source_kps\\ch4\\4.7.3.md",
+   "chars": 1880,
+   "imgs": [
+    "b4cfee9952fc8ed5df53648360ccba1a4dd1a2a089b7d25814bfd895e3eb069d.jpg",
+    "3e0256e7cd66bceee0a5a4529d030ef74458caead94e83cc448c8b10ef291fa5.jpg",
+    "df9952b3dd31138a83f6f597fc6e5dec7e9ea36699f11152f614b05cd7e417bc.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    2043,
+    2121
+   ]
+  },
+  {
+   "id": "4.7.4",
+   "title": "4.7.4 蓝牙应用与其他无线网络技术",
+   "name": "蓝牙应用与其他无线网络技术",
+   "chapter": 4,
+   "section": "4.7",
+   "section_title": "4.7 蓝牙",
+   "file": "source_kps\\ch4\\4.7.4.md",
+   "chars": 3560,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    2122,
+    2189
+   ]
+  },
+  {
+   "id": "5.1.1",
+   "title": "5.1.1 无连接的服务",
+   "name": "无连接的服务",
+   "chapter": 5,
+   "section": "5.1",
+   "section_title": "5.1 通信网络及提供的服务",
+   "file": "source_kps\\ch5\\5.1.1.md",
+   "chars": 2433,
+   "imgs": [
+    "dc47f98260f9d88b1a48596fd6b21302530c4cf1cf18107c4fb3556d085df252.jpg",
+    "dd0600d5c3a9d7030883be70fef930e74d989bd7299b7dda4375905fadd2cfcd.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    25,
+    132
+   ]
+  },
+  {
+   "id": "5.1.2",
+   "title": "5.1.2 面向连接的服务",
+   "name": "面向连接的服务",
+   "chapter": 5,
+   "section": "5.1",
+   "section_title": "5.1 通信网络及提供的服务",
+   "file": "source_kps\\ch5\\5.1.2.md",
+   "chars": 1630,
+   "imgs": [
+    "e24503c550469a3188a4e64c0a5c4429cf3ea455037b8445a98ab574575316db.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    133,
+    185
+   ]
+  },
+  {
+   "id": "5.2.1",
+   "title": "5.2.1 IPv4 分组",
+   "name": "IPv4 分组",
+   "chapter": 5,
+   "section": "5.2",
+   "section_title": "5.2 IPv4 协议",
+   "file": "source_kps\\ch5\\5.2.1.md",
+   "chars": 7173,
+   "imgs": [
+    "8068471a24ef20fe2b4f38dd86fc9178127644469dd952cdce0151c2a03f2eca.jpg",
+    "be032b662783b190f95e9ecfe43cea40824cde6e82da0660e8702d0391e40de6.jpg",
+    "dc8442aa90705263062a68bbbf3b6a23685ffb2408111b61619046d48491bb1a.jpg",
+    "0d6a4c35b7e7d5125b8deae87407054d6bf24561f2bb14ff822b5d1f53d28a78.jpg",
+    "beac12d63ff21ece169b8c512a53a136d8762f71e9f8af61ac181d73edfae123.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    189,
+    458
+   ]
+  },
+  {
+   "id": "5.2.2",
+   "title": "5.2.2 IPv4 地址",
+   "name": "IPv4 地址",
+   "chapter": 5,
+   "section": "5.2",
+   "section_title": "5.2 IPv4 协议",
+   "file": "source_kps\\ch5\\5.2.2.md",
+   "chars": 6717,
+   "imgs": [
+    "162d624a780f6b8dfe822bb716fc13220a78792bd57e630efaea29bbb2c94a7c.jpg",
+    "ae802c24095801d0cc06b8d2fcf7e81a2079ef64fee81a01a394af6ae6395d8e.jpg",
+    "5ab24788c1bdeff82ecb0dca56d98761cf8d871873b826a3dfa98ac90da96ac8.jpg",
+    "a26c0cdb021459d86eadd069a32d97e5177bbc343dc9da52e21cf7ebd76960d9.jpg",
+    "6002bfd242d63439694af00ffe437c3223b613aee5cecfb36d3c469c9bb7d451.jpg",
+    "d2857905a472f75a6dde40f498340fe342ee90ed45aca5581254fec15fc1afc1.jpg",
+    "76c9632c8202eeec95ca5eb62fd32d4896194ba27b9826e0d6465e1ef39205b0.jpg",
+    "e2b3650cc4ae3ceafa13fa240627c6609a66c64e4711844f3017585987f62d5a.jpg",
+    "5cff2d3a56b1b10a2b6902f20317ead7421880d0204183ffe5a43e452ea4a048.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    459,
+    731
+   ]
+  },
+  {
+   "id": "5.2.3",
+   "title": "5.2.3 子网划分",
+   "name": "子网划分",
+   "chapter": 5,
+   "section": "5.2",
+   "section_title": "5.2 IPv4 协议",
+   "file": "source_kps\\ch5\\5.2.3.md",
+   "chars": 6267,
+   "imgs": [
+    "75f2d0345f12069d74ed6358f871be20e2c60ec8c387517519153b9978241520.jpg",
+    "5f0e54ef194450201a62aa7627ecbe3f362d0fd7f926b72619d57a223b4846ee.jpg",
+    "be0964d808711a5015ed0c7496698b35b4020b65bc003e49a681ecd3b59c5dd9.jpg",
+    "c30a9b33bd76828a94df1d1391e227dac4d0e7f69894a2612cd9fbb0b40e04ae.jpg",
+    "61a19f90d07ada1d4b28543f43a64739e79dd85ac4a38c72e6474e1c504a5231.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    732,
+    934
+   ]
+  },
+  {
+   "id": "5.2.4",
+   "title": "5.2.4 IP 地址的获取",
+   "name": "IP 地址的获取",
+   "chapter": 5,
+   "section": "5.2",
+   "section_title": "5.2 IPv4 协议",
+   "file": "source_kps\\ch5\\5.2.4.md",
+   "chars": 2762,
+   "imgs": [
+    "d63c8b556dd273365cc02ba443e51b8bb1203249977a66570a2caed274e5e096.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    935,
+    1002
+   ]
+  },
+  {
+   "id": "5.2.5",
+   "title": "5.2.5 IP 寻址和 MAC 寻址",
+   "name": "IP 寻址和 MAC 寻址",
+   "chapter": 5,
+   "section": "5.2",
+   "section_title": "5.2 IPv4 协议",
+   "file": "source_kps\\ch5\\5.2.5.md",
+   "chars": 2926,
+   "imgs": [
+    "fd65c35ade3c4bcedc68cb88ad5d44735710ec9940642eecdc4ac580392d0b21.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1003,
+    1115
+   ]
+  },
+  {
+   "id": "5.2.6",
+   "title": "5.2.6 无类域间路由(CIDR)",
+   "name": "无类域间路由(CIDR)",
+   "chapter": 5,
+   "section": "5.2",
+   "section_title": "5.2 IPv4 协议",
+   "file": "source_kps\\ch5\\5.2.6.md",
+   "chars": 6735,
+   "imgs": [
+    "4c7ec8523ca9d04071043bfcb5b7bec03ce6dd138e4ba7353c5ad50b3468bba9.jpg",
+    "fc720bc15625886198ccfacaca525ff656138e7e8489a3e97f74ccd2b2a1c4a9.jpg",
+    "200c9a2128906abd0b323233c96ede9b997990a1cc621ff05c5ddcb80badae70.jpg",
+    "8659c3229e0d184dcb7fe37ccc67a58f0aec27af2613c8ed47c31e813c259e03.jpg",
+    "915b8bc122915c34fcec8d49a605468ca4ee2cc98d570639837aa7927b18f667.jpg",
+    "115c9787b4ec9416f15dee163798cb9114e6bb3ba109467bb0f4ceafc2e9a687.jpg",
+    "8f4048e8babc12590eae4ebabaf3fa4f1b10e535848f1441c2f4965c9c32bc58.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1116,
+    1381
+   ]
+  },
+  {
+   "id": "5.3.1",
+   "title": "5.3.1 地址解析协议(ARP)",
+   "name": "地址解析协议(ARP)",
+   "chapter": 5,
+   "section": "5.3",
+   "section_title": "5.3 与 IP 有关的其他协议或技术",
+   "file": "source_kps\\ch5\\5.3.1.md",
+   "chars": 5019,
+   "imgs": [
+    "cb8392d2c9f3bf288fd62d4d5b4b832f5524911662f8c710131ebe69d8845e7a.jpg",
+    "5d6a0357c6ad4cdd89c8789f4153cb5063da1ef29aca7347c90bd556706f844e.jpg",
+    "0b278c82981822e3d35b2e71e0f5554a928eb02c353ad1a7a79d4dce6ac2781b.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1384,
+    1561
+   ]
+  },
+  {
+   "id": "5.3.2",
+   "title": "5.3.2 互联网控制消息协议(ICMP)",
+   "name": "互联网控制消息协议(ICMP)",
+   "chapter": 5,
+   "section": "5.3",
+   "section_title": "5.3 与 IP 有关的其他协议或技术",
+   "file": "source_kps\\ch5\\5.3.2.md",
+   "chars": 6226,
+   "imgs": [
+    "06b3734e83e4ca20c04d69c0d9c7b75e7cec07972b5d81a85092f26576bbe032.jpg",
+    "71744758b69b3c3705f6076ac2e8e7b6d727436700c2311bab1174351cb87f54.jpg",
+    "0dff719fda7abe3e97d45e18daa71eb406398cc24d66f92bed573302d48718c5.jpg",
+    "ccfc4981598dff48a5f727f547b4c6c0499089fd5c35a1459acf0d504f8c223c.jpg",
+    "9c63b44849b5fd12f0c29ff145b01af3f4581fdcf74a6838fc7da34cb9b02c0c.jpg",
+    "339797e580524df5a809e9dde81b6e8ca061706859e39c6ca3531a4f05109109.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1562,
+    1830
+   ]
+  },
+  {
+   "id": "5.3.3",
+   "title": "5.3.3 网络地址转换(NAT)",
+   "name": "网络地址转换(NAT)",
+   "chapter": 5,
+   "section": "5.3",
+   "section_title": "5.3 与 IP 有关的其他协议或技术",
+   "file": "source_kps\\ch5\\5.3.3.md",
+   "chars": 3796,
+   "imgs": [
+    "c92b8997fcbf488d6195075e5fa3f1008c32d5b19849a288dfb251a6345f85a3.jpg",
+    "b636f44279c81a71e1839a88e51fdc4969320b7caa908e5b54c75f21c7838509.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1831,
+    1928
+   ]
+  },
+  {
+   "id": "5.4.1",
+   "title": "5.4.1 IPv6 分组",
+   "name": "IPv6 分组",
+   "chapter": 5,
+   "section": "5.4",
+   "section_title": "5.4 IPv6 协议",
+   "file": "source_kps\\ch5\\5.4.1.md",
+   "chars": 9420,
+   "imgs": [
+    "21b533bf2d6874b2d845cbebcd53d4fe1142504154f8f28d916353885cb63cfe.jpg",
+    "20e21ab23083334666ff38e8d5981a4e4c6125e9ea07f53306cd01b45c59315c.jpg",
+    "c25353797e7fdb25cbbb51b5846b975b9155af48f28b325ba9c666685c02ad8e.jpg",
+    "8c6445fadef367ed85681ccabfc72316a114d15f11b79039fa79c497106907f9.jpg",
+    "31330570bd6ba4508b59c7632a0b4f21f6ccb2470c03e930d3686c84e218ed14.jpg",
+    "7bbb29571ef6cf8e74dac3cc6ffc65bf8d82a68ad1f912a836e19c5d9204ffdc.jpg",
+    "2e2ed81d556a3ab751c485a738824e968aeb48a1967ed88881e00579c5317f69.jpg",
+    "b72bd0e8a05a321c636b87a51a9a251dd8d53b01100acc50b72929e647bfe4cc.jpg",
+    "577087ca94d67205405dd25f9a9567c921d4bdb73d9a777cebe83fe4d64b54dc.jpg",
+    "be4f728de1a2b2876aa28156fdf2a1249d2e36504411379a2fbf623b9a8e9c59.jpg",
+    "a3bac76f190b27bc950c6aef9ffc7ac01adaac41a053cd0b98b5cc32b79e0e4f.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1947,
+    2340
+   ]
+  },
+  {
+   "id": "5.4.2",
+   "title": "5.4.2 IPv6 地址",
+   "name": "IPv6 地址",
+   "chapter": 5,
+   "section": "5.4",
+   "section_title": "5.4 IPv6 协议",
+   "file": "source_kps\\ch5\\5.4.2.md",
+   "chars": 9511,
+   "imgs": [
+    "a067b5c6e74695e9ec2c127eb4e35dd3a44fdf3ff18684ad110caa92c689dd47.jpg",
+    "251fda29f1524b25125e6525aec0ebf2e574c0b54f21fc1bccfff865bff2ac97.jpg",
+    "b68e8ccd102b16b2c9ee8d154c601b777f5d9c76d77ef73b668899248a99c11f.jpg",
+    "14592fc2e4a34d3882ede7330d17bd76a2b75ba3fb59fc05d8ca081d4403f6ed.jpg",
+    "b737954a95eae6cd36e45103e05bc70c81425ec19fb80cc97e722bdcc96e9de2.jpg",
+    "a2152db642d94936d29f32807c42a6304c4d5b4850284c125a5b3f8a1013b65c.jpg",
+    "396567f8c8ae54700f4a4430c3d4046b9d0dcbac9da9fef8090c83737896c224.jpg",
+    "6921aa5abd05ca8bb3925a94f34081d6fda52a85a14082f0361b7295ee6c4873.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    2341,
+    2630
+   ]
+  },
+  {
+   "id": "5.4.3",
+   "title": "5.4.3 ICMPv6",
+   "name": "ICMPv6",
+   "chapter": 5,
+   "section": "5.4",
+   "section_title": "5.4 IPv6 协议",
+   "file": "source_kps\\ch5\\5.4.3.md",
+   "chars": 1745,
+   "imgs": [
+    "a4388ba0dd77beb34579be7d21e7f902f16d8d54acfcfa1cf4bdcf08f5f8fdaa.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    2631,
+    2684
+   ]
+  },
+  {
+   "id": "5.4.4",
+   "title": "5.4.4 邻居发现(ND)",
+   "name": "邻居发现(ND)",
+   "chapter": 5,
+   "section": "5.4",
+   "section_title": "5.4 IPv6 协议",
+   "file": "source_kps\\ch5\\5.4.4.md",
+   "chars": 8451,
+   "imgs": [
+    "c8aa4aad336d491ca680a5bc22b453e3b15606dd78e724c81938f0f327764971.jpg",
+    "a43073d5799738df7769ae44b2c23b551f49b962799e5bf1dc80261cf855e912.jpg",
+    "ae47d09e8949ab54aae870fad9880438a172bd77804cfcd4f952c355b300fe46.jpg",
+    "9a0376797a667956ffc3a781b739ab33e23f8e98acbf7af6efae31e4e2f5ce0b.jpg",
+    "719f96f4136ff8d0f40db38a21041ab59eecbdcc039a5b15c254330a32b7bb84.jpg",
+    "757df8defa6ebe84142742c02884ce20f42e058992bb7f06929d0e12386a8f76.jpg",
+    "d848dab31a15be428185d664f443d1da96150f73f993368a471d78a09edf470a.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    2685,
+    3079
+   ]
+  },
+  {
+   "id": "5.4.5",
+   "title": "5.4.5 IPv6 过渡技术",
+   "name": "IPv6 过渡技术",
+   "chapter": 5,
+   "section": "5.4",
+   "section_title": "5.4 IPv6 协议",
+   "file": "source_kps\\ch5\\5.4.5.md",
+   "chars": 5488,
+   "imgs": [
+    "c912bf925ebe7acbf0d2adcd0ec491644b820c1e13a9d4883123a4eef9772a14.jpg",
+    "ab45ed43fd203418c51005f36dd8e80a7baf7326b461f60b62bc68c1eb2bdd50.jpg",
+    "c4f720665340bda13e083d5193e47e46480ce33a237ac177594f206479ac9523.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    3080,
+    3245
+   ]
+  },
+  {
+   "id": "5.5.1",
+   "title": "5.5.1 路由选择的基础",
+   "name": "路由选择的基础",
+   "chapter": 5,
+   "section": "5.5",
+   "section_title": "5.5 路由选择协议",
+   "file": "source_kps\\ch5\\5.5.1.md",
+   "chars": 5164,
+   "imgs": [
+    "e23f31da8aead8f8bab9d6efe090e64fc3cff43207f2347ee62667e088619495.jpg",
+    "ae6745c6dc92f06b3c7a3ccd4de843299c5c3c4985347ee8bca3049932a3055e.jpg",
+    "87d452c4f53fa730e78c3696cb4457062c194e48441e6b47d786e432ce71a216.jpg",
+    "faa5f61a3fa4ce680abf024b08705d7503e2a405da9fae539e75c3fafd4e0cff.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    3254,
+    3417
+   ]
+  },
+  {
+   "id": "5.5.2",
+   "title": "5.5.2 距离矢量路由协议",
+   "name": "距离矢量路由协议",
+   "chapter": 5,
+   "section": "5.5",
+   "section_title": "5.5 路由选择协议",
+   "file": "source_kps\\ch5\\5.5.2.md",
+   "chars": 9941,
+   "imgs": [
+    "293e94bef09e68e468ab96045d733fc9cbc055e9a1cc1a001ba6bdfb943c247a.jpg",
+    "0afcd6cfcaeee466ad08ac1068cfa33e7141c68448380f9235790acf2351ce45.jpg",
+    "eb02df8a54c1886132733a79ef2426e63c01d6515b94430fcdb9d079ff34e095.jpg",
+    "32f5948d6ab9261014f9f7fe819e9f0a5dfcd0ddb90e3b720ea2ec49cf9a4e09.jpg",
+    "f682490ad00e8b3a43e287c52ac035e9739e7f1f81b7201288649709ab14ac66.jpg",
+    "0dca7c133c22821c1bfec9cfcd267027c04f95bbfa486502ddcdf2dd618b4e69.jpg",
+    "745381241b998681cf627280018a56c0aa0b5954fa6f667f13f49984257dcb6e.jpg",
+    "5b9e09de75f7efa4fe320dc7a3193a7e205abad38ece9cca299dbc34e64822f3.jpg",
+    "e4212675cfb379a38bf9a7270b6cf2f6fa5093385649d87c1c322bac57404f10.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    3418,
+    3715
+   ]
+  },
+  {
+   "id": "5.5.3",
+   "title": "5.5.3 链路状态路由协议",
+   "name": "链路状态路由协议",
+   "chapter": 5,
+   "section": "5.5",
+   "section_title": "5.5 路由选择协议",
+   "file": "source_kps\\ch5\\5.5.3.md",
+   "chars": 11912,
+   "imgs": [
+    "a554493d31d94e05b577e3f47fa85c9ef64f50dea632ccd63b1c2915b226a842.jpg",
+    "3f7ecf0901aad58a86ecc500ac664a6c4403acbb3a98afa6b556feee7e3c34e3.jpg",
+    "78a65f7c894ae30a2fdf3ca07a94b3c1b91fc7ef3f68d6d6eb4e70af657add6e.jpg",
+    "daa43686ca2bdead9380046f682c101d81aea3a595e8ae14bfd317a355dcb11c.jpg",
+    "f045ea26e88df8c9ea667f32847096898e75316343e00eee0647f51d9be5f602.jpg",
+    "040cac6a0a35c1f220df45dd6f5a7fa803be292439e78ce9d51a857afb6870eb.jpg",
+    "080104b5d3313b2d8a30c716f667fee28845ee2e4fa7c0834546433ea7357aee.jpg",
+    "d29437837eaed0368a3fcab21d70c27280eacd1490467c406942c573e61360b9.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    3716,
+    3999
+   ]
+  },
+  {
+   "id": "5.5.4",
+   "title": "5.5.4 边界网关协议(BGP)",
+   "name": "边界网关协议(BGP)",
+   "chapter": 5,
+   "section": "5.5",
+   "section_title": "5.5 路由选择协议",
+   "file": "source_kps\\ch5\\5.5.4.md",
+   "chars": 7658,
+   "imgs": [
+    "182b3516be0dd4280693365672dcbd06f8d6456585a0b23d01f50d71ffc8b9c8.jpg",
+    "ce14b1378c0f6da0f0d840cb3441c1e878815dc708b7a40add66d1710a833799.jpg",
+    "ef46169eaaad15d98269a8a8a74c5d66a3d8af4d359e6f7fd8c7e8652b71b9dc.jpg",
+    "1fbfa2ec0bc057369b468ca7c0d7d6213ac1dee55551b97588ba3860c7629762.jpg",
+    "74c0fdcedbdfe1febc5f77be34a977e6090f07428591eea10edf8fbdae3f396d.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    4000,
+    4241
+   ]
+  },
+  {
+   "id": "5.5.5",
+   "title": "5.5.5 IP 组播",
+   "name": "IP 组播",
+   "chapter": 5,
+   "section": "5.5",
+   "section_title": "5.5 路由选择协议",
+   "file": "source_kps\\ch5\\5.5.5.md",
+   "chars": 18392,
+   "imgs": [
+    "15574b203de983210eff860d4171d1ad5d0ce861bbbb9c5908b0215d7ad26471.jpg",
+    "d8a1c05c1c7601490cf40dc33a9e8e54bf7ccbd2197226c221d47f81e398a20c.jpg",
+    "ff22f6fec5243c3cd34475b50c89fab9d613a8d4bcb5c2a85e68306c2b5c91e9.jpg",
+    "e94dd9ddfbf746624b941247785c7eb0d72e444abae647c2d6017500bd974947.jpg",
+    "c6747a534726f72641a81b9f134e45efd551ea27c131c6f231dd3df0c5d81dfa.jpg",
+    "6e844f0b91eb43f5c52c762d29cd5a2c16310b69b8fefc98b97fb861c5b1bcc7.jpg",
+    "2d0050d19bc46a81bd49de28099cf13a7847e006af330b63e5e0623847a4fb5e.jpg",
+    "8e680e9b444d5a029fe422ff1c6c47ebc46f5531305159180b0f0afba04f7182.jpg",
+    "63899e772a458092b7e2a5661707669a09cafb096704d9215e99b42a073736d7.jpg",
+    "9524151fcaf412efc986434ecababb8d22f54d38070a5106bdc291bd84d250ca.jpg",
+    "96070c4b8765f7ef6cdff2e4bfb1290cd454f60d09678500eb6e6e91350f6bb3.jpg",
+    "acd119453dd6e7f52126d3e1690603ffd304df185f8541b0cd045f54127c92ae.jpg",
+    "190eef0509ddb218cbc3d40dec2962490c1ed4bb6c85838b7c2c644d2cd2f4f0.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    4242,
+    4846
+   ]
+  },
+  {
+   "id": "5.5.6",
+   "title": "5.5.6 路由器",
+   "name": "路由器",
+   "chapter": 5,
+   "section": "5.5",
+   "section_title": "5.5 路由选择协议",
+   "file": "source_kps\\ch5\\5.5.6.md",
+   "chars": 4008,
+   "imgs": [
+    "deae7d5432550a272929fbe1e52dfd47d3e70ba7369f63e3653548b8b1ba71fd.jpg",
+    "ea2a7e2faf6fd608a904726b608274f233db3cf419fe7ab9a3f5334ee5fef406.jpg",
+    "43e21eb4c4d84b13f6a05c9b13318bb7e6fe66ca60e92d92c37aae67c373d5d8.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    4847,
+    4966
+   ]
+  },
+  {
+   "id": "5.6.1",
+   "title": "5.6.1 综合服务模型",
+   "name": "综合服务模型",
+   "chapter": 5,
+   "section": "5.6",
+   "section_title": "5.6 服务质量",
+   "file": "source_kps\\ch5\\5.6.1.md",
+   "chars": 1222,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    4998,
+    5014
+   ]
+  },
+  {
+   "id": "5.6.2",
+   "title": "5.6.2 区分服务模型",
+   "name": "区分服务模型",
+   "chapter": 5,
+   "section": "5.6",
+   "section_title": "5.6 服务质量",
+   "file": "source_kps\\ch5\\5.6.2.md",
+   "chars": 8092,
+   "imgs": [
+    "4995ae864ef8051cd1c712fdf5a76122582606e1beb6a3179dc78d067bb911dd.jpg",
+    "3d8597a2442b1337890616a4b72b209a17861db56a55fc28b6f69c685af2f4b8.jpg",
+    "4d7af98246bfe3b0557aa467de84da2e04cd9e9f250b45917e4c36b8439316af.jpg",
+    "3d565f3e68267f15f322bcae8a4370a9ec51c0d8691a23bda675a79bc5ed5270.jpg",
+    "830a844962a6490184ae57bd1e1fda0a398ad67a173ed8b760162bd0a3638d44.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    5015,
+    5221
+   ]
+  },
+  {
+   "id": "5.6.3",
+   "title": "5.6.3 多协议标签交换技术",
+   "name": "多协议标签交换技术",
+   "chapter": 5,
+   "section": "5.6",
+   "section_title": "5.6 服务质量",
+   "file": "source_kps\\ch5\\5.6.3.md",
+   "chars": 6266,
+   "imgs": [
+    "0d71e48a0551b6356c5d052cc5bd7b579d391e4b7f893c98711fbb58dfca14fb.jpg",
+    "db455b0c05c9fe3faef4ca9856b487f1c748d63b094483618e1b7b54e6dedabf.jpg",
+    "1fc840a8d6377489aee8d863f5e40fe7eed0cada63330c74dc11452e7b3154c2.jpg",
+    "1a1a872bf992b85b15cc9ee665529bc651fdc2cd9d95e8ba5f373f6d483417a6.jpg",
+    "5019aa8ac20eeb35c19d8e7047bd7745bac4e7c0caa6e0d4029497ed3f942e61.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    5222,
+    5406
+   ]
+  },
+  {
+   "id": "6.1.1",
+   "title": "6.1.1 多路复用/分用",
+   "name": "多路复用/分用",
+   "chapter": 6,
+   "section": "6.1",
+   "section_title": "6.1 传输协议概述",
+   "file": "source_kps\\ch6\\6.1.1.md",
+   "chars": 644,
+   "imgs": [
+    "d06c092c6746d1dab224f5fe8a6f8bf4167567cbb683699877ba8aeee86aee65.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    7,
+    63
+   ]
+  },
+  {
+   "id": "6.1.2",
+   "title": "6.1.2 端到端、进程到进程通信",
+   "name": "端到端、进程到进程通信",
+   "chapter": 6,
+   "section": "6.1",
+   "section_title": "6.1 传输协议概述",
+   "file": "source_kps\\ch6\\6.1.2.md",
+   "chars": 3620,
+   "imgs": [
+    "937d7f75fac8ecbeeb8bdd02707a04e39d63c4f2f7b2979a7173257e40a55012.jpg",
+    "ea9965e8766d6952b66ab27840db0d79554cac32b84d77dd2f546d3f6e89d41b.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    64,
+    144
+   ]
+  },
+  {
+   "id": "6.2.1",
+   "title": "6.2.1 UDP 数据段格式",
+   "name": "UDP 数据段格式",
+   "chapter": 6,
+   "section": "6.2",
+   "section_title": "6.2 UDP",
+   "file": "source_kps\\ch6\\6.2.1.md",
+   "chars": 2006,
+   "imgs": [
+    "753e7c78d406a8c2eafdc66066004f7d0e40f556f8c81b886daf824a268c86aa.jpg",
+    "96aa4a06441738a026435f877fcbaaefa64abbdf138b6e7e7e2597caa07daecd.jpg",
+    "cbf538b70e67f83cbe312ac12d3bc5907e95f2cd92d992c797e00358c5a48cd7.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    163,
+    246
+   ]
+  },
+  {
+   "id": "6.2.2",
+   "title": "6.2.2 UDP 的典型应用",
+   "name": "UDP 的典型应用",
+   "chapter": 6,
+   "section": "6.2",
+   "section_title": "6.2 UDP",
+   "file": "source_kps\\ch6\\6.2.2.md",
+   "chars": 2563,
+   "imgs": [
+    "9a72c585675e8b64e1d902dadd7df419deb15270f8c30ce844a2ac64de6fc50f.jpg",
+    "f7517bd3689fc1c665c5f9b2f27d194a141b2054705c3216ad2c01a770e6e2f1.jpg",
+    "aa636062e99b99e2916a2ac01e99a210d77e8904da56de992b2f0b47c3dccbf7.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    247,
+    356
+   ]
+  },
+  {
+   "id": "6.3.1",
+   "title": "6.3.1 TCP 数据段格式",
+   "name": "TCP 数据段格式",
+   "chapter": 6,
+   "section": "6.3",
+   "section_title": "6.3 TCP 概述",
+   "file": "source_kps\\ch6\\6.3.1.md",
+   "chars": 3087,
+   "imgs": [
+    "eb2139dbde72f17d59034481a7303e50fdeb151d2b1cddfa660fc008a9002f4c.jpg",
+    "3957ea2bcccb3706279fe54bfdb3aa7feb648c5c4f3c3042abc2c735c776c04c.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    370,
+    474
+   ]
+  },
+  {
+   "id": "6.3.2",
+   "title": "6.3.2 TCP可靠数据传输机制",
+   "name": "TCP可靠数据传输机制",
+   "chapter": 6,
+   "section": "6.3",
+   "section_title": "6.3 TCP 概述",
+   "file": "source_kps\\ch6\\6.3.2.md",
+   "chars": 1505,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    475,
+    499
+   ]
+  },
+  {
+   "id": "6.3.3",
+   "title": "6.3.3 TCP 基于滑动窗口的流量控制",
+   "name": "TCP 基于滑动窗口的流量控制",
+   "chapter": 6,
+   "section": "6.3",
+   "section_title": "6.3 TCP 概述",
+   "file": "source_kps\\ch6\\6.3.3.md",
+   "chars": 1772,
+   "imgs": [
+    "a4595e0de5154ae7ece98f6e4328bd26f8a3d48d30fe3b725a7a74936e6f08d1.jpg",
+    "a8f569ccbd95cf17d46f600dcc06e4935f0d0f2f2991629cd0d7e755dc1b4891.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    500,
+    679
+   ]
+  },
+  {
+   "id": "6.4.1",
+   "title": "6.4.1 TCP 的连接建立",
+   "name": "TCP 的连接建立",
+   "chapter": 6,
+   "section": "6.4",
+   "section_title": "6.4 TCP 连接管理",
+   "file": "source_kps\\ch6\\6.4.1.md",
+   "chars": 1465,
+   "imgs": [
+    "2262fbd430dcdb3c8a3574a4d0d690b49c698c147ada4ea6748c0a3d0a3ba7f5.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    686,
+    729
+   ]
+  },
+  {
+   "id": "6.4.2",
+   "title": "6.4.2 TCP 的连接释放",
+   "name": "TCP 的连接释放",
+   "chapter": 6,
+   "section": "6.4",
+   "section_title": "6.4 TCP 连接管理",
+   "file": "source_kps\\ch6\\6.4.2.md",
+   "chars": 1705,
+   "imgs": [
+    "cabe3444288cdbb360da24b3c11d50c13083299a97343c0ceb152582d417efd5.jpg",
+    "4ee0fdb1954bd5667e8845fac66dd811444d1e5b117d26b96626221a5b1ee111.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    730,
+    793
+   ]
+  },
+  {
+   "id": "6.4.3",
+   "title": "6.4.3 TCP 连接管理状态机",
+   "name": "TCP 连接管理状态机",
+   "chapter": 6,
+   "section": "6.4",
+   "section_title": "6.4 TCP 连接管理",
+   "file": "source_kps\\ch6\\6.4.3.md",
+   "chars": 1491,
+   "imgs": [
+    "b1fc4e2f2d68c7d11ecfbd2550cdd441d0ba72da82752b4cd5f8632521668301.jpg",
+    "ee00e600013168cca739d5a68ccee7d91ffa0663a966e530d0f21aaa926ee5fc.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    794,
+    871
+   ]
+  },
+  {
+   "id": "6.5",
+   "title": "6.5 TCP 计时器管理",
+   "name": "TCP 计时器管理",
+   "chapter": 6,
+   "section": "6.5",
+   "section_title": "6.5 TCP 计时器管理",
+   "file": "source_kps\\ch6\\6.5.md",
+   "chars": 2822,
+   "imgs": [
+    "778e7dd71e4c55be947e08d0514977f76e98648cba7b1010a769af6d1609f0ab.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    872,
+    932
+   ]
+  },
+  {
+   "id": "6.6.1",
+   "title": "6.6.1 拥塞控制原理",
+   "name": "拥塞控制原理",
+   "chapter": 6,
+   "section": "6.6",
+   "section_title": "6.6 拥塞控制",
+   "file": "source_kps\\ch6\\6.6.1.md",
+   "chars": 1744,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    935,
+    968
+   ]
+  },
+  {
+   "id": "6.6.2",
+   "title": "6.6.2 拥塞控制机制",
+   "name": "拥塞控制机制",
+   "chapter": 6,
+   "section": "6.6",
+   "section_title": "6.6 拥塞控制",
+   "file": "source_kps\\ch6\\6.6.2.md",
+   "chars": 2886,
+   "imgs": [
+    "7a3ffa481860222910f696e812f2142e3e3ca1126eb21e834f1068ec24dedfb7.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    969,
+    1034
+   ]
+  },
+  {
+   "id": "6.6.3",
+   "title": "6.6.3 公平性",
+   "name": "公平性",
+   "chapter": 6,
+   "section": "6.6",
+   "section_title": "6.6 拥塞控制",
+   "file": "source_kps\\ch6\\6.6.3.md",
+   "chars": 1599,
+   "imgs": [
+    "089b290a6502e7f62a12f9be0fb6ba4bce039b832784fab5775f239cec6773f3.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1035,
+    1068
+   ]
+  },
+  {
+   "id": "6.7.1",
+   "title": "6.7.1 报文格式",
+   "name": "报文格式",
+   "chapter": 6,
+   "section": "6.7",
+   "section_title": "6.7 新型传输协议——QUIC",
+   "file": "source_kps\\ch6\\6.7.1.md",
+   "chars": 3674,
+   "imgs": [
+    "d6d9a0e0ea42820790b5ab2cdb07f74af16c16d09b9d181ebf2429764e4b759e.jpg",
+    "eb2705e467fd04b5c72ffbac69a94a2afdfe9a95c649c53e98238afc5208256c.jpg",
+    "383ba45d48f711f6d76d953ae7b77900a2975c4727015f920cb82fb2c48cb030.jpg",
+    "021feb5b43bc3cc993d06ca64420764492ba9a9a234202a4e3b4bdbe8ee02395.jpg",
+    "59b53c6a0975a18eae3bcc95e526ce5ee92f93b4b157cce4ad52fc208b4c20b7.jpg",
+    "c94587a609287e57c15e182358f61f4926ae5ecd4278b4f1f850532a8067e529.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1125,
+    1275
+   ]
+  },
+  {
+   "id": "6.7.2",
+   "title": "6.7.2 多流复用",
+   "name": "多流复用",
+   "chapter": 6,
+   "section": "6.7",
+   "section_title": "6.7 新型传输协议——QUIC",
+   "file": "source_kps\\ch6\\6.7.2.md",
+   "chars": 1086,
+   "imgs": [
+    "2746f0bd43b2cfa43976a79894405aa4dd4affbc00b85f11797b39fac7535449.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1276,
+    1325
+   ]
+  },
+  {
+   "id": "6.7.3",
+   "title": "6.7.3 连接管理",
+   "name": "连接管理",
+   "chapter": 6,
+   "section": "6.7",
+   "section_title": "6.7 新型传输协议——QUIC",
+   "file": "source_kps\\ch6\\6.7.3.md",
+   "chars": 1563,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    1326,
+    1351
+   ]
+  },
+  {
+   "id": "6.7.4",
+   "title": "6.7.4 DCCP 和 SCTP",
+   "name": "DCCP 和 SCTP",
+   "chapter": 6,
+   "section": "6.7",
+   "section_title": "6.7 新型传输协议——QUIC",
+   "file": "source_kps\\ch6\\6.7.4.md",
+   "chars": 2001,
+   "imgs": [
+    "0e72188778ba98e30908635222c092511d9545424de5e5d52e7b9bf1c3252693.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1352,
+    1394
+   ]
+  },
+  {
+   "id": "7.1.1",
+   "title": "7.1.1 客户/服务器模型",
+   "name": "客户/服务器模型",
+   "chapter": 7,
+   "section": "7.1",
+   "section_title": "7.1 应用层协议概述",
+   "file": "source_kps\\ch7\\7.1.1.md",
+   "chars": 5508,
+   "imgs": [
+    "6a878b2deaf92e49ce8dc770059b5f358aba9cc66c0245599385dc3919595d81.jpg",
+    "874d0fef59118ee392252ef70001b7ce0664ec8f1602cbfb670b1901a631b1ff.jpg",
+    "29b1c532d2d6d76d5b88112010b5775979b517ba44389157eb2d6b3e55d49549.jpg",
+    "e8b22828bbbe16c06f3d422c2325f1447af60ab2ae79fc6caff7b66b6d9c3266.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    7,
+    342
+   ]
+  },
+  {
+   "id": "7.2.1",
+   "title": "7.2.1 域名系统概述",
+   "name": "域名系统概述",
+   "chapter": 7,
+   "section": "7.2",
+   "section_title": "7.2 域名系统",
+   "file": "source_kps\\ch7\\7.2.1.md",
+   "chars": 935,
+   "imgs": [
+    "f423b7142843301872a1ef23a9f578ce6a2dfc16ba39b30de1c7843116879a03.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    345,
+    384
+   ]
+  },
+  {
+   "id": "7.2.2",
+   "title": "7.2.2 域名结构",
+   "name": "域名结构",
+   "chapter": 7,
+   "section": "7.2",
+   "section_title": "7.2 域名系统",
+   "file": "source_kps\\ch7\\7.2.2.md",
+   "chars": 1353,
+   "imgs": [
+    "c4ef8c0fe23587c66e3c297ef086a1ab134813a217074d287669fe8d92998968.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    385,
+    442
+   ]
+  },
+  {
+   "id": "7.2.3",
+   "title": "7.2.3 域名服务器",
+   "name": "域名服务器",
+   "chapter": 7,
+   "section": "7.2",
+   "section_title": "7.2 域名系统",
+   "file": "source_kps\\ch7\\7.2.3.md",
+   "chars": 1068,
+   "imgs": [
+    "31b926fa497c9f9896e8b3d6230ed1cc7576b70df15e72396b11ba2866126c5a.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    443,
+    458
+   ]
+  },
+  {
+   "id": "7.2.4",
+   "title": "7.2.4 DNS 数据流格式和域名解析",
+   "name": "DNS 数据流格式和域名解析",
+   "chapter": 7,
+   "section": "7.2",
+   "section_title": "7.2 域名系统",
+   "file": "source_kps\\ch7\\7.2.4.md",
+   "chars": 4049,
+   "imgs": [
+    "f5aff0c6e89f8c2ee61b9c42bd809b06ef0c141ad18d31216424083707c8be8b.jpg",
+    "a0f7eb5d8ef6ebb8f9ab4e086e5637d5dadb5af7c8a0ccb4c32df3e1717b5958.jpg",
+    "86f77882a57b31a55ea3482dc01eb2fbcc45acd266532b2fe09e315054d385cd.jpg",
+    "edb972db0e88e3c400e73683cac9a298a729592eb3820f1644ceb0d68b2a86a5.jpg",
+    "fca83e834af542961814cb37cc8cecd38996ac0746f3fb10b5d375d9c877c3e4.jpg",
+    "0678fe0369868f8fd1702df69fa6fdea83ce33a0689bacef109fc84348edc8a8.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    459,
+    670
+   ]
+  },
+  {
+   "id": "7.3.1",
+   "title": "7.3.1 文件传输",
+   "name": "文件传输",
+   "chapter": 7,
+   "section": "7.3",
+   "section_title": "7.3 应用层典型应用",
+   "file": "source_kps\\ch7\\7.3.1.md",
+   "chars": 2661,
+   "imgs": [
+    "afdae0c3aeebc875f4e140582d7093353e79591173cffb6fed82be6bcfb518ef.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    675,
+    750
+   ]
+  },
+  {
+   "id": "7.3.2",
+   "title": "7.3.2 远程登录",
+   "name": "远程登录",
+   "chapter": 7,
+   "section": "7.3",
+   "section_title": "7.3 应用层典型应用",
+   "file": "source_kps\\ch7\\7.3.2.md",
+   "chars": 2188,
+   "imgs": [
+    "69ef95e190858170134045e1dd4962bd785d0af6079d65349360b873dead210c.jpg",
+    "40ffacdee0ecbb4833d1a5a873fe530badc56276288bf72b7a9828e645b9d68f.jpg",
+    "dbddcf6f874d7f27b46803f31986560a2171b35854d5b6e673a59c55258059ac.jpg",
+    "cebb6a4fd08b43c252a8e34fbab739ca493f01bc8c05e98cf96a6c5829221cc5.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    751,
+    845
+   ]
+  },
+  {
+   "id": "7.3.3",
+   "title": "7.3.3 电子邮件",
+   "name": "电子邮件",
+   "chapter": 7,
+   "section": "7.3",
+   "section_title": "7.3 应用层典型应用",
+   "file": "source_kps\\ch7\\7.3.3.md",
+   "chars": 2084,
+   "imgs": [
+    "c771cf7eaa065c05c6575030e2e95e90304dae948676f9004d7777cdb0a193f8.jpg",
+    "151715bdeeb54b74718d5ffc540a8d6eea4151d62c2e57ff3d714a15c921fc5b.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    846,
+    916
+   ]
+  },
+  {
+   "id": "7.4.1",
+   "title": "7.4.1 万维网体系结构概述",
+   "name": "万维网体系结构概述",
+   "chapter": 7,
+   "section": "7.4",
+   "section_title": "7.4 万维网",
+   "file": "source_kps\\ch7\\7.4.1.md",
+   "chars": 1768,
+   "imgs": [
+    "8e6e6604155dadf2bdfddf67c946611f850638515cdcdf0a4a3b476e5a38544d.jpg",
+    "a7e0627052787794f2d40987d89d6126924fc12753f11e5de8bebb2f5e2fe691.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    998,
+    1056
+   ]
+  },
+  {
+   "id": "7.4.2",
+   "title": "7.4.2 Web 页面",
+   "name": "Web 页面",
+   "chapter": 7,
+   "section": "7.4",
+   "section_title": "7.4 万维网",
+   "file": "source_kps\\ch7\\7.4.2.md",
+   "chars": 2108,
+   "imgs": [
+    "215e54c1aa708f2f0afc2335197b1918d7b0dab2920593c9369c18485447c376.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1057,
+    1105
+   ]
+  },
+  {
+   "id": "7.4.3",
+   "title": "7.4.3 超文本传输协议(HTTP)",
+   "name": "超文本传输协议(HTTP)",
+   "chapter": 7,
+   "section": "7.4",
+   "section_title": "7.4 万维网",
+   "file": "source_kps\\ch7\\7.4.3.md",
+   "chars": 4302,
+   "imgs": [
+    "9fb8367233dc02ef83e592dba5828a8ed20a2ad7465669dbdb48467d3b41269b.jpg",
+    "5804cf5d2fe2f22c4406aaf47351f9b1c20963c32e62859c676368952a76ec26.jpg",
+    "990ca1b35e158f7dca5b58546c09b37f6854b598e29f2853934d4ce466e4986b.jpg",
+    "d9d9db37775470a4528856122cb92ac939cf082294e910fa63123ccfd416da74.jpg",
+    "6c70b47c3b50d3eb9f477719ffa00908ed1e880bdc647196a7f0d314768ecb85.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1106,
+    1329
+   ]
+  },
+  {
+   "id": "7.4.4",
+   "title": "7.4.4 Web缓存",
+   "name": "Web缓存",
+   "chapter": 7,
+   "section": "7.4",
+   "section_title": "7.4 万维网",
+   "file": "source_kps\\ch7\\7.4.4.md",
+   "chars": 675,
+   "imgs": [
+    "ccd3d8bf312fc9aa4040fff80b6b48755da216ca7d9f1a1f531d385391fce704.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1330,
+    1357
+   ]
+  },
+  {
+   "id": "7.4.5",
+   "title": "7.4.5 Web 安全与隐私",
+   "name": "Web 安全与隐私",
+   "chapter": 7,
+   "section": "7.4",
+   "section_title": "7.4 万维网",
+   "file": "source_kps\\ch7\\7.4.5.md",
+   "chars": 1431,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    1358,
+    1391
+   ]
+  },
+  {
+   "id": "7.5.1",
+   "title": "7.5.1 流媒体概述",
+   "name": "流媒体概述",
+   "chapter": 7,
+   "section": "7.5",
+   "section_title": "7.5 多媒体网络应用",
+   "file": "source_kps\\ch7\\7.5.1.md",
+   "chars": 652,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    1394,
+    1407
+   ]
+  },
+  {
+   "id": "7.5.2",
+   "title": "7.5.2 数字化音频与视频",
+   "name": "数字化音频与视频",
+   "chapter": 7,
+   "section": "7.5",
+   "section_title": "7.5 多媒体网络应用",
+   "file": "source_kps\\ch7\\7.5.2.md",
+   "chars": 4418,
+   "imgs": [
+    "f174d1da11026da0221c815edccfa7bca313cfcdaf280ca43b381f2ae64c6f96.jpg",
+    "eff4616e71e09cdd858857f5c2e1e891f318ec76b38810a832159b0bf4335853.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1408,
+    1530
+   ]
+  },
+  {
+   "id": "7.5.3",
+   "title": "7.5.3 流式存储音频/视频",
+   "name": "流式存储音频/视频",
+   "chapter": 7,
+   "section": "7.5",
+   "section_title": "7.5 多媒体网络应用",
+   "file": "source_kps\\ch7\\7.5.3.md",
+   "chars": 1923,
+   "imgs": [
+    "efa4b98c78bfe4ced3c1611e0863b95756152f4a8aebb322c354a73a9d97b9c8.jpg",
+    "3f05e1f5474082a0268e36a82aab22a9775bab91e0fe987ed2c5bea782a4f23d.jpg",
+    "c1c77c7b5588a9d098c17460d0d54e76baee57abfd9b47493e0f14182319145f.jpg",
+    "598af1c2b3fc426e393c38d84e95b1c6c8055eedb06c61790aaee7195dfee568.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1531,
+    1626
+   ]
+  },
+  {
+   "id": "7.5.4",
+   "title": "7.5.4 流式直播音频/视频",
+   "name": "流式直播音频/视频",
+   "chapter": 7,
+   "section": "7.5",
+   "section_title": "7.5 多媒体网络应用",
+   "file": "source_kps\\ch7\\7.5.4.md",
+   "chars": 826,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    1627,
+    1638
+   ]
+  },
+  {
+   "id": "7.5.5",
+   "title": "7.5.5 交互式音频/视频",
+   "name": "交互式音频/视频",
+   "chapter": 7,
+   "section": "7.5",
+   "section_title": "7.5 多媒体网络应用",
+   "file": "source_kps\\ch7\\7.5.5.md",
+   "chars": 2333,
+   "imgs": [
+    "831b2810661726425a8e179a8bfe8dfa8f606cc10440642402ed4eda3c9aca46.jpg",
+    "b4e5be1168660413155bc356d7573596de543134b0818235c87c10404fc4bbbf.jpg",
+    "fc319cee1aa3d9386e0ab534c18d574e177d826cfefd66eb9d3522799e4efc52.jpg",
+    "4e2e6e4f515ca3ed84254e764c2fad35e120eb36325cfe4fe5340abbae88e4c2.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1639,
+    1738
+   ]
+  },
+  {
+   "id": "7.5.6",
+   "title": "7.5.6 内容分发网络",
+   "name": "内容分发网络",
+   "chapter": 7,
+   "section": "7.5",
+   "section_title": "7.5 多媒体网络应用",
+   "file": "source_kps\\ch7\\7.5.6.md",
+   "chars": 3515,
+   "imgs": [
+    "bc22ad4e451a447855607f193829bdc3009854d34709aec9d84f3b51b5662b27.jpg",
+    "e23d00da30e939a20dda7197c224e5dff152c03d0e82787a1370e24f050ee951.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1739,
+    1838
+   ]
+  },
+  {
+   "id": "7.6.1",
+   "title": "7.6.1 P2P 应用体系结构",
+   "name": "P2P 应用体系结构",
+   "chapter": 7,
+   "section": "7.6",
+   "section_title": "7.6 P2P 应用",
+   "file": "source_kps\\ch7\\7.6.1.md",
+   "chars": 289,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    1841,
+    1848
+   ]
+  },
+  {
+   "id": "7.6.2",
+   "title": "7.6.2 P2P 应用工作机制",
+   "name": "P2P 应用工作机制",
+   "chapter": 7,
+   "section": "7.6",
+   "section_title": "7.6 P2P 应用",
+   "file": "source_kps\\ch7\\7.6.2.md",
+   "chars": 2147,
+   "imgs": [
+    "3690e40c48b409aad3bab7d028ade563cce6283fea5d67c01421535e195d51fa.jpg",
+    "5a663b37aa80b49697ee6214fa27fbce415b11710f4c5c8e8a1ff68ed2537c13.jpg",
+    "7764c56bc368dd78ea6e7725a759a9ef3c4e4dd03d79c59fc541b0969ef3f836.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1849,
+    1966
+   ]
+  },
+  {
+   "id": "7.6.3",
+   "title": "7.6.3 分布式散列表",
+   "name": "分布式散列表",
+   "chapter": 7,
+   "section": "7.6",
+   "section_title": "7.6 P2P 应用",
+   "file": "source_kps\\ch7\\7.6.3.md",
+   "chars": 1407,
+   "imgs": [
+    "49a7de8be70da909b69dc0121761703d24f4cb9c69c13737b6201de766ba8068.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1967,
+    1982
+   ]
+  },
+  {
+   "id": "8.1.1",
+   "title": "8.1.1 物联网概述",
+   "name": "物联网概述",
+   "chapter": 8,
+   "section": "8.1",
+   "section_title": "8.1 物联网",
+   "file": "source_kps\\ch8\\8.1.1.md",
+   "chars": 1373,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    5,
+    30
+   ]
+  },
+  {
+   "id": "8.1.2",
+   "title": "8.1.2 物联网关键技术",
+   "name": "物联网关键技术",
+   "chapter": 8,
+   "section": "8.1",
+   "section_title": "8.1 物联网",
+   "file": "source_kps\\ch8\\8.1.2.md",
+   "chars": 4238,
+   "imgs": [
+    "62d86235b311af67b643371a4761d46f6c878eac659bfd1148c991bd6ca7651a.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    31,
+    140
+   ]
+  },
+  {
+   "id": "8.2.1",
+   "title": "8.2.1 工业互联网概述",
+   "name": "工业互联网概述",
+   "chapter": 8,
+   "section": "8.2",
+   "section_title": "8.2 工业互联网",
+   "file": "source_kps\\ch8\\8.2.1.md",
+   "chars": 525,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    147,
+    156
+   ]
+  },
+  {
+   "id": "8.2.2",
+   "title": "8.2.2 工业互联网体系架构与主要技术",
+   "name": "工业互联网体系架构与主要技术",
+   "chapter": 8,
+   "section": "8.2",
+   "section_title": "8.2 工业互联网",
+   "file": "source_kps\\ch8\\8.2.2.md",
+   "chars": 2486,
+   "imgs": [
+    "48dddfd2d981aed5c07b7b6e994efc9c2e5e5ac0ba6d249092f642f4db5e34c9.jpg",
+    "6b99d46a8b57681bcbebd4f8115707b172f79f6f5ee022a14016ca9e5bf22649.jpg",
+    "13a162aa7f6bcd982b621439fe6176a28dbc9ebacce8394e36883834d92ccf29.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    157,
+    342
+   ]
+  },
+  {
+   "id": "8.2.3",
+   "title": "8.2.3 工业互联网在中国的发展",
+   "name": "工业互联网在中国的发展",
+   "chapter": 8,
+   "section": "8.2",
+   "section_title": "8.2 工业互联网",
+   "file": "source_kps\\ch8\\8.2.3.md",
+   "chars": 888,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    343,
+    358
+   ]
+  },
+  {
+   "id": "8.3.1",
+   "title": "8.3.1 软件定义网络概述",
+   "name": "软件定义网络概述",
+   "chapter": 8,
+   "section": "8.3",
+   "section_title": "8.3 软件定义网络",
+   "file": "source_kps\\ch8\\8.3.1.md",
+   "chars": 767,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    363,
+    382
+   ]
+  },
+  {
+   "id": "8.3.2",
+   "title": "8.3.2 软件定义网络架构",
+   "name": "软件定义网络架构",
+   "chapter": 8,
+   "section": "8.3",
+   "section_title": "8.3 软件定义网络",
+   "file": "source_kps\\ch8\\8.3.2.md",
+   "chars": 668,
+   "imgs": [
+    "404729eb187352e606542e12f1522710b097125eb062f10e42c83239d24cc116.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    383,
+    430
+   ]
+  },
+  {
+   "id": "8.3.3",
+   "title": "8.3.3 软件定义网络关键技术",
+   "name": "软件定义网络关键技术",
+   "chapter": 8,
+   "section": "8.3",
+   "section_title": "8.3 软件定义网络",
+   "file": "source_kps\\ch8\\8.3.3.md",
+   "chars": 1722,
+   "imgs": [
+    "b85d3ca61d023ccabc28e1a3038da85be404337ae5c5d7a0184836f42770aa9e.jpg",
+    "9e6dc8b6fb21519cf0032c5aff2232da1ee012dbf26827a7f55bd29c58214190.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    431,
+    526
+   ]
+  },
+  {
+   "id": "8.3.4",
+   "title": "8.3.4 软件定义网络的挑战与发展",
+   "name": "软件定义网络的挑战与发展",
+   "chapter": 8,
+   "section": "8.3",
+   "section_title": "8.3 软件定义网络",
+   "file": "source_kps\\ch8\\8.3.4.md",
+   "chars": 1876,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    527,
+    554
+   ]
+  },
+  {
+   "id": "9.1.1",
+   "title": "9.1.1 网络管理的内容和挑战",
+   "name": "网络管理的内容和挑战",
+   "chapter": 9,
+   "section": "9.1",
+   "section_title": "9.1 网络管理",
+   "file": "source_kps\\ch9\\9.1.1.md",
+   "chars": 1404,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    7,
+    25
+   ]
+  },
+  {
+   "id": "9.1.2",
+   "title": "9.1.2 TCP/IP 网络管理框架",
+   "name": "TCP/IP 网络管理框架",
+   "chapter": 9,
+   "section": "9.1",
+   "section_title": "9.1 网络管理",
+   "file": "source_kps\\ch9\\9.1.2.md",
+   "chars": 3062,
+   "imgs": [
+    "51860b35b958709cbfe2669382f46a059a55ac2ceb1d81e2d37b3cb5b6d4b1b2.jpg",
+    "7babc3e6f58638b4fc23a49e806bfccfb597c9a5295740f07b689a567affc440.jpg",
+    "a94a532183c1a8acd32c3841bb2bf2abd53e38f91f5571f70b4592734516f858.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    26,
+    178
+   ]
+  },
+  {
+   "id": "9.1.3",
+   "title": "9.1.3 管理信息结构(SMI)",
+   "name": "管理信息结构(SMI)",
+   "chapter": 9,
+   "section": "9.1",
+   "section_title": "9.1 网络管理",
+   "file": "source_kps\\ch9\\9.1.3.md",
+   "chars": 7469,
+   "imgs": [
+    "baf07a67cb0b51f619d71f8d62baa65671ebebbd59b4040f8513da6598b6b116.jpg",
+    "14f71e6ead9a4dd0ed715ff7d95a9f9405bf077efb4a6f67364472fcadc01cea.jpg",
+    "3c836627f39deefee02257ecb2f95eacc13184a89aa62e5ca4166fb3f3bf5755.jpg",
+    "e356d9d2aa049edea286eb9bab0929566d7c4316e4755c270a67115908604f76.jpg",
+    "f63fb8fefdb7c5e1e32734c354137051fa5354b7de80ac3320594192fdf2513c.jpg",
+    "9d2a63feb01915ac2087e7f11cae50430533ccd1057e23362c4a164aa064dfad.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    179,
+    425
+   ]
+  },
+  {
+   "id": "9.1.4",
+   "title": "9.1.4 管理信息库(MIB)",
+   "name": "管理信息库(MIB)",
+   "chapter": 9,
+   "section": "9.1",
+   "section_title": "9.1 网络管理",
+   "file": "source_kps\\ch9\\9.1.4.md",
+   "chars": 14683,
+   "imgs": [
+    "c5d0ed4cbedbdb9a5f85c55ea298e0d6117f4a25a4e0fac0b3d9fff8762e1fe2.jpg",
+    "b60512ac57a11759bfee81aa964d38e8e4943514e63687a363d80767aa5fce3b.jpg",
+    "9859e2b82d00842e8f55ba1e1196521ca62d680d9fc883430731359b3224a95d.jpg",
+    "23ac1324c807a0cfac68f9b9cd5b991d09959b2cceff08a4339a5c6d94a820bf.jpg",
+    "e809089f9d10ad62c586e4956e3d9a62984a969508c627effe1380a5fa54318d.jpg",
+    "75766a6d0f5e2583e42a9ec1b0e7f9233a6d15e269b872d1e17689ac3be6122d.jpg",
+    "b9ca2b6d516f30c8f3f2f34cac042a9d408dfb6f0d77c446b39ec3c5fe466f14.jpg",
+    "3d42334e04fdd17c03e172f84324a6ae49f068ede0aff0d27a93104542d0f255.jpg",
+    "348837ce8e5de7fd0f675cee270894ffb5eb46f6890640912b53fd655e782d17.jpg",
+    "fed3c47cd3f203ac5eccad2a31e8678b032205ffbc65f7aadfebcac658144f7b.jpg",
+    "6615c644d196bb50ba26d090a131b4eddd08fa18b798bd0361dbd776826ac753.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    426,
+    988
+   ]
+  },
+  {
+   "id": "9.1.6",
+   "title": "9.1.6 远程网络监视(RMON)",
+   "name": "远程网络监视(RMON)",
+   "chapter": 9,
+   "section": "9.1",
+   "section_title": "9.1 网络管理",
+   "file": "source_kps\\ch9\\9.1.6.md",
+   "chars": 2069,
+   "imgs": [
+    "99519ff51aaef4ddf232ea9866dec67734f4043f4aa353f9ced2b1cc52edb836.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    989,
+    1061
+   ]
+  },
+  {
+   "id": "9.2.1",
+   "title": "9.2.1 数据中心网络的物理拓扑",
+   "name": "数据中心网络的物理拓扑",
+   "chapter": 9,
+   "section": "9.2",
+   "section_title": "9.2 数据中心网络",
+   "file": "source_kps\\ch9\\9.2.1.md",
+   "chars": 2640,
+   "imgs": [
+    "d2b37b503f0558e9b7b704088b5dea0f572d4972833e7a470b6134b69c74bdd7.jpg",
+    "9c00d30cad47d0c2c34c68d317b6b21dc51b52f72126f6622e0e69d00d8ad654.jpg",
+    "b639c890b50382d4752764e3490e7eaf5d272dce993105183acb907b524f0ffa.jpg",
+    "21f0d9a84a39c6849bfaa22a9ea75787ee80868e07d62ff5495aa17b7b5572ec.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1070,
+    1178
+   ]
+  },
+  {
+   "id": "9.2.2",
+   "title": "9.2.2 数据中心网络的协议",
+   "name": "数据中心网络的协议",
+   "chapter": 9,
+   "section": "9.2",
+   "section_title": "9.2 数据中心网络",
+   "file": "source_kps\\ch9\\9.2.2.md",
+   "chars": 1159,
+   "imgs": [],
+   "virtual_heading": false,
+   "source_lines": [
+    1179,
+    1198
+   ]
+  },
+  {
+   "id": "9.2.3",
+   "title": "9.2.3 数据中心网络的管理",
+   "name": "数据中心网络的管理",
+   "chapter": 9,
+   "section": "9.2",
+   "section_title": "9.2 数据中心网络",
+   "file": "source_kps\\ch9\\9.2.3.md",
+   "chars": 1494,
+   "imgs": [
+    "6c85b66351e1083063e3655db111d85c37059605dc9060b1ed4fba962dacdb83.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1199,
+    1249
+   ]
+  },
+  {
+   "id": "9.3.1",
+   "title": "9.3.1 网络安全威胁",
+   "name": "网络安全威胁",
+   "chapter": 9,
+   "section": "9.3",
+   "section_title": "9.3 网络安全",
+   "file": "source_kps\\ch9\\9.3.1.md",
+   "chars": 3905,
+   "imgs": [
+    "07ae14d9a2285ce2d13642f4ff45509fd93fc281c06a418bce6b7dffb0f1d714.jpg",
+    "8e607b938bb7eb88264f51e4c174891578f1094bee0996a5d66343d549d24de1.jpg",
+    "fb0ebf6151cee8fca96ffe2aa8d51e2466c3cc96a6d7bc9de31cd000dd5baead.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1256,
+    1356
+   ]
+  },
+  {
+   "id": "9.3.2",
+   "title": "9.3.2 密码学基础",
+   "name": "密码学基础",
+   "chapter": 9,
+   "section": "9.3",
+   "section_title": "9.3 网络安全",
+   "file": "source_kps\\ch9\\9.3.2.md",
+   "chars": 12521,
+   "imgs": [
+    "03b530e37ec6cb5b28ab8ed091e6d7108cf84bfb169c121057fe3825ab5e5db6.jpg",
+    "16e14f6670fcdc80b5dd93deda5c3bb12cbe9d6293f4e7dbe5bb21f94a99ad3f.jpg",
+    "e026f2b27f231692875308963edb3e9b6631a97cd8be8ae09d429d66ad857195.jpg",
+    "0e5a47a4ed7655fbc6091940c0a5b5043398cf9458d05e3b6e3f0c8ba03bcd30.jpg",
+    "f47f7bfce2a4d209739710f7b043704bf4d619b65c80fdc636fcd93e460ec6d7.jpg",
+    "1e33c8ffe12224515a3fb07358fc48cad923b8b08add5bf8628092f1f5d084e9.jpg",
+    "6d3f22dc0d5076269d266b9b68c9da6ca2beebe6c6d82f35a58376b409c81f88.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1357,
+    1698
+   ]
+  },
+  {
+   "id": "9.3.3",
+   "title": "9.3.3 密钥管理和数字证书",
+   "name": "密钥管理和数字证书",
+   "chapter": 9,
+   "section": "9.3",
+   "section_title": "9.3 网络安全",
+   "file": "source_kps\\ch9\\9.3.3.md",
+   "chars": 4972,
+   "imgs": [
+    "3169957cc300aa272f353d4e50d18006860e00a27d6ca8f7c3d6ff6b96402a84.jpg",
+    "8abb5338a6c84b88eb85bf0753421a300ddff52503417c4e1a9329a75ca84a98.jpg",
+    "b7352f5015f7a9bfc78b2a48346aeaba75654bff83ee5eeebf88369ca8ba246a.jpg",
+    "d7df8f4124fdccdfaa3a0dc5104695c012ebac2e5dd63360cdbc09896900ece5.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1699,
+    1894
+   ]
+  },
+  {
+   "id": "9.3.4",
+   "title": "9.3.4 报文认证和身份认证",
+   "name": "报文认证和身份认证",
+   "chapter": 9,
+   "section": "9.3",
+   "section_title": "9.3 网络安全",
+   "file": "source_kps\\ch9\\9.3.4.md",
+   "chars": 7280,
+   "imgs": [
+    "031936956ab3de84e5cbca8b9f7459482fdc52f0b4fc72f47b7a054fb9ff0722.jpg",
+    "956cea6227cbeab592bbb05dcd4206e4f08d3e7b3814b5ddb01fd1b0db71b27d.jpg",
+    "90fd23939163484205b0d9c26e4bc692191e778387fa947390f85f59fe92ecdf.jpg",
+    "060ec903e76a57fa03801d03fc4a852d7a234564e218571f02ebfb204defe559.jpg",
+    "a606cc4193532b07608be81012dbc52e73144f8c6fe4b53f83b5ba5f8d74e156.jpg",
+    "1c4eec02e3e3dc01b29109fe8f71184ff7d600658996ebf4abce0f82d4d6dc53.jpg",
+    "75971aa2581102e0a1d66be3679b6df9318e9d454e2684bb8253d1d4be701960.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    1895,
+    2219
+   ]
+  },
+  {
+   "id": "9.3.5",
+   "title": "9.3.5 通信安全协议",
+   "name": "通信安全协议",
+   "chapter": 9,
+   "section": "9.3",
+   "section_title": "9.3 网络安全",
+   "file": "source_kps\\ch9\\9.3.5.md",
+   "chars": 20444,
+   "imgs": [
+    "3293e43d7b3829f33f225d2016fc7dbc4035a5b784717dfb12fac7c46061741c.jpg",
+    "a513eb526ac604d13166d7423b0c3d8df7db494e6d31e58fa7982aca4c8d6174.jpg",
+    "0ca749a058ebb22206212bdb162342c938ba20fa548881752f4ceef63abecc30.jpg",
+    "ab3d879603da74602598886357c58ec61802be1d04f38f0f697494088e8b6ebd.jpg",
+    "e01e0eb377165f0ac0dcdc6619261f1fbfb7d86bd95a3563a37db2f314418417.jpg",
+    "beef62a470fe619abc113d20007e88c0730ee5bee1253c9e5ce10461f0d14caf.jpg",
+    "6a4e00e894bb931e38560daa5730474ac6193025bc09059ccb8d36836a47334f.jpg",
+    "03a7044ebe0988d4517b82366af600d28c93c01eec82ce2fc3667d4c771ac7c7.jpg",
+    "e4c9411e1da8b5d84b034744fd787090d52f3dcb2a3ba27b18370aa02a384a18.jpg",
+    "c2e3db4e488a1796a392f88b68861db91bdc7c6e32977f057ae497c82477b554.jpg",
+    "ca454d40ed29611917b0951a17fc7c220f7d70d4d908a889b5de9c5dd0eb7923.jpg",
+    "58c887b73df3708469b0fe3f9d0f09e32e552ce5056681f8b0889795abdad7f3.jpg",
+    "2fbf74ff63f4ecb4032f5c451f13f8fb0a1361d899fe2de7f0b018c245127520.jpg",
+    "136a1eedb7deb0baae3b283ba4f6866e9a35cf5be4fba9075613409f98e41487.jpg",
+    "99257c37f38bd8db64acb0094aec5d8e0dfaeba12f5faf6d2a8adf646305b8ee.jpg",
+    "7c35e0836d3d25267d2e597f5be3e6b45f4635501ae27240fc1fe9bca33cc4fd.jpg",
+    "abdd2d0710600b312b36fd2c009ab13626ee5770fb9fcc4fe12a6adcdb6b561b.jpg",
+    "f17a3211f1f7694a051bf708c8400a2e2f853291690cd381c990820692ce1e46.jpg",
+    "b08d66691e7e8ace03fbf5f61d2b92de049f04a45fcf456116121f8c5cb4a89b.jpg",
+    "ab130c01b6ae193c7e8d406a73e7aa74404d539e0b09bf53624a08da4662ad93.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    2220,
+    3038
+   ]
+  },
+  {
+   "id": "9.3.6",
+   "title": "9.3.6 防火墙和入侵检测",
+   "name": "防火墙和入侵检测",
+   "chapter": 9,
+   "section": "9.3",
+   "section_title": "9.3 网络安全",
+   "file": "source_kps\\ch9\\9.3.6.md",
+   "chars": 6297,
+   "imgs": [
+    "f464ed72d576df12df0c3498441fafd6503bcc571c641522866f2a00ddaeef73.jpg",
+    "531b58945121e68a651058835bc58fc3b5a8abde56c3e2ee0f8647ea1a2c2f54.jpg"
+   ],
+   "virtual_heading": false,
+   "source_lines": [
+    3039,
+    3194
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "1.1",
+   "title": "1.1 计算机网络与互联网",
+   "name": "计算机网络与互联网",
+   "chapter": 1,
+   "start_line": 1,
+   "end_line": 715,
+   "preamble": "在现代汉语词典中，“网络”解释为网状的东西或网状的系统，比如交通网络、自来水管网络、电力网络、人际关系网络等。本书所指的网络，如果没有特别说明，指的是计算机网络。那么，什么是计算机网络呢？",
+   "kps": [
+    "1.1.1",
+    "1.1.2",
+    "1.2.1",
+    "1.2.2",
+    "1.2.3"
+   ]
+  },
+  {
+   "id": "1.3",
+   "title": "1.3 计算机网络的发展历史",
+   "name": "计算机网络的发展历史",
+   "chapter": 1,
+   "start_line": 716,
+   "end_line": 1105,
+   "preamble": "计算机网络从发明到被人广泛接受,演绎着计算机网络的发展历程,而互联网的流行和普及改变了人们的学习、工作和生活方式,改变了各行各业的运营模式;互联网的发展历史清晰地展示了其从几个节点的小网络,一路发展到现在的数十亿节点的过程;其间经历的技术变迁是互联网发展的最大动因之一。本节从技术发展的角度,探索计算机网络的发展历史。",
+   "kps": [
+    "1.3.1",
+    "1.3.2"
+   ]
+  },
+  {
+   "id": "1.4",
+   "title": "1.4 计算机网络的体系结构",
+   "name": "计算机网络的体系结构",
+   "chapter": 1,
+   "start_line": 1106,
+   "end_line": 1531,
+   "preamble": "",
+   "kps": [
+    "1.4.1",
+    "1.4.2",
+    "1.4.3",
+    "1.4.4",
+    "1.4.5"
+   ]
+  },
+  {
+   "id": "1.5",
+   "title": "1.5 相关标准",
+   "name": "相关标准",
+   "chapter": 1,
+   "start_line": 1532,
+   "end_line": 1639,
+   "preamble": "计算机网络有大有小,其类型各不相同,所属的组织或机构也不同;网络中的设备五花八门,生产它们的厂商也不计其数;它们能够整合起来,成为互联网中的某一部分,且能很好地行使各自的职能,一定有一些规则和标准在其中加以协调和规范。\n\n标准并不等同于协议,协议只是标准的一部分;网络标准定义了互操作所需要的规则。遵从标准的产品、网络,其实现可以不同,展示出来的性质也可以不同,但它们组合起来可以协调地工作,这就是标准的魅力所在。标准化有利于充分竞争,促进技术进步,最终使终端用户受益。\n\n标准分为事实标准和法定标准两大类。事实(de facto, 拉丁语, 来自事实)标准指的是已经在实践中产生和实施但并没有任何正式计划的标准。比如, 以太网, 它的成\n\n蓝才等，都是从事头标准而来的。\n\n法定标准指的是标准化组织通过标准化流程而产生的标准。比如 OSI 型, 是由 ISO 组织研究人员制定的开放系统互连标准。OSI 参考模型没有在网络中流行, 但是, 这并不意味着法定标准都是这种命运, 比如, ISO 的 MPE 标准, 广泛用于视频压缩领域。\n\n很多个实例告诉我们,事实标准广为使用之后,往往被某个标准组织采纳,标准;这样的标准有很好的应用基础,往往生命力旺盛,以太网就是这样的成功\n\n下面介绍互联网标准组织及标准,以及与互联网息息相关的一些标准标准。",
+   "kps": [
+    "1.5.1",
+    "1.5.2"
+   ]
+  },
+  {
+   "id": "2.1",
+   "title": "2.1 数据通信基础",
+   "name": "数据通信基础",
+   "chapter": 2,
+   "start_line": 1,
+   "end_line": 198,
+   "preamble": "简单地说,通信是数据、信息的交换,一次通信涉及3部分:发送方、接收方和中间的信道。发送方负责将数据、信息变成某种信号,并发送信号;接收方负责接收信号,并将信号还原成数据、信息;而信道负责传输,即搬运信号。所以,一个通信系统通常包括发送方系统、接收方系统和中间传输系统。",
+   "kps": [
+    "2.1.1",
+    "2.1.2",
+    "2.1.3"
+   ]
+  },
+  {
+   "id": "2.2",
+   "title": "2.2 信号的传输技术",
+   "name": "信号的传输技术",
+   "chapter": 2,
+   "start_line": 199,
+   "end_line": 702,
+   "preamble": "把待传输的比特流直接编制成信号进行传输,称为基带传输(baseband transmission)。基带传输的信号占据了信道的全部带宽,即物理带宽 $(0\\sim f_{c})$ 。比如高电压代表传输比特“1”,而低电压代表传输比特“0”。基带传输信号主要是低频分流和直流分流。基带传输通过具体的线路编码(line code)方案实现。\n\n把待传输的比特调制到载波信号中,信号的频率不再限制在物理带宽内,而是被搬运到更合适的频带范围,这称为通带传输(passband transmission)。基本的调制方法有调幅、调相和调频。",
+   "kps": [
+    "2.2.1",
+    "2.2.2",
+    "2.2.3"
+   ]
+  },
+  {
+   "id": "2.3",
+   "title": "2.3 传输介质",
+   "name": "传输介质",
+   "chapter": 2,
+   "start_line": 703,
+   "end_line": 1138,
+   "preamble": "",
+   "kps": [
+    "2.3.1",
+    "2.3.2"
+   ]
+  },
+  {
+   "id": "2.4",
+   "title": "2.4 接入网络",
+   "name": "接入网络",
+   "chapter": 2,
+   "start_line": 1139,
+   "end_line": 2080,
+   "preamble": "APARNET 分组交换网络出现之后,快速发展成为现代互联网,已有的公共电话网、蜂窝移动网、有线电视网、卫星通信网等网络,逐渐趋于融合,几乎所有的网络都能互联互通,传输的数据不再单纯是文字、语音,还有图像、视频等,且几乎所有网络都能传输各种不同形式的信息。\n\n由于这些网络的运营商不同,对于普通用户来说,要接入互联网,就要选择一个运营商的网络,把自己挂接在上面,从而与互联网互联互通。比如,一个家庭用户可选择公共交换电话网接入,也可选择有线电视网接入,还可选择蜂窝移动网,而一个在沙漠旅行的用户,可以选择卫星网接入。这里将这些网络称为接入网络。\n\n本节探讨的 4 种接入网络都是广域网, 第 4 章将探讨的个域网和局域网, 它们也是常见的接入网络。\n\n![](assets/2d840b2802ec52f5cb7ab5e091ad72914c262e1657290dee9fdc231819fc3757.jpg)",
+   "kps": [
+    "2.4.1",
+    "2.4.2",
+    "2.4.3",
+    "2.4.4"
+   ]
+  },
+  {
+   "id": "2.5",
+   "title": "2.5 物理层的设备",
+   "name": "物理层的设备",
+   "chapter": 2,
+   "start_line": 2081,
+   "end_line": 2219,
+   "preamble": "",
+   "kps": [
+    "2.5.1",
+    "2.5.2",
+    "2.5.3"
+   ]
+  },
+  {
+   "id": "3.1",
+   "title": "3.1 数据链路层的主要功能",
+   "name": "数据链路层的主要功能",
+   "chapter": 3,
+   "start_line": 1,
+   "end_line": 28,
+   "preamble": "在网络分层模型中,数据链路层的最终目的是为网络层提供服务,而为了实现这些服务,特别是当这些服务对数据传输的可靠性有所要求时,就要求数据链路层实现如下功能。\n\n（1）成帧：把从物理层获得的二进制流拆分为分离的数据帧。\n\n(2) 错误处理: 检测或纠正传输中发生的错误, 以及处理错误。\n\n(3) 流量控制: 协调发送方与接收方的数据收发速度, 以免数据发送太快, 超过接收方的处理能力, 而导致接收方缓存溢出被“淹没”; 或者是发送太慢, 而导致互相等待浪费时间。\n\n在实现上述功能的基础上,数据链路层为网络层提供三类服务。\n\n(1) 无确认的无连接服务。\n\n(2) 有确认的无连接服务。\n\n(3) 有确认的有连接服务。\n\n确认(acknowledgment)是指接收方在完成一次成功的数据帧接收后,回复信息给发送方,以表示完成了该数据帧的接收。有连接则是指在通信的过程中,需要在发送方与接收方之间建立并保持一条物理的或虚拟的链路,一直到数据传输结束之后,这个连接才被释放。\n\n对于无确认的无连接服务,发送方与接收方之间不需要建立或保持连接,也不需要接收方对接收到的数据帧进行确认。这就意味着,数据链路层不会对数据帧的丢失或错误进行任何处理。无确认的无连接服务虽然无法实现可靠的数据传输,但是其实现简单且快捷。\n\n对于有确认的无连接服务,同样不要求在发送方和接收方之间建立连接,但要求接收方对已正确接收的数据帧回复确认,类似于我们在日常生活中签收快递。这样可以使发送方了解每个数据帧是否正确到达目的地,从而决定是否重发该数据帧。相比无确认的无连接服务,有确认的无连接服务虽然在过程中更复杂,回复和等待确认也使通信效率更低,但却能实现可靠的数据通信。\n\n对于有确认的有连接服务,则完全采取不一样的策略。在发送数据之前,需要在发送方与接收方之间建立一个连接,发送方发出的每个数据帧都会被编号,并且沿着同一个连接发送给接收方,接收方会对已收到的数据帧回复确认,这样数据链路层可以保证这些数据帧按照被发送的顺序正确地被接收并交给接收方的网络层。这个连接可以被理解为一个在发送方与接收方之间的管道,为双方网络层实体之间提供可靠的数据帧通信。\n\n![](assets/cee3787d6964ff2ce6097c64c6882cb06a93e7b49a064faa6270277125039edc.jpg)",
+   "kps": [
+    "3.1"
+   ]
+  },
+  {
+   "id": "3.2",
+   "title": "3.2 成帧的方法",
+   "name": "成帧的方法",
+   "chapter": 3,
+   "start_line": 29,
+   "end_line": 195,
+   "preamble": "前面章节已经反复提到了“数据帧”这个名称,本节就来详细介绍数据帧的概念以及如何生成数据帧。从发送方的角度来看,当数据链路层从网络层获得数据分组时,数据链路层的进程会将这些数据分组进行封装,加上帧头和帧尾,得到一个完整的数\n\n![图 3-2 数据帧的封装和拆分生成的过程](assets/d681eea93e809c16336397e5b0b1c7b5b0ce143bef50a5037cddc11e65caa015.jpg)\n\n\n\n图 3-2 数据帧的封装和拆分生成的过程\n\n在接收方,之所以要将物理层传输的二进制流拆分为离散的数据帧,主要了处理错误。数据帧是数据链路层的协议数据单元,是错误处理的单位;每收个数据帧就进行错误的检测和处理,稍后会详细介绍检错方法和纠错方法(3.3节)。\n\n将二进制流拆分为离散的数据帧,看起来是一件简单的事,但实际并不简单如发送方发送时在数据帧与数据帧之间插入时间间隔作为一个数据帧开始和结标志,并不是一个可行方法,因为在传输过程中,可能存在时钟漂移,经过一段时传输,这些间隔可能已经消失,接收方根据漂移了的间隔来分隔数据帧,可能偏离数据帧的样子,由此造成错误。数据链路层用来成帧的方法主要有字节计数法、节填充的字节标志法、带位填充的位标志法和物理层编码违例法4种。",
+   "kps": [
+    "3.2.1",
+    "3.2.2",
+    "3.2.3",
+    "3.2.4"
+   ]
+  },
+  {
+   "id": "3.3",
+   "title": "3.3 检错和纠错",
+   "name": "检错和纠错",
+   "chapter": 3,
+   "start_line": 196,
+   "end_line": 514,
+   "preamble": "成帧方法可以让我们准确地识别每个数据帧的起始和结束位置。我们面一个问题是通信中的干扰和噪声。在数据传输中，由于干扰和噪声造成的错误数据通信的一个长期问题。即便是物理层使用有屏蔽的传输线路,传输数字信号的是光纤网络,且由于传输技术的进步,传输错误率已经大大降低,但错误的发生还是存在一定的概率。尤其是无处不在的无线网络,由于数据传输在开放空间中进行(广播),信号更容易受到干扰和损坏。因此,错误的处理将是一个需要长期关注的问题。\n\n通信过程中错误的处理有两种策略。一种是错误检测(error detection)，即检错。检错的工作思路是：由接收方进行错误的检测，一旦发现传输数据中有错误，并不尝试恢复，而是想办法通知发送方，由发送方重新发送该数据帧。另一种是错误纠正(error correction)，即纠错。纠错的处理只由接收方进行，不但需要发现数据帧中的错误，还要通过算法自动对错误进行纠正，恢复出正确的数据。\n\n两种错误处理的策略,各有适用的场景。直观的感受是,检测到1位的错误,难度会小于纠正1位的错误。当然,检测到1位的错误所需的冗余信息,也应小于纠正1位错误所需的冗余信息。但是,检错可能引起数据帧的重发,这又是额外的传输开销。\n\n一般而言,在高质量的通信信道(例如光纤网络等低错误率的信道)中,由于错误极少发生,采用检错和重发的方式效率更高。而在错误率比较高的网络(例如无线网络)中,则更倾向使用纠错的方式,尽量减少错误数据帧的重发,以免引起信道的使用恶化。\n\n不管是检错还是纠错,我们都需要通过设计编码规则在数据中添加冗余信息来实现。在下文中,我们将介绍较为简单和常见的几种检错码与纠错码的编码方案。\n\n![](assets/dfdb88f92640d62aad5352bb803f8f69ef4ae6885df51ce38fcdd7d20eca915e.jpg)",
+   "kps": [
+    "3.3.1",
+    "3.3.2"
+   ]
+  },
+  {
+   "id": "3.4",
+   "title": "3.4 可靠传输数据帧的技术",
+   "name": "可靠传输数据帧的技术",
+   "chapter": 3,
+   "start_line": 515,
+   "end_line": 1013,
+   "preamble": "为了简化和明确本节所讨论的问题范围,我们先明确如下三点假设。\n\n(1) 分层独立假设。本节讨论的数据传输系统严格遵循网络分层模型, 网络层和物理层作为数据链路层相邻的上下层, 三者为彼此独立的进程。相邻层的进程之间通过消息传递实现上下层之间的通信。  \n(2) 可靠服务假设。数据链路层要为网络层提供可靠的传输服务。在接收方, 数据链路层以正确的顺序将正确的数据交给网络层。同时为了简化起见, 我们假设在发送方的数据链路层所需发送的数据随时可以从网络层获得。  \n(3) 通信错误假设。在本节, 我们仅处理通信错误, 而不考虑由于设备重启、异常断电、崩溃等产生的数据错误。\n\n就像前文介绍的一样,在进行数据传输的过程中,错误是不可避免的。除了环境噪声干扰、传输时延、信号衰减等因素造成的错误之外,也可能是由于接收方不能及时处理所接收的数据,在缓存耗尽之后,不得不丢弃数据。总而言之,数据传输从网络本身的物理属性来看,是不可靠的。而数据链路层所要实现的基本功能之一,就是要为网络层提供可靠的数据传输服务。因此,除了上文所说的检错纠错之外,需要发送方和接收方共同遵循一些重要的协议规则。\n\n前文也提到,在发送方和接收方的数据链路层之间,交换的数据单元是数据帧。因此,在这部分,我们来讨论如何通过设计协议保证这些数据帧在通信双方的数据链路层之间正确可靠地传输,并分别把数据帧内的有效载荷数据提交给网络层。",
+   "kps": [
+    "3.4.1",
+    "3.4.2",
+    "3.4.4",
+    "3.4.5"
+   ]
+  },
+  {
+   "id": "3.5",
+   "title": "3.5 典型 DLL 协议实例",
+   "name": "典型 DLL 协议实例",
+   "chapter": 3,
+   "start_line": 1014,
+   "end_line": 1220,
+   "preamble": "在现实的网络中,DLL 协议扮演着非常重要的角色,这些协议为链路两端能地进行通信提供保障。在本节,我们将对三个已经被广泛使用的 DLL 协议进行它们分别是 HDLC 协议、PPP 以及 PPPoE。",
+   "kps": [
+    "3.5.1",
+    "3.5.2",
+    "3.5.3"
+   ]
+  },
+  {
+   "id": "4.1",
+   "title": "4.1 局域网概述",
+   "name": "局域网概述",
+   "chapter": 4,
+   "start_line": 1,
+   "end_line": 99,
+   "preamble": "从工作站接入互联网的角度来看,工作站可以通过点到点的链路接入,比如,通过电话公司的本地回路接入;也可以通过广播式信道接入,比如学生通过宿舍所在的快速以太网接入中国教育和科研计算机网;或者通过无线局域网接入,无线局域网的信道也是典型的广播式信道。\n\n所以，单从这个角度，可以把信道分成**点到点信道**和**广播式信道**。\n\n什么是信道呢？**信道指的是信号的通道，即信号流经的介质**。信道可以是铜缆，也可以是光纤、卫星信道，还可以是无线信道(空气)。点到点信道是收、发双方专享信道，数据信号在信道上从一点传到另外一点，**并无争用**。广播式信道则要面对多台工作站(多点)，这些工作站共享这条信道，但某个时刻只能被一台工作站使用，**否则将会发生冲突**。\n\n图 4-2(a) 中,计算机通过调制解调器接入电话公司的本地回路,点到点接入电话公司的端局设备,再由电话公司接入互联网。从计算机到端局就是一个点到点的信道,计算机通过这条信道接收和发送数据。图 4-2(b) 是一种非常常见的以太网接入方法,计算机通过点到点链路连接交换机,交换机上行到路由器(默认网关),再上连到互联网。从物理结构来看,这是星状拓扑,但是从逻辑访问来看,依然是总线拓扑,计算机 A、B 和 C 需要争用从交换机到路由器的上行链路①,所以,这是一条广播式信道。\n\n事实上,局域网的物理拓扑有多种,图 4-3 中的三种典型拓扑都形成了广播式信道,即多台计算机(工作站)共享信道。\n\n目前,主流的局域网是以太网和无线局域网,采用的都是广播式信道,因为多工作站共享一条信道,必然要解决信道的分配和使用问题,这就是**介质访问控制(MAC)**。\n\n事实上,OSI 参考模型中的数据链路层可以分成两个子层,**MAC 子层**和 **LLC 子层**。MAC 子层主要负责介质访问控制,而 LLC 子层的功能比较薄弱,主要起到启下的作用,**为 MAC 子层提供与上层衔接的服务**。\n\n![](assets/17ee343c4a7f4c0707d664c2d2b2c22b446af0e555172e72f3bedb00df6a353c.jpg)\n\n\n\n(a) 点到点信道\n\n![](assets/853962f48e38dce612db7b47c6281e987cf9c14bed59afd63f6ab80a8e54fecf.jpg)\n\n\n\n(b) 广播式信道\n\n图 4-2 两种常见的信道  \n![图 4-2 两种常见的信道](assets/966acb661c41b5d1ce10aebf83fa0bf3f1ccc6b8ab2d70b581e5586e9d0ff552.jpg)\n\n\n\n(a) 总线拓扑\n\n![](assets/4db9af34d80d6112bc56509e935f7996f461e25b5636a0d3146b3c438ec4bec4.jpg)\n\n\n\n(b) 星状拓扑  \n![](assets/d462a7f73aede3c787ca6fc73075b28377c60492f5f728da9b6b619d7c40d84a.jpg)\n\n\n\n(c) 环状拓扑  \n图 4-3 三种典型的局域网拓扑\n\n图 4-4 清晰展示了 OSI 参考模型中 MAC 子层与以太网的关系：以太网包含考模型的下面两层；4.3 节将分层介绍以太网的技术特征；IEEE 802.x 系列网络了一层半的参考模型，即物理层和 MAC 子层，仅从覆盖参考模型的位置来看，以及 IEEE 802.x 是不同的。在图 4-4 中，还能够看到，通过两个子层的划分，使一的技术具有了扩展的潜能，随着时间的推移和技术的发展，不断推出新的底层技术。\n\n![](assets/002913d79064b2024e75502a5ed79e0a0aeeaf52c11a1bd70b41ffff4d586b3f.jpg)\n\n\n\n![图 4-4 MAC 子层与以太网的关系](assets/06e82d93cccb25cf8ef9c9bc847d2e9daade9c28977ec823f422861b540e0803.jpg)\n\n\n\n图 4-4 MAC 子层与以太网的关系\n\n络,比如不同技术特征的局域网(LAN)。\n\n图 4-4 的 **MAC 子层隶属于数据链路层**, 它提供了**介质访问控制功能**, 介质访问控制协议在**以太网 (IEEE 802.3)** 和**无线局域网 (IEEE 802.11)** 中有很大的不同。",
+   "kps": [
+    "4.1"
+   ]
+  },
+  {
+   "id": "4.2",
+   "title": "4.2 介质访问控制",
+   "name": "介质访问控制",
+   "chapter": 4,
+   "start_line": 100,
+   "end_line": 627,
+   "preamble": "介质访问控制解决某个时刻由哪台工作站使用共享信道的问题,即**信道分配问题**。在物理层,我们已经学习了信道的复用技术。信道的复用实际上也是一类介质访问控制的方法。本节从经典的复用技术开始,分析其优缺点,引出**动态的信道分配方法**。\n\n![](assets/c78e698f90f1bd89875154a4e2037d6ad3ff5831f509a7534f1ccc926ed2538d.jpg)",
+   "kps": [
+    "4.2.1",
+    "4.2.2"
+   ]
+  },
+  {
+   "id": "4.3",
+   "title": "4.3 以太网",
+   "name": "以太网",
+   "chapter": 4,
+   "start_line": 628,
+   "end_line": 1321,
+   "preamble": "以太网在局域网市场占有绝对的优势,自1973年诞生以来,它一路击败令牌环、光纤分布式数据接口(FDDI)、异步传输模式(ATM)等局域网,不仅现在独占鳌头,也许未来也会一骑绝尘。这个话似乎比较武断,但从以太网的历史以及技术的不断进步来看,正在变成一个现实。\n\n以太网不是最早出现的局域网，在它之前已经有了令牌环，其采用的令牌传递协议是确定性的介质访问控制方式，完全消灭了冲突。1977年，Datapoint公司开发了ArcNet令牌总线局域网，采用了总线拓扑结构和令牌传递协议，当时被广泛部署，其传输速率从最初的2.5Mb/s提高到100Mb/s，传输介质可以是粗缆、双绞线和光纤。1988年，ITU-T颁布了异步传输模式(ATM)标准，它采用了固定53字节长的信元作为传输单元，且采用了面向连接的技术，适用于点到点的网络，速度可达155Mb/s。1989年，ISO推出的光纤分布式数据接口(FDDI)继续采用令牌传递协议，但做了改进，减少等待时延，采用光纤介质，其传输速度可达100Mb/s。\n\n1973年，罗伯特·梅特卡夫在一份手绘的备忘录中，展示了工作站连接到总线上的样子和总线以太网的拓扑，如图4-21所示。1976年，梅特卡夫和他的助手大卫·博格斯(David Boggs)发表了著名的论文《以太网：本地计算机网络中的分布式包交换》(Ethernet: Distributed Packet Switching for Local Computer Networks)，该论文详细阐述了一个挂接了100台工作站的 $1\\mathrm{km}$ 长总线以太网的原理和实施；当时，梅特卡夫就职于施乐公司帕洛阿尔托研究中心(Palo Alto Research Center)。1978年，全兼容,稍后,我们会发现两者只有很小的差别;IEEE 后来颁布的以太网系列名称均称为 IEEE 802.3\\*,其中“\\*”代表 1 个或 2 个字母,比如,快速以太网的 IEEE 802.3u。\n\n![图 4-21 梅特卡夫的总线以太网手稿](assets/f2d322d1e7fe62ae602967c2530ad9c9cf58df1d485835a352c218bda72144d3.jpg \"width=640\")\n\n\n\n图 4-21 梅特卡夫的总线以太网手稿\n\n从此开始,以太网开启了开挂“网生”,从10M的经典以太网,到100M快送网,到千兆(吉比特)以太网,再到万兆(10G)以太网、25G以太网、100G以太网以太网、800G以太网……",
+   "kps": [
+    "4.3.1",
+    "4.3.2",
+    "4.3.3",
+    "4.4.1",
+    "4.4.2"
+   ]
+  },
+  {
+   "id": "4.5",
+   "title": "4.5 虚拟局域网和生成树协议",
+   "name": "虚拟局域网和生成树协议",
+   "chapter": 4,
+   "start_line": 1322,
+   "end_line": 1529,
+   "preamble": "数据链路层交换在局域网中完美地执行了很多年,但随着网络的不断扩展,出现了广播风暴、二层环等问题,为解决这些问题,虚拟局域网、生成树协议等被发明出来。",
+   "kps": [
+    "4.5.1",
+    "4.5.2"
+   ]
+  },
+  {
+   "id": "4.6",
+   "title": "4.6 无线局域网",
+   "name": "无线局域网",
+   "chapter": 4,
+   "start_line": 1530,
+   "end_line": 1899,
+   "preamble": "越来越多的用户拥有笔记本电脑、平板电脑、手机等移动设备,这些设备期望时随地接入互联网,进入在线状态。有两种常见的无线接入方式:无线局域网和移动网络(参见2.4.2节)。无线局域网(WLAN)指的是以无线信道作为传输分局域网。无论是酒店、机场、学校等公共场所,还是办公楼宇、家庭,几乎都提供无域网的接入;在一些偏远或没有无线局域网的地方,蜂窝移动网络成为接入互联替代方式之一。\n\n无线局域网作为以太网的延伸,逐渐布满学校、商场、机场等公共场所和家又被形象地称为无线以太网。\n\n无线局域网起源于20世纪70年代的ALOHANet,由夏威夷大学创建,这是的无线网络,运行在超高频段(SHF)。1990年,IEEE 802.11工作组成立,直到年,第一个无线局域网标准IEEE 802.11才诞生,从此开启了无线局域网的开生”。IEEE 802.11覆盖了参考模型的物理层和MAC子层的内容,如图4-4所示。\n\n我们也常常使用 Wi-Fi 指代无线局域网, 但 IEEE 802.11 和 Wi-Fi 并不是事, IEEE 802.11 是无线局域网标准, 由 IEEE 制定和颁布; Wi-Fi 是 Wi-Fi 联盟 (Fi Alliance) 给通过认证项目的产品的一个标志, 表明此类产品符合行业统一相互操作性、安全性和可靠性要求。例如, 2021 年 11 月, 华为路由器 ws7000 V2 Wi-Fi 联盟的“Wi-Fi CERTIFIED 6™”认证标记, 表明这款产品遵循 IEEE 802. 准, 其理论峰值传输速率可达 9.6Gb/s。Wi-Fi 虽然不是标准, 但 Wi-Fi 联盟推动线网络标准的发展, 让 Wi-Fi 认证产品不管在世界哪个角落都能够畅通无阻, 短多年, 无线网络已经遍布全球, Wi-Fi 认证功不可没。\n\n本节关于无线局域网技术内容的讨论,均围绕 IEEE 802.11 系列展开。",
+   "kps": [
+    "4.6.1",
+    "4.6.2",
+    "4.6.3"
+   ]
+  },
+  {
+   "id": "4.7",
+   "title": "4.7 蓝牙",
+   "name": "蓝牙",
+   "chapter": 4,
+   "start_line": 1900,
+   "end_line": 2189,
+   "preamble": "1998年,瑞典爱立信(Ericsson)公司联合IBM、Intel、诺基亚(Nokia)和东芝(Toshiba)共5家公司组建了一个特别兴趣组(Special Interest Group, SIG),也称为SIG联盟,启动了名为蓝牙的项目,旨在研发短距离、低功耗和低成本的无线网络。\n\n1999年，SIG发布了蓝牙1.0，确定了蓝牙网络使用ISM 2.4GHz频段；2001年，SIG发布的蓝牙1.1，被正式列入了IEEE 802.15.1，定义了物理层(PHY)和介质访问控制(MAC)规范，传输带宽为748～810Kb/s。当年诺基亚公司推出了第一款蓝牙手机，IBM公司推出了带蓝牙的笔记本电脑。\n\n2004年，SIG发布了蓝牙2.0，新增增强数据率(Enhanced Data Rate, EDR)技术，使蓝牙的传输带宽可达3Mb/s，也支持同时连接多台设备。2009年，SIG发布蓝牙3.0，新增高速可选技术，峰值传输速率可达24Mb/s，有效传输距离10m，可轻松在手机、计算机和电视之间传递视频流。2010年，SIG发布蓝牙4.0，提出了低功耗(Low Energy, LE)蓝牙、传统(classic)蓝牙和高速蓝牙三种模式，有效传输距离可达60m，iPhone手机最先搭载了这个版本。\n\n2016年,世界已经进入了较为成熟的物联网时代,SIG发布了蓝牙5.0,有效传输距离可达300m,峰值传输速率可达48Mb/s,在低功耗模式下,也可提供2Mb/s的传输速率;可大范围地用于智能家居领域,也可用于高精度室内定位。\n\n不管是哪个版本的蓝牙,其核心技术都是跳频扩频(FHSS)技术,通过频率跳动发送数据从而扩展可用频率。图 4-45 显示了 SIG 蓝牙标准的主要推进历程,除了 V1.1,整数版本号之间的其他小数版本号没有显示,有兴趣的读者可自行查阅。\n\n![图 4-45 蓝牙标准的主要推进历程](assets/e666b1080069f03eb2df9a45b9c001258b29f2fcde177ce14278e9e77563261d.jpg)\n\n\n\n图 4-45 蓝牙标准的主要推进历程\n\n蓝牙广泛用于音频(蓝牙耳机)流、数据传输、个域网、高精度定位等。蓝牙标准的发展,源于蓝牙设备的广泛使用,反过来,蓝牙标准化,也推动了蓝牙设备的普及,满足适当的无线应用场景需求。SIG官网预测,到2027年,蓝牙支持的设备的年出货量将达到76亿台之多。",
+   "kps": [
+    "4.7.1",
+    "4.7.2",
+    "4.7.3",
+    "4.7.4"
+   ]
+  },
+  {
+   "id": "5.1",
+   "title": "5.1 通信网络及提供的服务",
+   "name": "通信网络及提供的服务",
+   "chapter": 5,
+   "start_line": 1,
+   "end_line": 185,
+   "preamble": "20 世纪 60 年代末 70 年代初, 分组交换网络从理论落到了实地, 不同的机构构建了不同的分组交换网络, 将这些网络连接起来, 实现更大范围的资源共享 (resource sharing) 是迫切的需求。但是, 这些分组交换网络可能有很多不同, 比如分组尺寸不同、错误处理机制不同、编址方式不同等, 要把这些不同的分组交换网络连接起来, 必须要消灭这些不同, 或者说在某层面将其统一起来。在罗伯特·卡恩和温顿·瑟夫共同工作发明出 TCP/IP 早期版本的过程中, 有 4 个基本原则起到了至关重要的作用。\n\n(1) 独立自治: 每个网络都是独立自治的, 且各有其主, 并不因为需要连接而改变自身。  \n(2) 尽力传输: 基于尽力而为的传输, 分组有可能丢失, 如果一个分组没有送达, 源主机可以重发。  \n(3) 黑盒连接: 使用黑盒连接不同的分组交换网络, 黑盒不记录任何过往分组的信息, 也不做任何复杂的错误处理和恢复的事情, 尽量保持简单。这些黑盒就是后来的网关和路由器。  \n(4) 无中控全分布: 在操作层面, 不需要全局中央控制, 整个连接起来的大网络是全分布的。\n\n网络互联还必须解决以下关键问题。\n\n(1) 重传算法：丢失的分组可以成功重传，阻止其永久丢失。  \n(2) “主机到主机”管道: 多个分组可以独立寻找从源主机到目的主机的路径, 只要中间网络允许。  \n(3) 网关功能: 可以恰当地转发分组, 包括翻译 IP 分组头部、处理接口、必要时分割分组为更小的分片等。  \n(4) 终端处理: 需要终端参与较复杂的处理工作, 比如处理错误、计算校验和, 如果有分片, 需要重组。  \n(5) 流量控制：采用主机到主机的流量控制技术，这是比较困难的全局任务。  \n（6）全局寻址：互联后的网络能够全局寻址，每台主机或设备都有一个能够标识它自己的地址。\n\n统中得以实现,奠定了现代互联网 $^{①}$ 的坚实基础,网络的商用化让网络互联到全每个角落。\n\n源主机和目的主机之间相隔了一个可大可小的中间网络：通信网络。有两型的通信网络——数据报网络和虚电路网络，分别为上层提供了两种服务：无连服务和面向连接的服务。\n\n早期的 X.25、帧中继网络是面向连接的，而现在的主流 IP 网络却是无连接的",
+   "kps": [
+    "5.1.1",
+    "5.1.2"
+   ]
+  },
+  {
+   "id": "5.2",
+   "title": "5.2 IPv4 协议",
+   "name": "IPv4 协议",
+   "chapter": 5,
+   "start_line": 186,
+   "end_line": 1381,
+   "preamble": "互联网协议(IP)统一了数据传输的分组格式和地址标识,为分组的路由提供了必需的信息。到目前为止,IP 协议有两个在用的版本——IPv4 和 IPv6,本节将围绕 IPv4 分组和 IPv4 地址展开;5.4 节将围绕 IPv6 分组和 IPv6 地址展开。当我们提到 IP 时,如果没有加版本信息,通常指的是 IPv4,比如 IP 分组指的是 IPv4 分组,IP 地址",
+   "kps": [
+    "5.2.1",
+    "5.2.2",
+    "5.2.3",
+    "5.2.4",
+    "5.2.5",
+    "5.2.6"
+   ]
+  },
+  {
+   "id": "5.3",
+   "title": "5.3 与 IP 有关的其他协议或技术",
+   "name": "与 IP 有关的其他协议或技术",
+   "chapter": 5,
+   "start_line": 1382,
+   "end_line": 1928,
+   "preamble": "",
+   "kps": [
+    "5.3.1",
+    "5.3.2",
+    "5.3.3"
+   ]
+  },
+  {
+   "id": "5.4",
+   "title": "5.4 IPv6 协议",
+   "name": "IPv6 协议",
+   "chapter": 5,
+   "start_line": 1929,
+   "end_line": 3245,
+   "preamble": "2011 年 2 月 3 日,互联网号码分配机构分配完了 IP 地址总池的最后 5 个地址全球 IP 地址彻底耗尽(各大地区网络中心地址池尚剩少量,随后几年也陆续耗竭个事件直接催生了首个世界 IPv6 日——2011 年 6 月 8 日, 以测试为主题, 推动 IPv6 的演进进程。\n\nIPv6 是“Internet Protocol Version 6”(互联网协议第六版)的英文缩写,是互联网工程任务组(IETF)设计的用于替代 IPv4 的下一代 IP 协议(IP next generation, IPng)。\n\n以 IPv4 作为参照去学习和理解 IPv6, 无疑是最好的方法。IPv6 除了扩充了地址空间, 将地址位数从 32 位升到了 128 位; 还“顺便”做了其他的改进, 主要的改进如下。\n\n(1) IPv6 地址结构天生 4 层,便于层级路由;重新定义了 IP 组播地址的结构,便于组播的范围控制;新增了任播地址,用于与一组节点之一进行通信。且预留备用位,便于扩展。  \n(2) IPv6 分组的基本头部非常简洁, 只有 8 个字段共 40 字节, 删除了 IPv4 分组头部中的一些字段, 便于路由器硬件化处理, 提升转发效率。  \n(3) IPv6 分组删除了 IPv4 分组中的选项,用扩展头替代,提供了更大的灵活性,没有严格的长度限制,且方便将来可能的新选项。目前,IPv6+关键技术主要利用了扩展头,可以方便地在原生 IPv6 网络上推进 IPv6+。  \n(4) IP 分组中新增“流标签”字段, 用以标识特殊要求的流, 以提供有别于默认服务质量 $^{①}$ 的服务质量(QoS), 比如有“实时”需求的视频流。  \n(5) IPv6 提供了认证和隐私功能, 支持身份验证、数据完整性和数据机密性(可选)。安全问题一直是互联网上的一大难题, 这些功能也已经引入 IPv4 中。\n\n在从 IPv4 向 IPv6 过渡的漫长时期, IPv6 本身还在不断地改进中; 与 IPv4 类似, 我们仍然从分组和地址两方面了解和学习它。\n\n![](assets/ec09297ef4ba0c998be020bfe436d2e96a48b30f8ec5817078505b0b171468eb.jpg)",
+   "kps": [
+    "5.4.1",
+    "5.4.2",
+    "5.4.3",
+    "5.4.4",
+    "5.4.5"
+   ]
+  },
+  {
+   "id": "5.5",
+   "title": "5.5 路由选择协议",
+   "name": "路由选择协议",
+   "chapter": 5,
+   "start_line": 3246,
+   "end_line": 4966,
+   "preamble": "网络层的主要功能是通过寻址将分组从源主机一路送达目的主机,其中的地址是根据IP地址将分组推向目的主机所在的小网络。源主机和目的主机之间跨或大或小的网络,如何通过路由选择协议在其中找到一条最优的路,就是本节要的问题。\n\n路由选择算法是路由选择协议的核心,它使用网络的拓扑、链路的代价等链况信息,计算出一条最优的路径。而路由选择协议则规范了一系列的规则,去感获取网络的状况,并采用路由选择算法计算得到最优路径。比如开放最短路径(OSPF)协议重构出网络拓扑图后,采用了 Dijkstra 算法遍历图,从而计算到每个网络的最短路径。这些最短路径被装载到路由表中,引导 IP 分组的寻址。\n\n路由选择协议在路由器之间运行,所以,本节最后还要为读者介绍路由器的知识。",
+   "kps": [
+    "5.5.1",
+    "5.5.2",
+    "5.5.3",
+    "5.5.4",
+    "5.5.5",
+    "5.5.6"
+   ]
+  },
+  {
+   "id": "5.6",
+   "title": "5.6 服务质量",
+   "name": "服务质量",
+   "chapter": 5,
+   "start_line": 4967,
+   "end_line": 5406,
+   "preamble": "服务质量(QoS)指的是: 计算机网络提供的分组传输服务的质量水平, 利用带宽、时延、抖动、丢包率等量度。\n\n各式各样的网络应用离不开数据传输,对网络的带宽、时延、抖动、丢包率等 QoS 参数要求也各不相同,参考表 5-36。\n\n表 5-36 常见应用的 QoS 参数要求\n\n| 网络应用名 | 带宽 | 时延 | 抖动 | 丢包率 |\n|---|---|---|---|---|\n| Web应用 | 中 | 中 | 低 | 中 |\n| 电子邮件 | 低 | 低 | 低 | 中 |\n| 文件传输 | 高 | 低 | 低 | 中 |\n| 视频直播 | 高 | 高 | 高 | 低 |\n| 视频点播 | 高 | 低 | 低 | 低 |\n\n用,要求时延、丢包率控制在一定水平,否则 Web 用户的“冲浪”体验会大打折扣,动的要求低,因为 Web 浏览器通常会通过缓存抹平抖动,为用户输出稳定的呈现件传输通常传输的是大容量文件,对带宽的要求高,开启文件传输后,用户可以做事情,不立等完成,所以,对时延和抖动的要求低。Web 应用、电子邮件、文件传丢包率都有一定的要求,丢失的分组会影响最终的呈现,甚至会导致无法呈现。\n\n视频直播是实时的网络应用,对带宽、时延和抖动都有较高的要求,如果这三\n数不满足要求,会导致音视频不流畅、卡顿等;对丢包率的要求不高,在一定范围\n包率可以通过音视频处理得到恢复;视频点播对时延、抖动的要求不高,通常通过\n一定时间的缓存,即可消除抖动带来的影响。\n\n可见,不同应用需求各不相同,匹配用户/应用需求的服务质量,使用户的体好,关注用户体验的服务质量,也称为体验质量(Quality of Experience,QoE)。\n\n但是,目前互联网提供的数据传输服务是“尽力而为”的,没有为用户或业务供明确的承诺和保证,网络“公平”地处理所有分组,如果网络资源足够承载所有分这种“公平”是很有效的工作模型;实际上,网络承载分组的能力往往不足,对于有服务质量需求的网络应用而言,这种“尽力而为”的工作模型无法一一满足这些需\n\n要保证服务质量,是一件非常困难的事情,首先互联网已经普及,变得非常困难通信双方之间的通路变得异常复杂和不确定;其次,互联网是全分布的,并没有一中控制机构,由谁提供服务质量保证,能否做到都是大问题;再次,网民的网上行个人行为,数量极多,要为他们使用的所有网络应用提供服务质量保证,几乎是一不可能完成的事情。\n\n尽管如此,从20世纪90年代起,人们就开始探索服务质量保证模型或技术,出现了综合服务模型、区分服务模型、多协议标签交换等。",
+   "kps": [
+    "5.6.1",
+    "5.6.2",
+    "5.6.3"
+   ]
+  },
+  {
+   "id": "6.1",
+   "title": "6.1 传输协议概述",
+   "name": "传输协议概述",
+   "chapter": 6,
+   "start_line": 1,
+   "end_line": 144,
+   "preamble": "传输层是分层网络体系结构中的一个重要部分。它接收来自网络层的服务，并为运行在不同主机上的应用进程提供直接通信服务，即使这些主机相隔遥远，中间经过了很多路由器和不同类型的链路，也就是说，传输层向应用层屏蔽了如网络拓扑、链路类型、路由协议等底层网络的细节，这也称为应用进程之间的逻辑通信(logic communication)，是传输层提供的一个主要服务。除此以外，传输层还提供复用和分用以及对数据段的差错检验功能。\n\n根据应用程序的不同需求,传输层提供两种不同的传输协议——TCP 和 UDP,当传输层采用面向连接的 TCP 时,相当于在下层只提供尽最大努力传输服务的不可靠网络上提供了一条全双工通信的可靠信道;而传输层采用无连接的 UDP 时,则提供的是一条不可靠的逻辑通信信道。",
+   "kps": [
+    "6.1.1",
+    "6.1.2"
+   ]
+  },
+  {
+   "id": "6.2",
+   "title": "6.2 UDP",
+   "name": "UDP",
+   "chapter": 6,
+   "start_line": 145,
+   "end_line": 356,
+   "preamble": "我们在6.1节中提到了传输层的两个典型协议之一的UDP,该协议由RFC 768提供规范,UDP提供的是一条不可靠的逻辑通信信道,它除了完成传输层协议的基本服务——多路复用和分用,即从发送主机接收应用进程递交的数据形成数据段后递交给网络层,在接收主机将从网络层递交上来的数据段交给正确的应用进程,以及一定的差错检验外,其他的事情几乎都不做。因此如果应用程序选择这个协议,几乎相当于直接运行在IP上。那么对于这样一个看起来无所作为的传输层协议,它有什么特点以及优点呢?\n\n我们先了解一下 UDP 的运行过程。发送主机的 UDP 从应用进程那里获得数据流后，会附加上源端口号和目的端口号进行进程区分，以方便实现复用和分用，另外加上校验位和长度信息后形成 UDP 数据段向下递交给网络层。网络层利用 IP 将分组尽最大努力传送给接收主机。当该数据段到达接收主机后，经过校验处理后，通过目的端口号将数据段中的数据交付给对应的应用进程。需要注意的是，发送主机的 UDP 在发送数据段之前并不会与接收主机的 UDP 实体建立连接，也就是没有“握手”的过程，因此 UDP 被称为无连接的传输层协议。\n\n接下来,我们了解一下 UDP 让很多应用程序开发人员喜欢并且应用的特点。\n\n(1) 较小的协议头部: UDP 是一个非常简单的协议, 其数据段头部仅有 8 字节, 开销很小, 而 TCP 的数据段头部有 20 字节, 应用进程的发送数据段较短时, 发送方和接收方之间的数据段解析时间要比使用 TCP 短很多, 因此处理速度会比处理 TCP 数在提供可靠数据传输服务的 TCP 中所需要确定的接收和发送的缓存区大小、数的序列号和确认号、拥塞控制参数等)，这样能大大缩短数据传输的时延，因此，很时性强、支持更多活跃用户的应用程序，都倾向于选择运行在 UDP 上。\n\n(3) 无拥塞控制: TCP 中使用的拥塞控制机制, 是当发送主机和接收主机之传输链路比较拥堵时可以控制发送方的数据发送速率, 从而减缓拥塞, 但从另一度来看, 这个机制同时也对 TCP 发送方的数据发送行为进行了约束, 在某些时刻网络拥塞而不能立即将应用层交付的数据传输。而 UDP 则不同, 只要发送方的层进程有数据产生并将其传递给它, 就会将此数据封装到数据段中并立即传递给层, 这对于实时性要求比较高, 不能接受过长的数据发送时延, 且能容忍一些数据的应用程序, 是很适合的。  \n(4) 无可靠传输机制: 可靠传输机制需要保证接收方能收到正确的数据, 因当接收方收到数据后, 会通过一定的方式与发送方确认收到的数据是否正确。如收方反馈所接收的数据有差错, 则发送方会重新发送。这些确认消息和重传数据无疑增加了网络传输的数据量和通信时延, 尤其在网络拥塞比较严重时, 更容易拥塞状况。因此, UDP 不提供差错控制在某些时候可以作为一个优势。  \n(5) 面向数据段的: 当发送方 UDP 收到来自应用进程交付的数据段后, 它对数据段做任何拆分或合并的处理, 而仅增加 UDP 的数据段头部就向下交付给层, 也就是说, UDP 交付给网络层的是一个完整的应用数据段。如果应用层数据大, 则网络层在传输过程中有可能需要进行分片处理, 这样会降低网络层的传输效但如果应用层数据流太小, 则网络层 IP 封装后的分组有效载荷率较低, 也会降低层的传输效率, 因此采用 UDP 的应用层进程需要选择大小合适的数据段。\n\n根据以上分析可知,尽管 UDP 看上去是几乎没有提供什么额外的服务,但为以上原因而更适合某些应用,例如域名系统(DNS)、简单文件传输协议(Trivial Transfer Protocol, TFTP)、简单网络管理协议(Simple Network Manager Protocol, SNMP)、路由信息协议(RIP)、网络多播协议等。\n\n当然,应用程序还可以在不影响其实时性要求的同时对 UDP 进行适当补充如增加纠错或重传机制等,以提高一些可靠性。",
+   "kps": [
+    "6.2.1",
+    "6.2.2"
+   ]
+  },
+  {
+   "id": "6.3",
+   "title": "6.3 TCP 概述",
+   "name": "TCP 概述",
+   "chapter": 6,
+   "start_line": 357,
+   "end_line": 679,
+   "preamble": "TCP 是在不可靠的互联网上提供可靠的端到端字节流传输的一个传输层。RFC 793、RFC 9293 等定义了其标准规范。TCP 也是当今因特网最重要的协议，先简单了解一下它的特点。\n\n(1) 面向连接。通信双方在利用 TCP 传输数据之前,需要先建立连接,数据完毕后,需要释放连接。而这种“连接”,既不是一条具体的物理链路,也不是一条路,其连接状态不保留在传输过程所经过的网络中间节点如路由器和链路层交中,而仅保留在两个端系统的 TCP 实体中,因此,也称 TCP 为“面向连接”的可靠协议。  \n(2) 面向字节流的可靠传输。TCP 建立连接后,通过一系列机制提供无差\n\n丢失、有序的可靠数据传输服务。其中有一个重要概念就是“字节流”，其含义是：TCP 把应用程序交付的数据看成一个字节流，并按字节编号。每次传输时，TCP 发送方根据接收方缓冲区大小、网络拥塞情况等因素确定每个数据段数据部分的字节流大小，因此 TCP 发送的数据块大小与应用程序递交给它的数据块大小并不一定完全一致，但发送和接收的字节流顺序是一致的，从而保证接收方的应用程序能按原来的顺序收到数据。\n\n(3) 端到端的全双工通信。由于 TCP 建立的是端到端的连接, 而且两点之间在任意时刻都可以双向发送数据, 因此提供的是单播方式的全双工通信。\n\n![](assets/90b93f2ab57c3e869e8ba29b99323f4b827dda124b70328a531f4b1acb521e22.jpg)",
+   "kps": [
+    "6.3.1",
+    "6.3.2",
+    "6.3.3"
+   ]
+  },
+  {
+   "id": "6.4",
+   "title": "6.4 TCP 连接管理",
+   "name": "TCP 连接管理",
+   "chapter": 6,
+   "start_line": 680,
+   "end_line": 871,
+   "preamble": "TCP 是一种面向连接的协议, 所以连接的建立和释放是每次 TCP 在传输数前不可缺少的过程。\n\n![](assets/fd195e3cfcdecf84ab0b9c80cf940d68444fe33dcaed2e6afa440c067182e1a9.jpg)",
+   "kps": [
+    "6.4.1",
+    "6.4.2",
+    "6.4.3"
+   ]
+  },
+  {
+   "id": "6.5",
+   "title": "6.5 TCP 计时器管理",
+   "name": "TCP 计时器管理",
+   "chapter": 6,
+   "start_line": 872,
+   "end_line": 932,
+   "preamble": "由于 TCP 下面的 IP 网络提供的是不可靠的数据传输服务,在中间节点会有数据丢失的现象,因此,为保证 TCP 的可靠性,在很多环节都需要用计时器跟踪数据发送情况,及时解决无限等待和死锁的问题,表 6-3 列举了 TCP 中使用的几种计时器。\n\n表 6-3 TCP 中使用的几种计时器\n\n| 名称 | 功能 |\n|---|---|\n| 重传计时器 | 对数据段发过去和确认回来所需要的往返时间进行预估,设置数据段重传超时时间 |\n| 持续计时器 | 每隔一定时间向对方发送探测数据段,避免发送方和接收方都会处于等待对方下一步操作的过程而陷入死锁 |\n| 保活计时器 | 防止两个TCP之间的长期空闲连接,定时发送探测数据段 |\n| 时间等待计时器 | 当连接被关闭后启动,等待足以确保连接上创建和传输的所有数据段都传输完毕或消失的时间 |\n\n### 1. 重传计时器\n\nTCP 通过一个重传计时器跟踪发送窗口中已经发送出去但还没有收到确认数据段的数据段,在计时器超时之前,如果收到了对方发回的关于这个数据段的确认数据段,则停止该计时器,如果计时器超时还没有收到对方发回的确认数据段,则发送方段传输的时延,如果设置的时间过短,也会出现在数据段或确认数据段并没有丢失情况下启动不必要的重传。为更合理地计算 RTT,TCP 的重传计时器的超时间限用的是一个称为指数加权移动平均(Exponential Weighted Moving Average,EWMA动态算法(见 RFC 793),该算法根据对网络性能的连续采样情况调整超时间隔,其理如下。\n\n设置一个变量——平滑往返时间(Smoothed Round-Trip Time, SRTT), 它个数据段往返时间的当前最佳估计值, 它的值根据以下公式计算:\n\n$$\n\\mathrm{SRTT} = (1 - \\alpha) \\mathrm{SRTT} + \\alpha R\n$$\n\n其中，R 是往返时延的最新采样值； $\\alpha$ 是一个平滑因子，它确定当前采样值在新SRTT值中所占的比重，一般情况下 $\\alpha = 1/8$ 。可以看出，由 SRTT 体现的往返时既能反映过去一段时间内网络的平均性能情况，又能体现网络当前的实际状况，而随着时间的推移，当前网络状况所占的比重会越来越大，能使计算出的往返时延更实地贴近网络的实际状况。\n\n后来研究者们在对 TCP 的 RTT 时延进行计算和应用的过程中发现, 当网络能在较短时间内变化较大, 网络时延波形的起伏比较大时, 上述计算公式不能很好做出反应。因此, Jacobson 提出了在超时间隔中增加平滑往返时延和当前往返时差值计算, 以更好地弥补网络性能波动较大时带来的时延误差(见 RFC 6298), 往迟延差值 RTTVAR 的计算公式如下:\n\n$$\n\\mathrm{RTTVAR} = (1 - \\beta) \\mathrm{RTTVAR} + \\beta \\mid \\mathrm{SRTT} - R \\mid\n$$\n\n其中， $\\beta$ 也为一个平滑因子，典型的取值为 1/4。\n\n因此，TCP 的重传超时将上述两个时间相加：\n\n$$\n\\mathrm{RTT} = \\mathrm{SRTT} + 4 \\mathrm{RTTVAR}\n$$\n\n另外,在对往返时间 RTT 进行采样的过程中遇到了另一个问题,当发送方重了一个超时的数据段后,如果收到一个对应序号的确认数据段,它如何判断该确认据段是对之前那个超时数据段的还是后来重发的数据段的呢?这个问题的判断将影响 RTT 值的更新。Karn 在论文《改进可靠传输协议中的往返时间估 (Improving round-trip time estimates in reliable transport protocols) 提出了一种决这个问题的方法:对于重传的数据段,其往返时延 R 将不被用于 RTT 的更新且数据段每重传一次,就将重传时间增大一倍,直到不再发生重传事件,才更 RTT 值。\n\n### 2. 持续计时器(persistence timer)\n\n之前在介绍 TCP 流量控制时提到过,当接收方的接收缓冲区大小为 0 时,它会过将发给对方的确认数据段头部的接收窗口值设为 0,告知发送方暂停发送数据到接收方发送一个确认数据段声明接收窗口不再为 0 时才解锁暂停状态。但如果个确认数据段丢失了,则发送方的锁定状态无法解除,发送方和接收方都会等待对下一步操作而陷入死锁。\n\n为了避免这个情况,TCP为每个连接都使用了持续计时器:当发送方收到一个认数据段,其头部的 rwnd 值为 0 时,则开启持续计时器。当该计时器超时时,发送方会主动发送一个探测数据段触发接收方重新发一个确认数据段,并同时启动一个持续计时器。该探测数据段只包含 1 字节的新数据,它虽然有一个序号,但该序号不被接收方考虑,也就是后续的数据段计算序号时可以忽略该探测数据段的序号。\n\n如果发送方没有收到对方关于探测数据段的回应,则会继续发送下一个探测数据段,并且启动持续计时器,计时器的超时间隔会被加倍,这个过程会在没有收到回应时持续下去,持续计时器的超时间隔达到阈值(通常为60s)后,发送方每60s会发送一个探测数据段,直到接收方发回一个rwnd值不为0的响应数据段。\n\n### 3. 保活计时器(keepalive timer)\n\n保活计时器被用于防止两个 TCP 之间的长期空闲连接。例如，在 TCP 的连接释放阶段,为了防止在客户机和服务器之间建立连接后,客户机突然出现故障、服务器不再收到客户机发过来的数据段,但又不知道发生了什么情况而处于一直等待的状态,TCP 通过设置保活计时器防止服务器的长时间空闲状态。\n\n此时,服务器每收到一次客户机发过来的数据段,就重置该计时器,当该计时器超时还没有收到客户机发过来的数据段时,服务器就主动发送一个探测数据段,并以75s的间隔持续发送,当连续发送10个探测数据段后仍没有收到客户的回应时,服务器则认为客户机出现了故障,会主动关闭这个连接。\n\n### 4. 时间等待计时器(time-wait timer)\n\n时间等待计时器主要用于 TCP 的连接释放阶段,确保当连接被关闭后,该连接上创建和传输的所有数据段都已完全传输完毕消失掉。当 TCP 执行主动关闭操作并发送最后一个确认数据段时,启动时间等待计时器,连接必须保持 2MSL 的时间后才能关闭,MSL 是指任意数据段在被丢弃前在网络中的存在时间,在具体实现过程中,MSL 可设为 30s、1min 或 2min 等。\n\n![](assets/778e7dd71e4c55be947e08d0514977f76e98648cba7b1010a769af6d1609f0ab.jpg)",
+   "kps": [
+    "6.5"
+   ]
+  },
+  {
+   "id": "6.6",
+   "title": "6.6 拥塞控制",
+   "name": "拥塞控制",
+   "chapter": 6,
+   "start_line": 933,
+   "end_line": 1068,
+   "preamble": "",
+   "kps": [
+    "6.6.1",
+    "6.6.2",
+    "6.6.3"
+   ]
+  },
+  {
+   "id": "6.7",
+   "title": "6.7 新型传输协议——QUIC",
+   "name": "新型传输协议——QUIC",
+   "chapter": 6,
+   "start_line": 1069,
+   "end_line": 1394,
+   "preamble": "快速 UDP 因特网连接(Quick UDP Internet Connection, QUIC)是谷歌公的一种基于 UDP 的多流复用加密传输协议, 设计 QUIC 的主要目标是最大限度的小时延、提高传输性能并提供默认使用传输层安全(Transport Layer Security 协议(默认版本为 TLS 1.3)的安全通信服务。同时, QUIC 尝试为处于不同环境, 甚至连接受限的设备提供可用的传输方案, 如何为处于长时间时延或者间接的设备提供可靠的数据传输服务也是 QUIC 工作组的关注点。QUIC 在协调的位置如图 6-21 所示。\n\n![图 6-21 QUIC 在协议栈中的位置](assets/ae4e639fc0afe5130176803858706f49932936b2e082ce6d9db09ffcf9e77e47.jpg)\n\n\n\n图 6-21 QUIC 在协议栈中的位置\n\nQUIC 协议有两个同名协议：“Google QUIC”(简称 gQUIC)和“IETF QUI称 iQUIC)。得益于许多组织和个人的开放协作,由 IETF 发布的 iQUIC 与 gQUIC 有相当大的不同,包括数据包格式、握手方式和 HTTP 映射等都做了很多优化,因此可以将 iQUIC 看成是与 gQUIC 不同的另一个协议。在没有特殊说明情况下,QUIC 都是指 iQUIC。\n\n下面先介绍一下 QUIC 协议的发展历程。\n\n2012 年, 谷歌工程师们设计出了 QUIC 协议的原始协议 gQUIC。\n\n2013 年, 谷歌公开了 gQUIC 协议并将其提交给 IETF 进行审议。\n\n2015 年 6 月, QUIC 的互联网草案(Internet Draft)提交到 IETF 进行标准化, 同年 IETF 成立了 QUIC 工作组。\n\n2016 年 11 月, IETF 召开的第一次 QUIC 工作组会议开启了 QUIC 的标准化过程。\n\n2018年10月，IETF的HTTP工作组和QUIC工作组联合声明了HTTP/3（即运行在QUIC之上的HTTP协议），但未完全确定其具体标准。\n\n2021年5月，IETF宣布了QUIC的标准RFC9000，该标准同时支持RFC8999、RFC9001和RFC9002，至此形成了QUIC协议的完整标准。\n\n为什么要提出 QUIC 协议呢？其实是为了弥补 TCP 存在的以下不足。\n\n(1) 连接管理及可靠性机制等带来的时间开销大。TCP 的连接建立和释放需要三次握手和两次对称释放过程, 产生较多的 RTT 时延开销。同时, 网络拥塞控制和可靠性传输机制会影响发送方进行数据段的实时传递, 降低网络传输效率。\n\n(2) TCP 升级困难。TCP 一般都是实现在操作系统的内核中, 协议升级则意味着需要升级操作系统及相关硬件, 很难保证所有设备都能进行升级。同时, 网络中间设备例如部分防火墙、NAT 网关等对 TCP 数据段的通过也给出了对 TCP 头部的端口号、部分字段的限制或修改, 从而对部分 TCP 数据段的顺利通过造成了不利影响, 因此对基于 TCP 的网络协议进行升级时都需要将这些因素考虑进去, 这造成了 TCP 升级的困难。\n\n根据以上问题,绕开直接升级 TCP 的想法而设计出新的协议则成为一种新思路,因此,基于 UDP 的 QUIC 协议应运而生。QUIC 协议相较于 TCP 具有以下性能优势。\n\n(1) QUIC 协议降低了建立连接时延, 将传输握手和交换密钥相组合。  \n(2) QUIC 协议提供可拔插的拥塞控制机制,允许用户根据实际需求指定拥塞控制方法和调整参数。  \n(3) QUIC 协议解决了 TCP 队头拥塞问题, 降低了等待数据段重传的阻塞时延。  \n(4) QUIC 协议能够实现连接迁移,在客户端网络环境发生变化的情况下,无须重新建立连接,维持网络应用数据传输不中断、卡顿。",
+   "kps": [
+    "6.7.1",
+    "6.7.2",
+    "6.7.3",
+    "6.7.4"
+   ]
+  },
+  {
+   "id": "7.1",
+   "title": "7.1 应用层协议概述",
+   "name": "应用层协议概述",
+   "chapter": 7,
+   "start_line": 1,
+   "end_line": 342,
+   "preamble": "上一章介绍的传输层为应用进程提供了端到端的通信服务,但位于不同主机中的多个应用进程之间的通信有自己特定的通信规则,因此在传输层之上,还需要有应用层,它是计算机网络体系结构中自底向上的最顶层。应用层通过精确定义不同应用进程之间的通信规则和协同方式解决不同的应用问题,包括应用进程交换的数据流类型、格式和语义,以及数据流的发送和响应规则等。\n\n应用层位于参考模型的最上层,直接面对用户,为用户提供各式各样的应用,这是开放的一层,新应用层出不穷,也是计算机网络技术发展最快的一层。在本章,我们将详细了解应用层,包括应用层的客户/服务器模型、域名系统、早期典型应用、万维网、多媒体网络应用以及P2P应用等。",
+   "kps": [
+    "7.1.1"
+   ]
+  },
+  {
+   "id": "7.2",
+   "title": "7.2 域名系统",
+   "name": "域名系统",
+   "chapter": 7,
+   "start_line": 343,
+   "end_line": 670,
+   "preamble": "",
+   "kps": [
+    "7.2.1",
+    "7.2.2",
+    "7.2.3",
+    "7.2.4"
+   ]
+  },
+  {
+   "id": "7.3",
+   "title": "7.3 应用层典型应用",
+   "name": "应用层典型应用",
+   "chapter": 7,
+   "start_line": 671,
+   "end_line": 995,
+   "preamble": "![](assets/dc2bf6b90eeb0f1995e58f0cddc528fa688695ea95dd8e376a9ef4994d2a4bc7.jpg)",
+   "kps": [
+    "7.3.1",
+    "7.3.2",
+    "7.3.3"
+   ]
+  },
+  {
+   "id": "7.4",
+   "title": "7.4 万维网",
+   "name": "万维网",
+   "chapter": 7,
+   "start_line": 996,
+   "end_line": 1391,
+   "preamble": "",
+   "kps": [
+    "7.4.1",
+    "7.4.2",
+    "7.4.3",
+    "7.4.4",
+    "7.4.5"
+   ]
+  },
+  {
+   "id": "7.5",
+   "title": "7.5 多媒体网络应用",
+   "name": "多媒体网络应用",
+   "chapter": 7,
+   "start_line": 1392,
+   "end_line": 1838,
+   "preamble": "",
+   "kps": [
+    "7.5.1",
+    "7.5.2",
+    "7.5.3",
+    "7.5.4",
+    "7.5.5",
+    "7.5.6"
+   ]
+  },
+  {
+   "id": "7.6",
+   "title": "7.6 P2P 应用",
+   "name": "P2P 应用",
+   "chapter": 7,
+   "start_line": 1839,
+   "end_line": 1982,
+   "preamble": "",
+   "kps": [
+    "7.6.1",
+    "7.6.2",
+    "7.6.3"
+   ]
+  },
+  {
+   "id": "8.1",
+   "title": "8.1 物联网",
+   "name": "物联网",
+   "chapter": 8,
+   "start_line": 1,
+   "end_line": 140,
+   "preamble": "物联网(IoT)即“万物互联”。直白地理解,物联网就是物物相联网。这意味着物联网是在互联网基础上延伸和扩展的网络,其基础仍然是计算机网络和互联网。在此基础上,物联网将各种网节点延伸到了各种信息传感设备。这里的信息传感设备包括射频置、红外感应器、全球定位系统等各种装置。这些信息传感设备与结合,从而实现万物都与网络连接。信息交换和通信不再局限在计算机和计算机之间,而是扩展到了人、机、物之间的互联互通。本节将从物联网的发展历史和基本定义开始,对物联网的原理和关键技术进行详细的阐述。",
+   "kps": [
+    "8.1.1",
+    "8.1.2"
+   ]
+  },
+  {
+   "id": "8.2",
+   "title": "8.2 工业互联网",
+   "name": "工业互联网",
+   "chapter": 8,
+   "start_line": 141,
+   "end_line": 358,
+   "preamble": "早在 2012 年,美国通用电气公司将工业互联网(Industrial Internet)定义为“工业互联网,就是把人、数据和机器连接起来”。工业互联网的本质,就是通过开放的、全球\n\n工业互联网不是互联网在工业上的简单应用,而是具有更为丰富的内涵和它以网络为基础、平台为中枢、数据为要素、安全为保障,既是工业数字化、网络能化转型的基础设施,也是互联网、大数据、人工智能与实体经济深度融合的式,同时也是一种新业态、新产业。",
+   "kps": [
+    "8.2.1",
+    "8.2.2",
+    "8.2.3"
+   ]
+  },
+  {
+   "id": "8.3",
+   "title": "8.3 软件定义网络",
+   "name": "软件定义网络",
+   "chapter": 8,
+   "start_line": 359,
+   "end_line": 554,
+   "preamble": "软件定义网络(Software Defined Network, SDN)是一种新型的网络架构网络虚拟化的实现方式抽象了传统网络。通过分离网络的控制面和数据面,使得敏捷和灵活,也使网络变得更加智能,为核心网络及应用的创新提供了良好的软件定义网络技术能够有效降低设备负载,协助网络运营商更好地控制基础降低整体运营成本,被认为是最具前途的网络技术之一。",
+   "kps": [
+    "8.3.1",
+    "8.3.2",
+    "8.3.3",
+    "8.3.4"
+   ]
+  },
+  {
+   "id": "9.1",
+   "title": "9.1 网络管理",
+   "name": "网络管理",
+   "chapter": 9,
+   "start_line": 1,
+   "end_line": 1061,
+   "preamble": "网络基础设施为网络应用提供了承载的业务,好比公路、铁路等构成的交通网络承载了快递、旅游等业务一样。网络基础设施(network infrastructure)由硬件和软件构成,硬件主要包括应用服务设施、交换设备(路由器、交换机、光放大器等)、用户端设备、线缆等,而软件主要包括运行在硬件上的操作系统、专有软件、数据库系统等。\n\n网络管理是指对网络基础设施的状态进行监视，并分析和评价状态，从而进行控制，以使网络全天候正常运行，满足客户的应用需求。网络管理常被简称为网管，做网络管理的人员也常被称为网管；本书的网管指的是网络管理这个技术概念。",
+   "kps": [
+    "9.1.1",
+    "9.1.2",
+    "9.1.3",
+    "9.1.4",
+    "9.1.6"
+   ]
+  },
+  {
+   "id": "9.2",
+   "title": "9.2 数据中心网络",
+   "name": "数据中心网络",
+   "chapter": 9,
+   "start_line": 1062,
+   "end_line": 1249,
+   "preamble": "数据中心(Data Center, DC)是一个组织或单位用以集中放置计算机系统备、存储设备、供电设备等的基础设施。数据中心是一个实体存在,有房间,房机架(rack),机架中有设备,设备之间有连线。一般的数据中心只提供场地和同时还提供带宽服务的数据中心,称为互联网数据中心(Internet Data Center)本书所指数据中心不严格区分 DC 和 IDC。\n\n数据中心的计算机系统、通信设备、存储设备用传输介质连接起来形成的为数据中心网络。数据中心网络存在于数据中心内部；根据拥有的机架数，数可粗略地分为中小型(小于3000架)、大型(3000<机架数<10000)、超大型(超过10000架)三类,数据中心网络规模也有大有小,但随着整个互联网规模和应用的增长,数据中心的数量和规模总体呈现扩大的趋势,数据中心网络也变得越来越大,数据中心网络的架构和解决方案,在过去20年里发生了很大变化。\n\n总的来说,数据中心物理拓扑从接入—汇聚—核心的经典三级网络架构(胖树架构),再演进到脊叶(spine-and-leaf)架构。计算资源的基本单位经历了从物理服务器到虚拟机再到容器化三个阶段,数据中心网络使用的路由协议也发生了变化。",
+   "kps": [
+    "9.2.1",
+    "9.2.2",
+    "9.2.3"
+   ]
+  },
+  {
+   "id": "9.3",
+   "title": "9.3 网络安全",
+   "name": "网络安全",
+   "chapter": 9,
+   "start_line": 1250,
+   "end_line": 3194,
+   "preamble": "网络安全是指网络系统的硬件、软件及其系统中的数据受到保护,不因偶者恶意的原因而遭受到破坏、更改、泄露,系统连续可靠正常地运行,网络服务\n\n网络渗透到了千行百业,网络的安全运行是人们生活和工作正常运转的需年来,新的网络安全威胁不断涌现,网络安全事件也逐年增长,网络安全形势峻。本节介绍网络安全的基础知识,探讨提供网络安全的基础技术手段。",
+   "kps": [
+    "9.3.1",
+    "9.3.2",
+    "9.3.3",
+    "9.3.4",
+    "9.3.5",
+    "9.3.6"
+   ]
+  }
+ ]
+}

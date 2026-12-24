@@ -53,3 +53,13 @@ ocr_deps/
 # === 系统 ===
 .DS_Store
 Thumbs.db
+
+# === 本地前端依赖 / 临时导出 / 抓取会话与日志 ===
+**/node_modules/
+.trae-html-share-packages/
+**/cookies.json
+**/_edge_err.txt
+**/_edge_out.txt
+
+# === 原始课堂录音（保留转写文本与考纲整理） ===
+计算机网路/yuketang_recordings/*.mp3

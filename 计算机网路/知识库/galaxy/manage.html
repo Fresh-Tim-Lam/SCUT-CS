@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>知识库维护台 · 计算机网络</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%2338bdf8'/%3E%3Cpath d='M32 14l4.6 12.4L49 31l-12.4 4.6L32 48l-4.6-12.4L15 31l12.4-4.6z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <style>
+    :root {
+      --bg:#050912; --panel:#0a1122; --panel2:#0d1529; --line:rgba(148,163,184,.16);
+      --line2:rgba(148,163,184,.28); --text:#e7eefb; --muted:#93a4be; --faint:#64748b;
+      --accent:#7dd3fc; --accent2:#a78bfa; --ok:#34d399; --warn:#fbbf24; --err:#f87171;
+      --font: "HarmonyOS Sans SC","PingFang SC","Microsoft YaHei UI","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+      --mono: "JetBrains Mono","Cascadia Code",Consolas,"Microsoft YaHei",monospace;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0}
+    body{background:radial-gradient(1200px 700px at 15% 0%,rgba(56,189,248,.08),transparent 60%),radial-gradient(1000px 700px at 100% 100%,rgba(167,139,250,.09),transparent 60%),var(--bg);color:var(--text);font-family:var(--font);overflow:hidden;-webkit-font-smoothing:antialiased}
+    button{font-family:inherit;cursor:pointer}
+    input,select,textarea{font-family:inherit;color:var(--text)}
+    a{color:var(--accent);text-decoration:none}
+    ::selection{background:rgba(125,211,252,.28)}
+    ::-webkit-scrollbar{width:9px;height:9px}
+    ::-webkit-scrollbar-thumb{background:rgba(148,163,184,.24);border-radius:8px}
+    ::-webkit-scrollbar-thumb:hover{background:rgba(148,163,184,.42)}
+    ::-webkit-scrollbar-track{background:transparent}
+
+    /* 顶栏 */
+    .topbar{height:58px;display:flex;align-items:center;gap:14px;padding:0 18px;border-bottom:1px solid var(--line);background:rgba(6,11,24,.9);backdrop-filter:blur(12px);position:relative;z-index:10}
+    .brand{display:flex;align-items:center;gap:10px;min-width:0}
+    .brand-mark{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#7dd3fc,#6d28d9 75%);color:#fff;font-size:14px;box-shadow:0 0 18px rgba(56,189,248,.4)}
+    .brand h1{margin:0;font-size:15px;letter-spacing:.8px;white-space:nowrap;font-weight:650}
+    .brand small{display:block;font-size:10.5px;color:var(--faint);letter-spacing:.4px;margin-top:1px}
+    .top-spacer{flex:1}
+    .btn{border:1px solid var(--line);background:rgba(15,24,45,.78);color:#d4e0f2;border-radius:9px;padding:7px 12px;font-size:12px;display:inline-flex;align-items:center;gap:6px;transition:all .18s ease;white-space:nowrap}
+    .btn:hover{border-color:rgba(125,211,252,.5);background:rgba(22,36,62,.9);color:#fff}
+    .btn.primary{border-color:rgba(125,211,252,.5);background:linear-gradient(135deg,rgba(14,116,144,.65),rgba(76,29,149,.55));color:#f0f9ff}
+    .btn.primary:hover{box-shadow:0 0 18px rgba(56,189,248,.25)}
+    .btn:disabled{opacity:.45;cursor:not-allowed}
+    .folder-state{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 10px;display:flex;align-items:center;gap:6px;white-space:nowrap;max-width:230px;overflow:hidden;text-overflow:ellipsis}
+    .folder-state .dot{width:7px;height:7px;border-radius:50%;background:var(--faint);flex-shrink:0}
+    .folder-state.ok .dot{background:var(--ok);box-shadow:0 0 8px var(--ok)}
+    .folder-state.warn .dot{background:var(--warn)}
+
+    /* 布局 */
+    .layout{position:absolute;top:58px;left:0;right:0;bottom:0;display:grid;grid-template-columns:290px minmax(0,1fr);}
+    aside.side{border-right:1px solid var(--line);background:rgba(8,13,28,.72);display:flex;flex-direction:column;min-height:0}
+    .side-search{padding:12px 12px 8px;position:relative}
+    .side-search input{width:100%;height:34px;border-radius:9px;border:1px solid var(--line);background:rgba(3,8,20,.65);padding:0 10px 0 30px;font-size:12.5px;outline:none}
+    .side-search input:focus{border-color:rgba(125,211,252,.55);box-shadow:0 0 0 3px rgba(56,189,248,.12)}
+    .side-search .s-ico{position:absolute;left:22px;top:20px;color:var(--faint);font-size:14px;pointer-events:none}
+    .side-count{padding:0 14px 8px;font-size:11px;color:var(--faint)}
+    .kp-list{flex:1;overflow-y:auto;padding:2px 8px 14px;display:flex;flex-direction:column;gap:2px}
+    .group-head{display:flex;align-items:center;gap:7px;font-size:11px;color:#b9c8de;letter-spacing:.6px;padding:10px 6px 4px;position:sticky;top:0;background:rgba(8,13,28,.96);z-index:2}
+    .group-head .dot{width:7px;height:7px;border-radius:50%;box-shadow:0 0 8px currentColor}
+    .group-head .cnt{margin-left:auto;color:var(--faint);font-size:10px}
+    .kp-item{padding:7px 8px 7px 10px;border-radius:8px;border:1px solid transparent;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+    .kp-item:hover{background:rgba(148,163,184,.08)}
+    .kp-item.active{background:rgba(56,189,248,.11);border-color:rgba(125,211,252,.28)}
+    .kp-item .t{font-size:12.3px;line-height:1.45;color:#dbe6f5;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .kp-item.active .t{color:#fff}
+    .kp-item .m{font-size:10px;color:var(--faint);display:flex;gap:6px;align-items:center}
+    .kp-item .star{color:#fbbf24;letter-spacing:1px}
+    .empty-list{padding:20px 12px;font-size:12px;color:var(--faint);text-align:center}
+
+    main.editor{display:flex;flex-direction:column;min-width:0;min-height:0;background:linear-gradient(180deg,rgba(9,15,30,.55),rgba(5,9,18,.75))}
+    .ed-head{padding:12px 18px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:rgba(8,13,28,.55)}
+    .kp-badge{font-family:var(--mono);font-size:11px;color:#bae6fd;background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.24);border-radius:6px;padding:3px 7px;white-space:nowrap}
+    #f-title{flex:1;min-width:220px;height:34px;border-radius:9px;border:1px solid var(--line);background:rgba(3,8,20,.55);padding:0 10px;font-size:15px;font-weight:600;outline:none}
+    #f-title:focus{border-color:rgba(125,211,252,.55)}
+    .ed-head label.small{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:5px;white-space:nowrap}
+    #f-importance{height:34px;border-radius:9px;border:1px solid var(--line);background:rgba(3,8,20,.85);padding:0 7px;font-size:12px}
+    .dirty-dot{font-size:11px;color:var(--warn);display:none;white-space:nowrap}
+    .dirty-dot.show{display:inline}
+
+    .meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;padding:11px 18px;border-bottom:1px solid var(--line);background:rgba(8,13,28,.32)}
+    .field{display:flex;flex-direction:column;gap:4px;min-width:0}
+    .field.full{grid-column:1/-1}
+    .field label{font-size:10.5px;color:var(--muted);letter-spacing:.4px}
+    .field input,.field textarea{width:100%;border-radius:8px;border:1px solid var(--line);background:rgba(3,8,20,.6);padding:6px 9px;font-size:12px;outline:none;line-height:1.55}
+    .field input:focus,.field textarea:focus{border-color:rgba(125,211,252,.5);box-shadow:0 0 0 3px rgba(56,189,248,.08)}
+    .field textarea{resize:vertical;min-height:40px;max-height:96px}
+    .meta-two{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px}
+
+    .content-bar{display:flex;align-items:center;gap:6px;padding:9px 18px 0;border-bottom:1px solid var(--line);background:rgba(8,13,28,.32);flex-shrink:0}
+    .tab-btn{border:none;background:transparent;color:var(--muted);font-size:12.5px;padding:7px 11px 9px;border-bottom:2px solid transparent;margin-bottom:-1px}
+    .tab-btn:hover{color:#e0f2fe}
+    .tab-btn.active{color:#f0f9ff;border-bottom-color:var(--accent)}
+    .content-bar .hint{font-size:10.5px;color:var(--faint);margin-left:auto;padding-bottom:6px}
+
+    .work{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:0}
+    .pane{min-width:0;min-height:0;display:flex;flex-direction:column}
+    .pane.edit{border-right:1px solid var(--line)}
+    .pane-head{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;font-size:11px;color:var(--faint);letter-spacing:.4px;flex-shrink:0}
+    #md-editor{flex:1;width:100%;border:none;outline:none;resize:none;background:rgba(4,8,18,.62);color:#d7e3f4;padding:12px 16px 20px;font-family:var(--mono);font-size:12.6px;line-height:1.8;tab-size:2;white-space:pre-wrap}
+    .preview{flex:1;overflow-y:auto;padding:12px 20px 50px;font-size:13.2px;line-height:1.82;color:#d3deef;word-break:break-word}
+
+    /* 预览 Markdown */
+    .preview h1{font-size:20px;margin:6px 0 12px}
+    .preview h2{font-size:16px;margin:18px 0 8px;color:#e0f2fe}
+    .preview h3{margin:20px 0 8px;padding-left:10px;border-left:3px solid #38bdf8;font-size:14.5px;color:#f0f7ff}
+    .preview h4{margin:14px 0 6px;font-size:13.5px;color:#e0f2fe}
+    .preview p{margin:8px 0}
+    .preview strong{color:#f4f8ff}
+    .preview em{color:#bae6fd}
+    .preview ul,.preview ol{padding-left:22px;margin:7px 0}
+    .preview li{margin:3px 0}
+    .preview li::marker{color:#7dd3fc}
+    .preview blockquote{margin:10px 0;padding:8px 12px;border-left:3px solid rgba(167,139,250,.65);background:rgba(167,139,250,.075);color:#d9d4f8;border-radius:0 8px 8px 0}
+    .preview blockquote p{margin:4px 0}
+    .preview code{font-family:var(--mono);font-size:.9em;background:rgba(148,163,184,.14);border-radius:4px;padding:1px 4px;color:#a5f3fc}
+    .preview pre{background:rgba(3,8,18,.85);border:1px solid var(--line);border-radius:9px;padding:10px 12px;overflow-x:auto}
+    .preview pre code{background:transparent;padding:0}
+    .preview img{display:block;max-width:100%;height:auto;margin:12px auto;border-radius:8px;border:1px solid rgba(148,163,184,.2);background:#fff}
+    .preview table{border-collapse:collapse;width:100%;font-size:12px;margin:10px 0}
+    .preview th,.preview td{border:1px solid rgba(148,163,184,.16);padding:6px 8px;text-align:left;vertical-align:top}
+    .preview th{background:rgba(56,189,248,.08);color:#e0f2fe}
+    .preview hr{border:none;border-top:1px solid var(--line);margin:16px 0}
+    .preview .katex-display{overflow-x:auto;padding:4px 0}
+    .preview .katex{font-size:1.04em;color:#eef5ff}
+
+    /* 底部状态栏 */
+    .statusbar{height:30px;border-top:1px solid var(--line);display:flex;align-items:center;gap:12px;padding:0 16px;font-size:11px;color:var(--muted);background:rgba(6,11,24,.85);flex-shrink:0}
+    #status-msg{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    #status-msg.err{color:var(--err)}
+    #status-msg.ok{color:var(--ok)}
+    .status-path{color:var(--faint);font-family:var(--mono);font-size:10.5px}
+
+    /* 加载遮罩 / 提示 */
+    #loading{position:absolute;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(4,8,18,.92);transition:opacity .4s ease,visibility .4s ease}
+    #loading.done{opacity:0;visibility:hidden;pointer-events:none}
+    .spinner{width:34px;height:34px;border-radius:50%;border:2px solid rgba(125,211,252,.16);border-top-color:#7dd3fc;border-right-color:#a78bfa;animation:spin .9s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    #loading p{margin:0;font-size:12px;color:var(--muted);letter-spacing:1px}
+    @media(max-width:1000px){
+      .layout{grid-template-columns:230px minmax(0,1fr)}
+      .work{grid-template-columns:1fr}
+      .pane.edit{border-right:none;border-bottom:1px solid var(--line);height:45%}
+      .pane.preview-pane{height:55%}
+      .meta-grid{grid-template-columns:1fr}
+      .brand small{display:none}
+      .folder-state{display:none}
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">✦</div>
+      <div>
+        <h1>知识库维护台</h1>
+        <small>计算机网络 · 纯 HTML 本地编辑（无需任何 app）</small>
+      </div>
+    </div>
+    <div class="top-spacer"></div>
+    <div id="folder-state" class="folder-state"><span class="dot"></span><span id="folder-text">只读预览 · 未连接文件夹</span></div>
+    <button id="btn-folder" class="btn" title="选择「知识库」文件夹以启用保存">📁 连接知识库文件夹</button>
+    <button id="btn-rebuild" class="btn" title="读取全部 Markdown 并重新生成星图数据">↻ 全量重建星图数据</button>
+    <a class="btn primary" href="index.html" target="_blank">✦ 打开星图</a>
+  </header>
+
+  <div class="layout">
+    <aside class="side">
+      <div class="side-search">
+        <span class="s-ico">⌕</span>
+        <input id="search" type="search" placeholder="搜索知识点 / 标签 / 编号…" autocomplete="off">
+      </div>
+      <div id="side-count" class="side-count">加载中…</div>
+      <div id="kp-list" class="kp-list"></div>
+    </aside>
+
+    <main class="editor">
+      <div class="ed-head">
+        <span id="ed-id" class="kp-badge">—</span>
+        <input id="f-title" type="text" placeholder="知识点标题">
+        <label class="small">重要度
+          <select id="f-importance">
+            <option value="3">★★★ 重点</option>
+            <option value="2">★★☆ 常考</option>
+            <option value="1">★☆☆ 了解</option>
+          </select>
+        </label>
+        <span id="dirty-dot" class="dirty-dot">● 有未保存修改</span>
+        <button id="btn-save" class="btn primary" title="保存到 Markdown 并更新星图数据 (Ctrl+S)">💾 保存并更新星图</button>
+      </div>
+
+      <div class="meta-grid">
+        <div class="meta-two">
+          <div class="field">
+            <label>标签 tags（逗号分隔）</label>
+            <input id="f-tags" type="text" placeholder="IPv4, 分片, MTU">
+          </div>
+          <div class="field">
+            <label>别名 aliases（逗号分隔）</label>
+            <input id="f-aliases" type="text" placeholder="IP 数据报头, IPv4 header">
+          </div>
+        </div>
+        <div class="field">
+          <label>关联知识点 links（逗号分隔 KP 编号，如 5.2.2, 5.3.2）</label>
+          <input id="f-links" type="text" placeholder="5.2.2, 5.3.2">
+        </div>
+        <div class="field">
+          <label>考点 exam</label>
+          <textarea id="f-exam" placeholder="考纲要求 / 常考方式"></textarea>
+        </div>
+        <div class="field">
+          <label>摘要 summary</label>
+          <textarea id="f-summary" placeholder="140–260 字摘要"></textarea>
+        </div>
+      </div>
+
+      <div class="content-bar">
+        <button class="tab-btn active" data-tab="jj">结构化精讲</button>
+        <button class="tab-btn" data-tab="yw">教材原文</button>
+        <span class="hint">左侧编辑 Markdown · 右侧实时预览 · 支持 $LaTeX$ 公式与图片</span>
+      </div>
+
+      <div class="work">
+        <section class="pane edit">
+          <div class="pane-head"><span id="editor-label">结构化精讲 · Markdown</span><span id="editor-count"></span></div>
+          <textarea id="md-editor" spellcheck="false" placeholder="加载中…"></textarea>
+        </section>
+        <section class="pane preview-pane">
+          <div class="pane-head"><span>实时预览</span><span>Markdown + KaTeX</span></div>
+          <article id="preview" class="preview"></article>
+        </section>
+      </div>
+
+      <div class="statusbar">
+        <span id="status-msg">正在加载本地 Markdown 内容…</span>
+        <span id="status-path" class="status-path"></span>
+      </div>
+    </main>
+  </div>
+
+  <div id="loading"><div class="spinner"></div><p>正在加载 148 个知识点…</p></div>
+
+  <script src="vendor/marked.min.js"></script>
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="vendor/katex/contrib/auto-render.min.js"></script>
+  <script>
+  (function () {
+    'use strict';
+    const $ = (s) => document.querySelector(s);
+    const ROOT_DIR = 'source_kps';
+    const GRAPH_DIR = 'galaxy';
+
+    const state = {
+      index: null,
+      graph: null,
+      kps: new Map(),        // id -> kp (saved state)
+      order: [],             // kp ids in natural order
+      chaptersByNo: new Map(),
+      currentId: null,
+      draft: null,
+      tab: 'jj',             // jj | yw
+      dirty: false,
+      handle: null,
+      folderReady: false,
+      search: '',
+      saveTimer: null,
+    };
+
+    /* ============ 基础工具 ============ */
+    function escapeHtml(s) {
+      return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+    function natkey(s) { return String(s).split(/(\d+)/).map((x) => (/^\d+$/.test(x) ? Number(x) : x)); }
+    function natCompare(a, b) {
+      const ka = natkey(a), kb = natkey(b);
+      const n = Math.min(ka.length, kb.length);
+      for (let i = 0; i < n; i++) {
+        if (ka[i] === kb[i]) continue;
+        if (typeof ka[i] === typeof kb[i]) return ka[i] < kb[i] ? -1 : 1;
+        return String(ka[i]) < String(kb[i]) ? -1 : 1;
+      }
+      return ka.length - kb.length;
+    }
+    function splitList(v) {
+      return String(v || '').split(/[,，\n]+/).map((s) => s.trim()).filter(Boolean);
+    }
+    function colorsAlpha(hex, alpha) {
+      const h = String(hex || '#7dd3fc').replace('#', '');
+      const r = parseInt(h.slice(0, 2), 16), g = parseInt(h.slice(2, 4), 16), b = parseInt(h.slice(4, 6), 16);
+      return `rgba(${r},${g},${b},${alpha})`;
+    }
+    function fail(err) {
+      console.error(err);
+      setStatus('操作失败：' + (err && err.message ? err.message : String(err)), 'err');
+    }
+
+    /* ============ Markdown / 元数据解析 ============ */
+    function parseYamlValue(raw) {
+      if (raw === '') return '';
+      try { return JSON.parse(raw); } catch (e) {}
+      if (raw.startsWith('[') && raw.endsWith(']')) {
+        return raw.slice(1, -1).split(',').map((s) => s.trim().replace(/^["']|["']$/g, '')).filter(Boolean);
+      }
+      if (/^-?\d+(\.\d+)?$/.test(raw)) return Number(raw);
+      return raw.replace(/^["']|["']$/g, '');
+    }
+    function parseFrontmatter(text) {
+      let t = String(text || '').replace(/^\uFEFF/, '');
+      if (!t.startsWith('---')) return { meta: {}, body: t };
+      const m = t.match(/^---\s*\r?\n([\s\S]*?)\r?\n---\s*\r?\n?/);
+      if (!m) return { meta: {}, body: t };
+      const meta = {};
+      for (const line of m[1].split(/\r?\n/)) {
+        const idx = line.indexOf(':');
+        if (idx < 0) continue;
+        const key = line.slice(0, idx).trim();
+        meta[key] = parseYamlValue(line.slice(idx + 1).trim());
+      }
+      return { meta, body: t.slice(m[0].length) };
+    }
+    function splitBody(body) {
+      let md = String(body || '').replace(/^\uFEFF/, '');
+      md = md.replace(/^\s*#\s+[^\n]*\n/, '');
+      const my = md.match(/^##\s+教材原文\s*\n/m);
+      const mj = md.match(/^##\s+结构化精讲\s*\n/m);
+      if (my && mj && mj.index > my.index) {
+        return {
+          yuanwen: md.slice(my.index + my[0].length, mj.index).trim(),
+          jingjiang: md.slice(mj.index + mj[0].length).trim(),
+        };
+      }
+      if (my) return { yuanwen: md.slice(my.index + my[0].length).trim(), jingjiang: '' };
+      return { yuanwen: md.trim(), jingjiang: '' };
+    }
+    function parseKpFile(id, catalogEntry, text) {
+      const { meta: fm, body } = parseFrontmatter(text);
+      const { yuanwen, jingjiang } = splitBody(body);
+      const chapter = Number(fm.chapter != null ? fm.chapter : catalogEntry.chapter) || 1;
+      const ch = state.chaptersByNo.get(chapter);
+      return {
+        id,
+        file: catalogEntry.file,
+        title: String(fm.title != null ? fm.title : (catalogEntry.title || id)),
+        chapter,
+        chapter_title: String(fm.chapter_title != null ? fm.chapter_title : (ch ? ch.title : '')),
+        section: String(fm.section != null ? fm.section : (catalogEntry.section || '')),
+        section_title: String(fm.section_title != null ? fm.section_title : (catalogEntry.section_title || '')),
+        importance: Math.max(1, Math.min(3, Number(fm.importance != null ? fm.importance : catalogEntry.importance) || 2)),
+        tags: Array.isArray(fm.tags) ? fm.tags.map(String) : [],
+        aliases: Array.isArray(fm.aliases) ? fm.aliases.map(String) : [],
+        links: Array.isArray(fm.links) ? fm.links.map(String) : [],
+        exam: String(fm.exam != null ? fm.exam : ''),
+        summary: String(fm.summary != null ? fm.summary : ''),
+        source_lines: Array.isArray(fm.source_lines) ? fm.source_lines : [],
+        yuanwen, jingjiang,
+      };
+    }
+    function buildMd(kp) {
+      const lines = [
+        '---',
+        'id: ' + JSON.stringify(kp.id),
+        'title: ' + JSON.stringify(kp.title),
+        'chapter: ' + kp.chapter,
+        'chapter_title: ' + JSON.stringify(kp.chapter_title || ''),
+        'section: ' + JSON.stringify(kp.section || ''),
+        'section_title: ' + JSON.stringify(kp.section_title || ''),
+        'importance: ' + kp.importance,
+        'tags: ' + JSON.stringify(kp.tags || []),
+        'aliases: ' + JSON.stringify(kp.aliases || []),
+        'links: ' + JSON.stringify(kp.links || []),
+        'exam: ' + JSON.stringify(kp.exam || ''),
+        'summary: ' + JSON.stringify(kp.summary || ''),
+        'source_lines: ' + JSON.stringify(kp.source_lines || []),
+        '---',
+        '',
+        '# ' + kp.title,
+        '',
+        '## 教材原文',
+        '',
+        (kp.yuanwen || '').trim(),
+        '',
+        '## 结构化精讲',
+        '',
+        (kp.jingjiang || '').trim(),
+        '',
+      ];
+      return lines.join('\n');
+    }
+
+    /* ============ 加载数据 ============ */
+    async function fetchKpText(entry) {
+      // entry.file 形如 source_kps/ch1/1.1.1.md（相对「知识库」根目录）
+      const url = '../' + entry.file.split('/').map(encodeURIComponent).join('/');
+      const res = await fetch(url, { cache: 'no-store' });
+      if (!res.ok) throw new Error('读取失败 ' + entry.file + ' (' + res.status + ')');
+      return res.text();
+    }
+    async function loadInitialData() {
+      const [idxRes, graphRes] = await Promise.all([
+        fetch('../source_kps/_index.json', { cache: 'no-store' }),
+        fetch('data/graph.json', { cache: 'no-store' }),
+      ]);
+      if (!idxRes.ok) throw new Error('无法读取 source_kps/_index.json：' + idxRes.status);
+      if (!graphRes.ok) throw new Error('无法读取 data/graph.json：' + graphRes.status);
+      state.index = await idxRes.json();
+      state.graph = await graphRes.json();
+      state.chaptersByNo = new Map((state.index.chapters || []).map((c) => [c.no, c]));
+      state.order = state.index.kps.map((k) => k.id).sort(natCompare);
+      const entries = new Map(state.index.kps.map((k) => [k.id, k]));
+      const results = await Promise.all(state.order.map(async (id) => {
+        const entry = entries.get(id);
+        const txt = await fetchKpText(entry);
+        return [id, parseKpFile(id, entry, txt)];
+      }));
+      state.kps = new Map(results);
+    }
+    async function loadFromHandle() {
+      const entries = new Map(state.index.kps.map((k) => [k.id, k]));
+      const results = await Promise.all(state.order.map(async (id) => {
+        const entry = entries.get(id);
+        const txt = await readHandleFile(state.handle, entry.file);
+        return [id, parseKpFile(id, entry, txt)];
+      }));
+      state.kps = new Map(results);
+    }
+
+    /* ============ 文件系统访问 ============ */
+    function openDb() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open('cn-kb-manager', 1);
+        req.onupgradeneeded = () => { req.result.createObjectStore('handles'); };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+    async function idbSet(key, val) {
+      const db = await openDb();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction('handles', 'readwrite');
+        tx.objectStore('handles').put(val, key);
+        tx.oncomplete = () => resolve();
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+    async function idbGet(key) {
+      const db = await openDb();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction('handles', 'readonly');
+        const req = tx.objectStore('handles').get(key);
+        req.onsuccess = () => resolve(req.result || null);
+        req.onerror = () => reject(req.error);
+      });
+    }
+    async function readHandleFile(root, relPath) {
+      const parts = relPath.split('/');
+      let dir = root;
+      for (let i = 0; i < parts.length - 1; i++) dir = await dir.getDirectoryHandle(parts[i]);
+      const fh = await dir.getFileHandle(parts[parts.length - 1]);
+      return (await fh.getFile()).text();
+    }
+    async function writeHandleFile(root, relPath, content) {
+      const parts = relPath.split('/');
+      let dir = root;
+      for (let i = 0; i < parts.length - 1; i++) dir = await dir.getDirectoryHandle(parts[i], { create: true });
+      const fh = await dir.getFileHandle(parts[parts.length - 1], { create: true });
+      const writable = await fh.createWritable();
+      await writable.write(content);
+      await writable.close();
+    }
+    async function pickFolder() {
+      if (!window.showDirectoryPicker) {
+        setStatus('当前浏览器不支持本地文件夹写入，请用 Edge / Chrome 打开本页', 'err');
+        return false;
+      }
+      try {
+        const root = await window.showDirectoryPicker({ mode: 'readwrite', id: 'cn-kb-root' });
+        // 校验是否选到了「知识库」根目录
+        await root.getDirectoryHandle('source_kps');
+        await root.getDirectoryHandle('galaxy');
+        state.handle = root;
+        try { await idbSet('kbRoot', root); } catch (e) { console.warn('remember handle failed', e); }
+        setStatus('已连接文件夹：' + root.name, 'ok');
+        await loadFromHandle();
+        state.currentId = null;
+        state.draft = null;
+        renderSidebar();
+        if (state.order.length) loadKpIntoEditor(state.order[0], true);
+        updateFolderUI(true);
+        return true;
+      } catch (err) {
+        if (err && (err.name === 'AbortError' || err.name === 'SecurityError')) {
+          setStatus('已取消选择文件夹（请选择「知识库」根目录：里面应有 source_kps 和 galaxy 两个文件夹）', 'err');
+        } else {
+          setStatus('未选择正确的知识库目录：' + (err.message || err), 'err');
+        }
+        return false;
+      }
+    }
+    async function ensureWritable() {
+      if (!window.showDirectoryPicker) {
+        setStatus('当前浏览器不支持本地文件夹写入，请用 Edge / Chrome 打开本页', 'err');
+        return false;
+      }
+      if (!state.handle) {
+        if (!(await pickFolder())) return false;
+      }
+      const opts = { mode: 'readwrite' };
+      let perm = await state.handle.queryPermission(opts);
+      if (perm !== 'granted') perm = await state.handle.requestPermission(opts);
+      if (perm !== 'granted') {
+        setStatus('未获得文件夹写入权限，请点击「连接知识库文件夹」重新授权', 'err');
+        return false;
+      }
+      state.folderReady = true;
+      updateFolderUI(true);
+      return true;
+    }
+    async function tryRestoreFolder() {
+      try {
+        const stored = await idbGet('kbRoot');
+        if (!stored) return;
+        state.handle = stored;
+        const perm = await stored.queryPermission({ mode: 'readwrite' });
+        if (perm === 'granted') {
+          await loadFromHandle();
+          renderSidebar();
+          if (state.currentId) loadKpIntoEditor(state.currentId, true);
+          updateFolderUI(true);
+        } else {
+          updateFolderUI(false);
+        }
+      } catch (e) { console.warn('restore folder failed', e); }
+    }
+    function updateFolderUI(connected) {
+      const box = $('#folder-state'), text = $('#folder-text');
+      if (connected && state.handle) {
+        box.className = 'folder-state ok';
+        text.textContent = '已连接：' + state.handle.name + ' · 可保存';
+        $('#btn-folder').textContent = '📁 已连接（可更换）';
+      } else if (state.handle) {
+        box.className = 'folder-state warn';
+        text.textContent = '已选：' + state.handle.name + ' · 待授权写入';
+        $('#btn-folder').textContent = '📁 重新授权文件夹';
+      } else {
+        box.className = 'folder-state';
+        text.textContent = '只读预览 · 未连接文件夹';
+        $('#btn-folder').textContent = '📁 连接知识库文件夹';
+      }
+    }
+
+    /* ============ 侧栏 ============ */
+    function renderSidebar() {
+      const list = $('#kp-list');
+      const q = state.search.trim().toLowerCase();
+      const byChapter = new Map();
+      let shown = 0;
+      for (const id of state.order) {
+        const k = state.kps.get(id);
+        if (!k) continue;
+        if (q) {
+          const hay = (id + ' ' + k.title + ' ' + (k.tags || []).join(' ') + ' ' + (k.aliases || []).join(' ')).toLowerCase();
+          if (!hay.includes(q)) continue;
+        }
+        if (!byChapter.has(k.chapter)) byChapter.set(k.chapter, []);
+        byChapter.get(k.chapter).push(k);
+        shown++;
+      }
+      const total = state.kps.size;
+      $('#side-count').textContent = q ? `找到 ${shown} / ${total} 个知识点` : `共 ${total} 个知识点 · 9 章`;
+      if (!shown) {
+        list.innerHTML = '<div class="empty-list">没有匹配的知识点</div>';
+        return;
+      }
+      const html = [];
+      for (const no of Array.from(byChapter.keys()).sort((a, b) => a - b)) {
+        const ch = state.chaptersByNo.get(no);
+        const color = (state.graph.chapters.find((c) => c.no === no) || {}).color || '#7dd3fc';
+        const items = byChapter.get(no);
+        html.push(`<div class="group-head"><span class="dot" style="background:${color};color:${color}"></span>${escapeHtml(ch ? ch.title : '第' + no + '章')}<span class="cnt">${items.length}</span></div>`);
+        for (const k of items) {
+          const imp = k.importance || 2;
+          const stars = '★'.repeat(imp) + '☆'.repeat(Math.max(0, 3 - imp));
+          html.push(`<div class="kp-item${k.id === state.currentId ? ' active' : ''}" data-id="${escapeHtml(k.id)}" title="${escapeHtml(k.title)}">` +
+            `<span class="t">${escapeHtml(k.title)}</span>` +
+            `<span class="m"><span>${escapeHtml(k.id)}</span><span class="star">${stars}</span><span>${(k.tags || []).slice(0, 2).join(' · ')}</span></span></div>`);
+        }
+      }
+      list.innerHTML = html.join('');
+      list.querySelectorAll('.kp-item').forEach((el) => {
+        el.addEventListener('click', () => trySelectKp(el.dataset.id));
+      });
+    }
+    function trySelectKp(id) {
+      if (id === state.currentId) return;
+      if (state.dirty) {
+        if (!window.confirm('当前知识点有未保存的修改，确定放弃并切换吗？')) return;
+      }
+      loadKpIntoEditor(id, false);
+    }
+    function loadKpIntoEditor(id, silent) {
+      const k = state.kps.get(id);
+      if (!k) return;
+      state.currentId = id;
+      state.draft = JSON.parse(JSON.stringify(k));
+      state.dirty = false;
+      state.tab = 'jj';
+      $('#ed-id').textContent = 'KP ' + id;
+      $('#f-title').value = state.draft.title || '';
+      $('#f-importance').value = String(state.draft.importance || 2);
+      $('#f-tags').value = (state.draft.tags || []).join(', ');
+      $('#f-aliases').value = (state.draft.aliases || []).join(', ');
+      $('#f-links').value = (state.draft.links || []).join(', ');
+      $('#f-exam').value = state.draft.exam || '';
+      $('#f-summary').value = state.draft.summary || '';
+      updateTabsUI();
+      $('#md-editor').value = state.draft.jingjiang || '';
+      $('#editor-label').textContent = '结构化精讲 · Markdown';
+      $('#editor-count').textContent = (state.draft.jingjiang || '').length + ' 字';
+      $('#status-path').textContent = k.file;
+      $('#status-msg').className = '';
+      setStatus('已载入 ' + id + ' ' + k.title, '');
+      renderPreview();
+      markDirty(false);
+      renderSidebar();
+      if (!silent) $('#md-editor').scrollTop = 0;
+    }
+    function updateTabsUI() {
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b.dataset.tab === state.tab));
+    }
+    function setTab(tab) {
+      if (tab === state.tab) return;
+      syncEditorToDraft();
+      state.tab = tab;
+      updateTabsUI();
+      const field = tab === 'jj' ? 'jingjiang' : 'yuanwen';
+      $('#md-editor').value = state.draft[field] || '';
+      $('#editor-label').textContent = (tab === 'jj' ? '结构化精讲' : '教材原文') + ' · Markdown';
+      $('#editor-count').textContent = ($('#md-editor').value || '').length + ' 字';
+      renderPreview();
+      $('#md-editor').scrollTop = 0;
+    }
+    function syncEditorToDraft() {
+      if (!state.draft) return;
+      const d = state.draft;
+      d.title = $('#f-title').value.trim() || d.id;
+      d.importance = Math.max(1, Math.min(3, Number($('#f-importance').value) || 2));
+      d.tags = splitList($('#f-tags').value);
+      d.aliases = splitList($('#f-aliases').value);
+      d.links = splitList($('#f-links').value).filter((x) => state.kps.has(x) && x !== d.id);
+      d.exam = $('#f-exam').value.trim();
+      d.summary = $('#f-summary').value.trim();
+      const field = state.tab === 'jj' ? 'jingjiang' : 'yuanwen';
+      d[field] = $('#md-editor').value;
+      $('#editor-count').textContent = ($('#md-editor').value || '').length + ' 字';
+    }
+    function markDirty(flag) {
+      state.dirty = !!flag;
+      $('#dirty-dot').classList.toggle('show', !!flag);
+    }
+    function onEditorChanged() {
+      syncEditorToDraft();
+      markDirty(true);
+      clearTimeout(state.saveTimer);
+      state.saveTimer = setTimeout(renderPreview, 180);
+    }
+
+    /* ============ 预览 ============ */
+    function mdToHtml(md) {
+      const lib = window.marked;
+      const parser = typeof lib === 'function' ? lib : (lib && typeof lib.parse === 'function' ? lib.parse.bind(lib) : null);
+      if (!parser) return escapeHtml(md).replace(/\n/g, '<br>');
+      try { return parser(md, { gfm: true, breaks: false }); } catch (e) { return escapeHtml(md).replace(/\n/g, '<br>'); }
+    }
+    function renderPreview() {
+      const el = $('#preview');
+      if (!state.draft) { el.innerHTML = ''; return; }
+      const field = state.tab === 'jj' ? 'jingjiang' : 'yuanwen';
+      const md = state.draft[field] || '';
+      el.innerHTML = mdToHtml(md);
+      el.querySelectorAll('table').forEach((t) => {
+        if (t.parentElement && !t.parentElement.classList.contains('table-wrap')) {
+          const w = document.createElement('div');
+          w.className = 'table-wrap';
+          w.style.overflowX = 'auto';
+          t.parentNode.insertBefore(w, t);
+          w.appendChild(t);
+        }
+      });
+      if (typeof window.renderMathInElement === 'function') {
+        try {
+          window.renderMathInElement(el, {
+            delimiters: [
+              { left: '$$', right: '$$', display: true },
+              { left: '$', right: '$', display: false },
+              { left: '\\[', right: '\\]', display: true },
+              { left: '\\(', right: '\\)', display: false },
+            ],
+            throwOnError: false,
+            strict: 'ignore',
+          });
+        } catch (e) {}
+      }
+    }
+
+    /* ============ 星图数据生成 ============ */
+    function buildDetail(k) {
+      const imgs = ((k.yuanwen || '').match(/!\[[^\]]*\]\(([^)]+)\)/g) || []).length;
+      return {
+        id: k.id, title: k.title, chapter: k.chapter, section: k.section,
+        importance: k.importance, tags: k.tags, aliases: k.aliases, summary: k.summary,
+        exam: k.exam, links: k.links, yuanwen: k.yuanwen, jingjiang: k.jingjiang,
+        images: imgs, chars: (k.yuanwen || '').length + (k.jingjiang || '').length,
+      };
+    }
+    function rebuildGraphInMemory() {
+      const g = state.graph;
+      const baseNodes = g.nodes.filter((n) => n.type !== 'kp');
+      const containment = g.links.filter((l) => l.type === 'contains');
+      const chColor = new Map(g.chapters.map((c) => [c.no, c.color]));
+      const kpNodes = [];
+      for (const id of state.order) {
+        const k = state.kps.get(id);
+        if (!k) continue;
+        const ch = chColor.get(k.chapter) || '#7dd3fc';
+        const imp = k.importance || 2;
+        kpNodes.push({
+          id: 'kp-' + k.id, type: 'kp', kp_id: k.id, title: k.title, label: k.title,
+          chapter: k.chapter, section: k.section, importance: imp,
+          tags: k.tags, aliases: k.aliases, summary: k.summary, exam: k.exam, links: k.links,
+          color: ch, size: { 3: 10.5, 2: 7.5, 1: 5.2 }[imp] || 7,
+        });
+      }
+      const related = [];
+      const seen = new Set();
+      for (const id of state.order) {
+        const k = state.kps.get(id);
+        if (!k) continue;
+        for (const tgt of (k.links || [])) {
+          if (!state.kps.has(tgt) || tgt === id) continue;
+          const a = 'kp-' + id, b = 'kp-' + tgt;
+          const key = [a, b].sort().join('||');
+          if (seen.has(key)) continue;
+          seen.add(key);
+          const ch = chColor.get(k.chapter) || '#7dd3fc';
+          related.push({
+            source: a, target: b, type: 'related', strength: 0.55, width: 1.0,
+            color: colorsAlpha(ch, 0.48), color2: colorsAlpha(ch, 0.42),
+          });
+        }
+      }
+      g.nodes = baseNodes.concat(kpNodes);
+      g.links = containment.concat(related);
+      let total = 0;
+      for (const k of state.kps.values()) total += (k.yuanwen || '').length + (k.jingjiang || '').length;
+      g.meta = Object.assign({}, g.meta, {
+        title: '计算机网络 · 知识星系',
+        generated_at: new Date().toLocaleString('zh-CN', { hour12: false }),
+        source: '本地 Markdown · 纯 HTML 维护',
+        kps: state.kps.size,
+        sections: g.sections.length,
+        chapters: g.chapters.length,
+        links: g.links.length,
+        total_chars: total,
+      });
+      return g;
+    }
+    function updateIndexInMemory() {
+      for (const entry of state.index.kps) {
+        const k = state.kps.get(entry.id);
+        if (!k) continue;
+        entry.title = k.title;
+        entry.name = k.title.startsWith(k.id) ? k.title.slice(k.id.length).trim() : k.title;
+        entry.importance = k.importance;
+        entry.tags = k.tags;
+        entry.aliases = k.aliases;
+        entry.links = k.links;
+        entry.summary = k.summary;
+        entry.exam = k.exam;
+        entry.yuanwen_chars = (k.yuanwen || '').length;
+        entry.jijiang_chars = (k.jingjiang || '').length;
+        const imgs = ((k.yuanwen || '').match(/!\[[^\]]*\]\(([^)]+)\)/g) || []).length;
+        entry.imgs = imgs;
+      }
+    }
+    async function saveCurrent() {
+      if (!state.currentId || !state.draft) return;
+      syncEditorToDraft();
+      const d = state.draft;
+      if (!d.title.trim()) { setStatus('标题不能为空', 'err'); return; }
+      if (!(await ensureWritable())) return;
+      const btn = $('#btn-save');
+      btn.disabled = true;
+      setStatus('正在保存 ' + d.id + ' …', '');
+      try {
+        const k = JSON.parse(JSON.stringify(d));
+        k.chapter_title = k.chapter_title || ((state.chaptersByNo.get(k.chapter) || {}).title || '');
+        state.kps.set(k.id, k);
+        // 1) 写回 Markdown
+        await writeHandleFile(state.handle, k.file, buildMd(k));
+        // 2) 更新图数据与索引
+        const g = rebuildGraphInMemory();
+        updateIndexInMemory();
+        await writeHandleFile(state.handle, 'galaxy/data/graph.json', JSON.stringify(g, null, 1));
+        await writeHandleFile(state.handle, 'source_kps/_index.json', JSON.stringify(state.index, null, 1));
+        await writeHandleFile(state.handle, 'galaxy/data/kps/' + k.id + '.json', JSON.stringify(buildDetail(k), null, 1));
+        state.dirty = false;
+        markDirty(false);
+        setStatus('已保存 ' + k.id + '：Markdown 已写回，星图数据已更新（刷新星图即可看到）', 'ok');
+        renderSidebar();
+      } catch (err) {
+        fail(err);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+    async function rebuildAll() {
+      if (!(await ensureWritable())) return;
+      const btn = $('#btn-rebuild');
+      btn.disabled = true;
+      setStatus('正在从全部 Markdown 重建星图数据…', '');
+      try {
+        await loadFromHandle();
+        const g = rebuildGraphInMemory();
+        updateIndexInMemory();
+        await writeHandleFile(state.handle, 'galaxy/data/graph.json', JSON.stringify(g, null, 1));
+        await writeHandleFile(state.handle, 'source_kps/_index.json', JSON.stringify(state.index, null, 1));
+        for (const id of state.order) {
+          const k = state.kps.get(id);
+          if (!k) continue;
+          await writeHandleFile(state.handle, 'galaxy/data/kps/' + id + '.json', JSON.stringify(buildDetail(k), null, 1));
+        }
+        state.graph = g;
+        state.dirty = false;
+        markDirty(false);
+        renderSidebar();
+        if (state.currentId) loadKpIntoEditor(state.currentId, true);
+        setStatus('已全量重建：' + state.kps.size + ' 个知识点的 Markdown 已同步为星图数据', 'ok');
+      } catch (err) {
+        fail(err);
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    /* ============ 状态栏 & 事件 ============ */
+    function setStatus(msg, kind) {
+      const el = $('#status-msg');
+      el.textContent = msg || '';
+      el.className = kind || '';
+    }
+    function bindEvents() {
+      $('#search').addEventListener('input', (e) => {
+        state.search = e.target.value || '';
+        renderSidebar();
+      });
+      document.querySelectorAll('.tab-btn').forEach((b) => {
+        b.addEventListener('click', () => setTab(b.dataset.tab));
+      });
+      ['f-title', 'f-importance', 'f-tags', 'f-aliases', 'f-links', 'f-exam', 'f-summary', 'md-editor'].forEach((id) => {
+        const el = document.getElementById(id);
+        el.addEventListener('input', onEditorChanged);
+      });
+      $('#btn-save').addEventListener('click', saveCurrent);
+      $('#btn-folder').addEventListener('click', pickFolder);
+      $('#btn-rebuild').addEventListener('click', rebuildAll);
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
+          e.preventDefault();
+          saveCurrent();
+        }
+      });
+      window.addEventListener('beforeunload', (e) => {
+        if (state.dirty) { e.preventDefault(); e.returnValue = ''; }
+      });
+    }
+
+    async function init() {
+      bindEvents();
+      try {
+        await loadInitialData();
+        renderSidebar();
+        if (state.order.length) loadKpIntoEditor(state.order[0], true);
+        $('#loading').classList.add('done');
+        updateFolderUI(false);
+        setStatus('已加载 148 个知识点（只读预览）。点击「连接知识库文件夹」选择「知识库」目录后即可直接编辑保存。', '');
+        tryRestoreFolder();
+      } catch (err) {
+        console.error(err);
+        $('#loading').innerHTML = '<p style="color:#fca5a5;padding:20px;text-align:center">加载失败：' + escapeHtml(String(err.message || err)) +
+          '<br><br>请双击「启动知识星系.bat」或「维护知识库.bat」通过本地 HTTP 服务打开本页（不要直接双击 manage.html）。</p>';
+      }
+    }
+
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+    else init();
+  })();
+  </script>
+</body>
+</html>
